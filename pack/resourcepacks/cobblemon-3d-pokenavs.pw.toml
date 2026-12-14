@@ -3,11 +3,6 @@ filename = "iB - 3D Cobblenav-release-4.zip"
 side = "both"
 
 [download]
-url = "https://edge.forgecdn.net/files/7417/48/iB%20-%203D%20Cobblenav-release-4.zip"
-hash-format = "sha1"
-hash = "95c503e92680fd1e1a3b3cba4cb85f6b112c6559"
-
-[update]
-[update.curseforge]
-file-id = 7417048
-project-id = 1420645
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/95c503e92680fd1e1a3b3cba4cb85f6b112c6559"
+hash-format = "sha256"
+hash = "a32f7b6d104e83bab69a63848f0db70ce0e75e1064e22d69848d0fdd5e40dcf1"

@@ -3,11 +3,6 @@ filename = "Fully Hisuian Starters 1.1.1.zip"
 side = "both"
 
 [download]
-url = "https://edge.forgecdn.net/files/7550/982/Fully%20Hisuian%20Starters%201.1.1.zip"
-hash-format = "sha1"
-hash = "66b6dc4ee516385a2dd90b1577f1117f2bcc8cb9"
-
-[update]
-[update.curseforge]
-file-id = 7550982
-project-id = 1017383
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/66b6dc4ee516385a2dd90b1577f1117f2bcc8cb9"
+hash-format = "sha256"
+hash = "bd5a04f3d8164549b678638d142962d0ed5b92bd68c83da42548326fcd392d60"

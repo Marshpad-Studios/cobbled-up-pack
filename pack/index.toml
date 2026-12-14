@@ -5484,7 +5484,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-extra-move-animations.pw.toml"
-hash = "fe1cd220acf311d32b95b960cad86c9232e0eb3e451b87b90b3aabea2740eef6"
+hash = "8face95181fac31a67d733f8c9ee493a7db4da7e06f0628a2ce5a6334ae9c90c"
 metafile = true
 
 [[files]]
@@ -6444,12 +6444,12 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/cobblemon-3d-pokenavs.pw.toml"
-hash = "512074e7008405bc7da3dda535a26a2fe0446cbc9aadb63e152279ba25305349"
+hash = "cd5491880b4757a7a73491d3e49c262b99faf64c3cb5bd539edb01339d08545b"
 metafile = true
 
 [[files]]
 file = "resourcepacks/cobblemon-interface-modded.pw.toml"
-hash = "958a76c570c1fcc104d6ad98c9ff2fd116afe243956480557fd7b772168b3a40"
+hash = "f89f5a3433714080ed29ce7b25dbc56408e65fafc74591918201bdac4dad651a"
 metafile = true
 
 [[files]]
@@ -6554,7 +6554,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fully-hisuian-starters-cobblemon.pw.toml"
-hash = "30efbeb65bacad8891d3b33312f60f32ba83972496d92350afe45a26fdbc4015"
+hash = "5d5e2d0063cb0b3cf954942878228757493a44b6ba6135aa8796a177854da7ad"
 metafile = true
 
 [[files]]

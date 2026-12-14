@@ -3,11 +3,6 @@ filename = "Cobblemon Interface Modded v1.9.4.zip"
 side = "both"
 
 [download]
-url = "https://edge.forgecdn.net/files/7057/797/Cobblemon%20Interface%20Modded%20v1.9.4.zip"
-hash-format = "sha1"
-hash = "0e643fab3caaed3b7e197fc80f738cf046bf8340"
-
-[update]
-[update.curseforge]
-file-id = 7057797
-project-id = 989454
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/0e643fab3caaed3b7e197fc80f738cf046bf8340"
+hash-format = "sha256"
+hash = "a43223e4acf0a6fdda120f2c99ceaf889654d0f99a67b685e5d4457bc7b0228b"
