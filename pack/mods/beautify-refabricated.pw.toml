@@ -1,0 +1,13 @@
+name = "Beautify: Refabricated"
+filename = "beautify-2.0.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7553/989/beautify-2.0.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "7b22fbf4997200c8f210a016f7af36309f52a1e1"
+
+[update]
+[update.curseforge]
+file-id = 7553989
+project-id = 809311

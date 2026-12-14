@@ -1,0 +1,8 @@
+name = "Cobbled Up - Base Resources"
+filename = "Cobbled Up - Base Resources.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/d0cad90887d1c20be282a72da1ff85003ff5d821"
+hash-format = "sha256"
+hash = "81f3f42ac8db73e464ac02ccd2b1020799d355377af3fcd6133340d065b4dfc5"

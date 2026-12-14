@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_19_fallen_icon"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:netherite_sword"
+	}
+	id: "47A06C3E55C01249"
+	images: [ ]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["268F4A51621D2563"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "34D2FAE35F642B54"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_19_fallen_icon/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "6BD382D5007C4FA7"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "7A2CBA65E39D038B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "3A1F9C1A0A79EE65"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/ender_dragon/cleared"
+				criterion: ""
+				id: "298279BE95173789"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3A1F9C1A0A79EE65"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6D6730C397A0FE66"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/fallen_icon/briefed"
+				criterion: ""
+				id: "17107B1F55E87022"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["6D6730C397A0FE66"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "303FD206BCABCB74"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5B6EC12F3305EE7D"
+					type: "custom"
+				}
+				{
+					id: "1581EB92D4C1ED01"
+					type: "custom"
+				}
+				{
+					id: "25882AE309E4ADC6"
+					type: "custom"
+				}
+				{
+					id: "1E21250A14AAAE8D"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["303FD206BCABCB74"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "3454967AA4E0501A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "2F9FB9D47E5BDA92"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_19_fallen_icon/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "0FF596BF2209B579"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/fallen_icon/open"
+				criterion: ""
+				id: "4CEB7368C82F09DA"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["3454967AA4E0501A"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "7E07073A8750A869"
+			rewards: [
+				{
+					count: 9
+					id: "3F4651F356D39AF0"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "584278AE67DE6099"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "60443495762117C8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Fallen Icon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"9 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "26EE3E6CB7A1F958"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/fallen_icon/cleared"
+				criterion: ""
+				id: "611FCFCE0FAF0358"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

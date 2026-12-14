@@ -1,0 +1,13 @@
+name = "FTB Quests (Fabric)"
+filename = "ftb-quests-fabric-2101.1.30.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8589/822/ftb-quests-fabric-2101.1.30.jar"
+hash-format = "sha1"
+hash = "4d8a0fcae523398c19c9b8d7e87d3cf9dfe21238"
+
+[update]
+[update.curseforge]
+file-id = 8589822
+project-id = 438496

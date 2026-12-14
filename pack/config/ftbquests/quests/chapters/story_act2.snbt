@@ -1,0 +1,152 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "story_act2"
+	group: "72F013933B382533"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:iron_bars"
+	}
+	id: "2E18814AC404127C"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2E3C263FD587CB26"]
+			icon: {
+				id: "minecraft:iron_bars"
+			}
+			id: "15B1127CC9323867"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/act2/start"
+				criterion: ""
+				id: "274E88C19F897C37"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15B1127CC9323867"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "24AA0C8772469C6D"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/a2_trained"
+				criterion: ""
+				id: "2791123054C70018"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24AA0C8772469C6D"]
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "66189F0349161B2B"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act2/badges_2"
+				criterion: ""
+				id: "6C658C2E33245242"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66189F0349161B2B"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "3B93BDEFF03906D9"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act2/badges_4"
+				criterion: ""
+				id: "2F8253F397127CBF"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B93BDEFF03906D9"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "26C89A3CC7BC3ED0"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act2/badges_6"
+				criterion: ""
+				id: "1921607B40C9DAB8"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26C89A3CC7BC3ED0"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "20B08BD9B5E9BC09"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act2/badges_8"
+				criterion: ""
+				id: "589BFEFF881EDB16"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["20B08BD9B5E9BC09"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "1015713F13F18F14"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act2/champion"
+				criterion: ""
+				id: "58BC8D24CC87CA4A"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1015713F13F18F14"]
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "4ACE75D8E27B72EF"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/act2/ending_done"
+				criterion: ""
+				id: "5BB035753262C5CA"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+}

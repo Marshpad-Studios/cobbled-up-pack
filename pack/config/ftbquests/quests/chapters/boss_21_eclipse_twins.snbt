@@ -1,0 +1,197 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_21_eclipse_twins"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:clock"
+	}
+	id: "2725D5D56CEB010E"
+	images: [ ]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7578E293B7582C62"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "45370F880E72A725"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_21_eclipse_twins/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "618E31865B1E017F"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "591E2EF54397B83D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "4DA795EB249D8B74"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/decaying_king/cleared"
+				criterion: ""
+				id: "0919D19CEB07480B"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4DA795EB249D8B74"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3A4BC6D81B7B08A6"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/eclipse_twins/briefed"
+				criterion: ""
+				id: "59873817D2457C36"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["3A4BC6D81B7B08A6"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "484944BD573453C9"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5E4A7639A2A75F0C"
+					type: "custom"
+				}
+				{
+					id: "4AB93AF066CF9AA4"
+					type: "custom"
+				}
+				{
+					id: "69FEE8F968DFE408"
+					type: "custom"
+				}
+				{
+					id: "10102ABCB7023A4D"
+					type: "custom"
+				}
+				{
+					id: "15239C4EFE12337D"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["484944BD573453C9"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "467CA1A75166A10A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "2C19D5E5D95387AB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_21_eclipse_twins/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "08B7CCBB7029BF17"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/eclipse_twins/open"
+				criterion: ""
+				id: "44123D8E0627FAEC"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["467CA1A75166A10A"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "53446A5F37B3DB01"
+			rewards: [
+				{
+					count: 10
+					id: "47E1601918F8B3ED"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5416BE56F92FF04F"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "3091473375D48732"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Day Stalker and the Night Prowler!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"4 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "1F0975FA9336E22C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/eclipse_twins/cleared"
+				criterion: ""
+				id: "1DAC420AB5671070"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

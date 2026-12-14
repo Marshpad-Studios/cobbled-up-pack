@@ -1,0 +1,13 @@
+name = "Default Options"
+filename = "defaultoptions-fabric-1.21.1-21.1.7.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8286/308/defaultoptions-fabric-1.21.1-21.1.7.jar"
+hash-format = "sha1"
+hash = "1eed10a37b1f4a45f51e76044beb44e23b6bd678"
+
+[update]
+[update.curseforge]
+file-id = 8286308
+project-id = 232131

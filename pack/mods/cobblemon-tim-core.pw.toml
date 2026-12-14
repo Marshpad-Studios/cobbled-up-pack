@@ -1,0 +1,13 @@
+name = "Cobblemon Tim Core"
+filename = "timcore-fabric-1.8.2-1.34.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9270/138/timcore-fabric-1.8.2-1.34.1.jar"
+hash-format = "sha1"
+hash = "25b6d5bb7c2f759b594d7063fde16dbad8b5a5b1"
+
+[update]
+[update.curseforge]
+file-id = 9270138
+project-id = 1295910

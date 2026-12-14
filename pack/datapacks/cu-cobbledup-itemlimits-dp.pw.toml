@@ -1,0 +1,8 @@
+name = "CobbledUp-ItemLimits-DP"
+filename = "CobbledUp-ItemLimits-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/757f51c9f3ac54a62aca52d83fff5165701d2528"
+hash-format = "sha256"
+hash = "2756dbf7c4234a82d1c24f9f4cc617776ea6cd76112db37d82c624d1207c81f2"

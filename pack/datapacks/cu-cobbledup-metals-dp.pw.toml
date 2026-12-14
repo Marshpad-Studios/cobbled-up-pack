@@ -1,0 +1,8 @@
+name = "CobbledUp-Metals-DP"
+filename = "CobbledUp-Metals-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/5db68e01b69a9b32e41f7eb4d11ed7ec5bea925a"
+hash-format = "sha256"
+hash = "4c0eb2062ca8689f9fd57fcdf164f7f618b1531f132acb7806f319632791c64a"

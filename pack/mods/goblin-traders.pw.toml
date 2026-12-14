@@ -1,0 +1,13 @@
+name = "Goblin Traders"
+filename = "goblintraders-fabric-1.21.1-1.11.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6427/511/goblintraders-fabric-1.21.1-1.11.2.jar"
+hash-format = "sha1"
+hash = "b8b2e0df693cb7c4aa2338dd916a7066f988109a"
+
+[update]
+[update.curseforge]
+file-id = 6427511
+project-id = 363703

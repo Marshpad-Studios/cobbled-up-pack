@@ -1,0 +1,13 @@
+name = "WorldWeaver: Remastered"
+filename = "WorldWeaverRemastered-30.4.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8063/601/WorldWeaverRemastered-30.4.0.jar"
+hash-format = "sha1"
+hash = "b1654c8224e4bb8d43472ff5420f6633388294b5"
+
+[update]
+[update.curseforge]
+file-id = 8063601
+project-id = 1501729

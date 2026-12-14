@@ -1,0 +1,197 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_20_decaying_king"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:golden_helmet"
+	}
+	id: "0AA2357F7E091B52"
+	images: [ ]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["103B316E64BDEA39"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
+			id: "2CABA2DED648C48B"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_20_decaying_king/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "1B4FB84543F9DC9E"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "179BDA53398C52D6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "537E8E02C5C70407"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/obsidilith/cleared"
+				criterion: ""
+				id: "6EBDB879C4B75C41"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["537E8E02C5C70407"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "21F5312D82B13F34"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/decaying_king/briefed"
+				criterion: ""
+				id: "7A4BE928F13C5B55"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["21F5312D82B13F34"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "75CB079BCCAFB1ED"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "29CEC49D5C90707E"
+					type: "custom"
+				}
+				{
+					id: "34036DE65C68125C"
+					type: "custom"
+				}
+				{
+					id: "6D408CF52673154D"
+					type: "custom"
+				}
+				{
+					id: "4A3B8AB9DB78BB41"
+					type: "custom"
+				}
+				{
+					id: "3995144A4A922D3B"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["75CB079BCCAFB1ED"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "343BD963BDE57199"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "1FFD73F2C9112C1B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_20_decaying_king/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "76841000EE5FC7F6"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/decaying_king/open"
+				criterion: ""
+				id: "6627752ADBBA98F6"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["343BD963BDE57199"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
+			id: "7578E293B7582C62"
+			rewards: [
+				{
+					count: 9
+					id: "662165EF681F74EA"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2684F674539F4414"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "2CC66BE0482BB868"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Decaying King!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"9 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "1E3C096A25A3B23F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/decaying_king/cleared"
+				criterion: ""
+				id: "27D4DA73E0CC0C94"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

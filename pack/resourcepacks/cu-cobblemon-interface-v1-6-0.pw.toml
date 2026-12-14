@@ -1,0 +1,8 @@
+name = "Cobblemon Interface v1.6.0"
+filename = "Cobblemon Interface v1.6.0.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/3c25bcb2353b3d0e7d2a88606b8e2e6f3185e1ad"
+hash-format = "sha256"
+hash = "cb3071f79c0ff0540e80bd14e090cffe43187c165dfc101ff2943e7e031a8af2"

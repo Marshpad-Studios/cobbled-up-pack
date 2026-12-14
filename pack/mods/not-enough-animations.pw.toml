@@ -1,0 +1,13 @@
+name = "Not Enough Animations"
+filename = "notenoughanimations-fabric-1.12.4-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8274/906/notenoughanimations-fabric-1.12.4-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "96c0939713956165b31bb65d8416770a21ea52ef"
+
+[update]
+[update.curseforge]
+file-id = 8274906
+project-id = 433760

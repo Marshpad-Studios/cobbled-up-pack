@@ -1,0 +1,197 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_24_forgotten_watcher"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:spyglass"
+	}
+	id: "29C794BD951182F5"
+	images: [ ]
+	order_index: 25
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1D184AED2E168850"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "1432D4CD5790565B"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_24_forgotten_watcher/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "313B7CB3C2DBA333"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "161EA77D0302D3BD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "2FA7E235617C2617"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/gravebound_warden/cleared"
+				criterion: ""
+				id: "300E596F6DF8731D"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2FA7E235617C2617"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "27C94B8519E3C891"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/forgotten_watcher/briefed"
+				criterion: ""
+				id: "326A26A0541ABE5B"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["27C94B8519E3C891"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "6BEB28CD9B5A9356"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4D48B7D5CF035D28"
+					type: "custom"
+				}
+				{
+					id: "155E19F67FF64C85"
+					type: "custom"
+				}
+				{
+					id: "32D8F0DE17180FDB"
+					type: "custom"
+				}
+				{
+					id: "302F4EAB69D13614"
+					type: "custom"
+				}
+				{
+					id: "75FCD88CBCFC2890"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["6BEB28CD9B5A9356"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "7DE7796A6B368EF9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "33949E041D1A5E34"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_24_forgotten_watcher/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "1FDBDC2350ACFD2C"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/forgotten_watcher/open"
+				criterion: ""
+				id: "5A7AA84FBC6B4B8B"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["7DE7796A6B368EF9"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "7395F592A5D69EE5"
+			rewards: [
+				{
+					count: 12
+					id: "31B45A0031E6C475"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "5F4315DB1E33334F"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "284322F0D1B00E6F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Forgotten Watcher!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"12 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "780B94957E4BA6B2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/forgotten_watcher/cleared"
+				criterion: ""
+				id: "675D1135A6380265"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

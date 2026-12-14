@@ -1,0 +1,13 @@
+name = "Vanilla Backport"
+filename = "VanillaBackport-fabric-1.21.1-1.1.7.10.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8229/731/VanillaBackport-fabric-1.21.1-1.1.7.10.jar"
+hash-format = "sha1"
+hash = "be520356ef53352b2d3e6ec84ca3abb7ca62f041"
+
+[update]
+[update.curseforge]
+file-id = 8229731
+project-id = 417430

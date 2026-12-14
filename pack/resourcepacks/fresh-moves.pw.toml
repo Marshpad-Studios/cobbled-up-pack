@@ -1,0 +1,13 @@
+name = "Fresh Moves"
+filename = "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6105/672/-1.21.2%20Fresh%20Moves%20v3.1%20%28With%20Animated%20Eyes%29.zip"
+hash-format = "sha1"
+hash = "7049cc12935ff4be20173c908ad946f530861a4c"
+
+[update]
+[update.curseforge]
+file-id = 6105672
+project-id = 990406

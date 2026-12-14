@@ -1,0 +1,13 @@
+name = "Better F1 Reborn"
+filename = "BetterF1-Fabric-1.1+1.21.7.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6707/91/BetterF1-Fabric-1.1%2B1.21.7.jar"
+hash-format = "sha1"
+hash = "218c3aa2ae3356309997deae0861133e9f861581"
+
+[update]
+[update.curseforge]
+file-id = 6707091
+project-id = 959591

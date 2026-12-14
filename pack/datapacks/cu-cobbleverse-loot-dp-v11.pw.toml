@@ -1,0 +1,8 @@
+name = "COBBLEVERSE-Loot-DP-v11"
+filename = "COBBLEVERSE-Loot-DP-v11.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/37698fb2b6f7b7776fd75e6e825deb73c3859c90"
+hash-format = "sha256"
+hash = "cd9f13f7d7265c515be97eb2002b7300b09289b2b90745de9fef8f4da8123ac0"

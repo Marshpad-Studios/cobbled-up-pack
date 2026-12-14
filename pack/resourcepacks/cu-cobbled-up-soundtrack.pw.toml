@@ -1,0 +1,8 @@
+name = "Cobbled Up - Soundtrack"
+filename = "Cobbled Up - Soundtrack.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/a5a256bd0646fdad016f1d2c761d29d33c2e6899"
+hash-format = "sha256"
+hash = "d5e9f209c43fddac689823ca0fbae8e4bba190db50b399b95868f418d4866fc2"

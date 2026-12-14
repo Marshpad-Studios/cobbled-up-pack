@@ -1,0 +1,18 @@
+# Dimensions where survival players are put in adventure mode (no placing or breaking blocks).
+# Creative and spectator players are not affected. One dimension id per line; delete a line to allow building there.
+cobbledup:starter_town
+cobbledup:sanctum_volcano
+cobbledup:sanctum_frozen
+cobbledup:sanctum_kanto
+cobbledup:sanctum_sea
+cobbledup:sanctum_forest
+cobbledup:sanctum_sky
+cobbledup:sanctum_johto
+cobbledup:sanctum_sinnoh
+cobbledup:sanctum_desert
+cobbledup:sanctum_distortion
+cobbledup:gym_types
+cobbledup:gym_stadium
+cobbledup:sanctum_crater
+cobbledup:meridian_engine
+cobbledup:proving_grounds

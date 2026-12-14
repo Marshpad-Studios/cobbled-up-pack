@@ -1,0 +1,13 @@
+name = "Enchantment Descriptions Compat"
+filename = "Enchantment Descriptions Compat 1.4.zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8940/813/Enchantment%20Descriptions%20Compat%201.4.zip"
+hash-format = "sha1"
+hash = "c920e7d5e9e264aab8dd75564f0501e48a5e34bf"
+
+[update]
+[update.curseforge]
+file-id = 8940813
+project-id = 1250226

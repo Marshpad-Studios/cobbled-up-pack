@@ -1,0 +1,8 @@
+name = "COBBLEVERSE-Hoenn-DP"
+filename = "COBBLEVERSE-Hoenn-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/f2f655bb8f317264e0b946ab84a5fe8cbd843dc0"
+hash-format = "sha256"
+hash = "8402b44ebdc41d305819a8e420f41a45a99db5c65f6527a393118dff4cebe6c5"

@@ -1,0 +1,13 @@
+name = "Cobblemon Party Extras"
+filename = "cobblemon_party_extras-fabric-1.8.15.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7961/61/cobblemon_party_extras-fabric-1.8.15.jar"
+hash-format = "sha1"
+hash = "0664f677a24adc0fe4da92ee723a84758e392ba1"
+
+[update]
+[update.curseforge]
+file-id = 7961061
+project-id = 1410893

@@ -1,0 +1,13 @@
+name = "FTB Teams (Fabric)"
+filename = "ftb-teams-fabric-2101.1.10.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7878/280/ftb-teams-fabric-2101.1.10.jar"
+hash-format = "sha1"
+hash = "8c80154145c6cccb1c42f9558d9e59bed403e385"
+
+[update]
+[update.curseforge]
+file-id = 7878280
+project-id = 438497

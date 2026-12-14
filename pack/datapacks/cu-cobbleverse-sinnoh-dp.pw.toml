@@ -1,0 +1,8 @@
+name = "COBBLEVERSE-Sinnoh-DP"
+filename = "COBBLEVERSE-Sinnoh-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/0f957118a5acb2765b2d20414594a8a3a8ce3e9b"
+hash-format = "sha256"
+hash = "2989c0601772ca60d28b6546a639293081d1b692ee500914aa5f78e45eb83e36"

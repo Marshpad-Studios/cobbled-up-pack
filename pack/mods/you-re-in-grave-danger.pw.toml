@@ -1,0 +1,13 @@
+name = "You're in Grave Danger"
+filename = "youre-in-grave-danger-fabric-2.4.18.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6684/160/youre-in-grave-danger-fabric-2.4.18.jar"
+hash-format = "sha1"
+hash = "d02230f473aecbd128c4dea45eda4c0603a6f390"
+
+[update]
+[update.curseforge]
+file-id = 6684160
+project-id = 544912

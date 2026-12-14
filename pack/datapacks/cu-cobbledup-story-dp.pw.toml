@@ -1,0 +1,8 @@
+name = "CobbledUp-Story-DP"
+filename = "CobbledUp-Story-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/1de1d608acb9fadc53143162087fc3d665863f9e"
+hash-format = "sha256"
+hash = "06eef68c5d1e7bcc35c7fb9e06e2376abb0b3327c9b0db0bbbf93ba8a88bbbe9"

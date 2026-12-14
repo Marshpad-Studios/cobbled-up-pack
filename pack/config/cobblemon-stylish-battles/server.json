@@ -1,0 +1,31 @@
+// ============================================================================
+//  Cobblemon: Stylish Battles - SERVER config
+//  Applies to dedicated servers and to singleplayer worlds.
+//  Edit the values below and restart the server/world.
+//  Lines starting with // are comments and are ignored.
+// ============================================================================
+{
+  // Master switch: turn the intro animation on/off for every battle.
+  "enabled": true,
+
+  // Which battles play the intro animation.
+  //   "ALL"           = trainers/players and wild Pokemon   <- default
+  //   "TRAINERS_ONLY" = only battles against NPC trainers or other players
+  //   "POKEMON_ONLY"  = only battles against wild Pokemon
+  "animationFilter": "ALL",
+
+  // Fine-grained switches (each must be true for that battle type to animate):
+  // Battles against wild Pokemon.
+  "wildBattles": true,
+  // Battles against NPC trainers.
+  "npcBattles": true,
+  // Player vs player battles.
+  "pvpBattles": true,
+
+  // How long the animation lasts, in seconds (0.5 to 30).
+  // The battle only really starts after this time has passed.
+  "durationSeconds": 3.0,
+
+  // Pause the battle logic while the animation plays, so nobody can act early.
+  "holdBattle": true
+}

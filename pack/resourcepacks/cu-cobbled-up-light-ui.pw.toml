@@ -1,0 +1,8 @@
+name = "Cobbled Up Light UI"
+filename = "Cobbled Up Light UI.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/e8fbd876b7a217126cdf0e042a23040274d8efab"
+hash-format = "sha256"
+hash = "12e47788aa3bc45249d28cbc16dd2079051d5fabe0b55a3b229dc78b6e357d44"

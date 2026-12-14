@@ -1,0 +1,187 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_09_void_worm"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:ender_pearl"
+	}
+	id: "2021307B02584DE1"
+	images: [{
+		height: 2.0d
+		id: "4A00D4521D78BBAC"
+		image: "cobbledup:textures/quests/title_the_void_worm.png"
+		rotation: 0.0d
+		width: 14.909d
+		x: 0.0d
+		y: -4.0d
+	}]
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["53446A5F37B3DB01"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "66D273FC39C9CBE1"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_09_void_worm/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "14BC24E99DEB70A9"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "47C1C628948C7890"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "348F2B394AEDFC5D"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/eclipse_twins/cleared"
+				criterion: ""
+				id: "72CB97B4023A33C6"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["348F2B394AEDFC5D"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "488F8EE683B219E0"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/void_worm/briefed"
+				criterion: ""
+				id: "58E0359AF28E4CDF"
+				type: "advancement"
+			}]
+			x: -4.4d
+			y: 0.4d
+		}
+		{
+			dependencies: ["488F8EE683B219E0"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "071A566DD9856824"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3C1B672AC3E7B08E"
+					type: "custom"
+				}
+				{
+					id: "542D9015D1951700"
+					type: "custom"
+				}
+				{
+					id: "77B71D881864B833"
+					type: "custom"
+				}
+				{
+					id: "3984BBC13783BCC1"
+					type: "custom"
+				}
+				{
+					id: "27F0081B1B5DD397"
+					type: "custom"
+				}
+			]
+			x: -4.4d
+			y: 2.2d
+		}
+		{
+			dependencies: ["071A566DD9856824"]
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:tab_icon"
+			}
+			id: "1ED179ACADA21999"
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:combat 25"
+				id: "0F8B9A5C9E39A771"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/void_worm/open"
+				criterion: ""
+				id: "6708E0836FB97B02"
+				type: "advancement"
+			}]
+			x: -1.2d
+			y: 2.2d
+		}
+		{
+			dependencies: ["1ED179ACADA21999"]
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:void_worm_beak"
+			}
+			id: "36C96B2A307A0710"
+			rewards: [
+				{
+					count: 4
+					id: "4F0F8C75B55528EC"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "5DD5268B8547DE0D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going destroying the Void Worm!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"4 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "36DAD106842ED049"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/void_worm_kill"
+				criterion: ""
+				id: "29BF06621576B438"
+				type: "advancement"
+			}]
+			x: 1.2d
+			y: 2.2d
+		}
+	]
+}

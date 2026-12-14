@@ -1,0 +1,13 @@
+name = "SeasonHud (Fabric)"
+filename = "seasonhud-fabric-1.21.1-2.0.8.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8551/411/seasonhud-fabric-1.21.1-2.0.8.jar"
+hash-format = "sha1"
+hash = "d4bacf7cb61d0d74466f6d1a1116547a2eea7b05"
+
+[update]
+[update.curseforge]
+file-id = 8551411
+project-id = 848022

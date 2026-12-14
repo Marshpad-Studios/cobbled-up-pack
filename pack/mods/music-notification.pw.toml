@@ -1,0 +1,13 @@
+name = "Music Notification"
+filename = "musicnotification-fabric-3.0.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7918/233/musicnotification-fabric-3.0.0%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "c27e43fec57825e2ac45d39a9366150b45d409ec"
+
+[update]
+[update.curseforge]
+file-id = 7918233
+project-id = 817206

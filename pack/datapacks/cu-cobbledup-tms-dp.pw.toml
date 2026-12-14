@@ -1,0 +1,8 @@
+name = "CobbledUp-TMs-DP"
+filename = "CobbledUp-TMs-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/135405c032c9c620ab7e341218a134887c0fc9c7"
+hash-format = "sha256"
+hash = "efc7d9505a8a6530e72f7f60a0a96a588a23c54f6ac04d1d1412a7c8bb842e61"

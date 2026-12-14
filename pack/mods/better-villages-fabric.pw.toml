@@ -1,0 +1,13 @@
+name = "Better Villages - Fabric"
+filename = "bettervillage-fabric-1.21.1-3.3.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6560/435/bettervillage-fabric-1.21.1-3.3.1.jar"
+hash-format = "sha1"
+hash = "8571019283ccc080f22de0b968f456023b523d3b"
+
+[update]
+[update.curseforge]
+file-id = 6560435
+project-id = 615351

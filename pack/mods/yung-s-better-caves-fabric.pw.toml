@@ -1,0 +1,13 @@
+name = "YUNG's Better Caves (Fabric)"
+filename = "YungsBetterCaves-1.21.1-Fabric-3.1.4.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6939/523/YungsBetterCaves-1.21.1-Fabric-3.1.4.jar"
+hash-format = "sha1"
+hash = "7b4c84b5686a148b866bf34b2bb6893ed07599ec"
+
+[update]
+[update.curseforge]
+file-id = 6939523
+project-id = 408465

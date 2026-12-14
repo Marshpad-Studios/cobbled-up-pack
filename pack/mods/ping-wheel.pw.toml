@@ -1,0 +1,13 @@
+name = "Ping Wheel"
+filename = "Ping-Wheel-1.12.2-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7996/933/Ping-Wheel-1.12.2-fabric-1.21.1.jar"
+hash-format = "sha1"
+hash = "647c326ed26a8d085e75b04d3fbc9846cf974799"
+
+[update]
+[update.curseforge]
+file-id = 7996933
+project-id = 734339

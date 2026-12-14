@@ -1,0 +1,13 @@
+name = "BetterNether: Remastered"
+filename = "BetterNetherRemastered-30.4.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8063/605/BetterNetherRemastered-30.4.0.jar"
+hash-format = "sha1"
+hash = "506016853a1c3ab282222f6ed2b7ae7d987f7105"
+
+[update]
+[update.curseforge]
+file-id = 8063605
+project-id = 1501719

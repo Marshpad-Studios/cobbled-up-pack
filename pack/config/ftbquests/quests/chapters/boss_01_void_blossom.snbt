@@ -1,0 +1,184 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_01_void_blossom"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "bosses_of_mass_destruction:void_thorn"
+	}
+	id: "5940CB3B599F2D88"
+	images: [{
+		height: 2.0d
+		id: "4DF465525AC44148"
+		image: "cobbledup:textures/quests/title_the_void_blossom.png"
+		rotation: 0.0d
+		width: 18.1818d
+		x: 0.0d
+		y: -4.0d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4616A14738417911"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:void_thorn"
+			}
+			id: "15FAC582AB5632A8"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_01_void_blossom/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "325C0164198B7109"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "6A6601692AA2C338"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["15FAC582AB5632A8"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:void_lily"
+			}
+			id: "46A832B174DC92E6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 15"
+					id: "53D9F4E0BBBB8A78"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_01_void_blossom/void_lily"
+					auto: "invisible"
+					criterion: ""
+					id: "44A9B73BED56ADAC"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go crafting a Void Lily!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "66E544161091C9F2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "51BDFDF0715D28E0"
+				item: { count: 1, id: "bosses_of_mass_destruction:void_lily" }
+				type: "item"
+			}]
+			x: -2.4d
+			y: 2.2d
+		}
+		{
+			dependencies: ["15FAC582AB5632A8"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:spore_blossom"
+			}
+			id: "1AD39FC086FB0944"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "5CC8A227656FEE6C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_01_void_blossom/find_void_blossom"
+					auto: "invisible"
+					criterion: ""
+					id: "67774A200289D6A3"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"The way to The Overgrown Hollow is open!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "12199149C0EEE9C2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/void_blossom/open"
+				criterion: ""
+				id: "2CA95DC6A651B68A"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["1AD39FC086FB0944"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:void_thorn"
+			}
+			id: "282D49E69E45E727"
+			rewards: [
+				{
+					count: 2
+					id: "23938A28C5188C50"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6064C289BD5F836C"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "6280EC89A9BA9439"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating the Void Blossom Boss!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "12C86A28B0970F1E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "bosses_of_mass_destruction:adventure/void_blossom_defeat"
+				criterion: ""
+				id: "2CB48E41D60243DC"
+				type: "advancement"
+			}]
+			x: 2.4d
+			y: 2.2d
+		}
+	]
+}

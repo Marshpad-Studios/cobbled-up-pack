@@ -1,0 +1,13 @@
+name = "Cobblemon Repel"
+filename = "CobblemonRepel-1.8-1.4.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8822/900/CobblemonRepel-1.8-1.4.jar"
+hash-format = "sha1"
+hash = "99554456ee36b2ae3d4c4b96a36e5eb41fab7b54"
+
+[update]
+[update.curseforge]
+file-id = 8822900
+project-id = 1200511

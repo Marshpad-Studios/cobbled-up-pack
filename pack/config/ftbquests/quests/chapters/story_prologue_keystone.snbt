@@ -1,0 +1,259 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "story_prologue_keystone"
+	group: "72F013933B382533"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:emerald"
+	}
+	id: "1C815172BB58939D"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["486B0875CDA057EE"]
+			icon: {
+				id: "cobblemon:potion"
+			}
+			id: "5165289284366480"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_08"
+				criterion: ""
+				id: "158456126F925E9D"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5165289284366480"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "49C846C1A456341A"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_09"
+				criterion: ""
+				id: "197DED0922EF7029"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49C846C1A456341A"]
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "7C3CC806A963ECDF"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_10"
+				criterion: ""
+				id: "76199C6A8C706385"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44A3F5EEBDB1365F"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "486B0875CDA057EE"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_11"
+				criterion: ""
+				id: "58339039669739A4"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C3CC806A963ECDF"]
+			icon: {
+				id: "minecraft:oak_sign"
+			}
+			id: "761E93F41DA249D6"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_12"
+				criterion: ""
+				id: "53805E21BF646426"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["761E93F41DA249D6"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "77E2D030146403F9"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_13"
+				criterion: ""
+				id: "29F042DD0C9980C0"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77E2D030146403F9"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "451CEDF4C751A699"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_13b"
+				criterion: ""
+				id: "75AF68D870A9363B"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["451CEDF4C751A699"]
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "3C13C0A1B2D4E5F6"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_13c"
+				criterion: ""
+				id: "2C13C0A1B2D4E5F7"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C13C0A1B2D4E5F6"]
+			icon: {
+				id: "cobbledup:travel_stone"
+			}
+			id: "7DE6F2F337C4D228"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_14"
+				criterion: ""
+				id: "5E17540C9A15A15F"
+				type: "advancement"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DE6F2F337C4D228"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "2D8F168FB943636B"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "759F12F339C247F6"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "153B0526D0715FF8"
+			invisible: true
+			invisible_until_tasks: 1
+			optional: true
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/board_q_call"
+				criterion: ""
+				id: "18E8D9BA347EEE61"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["153B0526D0715FF8"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "5AC7E856C87A59D1"
+			optional: true
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/board_q_wren"
+				criterion: ""
+				id: "2879873F44FAD8C8"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5AC7E856C87A59D1"]
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "349702E7053452BD"
+			optional: true
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/board_q_took"
+				criterion: ""
+				id: "5B03C47B8A0416B8"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["349702E7053452BD"]
+			icon: {
+				id: "minecraft:oak_sign"
+			}
+			id: "4410215FC7491DBC"
+			optional: true
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/jobs_open"
+				criterion: ""
+				id: "4E7FDF4F0C48583B"
+				type: "advancement"
+			}]
+			x: 16.0d
+			y: 2.5d
+		}
+	]
+}

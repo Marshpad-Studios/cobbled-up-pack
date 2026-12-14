@@ -1,0 +1,13 @@
+name = "Cupboard"
+filename = "cupboard-fabric-1.21.1-3.9.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8481/126/cupboard-fabric-1.21.1-3.9.jar"
+hash-format = "sha1"
+hash = "9aed8e1a069813b82cd4020a7c9ac806e67264ec"
+
+[update]
+[update.curseforge]
+file-id = 8481126
+project-id = 326652

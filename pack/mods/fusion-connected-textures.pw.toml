@@ -1,0 +1,13 @@
+name = "Fusion (Connected Textures)"
+filename = "fusion-1.2.12-fabric-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7471/453/fusion-1.2.12-fabric-mc1.21.jar"
+hash-format = "sha1"
+hash = "6c5ef883ab46b3e6ab5f53b7c1b0b369162f9110"
+
+[update]
+[update.curseforge]
+file-id = 7471453
+project-id = 854949

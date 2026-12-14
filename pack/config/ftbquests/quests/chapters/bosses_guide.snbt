@@ -1,0 +1,130 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bosses_guide"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:iron_sword"
+	}
+	id: "400F83EADF638AF4"
+	images: [
+		{
+			height: 2.0d
+			id: "6CC11318437B18B8"
+			image: "cobbledup:textures/quests/title_boss_guide.png"
+			rotation: 0.0d
+			width: 11.6364d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependency: "4616A14738417911"
+			height: 0.7d
+			id: "3D03E03F1E15CCCE"
+			image: "cobbledup:textures/quests/tips.png"
+			rotation: 0.0d
+			width: 1.6153899999999999d
+			x: 0.0d
+			y: 0.6d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "4616A14738417911"
+			rewards: [{
+				advancement: "cobbledup:bosses/bosses_guide/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "2F9F6B6C6B8CD3F2"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "5A81D29C5C7F07D9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["4616A14738417911"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "64A6DD8C12DCC444"
+			rewards: [{
+				advancement: "cobbledup:bosses/bosses_guide/brutal"
+				auto: "invisible"
+				criterion: ""
+				id: "670CE2EB575593C6"
+				type: "advancement"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "54A8A8C165661BE2"
+				type: "checkmark"
+			}]
+			x: -2.2d
+			y: 1.8d
+		}
+		{
+			dependencies: ["4616A14738417911"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "bosses_of_mass_destruction:brimstone_nectar"
+			}
+			id: "586B3E08D6DC9613"
+			rewards: [{
+				advancement: "cobbledup:bosses/bosses_guide/nectar"
+				auto: "invisible"
+				criterion: ""
+				id: "42560EE6F0C3A286"
+				type: "advancement"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "28955AA08D673198"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.8d
+		}
+		{
+			dependencies: ["4616A14738417911"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "2FF67C14BC5180AD"
+			rewards: [{
+				advancement: "cobbledup:bosses/bosses_guide/prepare"
+				auto: "invisible"
+				criterion: ""
+				id: "546E11ACEC229709"
+				type: "advancement"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "73B055605F5F7E10"
+				type: "checkmark"
+			}]
+			x: 2.2d
+			y: 1.8d
+		}
+	]
+}

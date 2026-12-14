@@ -1,0 +1,13 @@
+name = "Jump Over Fences"
+filename = "jumpoverfences-fabric-1.21.1-1.6.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6897/474/jumpoverfences-fabric-1.21.1-1.6.1.jar"
+hash-format = "sha1"
+hash = "2184a88383c3848f60e64966250c1537cfc09957"
+
+[update]
+[update.curseforge]
+file-id = 6897474
+project-id = 423421

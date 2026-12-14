@@ -1,0 +1,8 @@
+name = "Cobbled Up Enchanted Books"
+filename = "Cobbled Up Enchanted Books.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/1d24cf69d5e090e8c468c2b04380404036a7e733"
+hash-format = "sha256"
+hash = "f4cd33998ecf5b3a9629baad2f04eb76a31868b811148dc23ebde46bbbe23baf"

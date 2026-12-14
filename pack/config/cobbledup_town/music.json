@@ -1,0 +1,32 @@
+{
+  "_info": "Music per Cobbled Up dimension (client side). dimensions: dimension id -> sound event (cobbledup:music.* are defined in the cobbledup_town jar, assets/cobbledup/sounds.json; any other sound event id works too). in_creative: also while flying in creative. enabled false = Minecraft's own choice (biome / creative music). Delays are in ticks; Infinite Music's own delay setting decides the real gap between tracks.",
+  "enabled": true,
+  "in_creative": true,
+  "min_delay_ticks": 2400,
+  "max_delay_ticks": 3600,
+  "dimensions": {
+    "cobbledup:starter_town": "cobbledup:music.town",
+    "cobbledup:sanctum_volcano": "cobbledup:music.volcano",
+    "cobbledup:sanctum_frozen": "cobbledup:music.frozen",
+    "cobbledup:sanctum_sea": "cobbledup:music.sea",
+    "cobbledup:sanctum_forest": "cobbledup:music.forest",
+    "cobbledup:sanctum_sky": "cobbledup:music.sky",
+    "cobbledup:sanctum_johto": "cobbledup:music.johto",
+    "cobbledup:sanctum_sinnoh": "cobbledup:music.sinnoh",
+    "cobbledup:sanctum_desert": "cobbledup:music.desert",
+    "cobbledup:sanctum_distortion": "cobbledup:music.distortion",
+    "cobbledup:gym_types": "cobbledup:music.gym",
+    "cobbledup:gym_stadium": "cobbledup:music.stadium",
+    "cobbledup:sanctum_crater": "cobbledup:music.crater",
+    "cobbledup:sanctum_kanto": "cobbledup:music.kanto"
+  },
+  "short_gap": {
+    "_info": "These dimensions get this gap between songs (ticks, 20 = 1 s) instead of Infinite Music's gameplay gap (Lior Nov 5: ~1 minute in the starter town and the legendary dimensions).",
+    "min_ticks": 1100,
+    "max_ticks": 1300,
+    "dimensions": [
+      "cobbledup:starter_town",
+      "cobbledup:sanctum_*"
+    ]
+  }
+}

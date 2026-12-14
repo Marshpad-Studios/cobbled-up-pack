@@ -1,0 +1,13 @@
+name = "Cobblemon Raid Dens"
+filename = "cobblemonraiddens-fabric-0.13.4+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9253/290/cobblemonraiddens-fabric-0.13.4%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "5c012fb7cfe59f04bffb8a237f4bd4ed103ddae3"
+
+[update]
+[update.curseforge]
+file-id = 9253290
+project-id = 1349231

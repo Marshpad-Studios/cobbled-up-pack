@@ -1,0 +1,13 @@
+name = "playerAnimator"
+filename = "player-animation-lib-fabric-2.0.4+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7389/821/player-animation-lib-fabric-2.0.4%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "2985c208766cde078a39c22b5ad989b74b7bc490"
+
+[update]
+[update.curseforge]
+file-id = 7389821
+project-id = 658587

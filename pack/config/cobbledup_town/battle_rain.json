@@ -1,0 +1,6 @@
+{
+  "_comment": "Battle rain (Rain Dance, Drizzle...): play the rain at one steady volume whatever the camera angle. volume 0-1. source: weather (Weather slider) or neutral (Friendly Creatures slider, like the original sound).",
+  "enabled": true,
+  "volume": 0.8,
+  "source": "weather"
+}

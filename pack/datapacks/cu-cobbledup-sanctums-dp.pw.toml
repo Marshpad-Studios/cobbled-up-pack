@@ -1,0 +1,8 @@
+name = "CobbledUp-Sanctums-DP"
+filename = "CobbledUp-Sanctums-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/f2205a309e3b2e58dc2d9044516b9d13440e0944"
+hash-format = "sha256"
+hash = "8814af0490449be42562a1210dbbe43b21215a6138261ece5f3d26374081122c"

@@ -1,0 +1,13 @@
+name = "Trade Cycling"
+filename = "trade-cycling-fabric-1.21.1-1.0.23.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9155/551/trade-cycling-fabric-1.21.1-1.0.23.jar"
+hash-format = "sha1"
+hash = "1a3078e1dc8053d77873a8a93c00e059b74c0dc9"
+
+[update]
+[update.curseforge]
+file-id = 9155551
+project-id = 570431

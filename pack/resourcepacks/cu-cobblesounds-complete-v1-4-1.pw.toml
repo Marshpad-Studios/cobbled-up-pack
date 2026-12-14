@@ -1,0 +1,8 @@
+name = "CobbleSounds[Complete]_v1.4.1"
+filename = "CobbleSounds[Complete]_v1.4.1.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/d72aec2330fc42b02f1e4154b4f795f83ef39871"
+hash-format = "sha256"
+hash = "88a67108da2fd8fe569cbbf9e76cdfbf6079d5ced7e1b062269e5ca8e950207f"

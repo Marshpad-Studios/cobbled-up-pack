@@ -1,0 +1,31 @@
+{
+  "_info": "Cobbled Up character themes. While a story dialogue box is open, the speaker's theme loops and the game's song is turned down underneath (it continues when the box closes). Keys = the speaker name shown on the box. Values = a sound event id, or \"\" for no theme. enabled false = no themes at all.",
+  "enabled": true,
+  "themes": {
+    "Mom": "cobbledup:music.char.mom",
+    "Professor Rowan": "cobbledup:music.char.rowan",
+    "Professor Oak": "cobbledup:music.char.oak",
+    "Ezra": "cobbledup:music.char.ezra",
+    "Wren": "cobbledup:music.char.wren",
+    "Coach Dale": "cobbledup:music.char.dale",
+    "Nurse Joy": "cobbledup:music.char.joy",
+    "The Warden": "cobbledup:music.char.warden",
+    "Ronan Kross": "cobbledup:music.char.ronan",
+    "Isolde": "cobbledup:music.char.isolde",
+    "Juniper": "cobbledup:music.char.juniper",
+    "Old Tobias": "cobbledup:music.char.tobias",
+    "Pip": "cobbledup:music.char.pip",
+    "Quill": "cobbledup:music.char.quill",
+    "Marla": "cobbledup:music.char.marla",
+    "Lyle": "cobbledup:music.char.lyle",
+    "Ilsa": "cobbledup:music.char.ilsa",
+    "The Quiet Stranger": "cobbledup:music.char.stranger",
+    "Ivo": "cobbledup:music.char.ivo",
+    "Mira": "cobbledup:music.char.mart",
+    "Theo": "cobbledup:music.char.mart",
+    "Pell": "cobbledup:music.char.mart",
+    "Brann": "cobbledup:music.char.mart",
+    "Sage Aldous": "cobbledup:music.char.mart",
+    "Lab Aide": "cobbledup:music.char.lab_aide"
+  }
+}

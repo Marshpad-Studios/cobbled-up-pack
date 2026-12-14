@@ -1,0 +1,13 @@
+name = "Xaero's Minimap"
+filename = "xaerominimap-fabric-1.21.1-26.4.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8449/818/xaerominimap-fabric-1.21.1-26.4.2.jar"
+hash-format = "sha1"
+hash = "9293ef9b2626ae3180625c003290a838879cc0b4"
+
+[update]
+[update.curseforge]
+file-id = 8449818
+project-id = 263420

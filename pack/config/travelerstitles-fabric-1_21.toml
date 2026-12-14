@@ -1,0 +1,34 @@
+[biomes]
+enabled = true
+textFadeInTime = 15
+textDisplayTime = 50
+textFadeOutTime = 25
+textCooldownTime = 40
+textColor = "f2d58c"
+textSize = 1.7
+renderShadow = true
+textYOffset = -80
+textXOffset = 0
+biomeBlacklist = "[minecraft:the_void, minecraft:the_end, minecraft:river, minecraft:frozen_river, cobbledup:starter_town, cobbledup:starter_town_forest, cobbledup:starter_town_peaks, cobbledup:dawnleaf_town_peaks, cobbledup:keystone_city_peaks, cobbledup:sanctum_volcano, cobbledup:sanctum_frozen, cobbledup:sanctum_kanto, cobbledup:sanctum_sea, cobbledup:sanctum_forest, cobbledup:sanctum_sky, cobbledup:sanctum_johto, cobbledup:sanctum_sinnoh, cobbledup:sanctum_desert, cobbledup:sanctum_distortion, cobbledup:sanctum_sinnoh_peak, cobbledup:sanctum_johto_red, cobbledup:sanctum_johto_gold, cobbledup:sanctum_sea_lagoon]"
+recentBiomeCacheSize = 1
+centerText = true
+resetBiomeCacheOnDimensionChange = true
+onlyUpdateAtSurface = true
+[dimensions]
+enabled = true
+textFadeInTime = 15
+textDisplayTime = 70
+textFadeOutTime = 30
+textColor = "ffbf47"
+textSize = 2.6
+renderShadow = true
+textYOffset = -80
+textXOffset = 0
+dimensionBlacklist = "[cobbledup:starter_town, cobbledup:gym_stadium, cobbledup:gym_types, cobbledup:meridian_engine, cobbledup:boss_chaos_monarch, cobbledup:boss_decaying_king, cobbledup:boss_eclipse_twins, cobbledup:boss_elder_guardian, cobbledup:boss_ender_dragon, cobbledup:boss_fallen_icon, cobbledup:boss_forgotten_watcher, cobbledup:boss_frenzied_shade, cobbledup:boss_gatekeeper, cobbledup:boss_gauntlet, cobbledup:boss_gravebound_warden, cobbledup:boss_hollow_sovereign, cobbledup:boss_lich, cobbledup:boss_lunar_monstrosity, cobbledup:boss_obsidilith, cobbledup:boss_old_champion, cobbledup:boss_ossukage, cobbledup:boss_permafrost, cobbledup:boss_returning_knight, cobbledup:boss_solar_creeper, cobbledup:boss_starlight_golem, cobbledup:boss_void_blossom, cobbledup:boss_void_worm, cobbledup:boss_warden, cobbledup:boss_wither, cobblemonraiddens:raid_dimension, legendarymonuments:distortion_world, lumymon:nightmare, lumymon:origin]"
+centerText = true
+onlyUpdateAtSurface = false
+[sound]
+biomeVolume = 1.0
+biomePitch = 1.0
+dimensionVolume = 1.0
+dimensionPitch = 1.0

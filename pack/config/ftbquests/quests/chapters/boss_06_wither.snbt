@@ -1,0 +1,262 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_06_wither"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "73A4B31F5D6AE1E4"
+	images: [{
+		height: 2.0d
+		id: "388A53707C22E781"
+		image: "cobbledup:textures/quests/title_the_wither.png"
+		rotation: 0.0d
+		width: 11.6364d
+		x: 0.0d
+		y: -4.0d
+	}]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["00E507CB6EDBB9C6"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "73D38EE5B70BB41D"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_06_wither/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "1EC0B64B2A5D3696"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "6CF1B9CA665CBA60"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["73D38EE5B70BB41D"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "5473EFCBECAD31A5"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "210813504668C29C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_06_wither/wither_skulls"
+					auto: "invisible"
+					criterion: ""
+					id: "251FD6843E68D99F"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, collecting 3x 3 Wither Skeleton Skulls!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "59B648A56CC28443"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 3L
+				id: "38D2D6C2CFCE992D"
+				item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+				type: "item"
+			}]
+			x: -1.2d
+			y: 2.2d
+		}
+		{
+			dependencies: ["5473EFCBECAD31A5"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "346A680411ADE4DE"
+			rewards: [
+				{
+					count: 3
+					id: "1AC2CA238FFEF4A7"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_06_wither/wither"
+					auto: "invisible"
+					criterion: ""
+					id: "14D2F8619AC8786A"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "7B9534F59C381AE3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 1 more Wither!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "292F1A05D9FFB6C0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "6DCC69A78669C84B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.2d
+			y: 2.2d
+		}
+		{
+			dependencies: ["346A680411ADE4DE"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "6C6158AF56FEA7FF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 55"
+					id: "4E67DA7E49653313"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_06_wither/beacon"
+					auto: "invisible"
+					criterion: ""
+					id: "4213109C4FD74233"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Beacon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"55 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "7886F7D22F1ECC8E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1F2AD67BBF273F38"
+				item: { count: 1, id: "minecraft:beacon" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.6d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "232E0F7F49E5A47E"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/returning_knight/cleared"
+				criterion: ""
+				id: "4DB6E9AA28B68CC1"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["232E0F7F49E5A47E"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4833866B88C4CA95"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/wither/briefed"
+				criterion: ""
+				id: "0CF32796BF9790CF"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: 0.4d
+		}
+		{
+			dependencies: ["4833866B88C4CA95"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "087F844EF25206DA"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "100299B69DCE99FC"
+					type: "custom"
+				}
+				{
+					id: "03AE726CCD17EE99"
+					type: "custom"
+				}
+				{
+					id: "6D9C34A5DDA06EED"
+					type: "custom"
+				}
+			]
+			x: -7.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["087F844EF25206DA"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "684F4F101CE1816E"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/wither/open"
+				criterion: ""
+				id: "6862AB4655877D5F"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+	]
+}

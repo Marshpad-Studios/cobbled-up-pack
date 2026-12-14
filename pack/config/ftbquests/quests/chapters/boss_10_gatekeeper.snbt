@@ -1,0 +1,192 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_10_gatekeeper"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:iron_door"
+	}
+	id: "0F3FF2D220B9C059"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["282D49E69E45E727"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_door"
+			}
+			id: "7BFBBBFF91AC7AD6"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_10_gatekeeper/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "403CC9088C2CC637"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "45B65BF5EFF0A48D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "5BA9F5AFE4107AB2"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/void_blossom/cleared"
+				criterion: ""
+				id: "1FFC21B07877DD65"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5BA9F5AFE4107AB2"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "1A0768387D9E0A3B"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/gatekeeper/briefed"
+				criterion: ""
+				id: "2C5A586CAC1FDBFF"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["1A0768387D9E0A3B"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "538AF5C2A4D340F0"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7AF62EBB38AC80C3"
+					type: "custom"
+				}
+				{
+					id: "2EF5A4F77A83E9EF"
+					type: "custom"
+				}
+				{
+					id: "16A508DBFD2BA720"
+					type: "custom"
+				}
+				{
+					id: "3DAAAC598C1053E6"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["538AF5C2A4D340F0"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "153ECF5C94F5CDB6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "09936CFAAC9F22B5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_10_gatekeeper/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "1FD5194C03BC7770"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/gatekeeper/open"
+				criterion: ""
+				id: "6A9E885BE9FCA2B1"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["153ECF5C94F5CDB6"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_door"
+			}
+			id: "3E9E5875E1502D1D"
+			rewards: [
+				{
+					count: 3
+					id: "7316E32DE0D012DB"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "313F5973F296CDB8"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "71E1BDDDD6E86A5A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Gatekeeper!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"1 Exp. Candy (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "0A7AD65F84193689"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/gatekeeper/cleared"
+				criterion: ""
+				id: "7D9FABD45026929F"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

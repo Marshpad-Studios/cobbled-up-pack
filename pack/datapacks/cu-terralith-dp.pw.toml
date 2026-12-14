@@ -1,0 +1,8 @@
+name = "Terralith-DP"
+filename = "Terralith-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/175a2434d7d19a5bb967c74bcdc46290d39299a9"
+hash-format = "sha256"
+hash = "d8425bb9981ed8196d16398b1b5b2f5c32a680198645c8af986e6c36d9ef9517"

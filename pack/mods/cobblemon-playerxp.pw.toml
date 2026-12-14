@@ -1,0 +1,13 @@
+name = "Cobblemon: PlayerXP"
+filename = "playerxp-fabric-1.0.9+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7886/106/playerxp-fabric-1.0.9%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "34804e9a9d39dc741dbf4952ddab0223e92820cd"
+
+[update]
+[update.curseforge]
+file-id = 7886106
+project-id = 1261726

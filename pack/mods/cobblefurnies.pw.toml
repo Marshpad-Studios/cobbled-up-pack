@@ -1,0 +1,13 @@
+name = "CobbleFurnies"
+filename = "CobbleFurnies-fabric-1.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8340/198/CobbleFurnies-fabric-1.2.jar"
+hash-format = "sha1"
+hash = "a71f20907c3350680a11054584cf96963f5875e5"
+
+[update]
+[update.curseforge]
+file-id = 8340198
+project-id = 1188698

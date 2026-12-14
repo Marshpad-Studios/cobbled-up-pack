@@ -1,0 +1,13 @@
+name = "Cobblemon Capture XP"
+filename = "capturexp-fabric-1.8.2-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9262/911/capturexp-fabric-1.8.2-1.3.0.jar"
+hash-format = "sha1"
+hash = "4624850333affa031420042e7336ce4083827ad6"
+
+[update]
+[update.curseforge]
+file-id = 9262911
+project-id = 901059

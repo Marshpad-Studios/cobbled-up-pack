@@ -1,0 +1,13 @@
+name = "Cobblemon Leaderboards"
+filename = "cobblemon-leaderboards-fabric-3.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8845/766/cobblemon-leaderboards-fabric-3.0.jar"
+hash-format = "sha1"
+hash = "fa9b669af35f0dd74244fba3dc73fc64083a5f48"
+
+[update]
+[update.curseforge]
+file-id = 8845766
+project-id = 1483147

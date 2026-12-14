@@ -1,0 +1,517 @@
+{
+  "config_version": 1,
+  "trainers": [
+    {
+      "id": "jessie",
+      "display_name": "Jessie",
+      "enabled": true,
+      "weight": 30,
+      "allowed_battle_formats": [
+        "single",
+        "double"
+      ],
+      "allow_duplicate_species": true,
+      "pokemon_pool": [
+        {
+          "species": "cobblemon:ekans",
+          "weight": 12,
+          "min_trainer_level": 1,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:arbok",
+          "weight": 4,
+          "min_trainer_level": 22,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:lickitung",
+          "weight": 6,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:lickilicky",
+          "weight": 2,
+          "min_trainer_level": 35,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:wobbuffet",
+          "weight": 5,
+          "min_trainer_level": 18,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:seviper",
+          "weight": 5,
+          "min_trainer_level": 20,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:wurmple",
+          "weight": 10,
+          "min_trainer_level": 1,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:cascoon",
+          "weight": 5,
+          "min_trainer_level": 7,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:dustox",
+          "weight": 3,
+          "min_trainer_level": 10,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:yanma",
+          "weight": 7,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:yanmega",
+          "weight": 2,
+          "min_trainer_level": 35,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:woobat",
+          "weight": 7,
+          "min_trainer_level": 16,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:swoobat",
+          "weight": 3,
+          "min_trainer_level": 28,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:frillish",
+          "weight": 6,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:jellicent",
+          "weight": 2,
+          "min_trainer_level": 32,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:pumpkaboo",
+          "weight": 6,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:gourgeist",
+          "weight": 2,
+          "min_trainer_level": 32,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:mimikyu",
+          "weight": 3,
+          "min_trainer_level": 35,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:mareanie",
+          "weight": 6,
+          "min_trainer_level": 18,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:toxapex",
+          "weight": 2,
+          "min_trainer_level": 38,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "james",
+      "display_name": "James",
+      "enabled": true,
+      "weight": 30,
+      "allowed_battle_formats": [
+        "single",
+        "double"
+      ],
+      "allow_duplicate_species": true,
+      "pokemon_pool": [
+        {
+          "species": "cobblemon:koffing",
+          "weight": 12,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:weezing",
+          "weight": 4,
+          "min_trainer_level": 35,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:bellsprout",
+          "weight": 9,
+          "min_trainer_level": 12,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:weepinbell",
+          "weight": 5,
+          "min_trainer_level": 21,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:victreebel",
+          "weight": 2,
+          "min_trainer_level": 30,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:magikarp",
+          "weight": 7,
+          "min_trainer_level": 1,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:gyarados",
+          "weight": 1,
+          "min_trainer_level": 30,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:chingling",
+          "weight": 6,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:chimecho",
+          "weight": 4,
+          "min_trainer_level": 25,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:cacnea",
+          "weight": 8,
+          "min_trainer_level": 17,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:cacturne",
+          "weight": 3,
+          "min_trainer_level": 32,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:carnivine",
+          "weight": 4,
+          "min_trainer_level": 25,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:mimejr",
+          "weight": 5,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:mrmime",
+          "weight": 3,
+          "min_trainer_level": 32,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:yamask",
+          "weight": 6,
+          "min_trainer_level": 18,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:cofagrigus",
+          "weight": 3,
+          "min_trainer_level": 34,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:runerigus",
+          "weight": 2,
+          "min_trainer_level": 38,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:foongus",
+          "weight": 6,
+          "min_trainer_level": 18,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:amoonguss",
+          "weight": 3,
+          "min_trainer_level": 39,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:inkay",
+          "weight": 7,
+          "min_trainer_level": 20,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:malamar",
+          "weight": 3,
+          "min_trainer_level": 30,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:morpeko",
+          "weight": 4,
+          "min_trainer_level": 30,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "team_rocket_grunt",
+      "display_name": "Team Rocket Grunt",
+      "enabled": false,
+      "weight": 40,
+      "allowed_battle_formats": [
+        "single"
+      ],
+      "allow_duplicate_species": true,
+      "pokemon_pool": [
+        {
+          "species": "cobblemon:rattata",
+          "weight": 11,
+          "min_trainer_level": 1,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:raticate",
+          "weight": 3,
+          "min_trainer_level": 20,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:zubat",
+          "weight": 11,
+          "min_trainer_level": 1,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:golbat",
+          "weight": 5,
+          "min_trainer_level": 22,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:crobat",
+          "weight": 1,
+          "min_trainer_level": 38,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:grimer",
+          "weight": 9,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:muk",
+          "weight": 3,
+          "min_trainer_level": 38,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:drowzee",
+          "weight": 8,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:hypno",
+          "weight": 3,
+          "min_trainer_level": 26,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:machop",
+          "weight": 8,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:machoke",
+          "weight": 4,
+          "min_trainer_level": 28,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:machamp",
+          "weight": 1,
+          "min_trainer_level": 40,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:geodude",
+          "weight": 8,
+          "min_trainer_level": 15,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:graveler",
+          "weight": 4,
+          "min_trainer_level": 27,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:golem",
+          "weight": 1,
+          "min_trainer_level": 40,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:diglett",
+          "weight": 7,
+          "min_trainer_level": 12,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:dugtrio",
+          "weight": 3,
+          "min_trainer_level": 26,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:voltorb",
+          "weight": 7,
+          "min_trainer_level": 16,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:electrode",
+          "weight": 3,
+          "min_trainer_level": 30,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:magnemite",
+          "weight": 8,
+          "min_trainer_level": 16,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:magneton",
+          "weight": 4,
+          "min_trainer_level": 30,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:magnezone",
+          "weight": 1,
+          "min_trainer_level": 45,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:shellder",
+          "weight": 5,
+          "min_trainer_level": 16,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:cloyster",
+          "weight": 2,
+          "min_trainer_level": 35,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:sandshrew",
+          "weight": 7,
+          "min_trainer_level": 12,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:sandslash",
+          "weight": 3,
+          "min_trainer_level": 28,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:oddish",
+          "weight": 7,
+          "min_trainer_level": 10,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:gloom",
+          "weight": 4,
+          "min_trainer_level": 22,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:vileplume",
+          "weight": 2,
+          "min_trainer_level": 35,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:bellossom",
+          "weight": 2,
+          "min_trainer_level": 35,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:murkrow",
+          "weight": 6,
+          "min_trainer_level": 20,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:honchkrow",
+          "weight": 2,
+          "min_trainer_level": 42,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:houndour",
+          "weight": 6,
+          "min_trainer_level": 20,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:houndoom",
+          "weight": 2,
+          "min_trainer_level": 35,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:sneasel",
+          "weight": 6,
+          "min_trainer_level": 22,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:weavile",
+          "weight": 2,
+          "min_trainer_level": 42,
+          "enabled": true
+        },
+        {
+          "species": "cobblemon:delibird",
+          "weight": 2,
+          "min_trainer_level": 25,
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}

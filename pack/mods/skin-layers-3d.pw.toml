@@ -1,0 +1,13 @@
+name = "Skin Layers 3D"
+filename = "skinlayers3d-fabric-1.11.4-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9243/654/skinlayers3d-fabric-1.11.4-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "59b73891befcbd20a977a903eac8e212287a31f8"
+
+[update]
+[update.curseforge]
+file-id = 9243654
+project-id = 521480

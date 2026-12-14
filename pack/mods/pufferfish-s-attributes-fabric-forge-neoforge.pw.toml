@@ -1,0 +1,13 @@
+name = "Pufferfish's Attributes [Fabric & Forge & NeoForge]"
+filename = "puffish_attributes-0.8.3-1.21-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8610/467/puffish_attributes-0.8.3-1.21-fabric.jar"
+hash-format = "sha1"
+hash = "bd33a4e9a688ce631fdf4f45d860c8a8720259f4"
+
+[update]
+[update.curseforge]
+file-id = 8610467
+project-id = 991341

@@ -1,0 +1,13 @@
+name = "Neruina - Ticking Entity Fixer"
+filename = "neruina-3.3.3+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8451/82/neruina-3.3.3%2B1.21.1-fabric.jar"
+hash-format = "sha1"
+hash = "33cfda42d642db4854c3617b75f511669ff43d6b"
+
+[update]
+[update.curseforge]
+file-id = 8451082
+project-id = 851046

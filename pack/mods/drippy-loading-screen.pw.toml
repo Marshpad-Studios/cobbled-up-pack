@@ -1,0 +1,13 @@
+name = "Drippy Loading Screen"
+filename = "drippyloadingscreen_fabric_3.1.5_MC_1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8552/906/drippyloadingscreen_fabric_3.1.5_MC_1.21.1.jar"
+hash-format = "sha1"
+hash = "e47200680bf129bcddf514a70df2949fe03a146f"
+
+[update]
+[update.curseforge]
+file-id = 8552906
+project-id = 511770

@@ -1,0 +1,152 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "story_act3"
+	group: "72F013933B382533"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:beacon"
+	}
+	id: "26EAF36653315730"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4ACE75D8E27B72EF"]
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "40F0E550E9F9B4D0"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/act3/start"
+				criterion: ""
+				id: "1E7E6A83666A7BEF"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40F0E550E9F9B4D0"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4E10A8FFFCDD4B16"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/a3_isolde_talked"
+				criterion: ""
+				id: "42E97AFAD20CD4C7"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E10A8FFFCDD4B16"]
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "203DE9E8F371BA77"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/a3_gear"
+				criterion: ""
+				id: "573CAC9F23D5DC32"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["203DE9E8F371BA77"]
+			icon: {
+				id: "minecraft:amethyst_cluster"
+			}
+			id: "2E3B99E58DC0DEC3"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act3/badges_4"
+				criterion: ""
+				id: "2392D20EAD439B53"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E3B99E58DC0DEC3"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "30E3F59C41F5ECB2"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act3/badges_6"
+				criterion: ""
+				id: "2DD51D56EF068385"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30E3F59C41F5ECB2"]
+			icon: {
+				id: "minecraft:observer"
+			}
+			id: "17E3A9B77332CBAB"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act3/badges_8"
+				criterion: ""
+				id: "32B87F1A7FEDF25D"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17E3A9B77332CBAB"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "22C6B338816293B6"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act3/champion"
+				criterion: ""
+				id: "139D6C94A5ED26A4"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22C6B338816293B6"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "6B7511A687E3E95A"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/act3/ending_done"
+				criterion: ""
+				id: "38FA98CA59B2F1B1"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+}

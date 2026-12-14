@@ -1,0 +1,13 @@
+{
+  "_about": "Tiny twinkle on items lying on the ground (cobbledup_town 1.32.0). Ticks: 20 = 1 second. Restart the game after changing. v5.7 (#4): bigger, brighter and more often, Lior could not see the first version. Nov 22 (#531): OFF, the twinkle now comes from Subtle Effects (patched jar, same look for every dropped item).",
+  "enabled": false,
+  "delayTicks": 10,
+  "minGapTicks": 30,
+  "maxGapTicks": 55,
+  "lifeTicks": 20,
+  "size": 0.17,
+  "strength": 255,
+  "color": "FFF1C8",
+  "range": 32,
+  "maxItems": 64
+}

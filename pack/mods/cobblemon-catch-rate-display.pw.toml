@@ -1,0 +1,13 @@
+name = "Cobblemon Catch Rate Display"
+filename = "catchrate-display-fabric-2.12.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8931/928/catchrate-display-fabric-2.12.3.jar"
+hash-format = "sha1"
+hash = "03b4ac960b70b0ad33ef9cf942fe7ff504f0a00a"
+
+[update]
+[update.curseforge]
+file-id = 8931928
+project-id = 1450604

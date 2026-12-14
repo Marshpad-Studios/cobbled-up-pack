@@ -1,0 +1,242 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_05_gauntlet"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "bosses_of_mass_destruction:blazing_eye"
+	}
+	id: "734178FA8D2B6574"
+	images: [{
+		height: 2.0d
+		id: "783BF705849ADCE1"
+		image: "cobbledup:textures/quests/title_the_nether_gauntlet.png"
+		rotation: 0.0d
+		width: 21.4546d
+		x: 0.0d
+		y: -4.0d
+	}]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["004F6896BCB3B830"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:blazing_eye"
+			}
+			id: "430126DD93B63705"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_05_gauntlet/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "7DF6F27073AC8C76"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "7E52ADA1504CA7CE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "01CADD07B12633CD"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/frenzied_shade/cleared"
+				criterion: ""
+				id: "4BBBD65A6414C391"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["01CADD07B12633CD"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "10025DEED7D75868"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/gauntlet/briefed"
+				criterion: ""
+				id: "2E7784CAFAB57E03"
+				type: "advancement"
+			}]
+			x: -4.4d
+			y: 0.4d
+		}
+		{
+			dependencies: ["10025DEED7D75868"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "0C8DF14C3A3F5C96"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4A020A0264A0FFE0"
+					type: "custom"
+				}
+				{
+					id: "6BF545946B937FAB"
+					type: "custom"
+				}
+				{
+					id: "2CEB5E2907380B52"
+					type: "custom"
+				}
+				{
+					id: "4B73024DCE5F8792"
+					type: "custom"
+				}
+			]
+			x: -4.4d
+			y: 2.2d
+		}
+		{
+			dependencies: ["0C8DF14C3A3F5C96"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:blackstone"
+			}
+			id: "4929D286381BF9FF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "406A2B3B6B4A0511"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_05_gauntlet/find_gauntlet"
+					auto: "invisible"
+					criterion: ""
+					id: "101117B056298CF7"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/gauntlet/open"
+				criterion: ""
+				id: "2233545E343EA38A"
+				type: "advancement"
+			}]
+			x: -1.2d
+			y: 2.2d
+		}
+		{
+			dependencies: ["4929D286381BF9FF"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:blazing_eye"
+			}
+			id: "6FD4852580C4DE05"
+			rewards: [
+				{
+					count: 3
+					id: "5EA0CBB0398AF0DA"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "14A13AA183A3A564"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "04BC6EFAFAFDA203"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating the Nether Gauntlet Boss!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "42BEEA1EEF3647CA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "bosses_of_mass_destruction:nether/gauntlet_defeat"
+				criterion: ""
+				id: "512263DD439D38A3"
+				type: "advancement"
+			}]
+			x: 1.2d
+			y: 2.2d
+		}
+		{
+			dependencies: ["6FD4852580C4DE05"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:levitation_block"
+			}
+			id: "32960A81B6C52E3A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "01CBB5613804F933"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_05_gauntlet/levitation_block"
+					auto: "invisible"
+					criterion: ""
+					id: "3E5789FE11CCED1E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Levitation Block!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "328DE55951C1E290"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "10432FBB715CE147"
+				item: { count: 1, id: "bosses_of_mass_destruction:levitation_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.6d
+		}
+	]
+}

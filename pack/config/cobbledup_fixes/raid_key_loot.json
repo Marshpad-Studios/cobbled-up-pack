@@ -1,0 +1,38 @@
+{
+  "_readme": "Raid keys in world chests (Cobbled Up #504). One roll per chest: at most one key. Weights are per 100000 rolls (1000 = 1%). Lowered Nov 22 03:24 (Lior): about 1 chest in 65 for everyday chests. Tune after playtesting; restart the game (or /reload) after editing.",
+  "enabled": true,
+  "groups": {
+    "everyday": {
+      "weights": { "1": 650, "2": 400, "3": 250, "4": 120, "5": 60, "6": 25, "7": 8 },
+      "tables": [
+        "minecraft:chests/village/village_armorer", "minecraft:chests/village/village_butcher", "minecraft:chests/village/village_cartographer",
+        "minecraft:chests/village/village_mason", "minecraft:chests/village/village_shepherd", "minecraft:chests/village/village_tannery",
+        "minecraft:chests/village/village_weaponsmith", "minecraft:chests/village/village_toolsmith", "minecraft:chests/village/village_temple",
+        "minecraft:chests/village/village_fletcher", "minecraft:chests/village/village_fisher", "minecraft:chests/village/village_plains_house",
+        "minecraft:chests/village/village_savanna_house", "minecraft:chests/village/village_taiga_house", "minecraft:chests/village/village_snowy_house",
+        "minecraft:chests/village/village_desert_house",
+        "minecraft:chests/abandoned_mineshaft", "minecraft:chests/simple_dungeon", "minecraft:chests/shipwreck_supply",
+        "minecraft:chests/ruined_portal", "minecraft:chests/igloo_chest"
+      ]
+    },
+    "mid": {
+      "weights": { "1": 600, "2": 600, "3": 500, "4": 300, "5": 150, "6": 70, "7": 30 },
+      "tables": [
+        "minecraft:chests/desert_pyramid", "minecraft:chests/jungle_temple", "minecraft:chests/shipwreck_treasure",
+        "minecraft:chests/buried_treasure", "minecraft:chests/underwater_ruin_small", "minecraft:chests/underwater_ruin_big",
+        "minecraft:chests/pillager_outpost", "minecraft:chests/woodland_mansion",
+        "minecraft:chests/trial_chambers/corridor", "minecraft:chests/trial_chambers/supply", "minecraft:chests/trial_chambers/intersection",
+        "minecraft:chests/trial_chambers/intersection_barrel", "minecraft:chests/trial_chambers/entrance",
+        "minecraft:chests/nether_bridge", "minecraft:chests/bastion_bridge", "minecraft:chests/bastion_other", "minecraft:chests/bastion_hoglin_stable"
+      ]
+    },
+    "high_few": {
+      "weights": { "4": 9700, "5": 7800, "6": 6600, "7": 5800 },
+      "tables": [ "minecraft:chests/end_city_treasure", "minecraft:chests/bastion_treasure", "minecraft:chests/trial_chambers/reward_ominous" ]
+    },
+    "high_many": {
+      "weights": { "4": 3200, "5": 2600, "6": 2200, "7": 1900 },
+      "tables": [ "minecraft:chests/ancient_city", "minecraft:chests/stronghold_corridor", "minecraft:chests/stronghold_crossing", "minecraft:chests/stronghold_library" ]
+    }
+  }
+}

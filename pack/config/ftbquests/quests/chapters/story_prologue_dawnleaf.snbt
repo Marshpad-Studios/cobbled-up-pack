@@ -1,0 +1,151 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "story_prologue_dawnleaf"
+	group: "72F013933B382533"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "cobblemon:poke_ball"
+	}
+	id: "4DEE72B6ECD7F863"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "627E7189BBC7E10E"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_01"
+				criterion: ""
+				id: "4A0D943A3583AB9A"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["627E7189BBC7E10E"]
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "3439D55F71455346"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_02"
+				criterion: ""
+				id: "2D65D28FF2AF937B"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3439D55F71455346"]
+			icon: {
+				id: "cobblemon:great_ball"
+			}
+			id: "24D3557DCB4E7918"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_03"
+				criterion: ""
+				id: "2BDA991A6F38AECF"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24D3557DCB4E7918"]
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "1C22FB951AB2B6F1"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_04"
+				criterion: ""
+				id: "77FD658DBD8CA853"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C22FB951AB2B6F1"]
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "60478196398DA7E6"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_05"
+				criterion: ""
+				id: "1B84E1ABBC4518B2"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60478196398DA7E6"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "153E0F38A62207EE"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_06"
+				criterion: ""
+				id: "77F7A7036C9D8081"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["153E0F38A62207EE"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "3B6D1A2C5E7F4091"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_06b"
+				criterion: ""
+				id: "2A5C7E1B3D4F6082"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B6D1A2C5E7F4091"]
+			icon: {
+				id: "minecraft:iron_bars"
+			}
+			id: "44A3F5EEBDB1365F"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_07"
+				criterion: ""
+				id: "1CC8697BB5BE2B1F"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+}

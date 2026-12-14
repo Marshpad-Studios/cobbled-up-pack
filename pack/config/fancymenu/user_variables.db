@@ -1,0 +1,20 @@
+type = user_variables
+
+variable {
+  name = cu_started
+  value = 1
+  reset_on_launch = true
+}
+
+variable {
+  name = cu_pick_inv
+  value = dark
+  reset_on_launch = false
+}
+
+variable {
+  name = cu_pick_books
+  value = cobbled
+  reset_on_launch = false
+}
+

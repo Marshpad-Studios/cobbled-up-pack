@@ -1,0 +1,29 @@
+{
+  "_about": "Cobbled Up mob levels by player progress (#436). Trainer Power 1-100 per player feeds Remnants levels (levels.json players.source = cobbledup). Saved, re-read within ~5 s of a change.",
+  "trainer_power": {
+    "weight_skills": 45,
+    "weight_gear": 20,
+    "weight_time": 20,
+    "weight_story": 15,
+    "combat": 1.0,
+    "exploration": 1.0,
+    "mining": 0.5,
+    "gathering": 0.5,
+    "trainer": 0.25,
+    "skill_level_max": 106,
+    "gear_score_full": 45,
+    "gear_memory_slide_per_hour": 15,
+    "hours_full": 300,
+    "cache_seconds": 10
+  },
+  "damage_curve": {
+    "_about": "attack_damage rule in levels.json gives the % per level up to knee_level; after it each level adds percent_per_level_after_knee. Max still comes from levels.json.",
+    "knee_level": 30,
+    "percent_per_level_after_knee": 9.5
+  },
+  "armor_pierce": {
+    "_about": "Share of a leveled monster's hit that skips your armor, Protection and Resistance.",
+    "percent_per_level": 0.1,
+    "max_percent": 10
+  }
+}

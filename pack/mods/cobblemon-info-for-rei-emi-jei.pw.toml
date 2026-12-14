@@ -1,0 +1,13 @@
+name = "Cobblemon Info for REI / EMI / JEI"
+filename = "cobbledex-rei-emi-jei-fabric-2.32.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9269/461/cobbledex-rei-emi-jei-fabric-2.32.0.jar"
+hash-format = "sha1"
+hash = "42d9bfa04e6a24d397784b2938faa9e621941ba2"
+
+[update]
+[update.curseforge]
+file-id = 9269461
+project-id = 1458447

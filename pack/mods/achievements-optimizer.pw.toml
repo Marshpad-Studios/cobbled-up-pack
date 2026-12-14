@@ -1,0 +1,13 @@
+name = "Achievements Optimizer"
+filename = "AchievementOptimizer-fabric-1.21.1-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6897/784/AchievementOptimizer-fabric-1.21.1-2.1.0.jar"
+hash-format = "sha1"
+hash = "e1fefc7197efe78722775b0c50c3257e13bac55e"
+
+[update]
+[update.curseforge]
+file-id = 6897784
+project-id = 912788

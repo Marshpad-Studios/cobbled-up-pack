@@ -1,0 +1,208 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "story_act1"
+	group: "72F013933B382533"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:sunflower"
+	}
+	id: "198C7B513977301D"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2D8F168FB943636B"]
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "7B215BAC3606E62D"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/act1/start"
+				criterion: ""
+				id: "1F54E7832C775C43"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B215BAC3606E62D"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "3C952B0545B4DAF1"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act1/badges_2"
+				criterion: ""
+				id: "6B058E6DAECEE93B"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C952B0545B4DAF1"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "4C3788F4DD9A5983"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/a1_readings_done"
+				criterion: ""
+				id: "6214B110425E2E02"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C3788F4DD9A5983"]
+			icon: {
+				id: "cobblemon:exp_candy_m"
+			}
+			id: "186B89E181737C6E"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act1/badges_4"
+				criterion: ""
+				id: "1320FE595CDDDE40"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["186B89E181737C6E"]
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "78E46300F96D1534"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act1/badges_6"
+				criterion: ""
+				id: "71DD0B32A49B2C1F"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78E46300F96D1534"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6B56AD738A20374C"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act1/badges_8"
+				criterion: ""
+				id: "54C2F14D95A2FDA6"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6B56AD738A20374C"]
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
+			id: "12B62971990F6A3F"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act1/e4"
+				criterion: ""
+				id: "74414F884AAFD33E"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12B62971990F6A3F"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "12F5BFF883B658B2"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act1/champion"
+				criterion: ""
+				id: "18A9348CBD84B0DD"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12F5BFF883B658B2"]
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "2E3C263FD587CB26"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/act1/ending_done"
+				criterion: ""
+				id: "52B8B7D10650FD17"
+				type: "advancement"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "4B06145B93A17D94"
+			invisible: true
+			invisible_until_tasks: 1
+			optional: true
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/lyle_talked"
+				criterion: ""
+				id: "23D31E925061283C"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4B06145B93A17D94"]
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "45C38E387E9AF3A8"
+			invisible: true
+			invisible_until_tasks: 1
+			optional: true
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/lyle_quit"
+				criterion: ""
+				id: "6E6DD6B4E9623BF9"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

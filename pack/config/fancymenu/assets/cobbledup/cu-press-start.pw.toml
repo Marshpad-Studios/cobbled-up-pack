@@ -1,0 +1,8 @@
+name = "press_start"
+filename = "press_start.ogg"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/70dc497aab158bf8408e69053dcd19cd72eb80da"
+hash-format = "sha256"
+hash = "f0fe4e171aa7316608ba4f59b8d3210fb8abfbc794ae868ec4d5e039b11328e6"

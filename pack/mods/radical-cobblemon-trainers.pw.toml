@@ -1,0 +1,13 @@
+name = "Radical Cobblemon Trainers"
+filename = "rctmod-fabric-1.21.1-0.19.2-beta.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8951/163/rctmod-fabric-1.21.1-0.19.2-beta.jar"
+hash-format = "sha1"
+hash = "dba27885e477a583dffe1a46c83b4df6af96fc4c"
+
+[update]
+[update.curseforge]
+file-id = 8951163
+project-id = 1009534

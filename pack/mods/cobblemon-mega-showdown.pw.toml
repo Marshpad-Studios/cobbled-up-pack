@@ -1,0 +1,13 @@
+name = "Cobblemon: Mega Showdown"
+filename = "mega_showdown-fabric-1.3.1+1.8.2+1.21.1-release.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9170/927/mega_showdown-fabric-1.3.1%2B1.8.2%2B1.21.1-release.jar"
+hash-format = "sha1"
+hash = "fbb113c49ce448853b1dd28a0c3665608c330434"
+
+[update]
+[update.curseforge]
+file-id = 9170927
+project-id = 1189523

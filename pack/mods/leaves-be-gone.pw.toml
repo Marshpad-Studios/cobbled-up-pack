@@ -1,0 +1,13 @@
+name = "Leaves Be Gone"
+filename = "LeavesBeGone-v21.1.1-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8036/396/LeavesBeGone-v21.1.1-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "b0f60368cb0e06dc4b0b4d465a6f04b1ec421c18"
+
+[update]
+[update.curseforge]
+file-id = 8036396
+project-id = 686435

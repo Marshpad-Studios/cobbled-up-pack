@@ -1,0 +1,13 @@
+name = "Comforts Modernized"
+filename = "Comforts Modernized - V1.1.zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5876/60/Comforts%20Modernized%20-%20V1.1.zip"
+hash-format = "sha1"
+hash = "34cc0542c57aedc727ea5d3cf8947a14904caa3c"
+
+[update]
+[update.curseforge]
+file-id = 5876060
+project-id = 990594

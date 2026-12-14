@@ -1,0 +1,13 @@
+name = "MidnightLib"
+filename = "midnightlib-1.7.5-fabric+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6772/64/midnightlib-1.7.5-fabric%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "c32c79bd001e400ec7ebaccfffaed465daf42835"
+
+[update]
+[update.curseforge]
+file-id = 6772064
+project-id = 488090

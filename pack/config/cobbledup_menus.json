@@ -1,0 +1,15 @@
+{
+  "_about": "Cobbled Up menu screens. false = use Minecraft's own screen. Restart the game after changing. Pause journal buttons: feedback_url = where 'Give feedback' goes (e.g. the Discord invite); bug_report_url = where 'Report a bug' goes (empty = same as feedback_url). Both empty = the buttons only say 'Coming soon!'. fps_counter = the small FPS readout in the top-right corner (false = off). backpack_inventory = the Cobbled Up backpack look for the inventory (false = Minecraft's own inventory screen).",
+  "singleplayer": true,
+  "create_world": true,
+  "multiplayer": true,
+  "options": true,
+  "packs_and_mods": true,
+  "confirm_dialogs": true,
+  "pause": true,
+  "loading_screens": true,
+  "fps_counter": true,
+  "feedback_url": "https://discord.gg/ajSEjYettr",
+  "bug_report_url": "https://discord.gg/MyhtWE8tVY",
+  "backpack_inventory": true
+}

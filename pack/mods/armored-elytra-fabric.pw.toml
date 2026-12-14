@@ -1,0 +1,13 @@
+name = "Armored Elytra - Fabric"
+filename = "armored-elytra-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5680/720/armored-elytra-1.1.0.jar"
+hash-format = "sha1"
+hash = "39e2fe8b154f6185533deb51d5b92a333ba43e09"
+
+[update]
+[update.curseforge]
+file-id = 5680720
+project-id = 1056156

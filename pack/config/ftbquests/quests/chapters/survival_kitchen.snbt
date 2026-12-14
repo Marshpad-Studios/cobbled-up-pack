@@ -1,0 +1,837 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "survival_kitchen"
+	group: "34F1A10F2C89206A"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "40AB9A78C3483107"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:flint_knife"
+			}
+			id: "3967244D0B19F6E6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 30"
+					id: "7E4FDA4A8DD85BA4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					count: 4
+					id: "1B03A736BAE8A96F"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "34D086AE09A68905"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_seeds"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"A Kitchen of Your Own complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and a little something for the kitchen\", \"color\": \"#D8D8D8\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2664EBDA19F95974"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "40E8C5C8FB4C934D"
+				item: { count: 1, id: "farmersdelight:flint_knife" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3967244D0B19F6E6"]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:cabbage"
+			}
+			id: "492855953D5C262B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 50"
+					id: "5C25F2C9CB626F10"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Wild Harvest complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"50 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "70B914D0B7FC9EBB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "35E5B7822E3ECC84"
+					item: { count: 1, id: "farmersdelight:cabbage" }
+					type: "item"
+				}
+				{
+					id: "3870D4B57DBF4490"
+					item: { count: 1, id: "farmersdelight:tomato" }
+					type: "item"
+				}
+				{
+					id: "22BEB3A8AFB68F29"
+					item: { count: 1, id: "farmersdelight:onion" }
+					type: "item"
+				}
+				{
+					id: "477453B12D1B3048"
+					item: { count: 1, id: "farmersdelight:rice" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3967244D0B19F6E6"]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
+			id: "1D76C37D2D8EA803"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 30"
+					id: "1D42687FA40FE53A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Cutting Board complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "53FC8CE4A02EE591"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "53DC6C422797DAA0"
+				item: { count: 1, id: "farmersdelight:cutting_board" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3967244D0B19F6E6"]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "43F4E132E3241A3C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 50"
+					id: "134462FE6E0EB2BC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"The Cooking Pot complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"50 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "44B869CDC9929BB5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.2d
+			tasks: [{
+				id: "3DA88E786C3F83D0"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["43F4E132E3241A3C"]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:stove"
+			}
+			id: "316CC6022EAA9394"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 30"
+					id: "3154BB6B51EED91C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Stove complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "196C9182500B844D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "17E0700F35AB3DE7"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["43F4E132E3241A3C"]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "3F1499B9BED16315"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 30"
+					id: "4F76F28B7D0FD943"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Skillet complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2692CE85C5502EDF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1C9B0BBEEC569697"
+				item: { count: 1, id: "farmersdelight:skillet" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["492855953D5C262B"]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:organic_compost"
+			}
+			id: "25ACA673EB5189BD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 40"
+					id: "166B2193D582A7F2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Organic Compost complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4A87AD7E92AE8FD4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1DCDAA9B8D36CD0B"
+				item: { count: 1, id: "farmersdelight:organic_compost" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["25ACA673EB5189BD"]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:rich_soil"
+			}
+			id: "1DEB2A154D3EC8D9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 60"
+					id: "202065E53CC4BBEC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					count: 4
+					id: "18532F966B2992D2"
+					item: {
+						count: 1
+						id: "cobblemon:oran_berry"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7396AFBF4FCB9CE7"
+					item: {
+						count: 1
+						id: "cobblemon:pecha_berry"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Rich Soil complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"60 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and a little something for the kitchen\", \"color\": \"#D8D8D8\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4385E5D6AAF2419E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 4L
+				id: "4E6134F9E6C9EAF7"
+				item: { count: 1, id: "farmersdelight:rich_soil" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1DEB2A154D3EC8D9"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:oran_berry"
+			}
+			id: "2E1416FD5B31D6BD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 80"
+					id: "58D34986354FD6EC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					count: 2
+					id: "47889C22CB8684BF"
+					item: {
+						count: 1
+						id: "cobblemon:pomeg_berry"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Berry Patch complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and a little something for the kitchen\", \"color\": \"#D8D8D8\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "60AB8ECCA519794B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 16L
+					id: "2EB8AEA79B493490"
+					item: { count: 1, id: "cobblemon:oran_berry" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "42AE82913C163DDA"
+					item: { count: 1, id: "cobblemon:pecha_berry" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3967244D0B19F6E6"]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:canvas_rug"
+			}
+			id: "2B65C911DC3A0806"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 80"
+					id: "3830AD7AE9D4A7CB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"The Cook's House complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "6423D3BEAFEAEE71"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "266462019FC8084F"
+				structure: "farmers_structures:cook"
+				type: "structure"
+			}]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"43F4E132E3241A3C"
+				"492855953D5C262B"
+			]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:vegetable_soup"
+			}
+			id: "18D6E640A95E024E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 80"
+					id: "3BEC47112706FA1A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Home Cooking complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "549B5DD0748793B2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "36B42BF40DDB2290"
+					item: { count: 1, id: "farmersdelight:tomato_sauce" }
+					type: "item"
+				}
+				{
+					id: "4EAA147452FB93EC"
+					item: { count: 1, id: "farmersdelight:cooked_rice" }
+					type: "item"
+				}
+				{
+					id: "4A284633E6F0335D"
+					item: { count: 1, id: "farmersdelight:vegetable_soup" }
+					type: "item"
+				}
+				{
+					id: "295CB2BB67AE9973"
+					item: { count: 1, id: "farmersdelight:fried_rice" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["18D6E640A95E024E"]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			id: "564196FB9D474675"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 150"
+					id: "46436D4DCF66D290"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Feast Time complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "61B79EA42B497A92"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.2d
+			tasks: [
+				{
+					id: "32862DF87C241A26"
+					item: { count: 1, id: "farmersdelight:roast_chicken_block" }
+					type: "item"
+				}
+				{
+					id: "73BA2992CD2A18F7"
+					item: { count: 1, id: "farmersdelight:shepherds_pie_block" }
+					type: "item"
+				}
+				{
+					id: "1B08351D03283AB6"
+					item: { count: 1, id: "farmersdelight:honey_glazed_ham_block" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["43F4E132E3241A3C"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:medicinal_brew"
+			}
+			id: "567F4A8D8611761D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 60"
+					id: "7FFB9A628B752A57"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Medicine Cabinet complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"60 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "67D88B433BF2CE06"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "7E4D4CBEE8ADBE23"
+					item: { count: 1, id: "cobblemon:medicinal_brew" }
+					type: "item"
+				}
+				{
+					id: "38762E736221717A"
+					item: { count: 1, id: "cobblemon:potion" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"567F4A8D8611761D"
+				"492855953D5C262B"
+			]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:health_mochi"
+			}
+			id: "53F7077A966EE5BD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 60"
+					id: "168B937EFE07708B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Mochi Maker complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"60 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7FF412752A1F389B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6394747F688CC71D"
+				item: { count: 1, id: "cobblemon:health_mochi" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["567F4A8D8611761D"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:whipped_dream"
+			}
+			id: "790511BDBBBB839E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 60"
+					id: "381001F8E5949FDE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Sweet Tooth complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"60 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "23DA733040D448D0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "1CD5EB5AEB28ACBC"
+					item: { count: 1, id: "cobblemon:berry_sweet" }
+					type: "item"
+				}
+				{
+					id: "162EED08CAC16D86"
+					item: { count: 1, id: "cobblemon:whipped_dream" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["53F7077A966EE5BD"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:smoked_tail_curry"
+			}
+			id: "6001536E39155DFA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 120"
+					id: "4C1D610C0F5060D9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Slowpoke Tail Curry complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"120 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4966537674934B9A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2C47363F828E835D"
+				item: { count: 1, id: "cobblemon:smoked_tail_curry" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["790511BDBBBB839E"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:lava_cookie"
+			}
+			id: "4070582D64FCF074"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 150"
+					id: "6942DFA04A2CA0F0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Pastry Tour: Kanto to Sinnoh complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "69C7028815AB02F2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "75E34B655809CAA9"
+					item: { count: 1, id: "cobblemon:pewter_crunchies" }
+					type: "item"
+				}
+				{
+					id: "7216CAB78D3A4DDA"
+					item: { count: 1, id: "cobblemon:rage_candy_bar" }
+					type: "item"
+				}
+				{
+					id: "21D6F80C0988F49A"
+					item: { count: 1, id: "cobblemon:lava_cookie" }
+					type: "item"
+				}
+				{
+					id: "1E1881348256D414"
+					item: { count: 1, id: "cobblemon:old_gateau" }
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4070582D64FCF074"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:big_malasada"
+			}
+			id: "43FA4644D33E7A87"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 150"
+					id: "59B5764C16EFDA44"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Pastry Tour: Unova to Hisui complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "67B6C5E96A191069"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "27B0F66BA085ABCB"
+					item: { count: 1, id: "cobblemon:casteliacone" }
+					type: "item"
+				}
+				{
+					id: "5648AAC4717C5F94"
+					item: { count: 1, id: "cobblemon:lumiose_galette" }
+					type: "item"
+				}
+				{
+					id: "55158399A8D8A95D"
+					item: { count: 1, id: "cobblemon:big_malasada" }
+					type: "item"
+				}
+				{
+					id: "1D71B03E4A6985BD"
+					item: { count: 1, id: "cobblemon:jubilife_muffin" }
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"564196FB9D474675"
+				"6001536E39155DFA"
+				"43FA4644D33E7A87"
+				"2E1416FD5B31D6BD"
+			]
+			disable_toast: true
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "12F5E822A87AEC0A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 300"
+					id: "2BC5C403CED6FB03"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					id: "798EB328F14CD905"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					id: "2160C04BA43434B9"
+					item: {
+						count: 1
+						id: "farmersdelight:honey_glazed_ham_block"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Master Chef complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"300 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and a little something for the kitchen\", \"color\": \"#D8D8D8\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2E659F1DBDBDD848"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [{
+				id: "1CA2DE433C316A49"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 8.5d
+		}
+	]
+}

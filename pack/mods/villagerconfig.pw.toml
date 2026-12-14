@@ -1,0 +1,13 @@
+name = "VillagerConfig"
+filename = "villagerconfig-fabric-4.5.4+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8252/200/villagerconfig-fabric-4.5.4%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "0b9c27925a041b3dee88bd10aa5e06ef7ee4f08d"
+
+[update]
+[update.curseforge]
+file-id = 8252200
+project-id = 400741

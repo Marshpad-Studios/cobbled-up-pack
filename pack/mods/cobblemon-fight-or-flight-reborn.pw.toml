@@ -1,0 +1,13 @@
+name = "Cobblemon Fight or Flight Reborn"
+filename = "fightorflight-fabric-0.11.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9156/6/fightorflight-fabric-0.11.1.jar"
+hash-format = "sha1"
+hash = "4301d54e74b6073c45e2b38f11742ba2f276a905"
+
+[update]
+[update.curseforge]
+file-id = 9156006
+project-id = 1168140

@@ -1,0 +1,13 @@
+name = "Library Ferret - Fabric"
+filename = "libraryferret-fabric-1.21.1-4.0.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6106/239/libraryferret-fabric-1.21.1-4.0.0.jar"
+hash-format = "sha1"
+hash = "7d98a1fa3d05baa3c75e79d3477f9b24f253f6fd"
+
+[update]
+[update.curseforge]
+file-id = 6106239
+project-id = 532730

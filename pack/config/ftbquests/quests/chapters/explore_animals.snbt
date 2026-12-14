@@ -1,0 +1,3164 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "explore_animals"
+	group: "6EA3B5B682FC2457"
+	icon: {
+		id: "minecraft:spyglass"
+	}
+	id: "7EAF71D57CB8D88B"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "564F14C72366CC0F"
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 10"
+				id: "3BB24E57B55FD880"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "49A7692380A9B5EB"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 5.025d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_grizzly_bear"
+			}
+			id: "6C9280513D79D7DC"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "7ED70C3A6272CDEE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Grizzly Bear!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "4ACBEFC03FDB6329"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/grizzly_bear"
+				criterion: ""
+				id: "1C7EC872EA1BDC52"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_raccoon"
+			}
+			id: "219683203FD04495"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "28EF531A28778679"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Raccoon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "712A08937F5230B0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/raccoon"
+				criterion: ""
+				id: "71C9E0796D8D64DF"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_skunk"
+			}
+			id: "14B401FE56CE2228"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "127BFB1366BAB812"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Skunk!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "6FAB22EF71F5BF8C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/skunk"
+				criterion: ""
+				id: "7BB2A5582CBE7EF1"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_blue_jay"
+			}
+			id: "68E62A45E562270B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "20A11A7E3FA9E9D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Blue Jay!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "5F3FAC8EFE19B20B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/blue_jay"
+				criterion: ""
+				id: "4A760C3966EF0B78"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_crow"
+			}
+			id: "2D453FD3C013BA7F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "216237030E392CE3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Crow!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "69900016BCAF2F6B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/crow"
+				criterion: ""
+				id: "72C2A28597A66C93"
+				type: "advancement"
+			}]
+			x: 5.9d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_hummingbird"
+			}
+			id: "1CF634D389FB76DE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "7CA5CA704AD792F2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Hummingbird!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "1DD31B1C09451CD2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/hummingbird"
+				criterion: ""
+				id: "2DC0DE8DCE2AB14A"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_bison"
+			}
+			id: "5D7FB98FD5B3B03C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "2EA1E3A3ADB48562"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Bison!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "60AD7813A0865D33"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/bison"
+				criterion: ""
+				id: "359274DE42383B92"
+				type: "advancement"
+			}]
+			x: 8.100000000000001d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_tasmanian_devil"
+			}
+			id: "23EBEB932E3D77FF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "7ED710D9208F84C3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Tasmanian Devil!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "595142A7F3C62055"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/tasmanian_devil"
+				criterion: ""
+				id: "151176FC45FCCA0F"
+				type: "advancement"
+			}]
+			x: 9.200000000000001d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_sugar_glider"
+			}
+			id: "182C25667E840D6A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "3DE38C44837F1183"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Sugar Glider!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "69FC04817457FCFD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/sugar_glider"
+				criterion: ""
+				id: "161C51F481C2ADAE"
+				type: "advancement"
+			}]
+			x: 10.3d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_banana_slug"
+			}
+			id: "4B9D4AB80861E80E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "441DB403639BF98E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Banana Slug!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "5B23FDB3A7EAF5D4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/banana_slug"
+				criterion: ""
+				id: "4F4284CA9E432516"
+				type: "advancement"
+			}]
+			x: 11.4d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_potoo"
+			}
+			id: "3F89779F3A3A2A80"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "4F67402CD06FCF84"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Potoo!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "4E0DD1796284C973"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/potoo"
+				criterion: ""
+				id: "14A5942187BFA2AE"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6C9280513D79D7DC"
+				"219683203FD04495"
+				"14B401FE56CE2228"
+				"68E62A45E562270B"
+				"2D453FD3C013BA7F"
+				"1CF634D389FB76DE"
+				"5D7FB98FD5B3B03C"
+				"23EBEB932E3D77FF"
+				"182C25667E840D6A"
+				"4B9D4AB80861E80E"
+				"3F89779F3A3A2A80"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "2C97F767E07B042F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "function cobbledup:animals/habitat_forest"
+					id: "3A420E2B4243C55E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 25"
+					id: "3A4AEC84586EF25C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "1F3BCC50E8E0BFFD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_moose"
+			}
+			id: "4D1D32662DE16717"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "10F20C43E708F102"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Moose!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "3AC4C91A1D0373DD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/moose"
+				criterion: ""
+				id: "59CABE3BD3C561EA"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_snow_leopard"
+			}
+			id: "4E890C54C27BD630"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "50D55B62C8D00E69"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Snow Leopard!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "5DE97AB1BCC66255"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/snow_leopard"
+				criterion: ""
+				id: "7D9CE68CDD0837BA"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 1.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_bald_eagle"
+			}
+			id: "6BB7103358C553B8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "4687ACCB2ABCE72B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Bald Eagle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "172B71889045A59A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/bald_eagle"
+				criterion: ""
+				id: "1F2B8F72D3DB6066"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 1.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_sunbird"
+			}
+			id: "690BA442BD78758B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "3F355893F964291E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Sunbird!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "4AD73A615DF47155"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/sunbird"
+				criterion: ""
+				id: "165DFECCB7024022"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 1.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_gelada_monkey"
+			}
+			id: "4C772785A20A55AC"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "249B07422AB7E706"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Gelada Monkey!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "51C8CA5D9698E55D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/gelada_monkey"
+				criterion: ""
+				id: "4DBA04D8409DE921"
+				type: "advancement"
+			}]
+			x: 5.9d
+			y: 1.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_tusklin"
+			}
+			id: "20B64790489FA139"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "26B62186B58C6627"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Tusklin!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "26C0350A185CBC3C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/tusklin"
+				criterion: ""
+				id: "7EF91D975C47747F"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 1.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_froststalker"
+			}
+			id: "3258A621E6403C01"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "2BD9F93D374CD825"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Froststalker!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "1589CF1A96B7FFB5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/froststalker"
+				criterion: ""
+				id: "23F0F878503D0C77"
+				type: "advancement"
+			}]
+			x: 8.100000000000001d
+			y: 1.25d
+		}
+		{
+			dependencies: [
+				"4D1D32662DE16717"
+				"4E890C54C27BD630"
+				"6BB7103358C553B8"
+				"690BA442BD78758B"
+				"4C772785A20A55AC"
+				"20B64790489FA139"
+				"3258A621E6403C01"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:snow_block"
+			}
+			id: "183E597C907199B2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "function cobbledup:animals/habitat_mountain"
+					id: "1BECE32858DFB1CD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 25"
+					id: "4EDD78791D2F066C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "1AA41C80EA079093"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_capuchin_monkey"
+			}
+			id: "1C8999DADD94276B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "589726DBBFBB638B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Capuchin Monkey!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "46E5416C0B82457D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/capuchin_monkey"
+				criterion: ""
+				id: "48F1C5D46E01F08F"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_gorilla"
+			}
+			id: "1AA650802A0A4D66"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "3FDA9813CD05AF31"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Gorilla!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "372D3A0836B7DDB4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/gorilla"
+				criterion: ""
+				id: "29D21A1584F8B647"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 2.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_toucan"
+			}
+			id: "4DC583F3B1165FDA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "7DDD448AF8422300"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Toucan!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "5BE8F47223997E2E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/toucan"
+				criterion: ""
+				id: "25433EF12ED50F48"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 2.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_anteater"
+			}
+			id: "33D4216FB88F485E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "4A78A2E6CE56D919"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Anteater!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "3A839AF0B0727FF4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/anteater"
+				criterion: ""
+				id: "240D28CA6D77D6A3"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 2.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_leafcutter_ant"
+			}
+			id: "5EB1123B6966989E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "6B2B2242F7003794"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Leafcutter Ant!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "35B220E3F0A8F081"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/leafcutter_ant"
+				criterion: ""
+				id: "36CFBE441D8613E1"
+				type: "advancement"
+			}]
+			x: 5.9d
+			y: 2.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_komodo_dragon"
+			}
+			id: "1268E83C946CFFFA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "6EA17A5AFD041515"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Komodo Dragon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "67811617FD72ED12"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/komodo_dragon"
+				criterion: ""
+				id: "531A02AA3653F3A3"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_tiger"
+			}
+			id: "7CE9606A047891BA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "3C08CE9C8CDC0AF9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Tiger!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "6BF96EE170344103"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/tiger"
+				criterion: ""
+				id: "20AA973636CB4468"
+				type: "advancement"
+			}]
+			x: 8.100000000000001d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1C8999DADD94276B"
+				"1AA650802A0A4D66"
+				"4DC583F3B1165FDA"
+				"33D4216FB88F485E"
+				"5EB1123B6966989E"
+				"1268E83C946CFFFA"
+				"7CE9606A047891BA"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:jungle_sapling"
+			}
+			id: "6A6942E19A1E2A2A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "function cobbledup:animals/habitat_jungle"
+					id: "477A8CEC4D14F1B5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 25"
+					id: "329FC24CC878F333"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "79FD5A3526B06801"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_elephant"
+			}
+			id: "1325BB4096E905E3"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "5978303A74279163"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Elephant!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "7716A28263700B37"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/elephant"
+				criterion: ""
+				id: "59ADD48A25EB3236"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_rhinoceros"
+			}
+			id: "49CBEBA888976AED"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "3A965F88B293C439"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Rhinoceros!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "5009405A4106A49F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/rhinoceros"
+				criterion: ""
+				id: "41EA70B61BB990B5"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_gazelle"
+			}
+			id: "4FFC4FEB0C1F8EC2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "7AE76C93758E78E6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Gazelle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "1EC199E7DA56B54D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/gazelle"
+				criterion: ""
+				id: "2CC6F057C2B30EAB"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_emu"
+			}
+			id: "7564D869975A17BA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "74322D4347981D4D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Emu!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "1743B7AD33770E43"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/emu"
+				criterion: ""
+				id: "4B8DC4B9DB1C8EF5"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_kangaroo"
+			}
+			id: "242E483997994458"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "69AA1414AC1909F5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Kangaroo!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "3774CD7385B46DB5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/kangaroo"
+				criterion: ""
+				id: "2C1B6246FD5ED322"
+				type: "advancement"
+			}]
+			x: 5.9d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_maned_wolf"
+			}
+			id: "538526869A503910"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "435F89B8FFDD5E07"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Maned Wolf!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "6C870E2F93A893F2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/maned_wolf"
+				criterion: ""
+				id: "222F09D13ED736DD"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_roadrunner"
+			}
+			id: "23D20BD8C67B2A62"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "379F84236D0975C5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Roadrunner!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "788D921BEF34071E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/roadrunner"
+				criterion: ""
+				id: "6F17995FF1579CDF"
+				type: "advancement"
+			}]
+			x: 8.100000000000001d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_rattlesnake"
+			}
+			id: "73AB3AB587A0840E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "445A259EEA85B750"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Rattlesnake!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "766490DF64403225"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/rattlesnake"
+				criterion: ""
+				id: "2BDE000E86BD3F45"
+				type: "advancement"
+			}]
+			x: 9.200000000000001d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_jerboa"
+			}
+			id: "1E7E4440557AFED2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "37A3AEA342BEB6CC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Jerboa!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "17086A8F60935880"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/jerboa"
+				criterion: ""
+				id: "3ED176E4C4B027CA"
+				type: "advancement"
+			}]
+			x: 10.3d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_rain_frog"
+			}
+			id: "3FE725405BCE19C2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "5039F99649E64962"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Rain Frog!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "1A7C0B6112B0C8FA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/rain_frog"
+				criterion: ""
+				id: "2C43216C81484DDF"
+				type: "advancement"
+			}]
+			x: 11.4d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_tarantula_hawk"
+			}
+			id: "5B8B581FF437C311"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "6627362E1E9FF294"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Tarantula Hawk!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "1DBF9762E4E7D89E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/tarantula_hawk"
+				criterion: ""
+				id: "6EDA636FBBB17810"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_guster"
+			}
+			id: "5D74E229CD293DB2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "58E091C0699401D0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Guster!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "3F5ABECEFEAC9DBA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/guster"
+				criterion: ""
+				id: "621F208C0BF638AC"
+				type: "advancement"
+			}]
+			x: 13.600000000000001d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"1325BB4096E905E3"
+				"49CBEBA888976AED"
+				"4FFC4FEB0C1F8EC2"
+				"7564D869975A17BA"
+				"242E483997994458"
+				"538526869A503910"
+				"23D20BD8C67B2A62"
+				"73AB3AB587A0840E"
+				"1E7E4440557AFED2"
+				"3FE725405BCE19C2"
+				"5B8B581FF437C311"
+				"5D74E229CD293DB2"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:dead_bush"
+			}
+			id: "426D5A6D9F655201"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "function cobbledup:animals/habitat_savanna"
+					id: "773CAAF24E70727C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 25"
+					id: "5EED18F38CA5993E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "6661C7564930BAC4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_crocodile"
+			}
+			id: "5183BC650848EAB3"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "634DD9F3992F9640"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Crocodile!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "122CACCCD10B5C22"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/crocodile"
+				criterion: ""
+				id: "4468B9989BBD4A06"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_caiman"
+			}
+			id: "3BE9B53FFFC2E089"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "1776C1C867441151"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Caiman!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "6CFF545D51D23044"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/caiman"
+				criterion: ""
+				id: "1E4E370B22A48DF7"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_alligator_snapping_turtle"
+			}
+			id: "426A0FF595001DAE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "56195EF731CCBE0F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Alligator Snapping Turtle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "3CFD41491FCD2AF2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/alligator_snapping_turtle"
+				criterion: ""
+				id: "417F844D0B71285D"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_anaconda"
+			}
+			id: "7B006BD8D3C91B04"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "10A7531ADC8EC526"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Anaconda!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "294E1018664C97AD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/anaconda"
+				criterion: ""
+				id: "399173547C37AD21"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_shoebill"
+			}
+			id: "5D3422315CD52A51"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "5F737540A5A3064E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Shoebill!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "65FCA55DB0C05AEB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/shoebill"
+				criterion: ""
+				id: "5A6203AF18F76F9C"
+				type: "advancement"
+			}]
+			x: 5.9d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_platypus"
+			}
+			id: "413ECF7AF5FDD68B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "4FA88D1D25AB706E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Platypus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "58D046E0725909D1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/platypus"
+				criterion: ""
+				id: "7D300274879E6387"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_terrapin"
+			}
+			id: "191091C41DB2E77B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "77184434429A8CCD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Terrapin!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "2878C891D9EF3C88"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/terrapin"
+				criterion: ""
+				id: "5D130F6956B7CBD5"
+				type: "advancement"
+			}]
+			x: 8.100000000000001d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_catfish"
+			}
+			id: "671E16C5BCF171B7"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "7EFB3A37C8A67E77"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Catfish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "165CEB4CDB1C255F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/catfish"
+				criterion: ""
+				id: "4511318AC4CC7E3E"
+				type: "advancement"
+			}]
+			x: 9.200000000000001d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_mudskipper"
+			}
+			id: "35844B184A7B9BBB"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "7DF0A78AA0F12E70"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Mudskipper!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "34FC3673DEEDCEEA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/mudskipper"
+				criterion: ""
+				id: "44A76E1569122E3C"
+				type: "advancement"
+			}]
+			x: 10.3d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"5183BC650848EAB3"
+				"3BE9B53FFFC2E089"
+				"426A0FF595001DAE"
+				"7B006BD8D3C91B04"
+				"5D3422315CD52A51"
+				"413ECF7AF5FDD68B"
+				"191091C41DB2E77B"
+				"671E16C5BCF171B7"
+				"35844B184A7B9BBB"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lily_pad"
+			}
+			id: "559D98CAE4E5967D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "function cobbledup:animals/habitat_swamp"
+					id: "56CD00E4EA959D29"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 25"
+					id: "1C37563F1FF98B76"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "7A1D9B17ECA825BA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_seagull"
+			}
+			id: "6B9D6BF06C4C6923"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "6ABC3CC09046153E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Seagull!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "396D12B29F249500"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/seagull"
+				criterion: ""
+				id: "187E530A1270251C"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_seal"
+			}
+			id: "3CDB017D50DABD44"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "19A694D0B8F7B1D6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Seal!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "6899ACECE52D1C71"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/seal"
+				criterion: ""
+				id: "187D298DBC759611"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_lobster"
+			}
+			id: "306872DB7D94A35C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "131CDA6EA76B1204"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Lobster!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "4E3E06C216D2EB1C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/lobster"
+				criterion: ""
+				id: "551F2C15FE498CB2"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_flying_fish"
+			}
+			id: "1DC8077EB0CE2702"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "1D0B7C84BD30B3EC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Flying Fish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "2A81F633976A3B10"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/flying_fish"
+				criterion: ""
+				id: "6AF729BC7ADC5A9D"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_mantis_shrimp"
+			}
+			id: "377EFDB30038F317"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "2BD1F7C23BFA0770"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Mantis Shrimp!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "2369827D90ADF0B4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/mantis_shrimp"
+				criterion: ""
+				id: "4261673FF3B8BD0B"
+				type: "advancement"
+			}]
+			x: 5.9d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_mimic_octopus"
+			}
+			id: "174A9A3CCA2DF4F6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "2494C49D59441D53"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Mimic Octopus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "65D39BC82902E0C7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/mimic_octopus"
+				criterion: ""
+				id: "7193032E36DE1748"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_hammerhead_shark"
+			}
+			id: "720CF72A4C0F83B6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "10DF49DF4BFEB193"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Hammerhead Shark!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "1C9AFF913E1B5FC2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/hammerhead_shark"
+				criterion: ""
+				id: "6B4B090CC838D331"
+				type: "advancement"
+			}]
+			x: 8.100000000000001d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_orca"
+			}
+			id: "6AD865AE5521E285"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "122BC872E7EE3CC1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Orca!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "2AEAF8C13A73B3CC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/orca"
+				criterion: ""
+				id: "26D1AE7ADAD8DD7B"
+				type: "advancement"
+			}]
+			x: 9.200000000000001d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_cachalot_whale"
+			}
+			id: "1CCAF7DBD3F0D1E3"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "50260F161B031A15"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Cachalot Whale!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "4BAB420411FA3F09"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/cachalot_whale"
+				criterion: ""
+				id: "4EC7A2CD3A6DAC5A"
+				type: "advancement"
+			}]
+			x: 10.3d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_giant_squid"
+			}
+			id: "7B76771B3A422410"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "68F755B0C08CA036"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Giant Squid!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "6D601673328293E8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/giant_squid"
+				criterion: ""
+				id: "5AD81A19E8872198"
+				type: "advancement"
+			}]
+			x: 11.4d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_frilled_shark"
+			}
+			id: "304BC95A267768BD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "4AC3EBD673335082"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Frilled Shark!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "332D0DA6D0FB375C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/frilled_shark"
+				criterion: ""
+				id: "20DAAC4ED48BC343"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_blobfish"
+			}
+			id: "307F28E02A7CC09A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "37D100E43082E281"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Blobfish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "3D620EC426C7EA7E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/blobfish"
+				criterion: ""
+				id: "5064AF7861D34069"
+				type: "advancement"
+			}]
+			x: 13.600000000000001d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_comb_jelly"
+			}
+			id: "1615F2FD3FAD36E0"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "156AE00B2477AE10"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Comb Jelly!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "61D4D4B781E8F539"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/comb_jelly"
+				criterion: ""
+				id: "427FCB711B0B456F"
+				type: "advancement"
+			}]
+			x: 14.700000000000001d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"6B9D6BF06C4C6923"
+				"3CDB017D50DABD44"
+				"306872DB7D94A35C"
+				"1DC8077EB0CE2702"
+				"377EFDB30038F317"
+				"174A9A3CCA2DF4F6"
+				"720CF72A4C0F83B6"
+				"6AD865AE5521E285"
+				"1CCAF7DBD3F0D1E3"
+				"7B76771B3A422410"
+				"304BC95A267768BD"
+				"307F28E02A7CC09A"
+				"1615F2FD3FAD36E0"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:nautilus_shell"
+			}
+			id: "1FCE23B4684AEE4A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "function cobbledup:animals/habitat_ocean"
+					id: "6D5DE939FB2D7346"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 25"
+					id: "643BAE71BFFCDED7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "32D24BC113EB3427"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.25d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_cockroach"
+			}
+			id: "35158599039FDE27"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "45CAE0BCE1E43B4A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Cockroach!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "70C58887E32CD4B5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/cockroach"
+				criterion: ""
+				id: "6C4D8CBE50497F5A"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_centipede"
+			}
+			id: "2D2C1905986855C9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "68646D603AF0912C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Cave Centipede!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "395131D3CC3861FD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/cave_centipede"
+				criterion: ""
+				id: "77FDF154137CA5A6"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 7.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_rocky_roller"
+			}
+			id: "16742AD8EA334150"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "5C9D5ABD72B82236"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Rocky Roller!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "6AB823AB53F8194D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/rocky_roller"
+				criterion: ""
+				id: "6ED10BE9C613A8B8"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 7.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_flutter"
+			}
+			id: "33523B1D217565A2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "72733B0A07B09B34"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Flutter!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "4DBC96E002232C70"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/flutter"
+				criterion: ""
+				id: "15EAEDB8631D8665"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 7.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_underminer"
+			}
+			id: "6396FD0D8C8ABF24"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "25B9ABE1825E15C5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Underminer!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "59E8D2F9E612DD9B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/underminer"
+				criterion: ""
+				id: "32AE40F90397C758"
+				type: "advancement"
+			}]
+			x: 5.9d
+			y: 7.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_murmur"
+			}
+			id: "3501A77A05F8DE1E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "5AA1837E0F613405"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Murmur!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "68C3E5570913E085"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/murmur"
+				criterion: ""
+				id: "74473D6DE4CB210D"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 7.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_mungus"
+			}
+			id: "729BFF16A9F9AE3D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "1C588EF70C66B3BD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Mungus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "7E992E950D0F596B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/mungus"
+				criterion: ""
+				id: "20128B26E3A37DCA"
+				type: "advancement"
+			}]
+			x: 8.100000000000001d
+			y: 7.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_bunfungus"
+			}
+			id: "1B5A492F12C4E307"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "5FE76F6D13840BFE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Bunfungus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "352AF4B6B1193946"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/bunfungus"
+				criterion: ""
+				id: "18EA4DFEA5F72598"
+				type: "advancement"
+			}]
+			x: 9.200000000000001d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"35158599039FDE27"
+				"2D2C1905986855C9"
+				"16742AD8EA334150"
+				"33523B1D217565A2"
+				"6396FD0D8C8ABF24"
+				"3501A77A05F8DE1E"
+				"729BFF16A9F9AE3D"
+				"1B5A492F12C4E307"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:brown_mushroom"
+			}
+			id: "4FD5BDEFC933B567"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "function cobbledup:animals/habitat_cave"
+					id: "7D62E41DD303FD93"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 25"
+					id: "164701B716982ED0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "57510291AFD0FE53"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_crimson_mosquito"
+			}
+			id: "6B024C797AA48C66"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "6314C3872C9615BA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Crimson Mosquito!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "3E785E5F89E029D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/crimson_mosquito"
+				criterion: ""
+				id: "4812D43F638A5E64"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 8.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_soul_vulture"
+			}
+			id: "5DDE409166D91336"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "3A8C17B40F6971FD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Soul Vulture!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "590D3322D4B5E200"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/soul_vulture"
+				criterion: ""
+				id: "64BB685910F5CDB2"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 8.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_warped_toad"
+			}
+			id: "481898A565B75ADC"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "6FA43DD72E62852F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Warped Toad!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "7ECAC8904E94C02B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/warped_toad"
+				criterion: ""
+				id: "1A2BA0908247247A"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 8.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_straddler"
+			}
+			id: "214F8A0ABF147B21"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "28C10F31DC506C16"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Straddler!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "7F11CBC974C9BC12"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/straddler"
+				criterion: ""
+				id: "7A7B5A749E8281E6"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 8.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_dropbear"
+			}
+			id: "453673BD019B128F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "7A276338FF0E0BAA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Dropbear!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "440FDF379A247E37"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/dropbear"
+				criterion: ""
+				id: "615FD2D438B7C6A5"
+				type: "advancement"
+			}]
+			x: 5.9d
+			y: 8.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_bone_serpent"
+			}
+			id: "25026ABDE311E470"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "113053C694405FFB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Bone Serpent!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "6F6878E349159030"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/bone_serpent"
+				criterion: ""
+				id: "20EA09068ED609C7"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: 8.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_laviathan"
+			}
+			id: "5AC6BF6299F29530"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "5D78524879725C49"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Laviathan!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "21FD3EB5A3A821A6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/laviathan"
+				criterion: ""
+				id: "384391BC7C091E7A"
+				type: "advancement"
+			}]
+			x: 8.100000000000001d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"6B024C797AA48C66"
+				"5DDE409166D91336"
+				"481898A565B75ADC"
+				"214F8A0ABF147B21"
+				"453673BD019B128F"
+				"25026ABDE311E470"
+				"5AC6BF6299F29530"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:crimson_fungus"
+			}
+			id: "77127345CD1C40C1"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "function cobbledup:animals/habitat_nether"
+					id: "729734D51E4AD45C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 25"
+					id: "2805D4ADBFEA0F90"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "3276900F3A1B65CD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_cosmaw"
+			}
+			id: "6A9170AB977682F7"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "2C74737A226DCD39"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Cosmaw!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "6D787BF19DC82C3A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/cosmaw"
+				criterion: ""
+				id: "530F7EEA39AD3F5E"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 10.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_endergrade"
+			}
+			id: "749142C7C91D9343"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "584E7D32506DE3F0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Endergrade!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "1983FDFCD276BD3E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/endergrade"
+				criterion: ""
+				id: "26DE7AE8E35FD99A"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 10.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_enderiophage"
+			}
+			id: "68FAB385DCCAB2CA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "572B4F4153B6855D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Enderiophage!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "1BABDB3DC9DE56DA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/enderiophage"
+				criterion: ""
+				id: "25760EE07700311F"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 10.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_cosmic_cod"
+			}
+			id: "1C43798FD22587DA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "5FA5EB3D242D0DC3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Cosmic Cod!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "72426E29EA393365"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/cosmic_cod"
+				criterion: ""
+				id: "21B9A42C9EA97EDB"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 10.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:spawn_egg_mimicube"
+			}
+			id: "18211538FA2BC469"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 5"
+					id: "167BA9F794E467FF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Mimicube!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
+					id: "3A03BE8EF3718240"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:animals/mimicube"
+				criterion: ""
+				id: "2A35280D18837722"
+				type: "advancement"
+			}]
+			x: 5.9d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"6A9170AB977682F7"
+				"749142C7C91D9343"
+				"68FAB385DCCAB2CA"
+				"1C43798FD22587DA"
+				"18211538FA2BC469"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:chorus_fruit"
+			}
+			id: "5543B338837A9B72"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "function cobbledup:animals/habitat_end"
+					id: "7F937321CCBD7DD7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 25"
+					id: "1002395544FF98D3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "249DFB834E4BC7B7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"2C97F767E07B042F"
+				"183E597C907199B2"
+				"6A6942E19A1E2A2A"
+				"426D5A6D9F655201"
+				"559D98CAE4E5967D"
+				"1FCE23B4684AEE4A"
+				"4FD5BDEFC933B567"
+				"77127345CD1C40C1"
+				"5543B338837A9B72"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "12EDD25472A5E990"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "function cobbledup:animals/all_done"
+					id: "45ECE819309AC830"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 100"
+					id: "2E8CB51017DB3DC0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "223BF32115F10A06"
+				type: "checkmark"
+			}]
+			x: 16.6d
+			y: 5.025d
+		}
+	]
+}

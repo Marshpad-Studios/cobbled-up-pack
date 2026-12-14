@@ -1,0 +1,13 @@
+name = "Global Packs"
+filename = "globalpacks-fabric-1.21.1-21.0.6.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6634/587/globalpacks-fabric-1.21.1-21.0.6.jar"
+hash-format = "sha1"
+hash = "6a0c4ccf2a8bc916173defc3c49c8e95285e66b9"
+
+[update]
+[update.curseforge]
+file-id = 6634587
+project-id = 317134

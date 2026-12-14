@@ -1,0 +1,13 @@
+name = "Cobblemon Rustling Spots"
+filename = "rustlingspots-fabric-5.0.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8890/512/rustlingspots-fabric-5.0.1.jar"
+hash-format = "sha1"
+hash = "ef15fdd51fe03ea41dab3e2e70f95cac799d99bc"
+
+[update]
+[update.curseforge]
+file-id = 8890512
+project-id = 1392106

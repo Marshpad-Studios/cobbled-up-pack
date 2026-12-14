@@ -1,0 +1,2977 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pokemon_leagues"
+	group: "5E84E813EF5D372C"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "rctmod:trainer_card"
+	}
+	id: "65E015CC19851AA7"
+	images: [
+		{
+			height: 2.0d
+			id: "73C728C648778AD8"
+			image: "cobbledup:textures/quests/title_leagues.png"
+			rotation: 0.0d
+			width: 8.3636d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependency: "47E2E74EC650DE4D"
+			height: 0.7d
+			id: "1AEE846F6C477666"
+			image: "cobbledup:textures/quests/your_path_label_gold.png"
+			rotation: 0.0d
+			width: 3.2307799999999998d
+			x: -10.4d
+			y: 0.6d
+		}
+		{
+			dependency: "102BE6CB849D994A"
+			height: 0.7d
+			id: "02668784F0146E1D"
+			image: "cobbledup:textures/quests/kanto.png"
+			rotation: 0.0d
+			width: 1.93844d
+			x: -4.6d
+			y: 0.9d
+		}
+		{
+			dependency: "1ECDD9139B82D4CF"
+			height: 0.7d
+			id: "0C78F68DCED58F89"
+			image: "cobbledup:textures/quests/johto.png"
+			rotation: 0.0d
+			width: 1.93844d
+			x: -0.39999999999999947d
+			y: 0.9d
+		}
+		{
+			dependency: "4DAED91342969DEB"
+			height: 0.7d
+			id: "0323A63A3C3C5BF5"
+			image: "cobbledup:textures/quests/hoenn.png"
+			rotation: 0.0d
+			width: 1.93844d
+			x: 3.8000000000000007d
+			y: 0.9d
+		}
+		{
+			dependency: "1C51A51363A603BE"
+			height: 0.7d
+			id: "6C2BCC6276139A60"
+			image: "cobbledup:textures/quests/sinnoh.png"
+			rotation: 0.0d
+			width: 2.26156d
+			x: 8.000000000000002d
+			y: 0.9d
+		}
+		{
+			dependency: "1C51A51363A603BE"
+			height: 0.45d
+			id: "051A602A35AEBC1B"
+			image: "cobbledup:textures/quests/team_galactic_label_gold.png"
+			rotation: 0.0d
+			width: 2.9076750000000002d
+			x: 10.400000000000002d
+			y: 0.9d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["26D5013CED85F15D"]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "47E2E74EC650DE4D"
+			rewards: [{
+				advancement: "cobbledup:pokemon/pokemon_leagues/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "19B87BCB64C56F6A"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "10858BB3EE063DFC"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["47E2E74EC650DE4D"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "6BEDB9C7222D4E46"
+			max_completable_dependents: 1
+			rewards: [{
+				advancement: "cobbledup:pokemon/pokemon_leagues/hub1"
+				auto: "invisible"
+				criterion: ""
+				id: "6BFA62854C5A2463"
+				type: "advancement"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/step_10"
+				criterion: ""
+				id: "4D647329B3E80BA0"
+				type: "advancement"
+			}]
+			x: -13.0d
+			y: 1.9d
+		}
+		{
+			dependencies: [
+				"6BEDB9C7222D4E46"
+				"6EB16D9B3F0B8503"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "79A59F57DBC578EA"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_kanto"
+				criterion: ""
+				id: "5E7C5720FF25A419"
+				type: "advancement"
+			}]
+			x: -11.4d
+			y: 1.9d
+		}
+		{
+			dependencies: [
+				"6BEDB9C7222D4E46"
+				"331E612B3BD9AE13"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "7CA20D12240F35C6"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_johto"
+				criterion: ""
+				id: "4ABCEECC1CCFC300"
+				type: "advancement"
+			}]
+			x: -10.1d
+			y: 1.9d
+		}
+		{
+			dependencies: [
+				"6BEDB9C7222D4E46"
+				"7B242CF2EB63D147"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "2533587F58152CC6"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_hoenn"
+				criterion: ""
+				id: "4FDB3AD00532B7A2"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: 1.9d
+		}
+		{
+			dependencies: [
+				"6BEDB9C7222D4E46"
+				"3FB279BCD58F095B"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "181C17C40FE66972"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_sinnoh"
+				criterion: ""
+				id: "160440B4AE23EAF4"
+				type: "advancement"
+			}]
+			x: -7.5d
+			y: 1.9d
+		}
+		{
+			dependencies: [
+				"27CB3F0A8AF0260C"
+				"334F3A4AB31B039F"
+				"36558B7A88827E34"
+				"37EA04C719A08D94"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "22872A26A3B01746"
+			max_completable_dependents: 1
+			min_required_dependencies: 1
+			rewards: [{
+				advancement: "cobbledup:pokemon/pokemon_leagues/hub2"
+				auto: "invisible"
+				criterion: ""
+				id: "3C164D27164E0F35"
+				type: "advancement"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "13E72FADFEDDA3CC"
+				type: "checkmark"
+			}]
+			x: -13.0d
+			y: 4.1d
+		}
+		{
+			dependencies: [
+				"22872A26A3B01746"
+				"6EB16D9B3F0B8503"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "17080A1F2832102E"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_kanto"
+				criterion: ""
+				id: "5035DFB957BFA449"
+				type: "advancement"
+			}]
+			x: -11.4d
+			y: 4.1d
+		}
+		{
+			dependencies: [
+				"22872A26A3B01746"
+				"331E612B3BD9AE13"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "7E2156FB9D8CBDE7"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_johto"
+				criterion: ""
+				id: "103A6457D1AD1D08"
+				type: "advancement"
+			}]
+			x: -10.1d
+			y: 4.1d
+		}
+		{
+			dependencies: [
+				"22872A26A3B01746"
+				"7B242CF2EB63D147"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "164BBBA94EF65748"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_hoenn"
+				criterion: ""
+				id: "7BB6C9A4ADED9444"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: 4.1d
+		}
+		{
+			dependencies: [
+				"22872A26A3B01746"
+				"3FB279BCD58F095B"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "25C69C5C098E97B2"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_sinnoh"
+				criterion: ""
+				id: "2AD49A32F77B4886"
+				type: "advancement"
+			}]
+			x: -7.5d
+			y: 4.1d
+		}
+		{
+			dependencies: [
+				"27CB3F0A8AF0260C"
+				"334F3A4AB31B039F"
+				"36558B7A88827E34"
+				"37EA04C719A08D94"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "1948836117D8FD1B"
+			max_completable_dependents: 1
+			min_required_dependencies: 2
+			rewards: [{
+				advancement: "cobbledup:pokemon/pokemon_leagues/hub3"
+				auto: "invisible"
+				criterion: ""
+				id: "1CB8A1F6302F3995"
+				type: "advancement"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "2BA5D6ABA8EAD641"
+				type: "checkmark"
+			}]
+			x: -13.0d
+			y: 6.300000000000001d
+		}
+		{
+			dependencies: [
+				"1948836117D8FD1B"
+				"6EB16D9B3F0B8503"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "1F8B5EB799DE4279"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_kanto"
+				criterion: ""
+				id: "61256565B9D6B285"
+				type: "advancement"
+			}]
+			x: -11.4d
+			y: 6.300000000000001d
+		}
+		{
+			dependencies: [
+				"1948836117D8FD1B"
+				"331E612B3BD9AE13"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "1FA9AAADD610D8C0"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_johto"
+				criterion: ""
+				id: "350C2BB21147CF73"
+				type: "advancement"
+			}]
+			x: -10.1d
+			y: 6.300000000000001d
+		}
+		{
+			dependencies: [
+				"1948836117D8FD1B"
+				"7B242CF2EB63D147"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "44AF6B320E6DFC42"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_hoenn"
+				criterion: ""
+				id: "28CDAFF3E23A577A"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: 6.300000000000001d
+		}
+		{
+			dependencies: [
+				"1948836117D8FD1B"
+				"3FB279BCD58F095B"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "1087BCCEF08964C3"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_sinnoh"
+				criterion: ""
+				id: "72AC294DD76E6799"
+				type: "advancement"
+			}]
+			x: -7.5d
+			y: 6.300000000000001d
+		}
+		{
+			dependencies: [
+				"27CB3F0A8AF0260C"
+				"334F3A4AB31B039F"
+				"36558B7A88827E34"
+				"37EA04C719A08D94"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "70A73439EAA7C3B4"
+			max_completable_dependents: 1
+			min_required_dependencies: 3
+			rewards: [{
+				advancement: "cobbledup:pokemon/pokemon_leagues/hub4"
+				auto: "invisible"
+				criterion: ""
+				id: "3A918C645A1B69AF"
+				type: "advancement"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "5B8B6C107CF91849"
+				type: "checkmark"
+			}]
+			x: -13.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"70A73439EAA7C3B4"
+				"6EB16D9B3F0B8503"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "6302A73BE8F0B3CD"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_kanto"
+				criterion: ""
+				id: "47C4B06CF5C82639"
+				type: "advancement"
+			}]
+			x: -11.4d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"70A73439EAA7C3B4"
+				"331E612B3BD9AE13"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "3916CE627F6A54E6"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_johto"
+				criterion: ""
+				id: "640AF113F5EA4047"
+				type: "advancement"
+			}]
+			x: -10.1d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"70A73439EAA7C3B4"
+				"7B242CF2EB63D147"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "27DEC03C1F9CF256"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_hoenn"
+				criterion: ""
+				id: "5FDD150150ECD40D"
+				type: "advancement"
+			}]
+			x: -8.8d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"70A73439EAA7C3B4"
+				"3FB279BCD58F095B"
+			]
+			disable_toast: true
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "5409429F87F41FF1"
+			shape: "square"
+			size: 0.9d
+			tasks: [{
+				advancement: "cobbledup:league/chose_sinnoh"
+				criterion: ""
+				id: "12924F85858ED1BC"
+				type: "advancement"
+			}]
+			x: -7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"102BE6CB849D994A"
+				"47E2E74EC650DE4D"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobbleversebadges:kanto_boulder_badge"
+			}
+			id: "190BC270A8400AB6"
+			rewards: [
+				{
+					count: 2
+					id: "136B1732B47F8F28"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "1209244C8F157FA6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating Leader Brock!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "56F998F6313579BA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_brock"
+				criterion: ""
+				id: "10B02EB61EC8D9F9"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["190BC270A8400AB6"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:kanto_cascade_badge"
+			}
+			id: "359B5B7B204E796E"
+			rewards: [
+				{
+					count: 2
+					id: "2E58C0D6AB21122A"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "2F1EBE56EEEEC873"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Leader Misty!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7F4DE4160A50481A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_misty"
+				criterion: ""
+				id: "6023721266461397"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 3.45d
+		}
+		{
+			dependencies: ["359B5B7B204E796E"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:kanto_thunder_badge"
+			}
+			id: "5FA459D0B518CF2E"
+			rewards: [
+				{
+					count: 2
+					id: "62A632CDD7BDBD0C"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "7D0D034B84A5211E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating Leader Lt. Surge!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2BFD6FDE098E1A0A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_ltsurge"
+				criterion: ""
+				id: "232072E60A943930"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 4.7d
+		}
+		{
+			dependencies: ["5FA459D0B518CF2E"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:kanto_rainbow_badge"
+			}
+			id: "3D6E22BC86E25E0C"
+			rewards: [
+				{
+					count: 2
+					id: "561F5E880EB69473"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "6AAA5E42108BEFBF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating Leader Erika!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "50791B23CE0CC3E0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_erika"
+				criterion: ""
+				id: "34BDB9845F2DB147"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 5.95d
+		}
+		{
+			dependencies: ["3D6E22BC86E25E0C"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:kanto_soul_badge"
+			}
+			id: "33276D5F3E5A2E39"
+			rewards: [
+				{
+					count: 2
+					id: "1673B17636931DF7"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "5C9D3EA0FA279B52"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating Leader Koga!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "408A6234B90CD267"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_koga"
+				criterion: ""
+				id: "549DBAB512F2B7C9"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 7.2d
+		}
+		{
+			dependencies: ["33276D5F3E5A2E39"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:kanto_marsh_badge"
+			}
+			id: "19967561AD6976A7"
+			rewards: [
+				{
+					count: 2
+					id: "5225CD1D9F0BD77A"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "1B42DA6FA07B068E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating Leader Sabrina!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "31DDDAFC777F8BA3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_sabrina"
+				criterion: ""
+				id: "412CF5522857C132"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 8.45d
+		}
+		{
+			dependencies: ["19967561AD6976A7"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:kanto_volcano_badge"
+			}
+			id: "38561F3A96BBFA8B"
+			rewards: [
+				{
+					count: 2
+					id: "421ABB40C0216B9B"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "2CB5A6AEA2FE0D0E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating Leader Blaine!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1253E8FAE733626F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_blaine"
+				criterion: ""
+				id: "78DBF2970DBD8A7F"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 9.7d
+		}
+		{
+			dependencies: ["38561F3A96BBFA8B"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:kanto_earth_badge"
+			}
+			id: "23E3BE1767D1EAD0"
+			rewards: [
+				{
+					count: 2
+					id: "2F11C4B024950EF3"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "0BFCB535D667C61A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating Leader Giovanni!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3E21E17AFE6A0F38"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_giovanni"
+				criterion: ""
+				id: "6A74B0C18120005A"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 10.95d
+		}
+		{
+			dependencies: ["23E3BE1767D1EAD0"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:never_melt_ice"
+			}
+			id: "33B07E354F0AB318"
+			rewards: [
+				{
+					count: 2
+					id: "4062EA856086A4F2"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating Elite Four Lorelei!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "20C7397741B1F463"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_elite_lorelei"
+				criterion: ""
+				id: "3E7E89E619529869"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 12.6d
+		}
+		{
+			dependencies: ["33B07E354F0AB318"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:punching_glove"
+			}
+			id: "4045970E167BE5E9"
+			rewards: [
+				{
+					count: 2
+					id: "4F7DF4DAAD0C331C"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating Elite Four Bruno!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1E092931E557C67B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_elite_bruno"
+				criterion: ""
+				id: "46AA850E19E58B35"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 13.9d
+		}
+		{
+			dependencies: ["4045970E167BE5E9"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:spell_tag"
+			}
+			id: "2C2A9EBCCE55B82B"
+			rewards: [
+				{
+					count: 2
+					id: "2BAB85A64EFF7A2E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating Elite Four Agatha!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "2BF78C63DC4D2F24"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_elite_agatha"
+				criterion: ""
+				id: "357351B486EF2BC0"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 15.200000000000001d
+		}
+		{
+			dependencies: ["2C2A9EBCCE55B82B"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:dragon_scale"
+			}
+			id: "1B0BD4C4FD99A535"
+			rewards: [
+				{
+					count: 2
+					id: "1C3C81BCE038D0B2"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating Elite Four Lance!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "6B17EA7856DD6FAD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_elite_lance"
+				criterion: ""
+				id: "1E6A9405916E97E1"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 16.5d
+		}
+		{
+			dependencies: ["1B0BD4C4FD99A535"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:kanto_league_trophy"
+			}
+			id: "27CB3F0A8AF0260C"
+			rewards: [
+				{
+					count: 3
+					id: "14230959584DFE89"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					id: "31F1166E837C6E0C"
+					item: {
+						count: 1
+						id: "cobblemon:master_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/champion"
+					id: "52CC610EB0D4ECB2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating Blue and becoming the new Champion!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Rare Candies\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Master Ball\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Legend points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "318F9FA05141EAFB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbleverse:trainer/kanto/defeat_champion_blue"
+				criterion: ""
+				id: "1A4642BA0D4FA46B"
+				type: "advancement"
+			}]
+			x: -4.6d
+			y: 18.2d
+		}
+		{
+			dependencies: [
+				"1ECDD9139B82D4CF"
+				"47E2E74EC650DE4D"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobbleversebadges:johto_zephyr_badge"
+			}
+			id: "1590E281623FB8B7"
+			rewards: [
+				{
+					count: 2
+					id: "4E337BFA820F3F56"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "11E530317F0BBCFB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating Leader Falkner!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "31E0F060FF0BC309"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_valerio"
+				criterion: ""
+				id: "214C0C124D20530D"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 2.2d
+		}
+		{
+			dependencies: ["1590E281623FB8B7"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:johto_hive_badge"
+			}
+			id: "7C0F6E8A1302841D"
+			rewards: [
+				{
+					count: 2
+					id: "2479929F7F6159A2"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "1792E59E12379B7E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating Leader Bugsy!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7DDE71BFE1DBD2FC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_raffaello"
+				criterion: ""
+				id: "68B6005B0AE5684D"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 3.45d
+		}
+		{
+			dependencies: ["7C0F6E8A1302841D"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:johto_plain_badge"
+			}
+			id: "2C8D48934F5EF455"
+			rewards: [
+				{
+					count: 2
+					id: "117E5BD94737429C"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "1D9F167EDE2340E9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating Leader Whitney!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "5D3E2EFC112BEA88"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_chiara"
+				criterion: ""
+				id: "2D60579BC91200B9"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 4.7d
+		}
+		{
+			dependencies: ["2C8D48934F5EF455"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:johto_fog_badge"
+			}
+			id: "6E935DE08D84CA29"
+			rewards: [
+				{
+					count: 2
+					id: "64E71C13C1DAEBDD"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "64FC145A2FED3E39"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating Leader Morty!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5C5697BFA0A364BF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_angelo"
+				criterion: ""
+				id: "14FE0C00760DD750"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 5.95d
+		}
+		{
+			dependencies: ["6E935DE08D84CA29"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:johto_storm_badge"
+			}
+			id: "1D6601804BB6A70B"
+			rewards: [
+				{
+					count: 2
+					id: "6C5E941707C4027E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "5B59B948D1C22285"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating Leader Chuck!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1273C8B80C902C8D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_furio"
+				criterion: ""
+				id: "2C5C35B9A1A0D44E"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 7.2d
+		}
+		{
+			dependencies: ["1D6601804BB6A70B"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:johto_mineral_badge"
+			}
+			id: "1FF7FF5FDEA0DEE8"
+			rewards: [
+				{
+					count: 2
+					id: "7FB273CB42D98410"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "27DE306A347DC81C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating Leader Jasmine!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "609C8F2EAFDC6A43"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_jasmine"
+				criterion: ""
+				id: "5CD32169E292DEF5"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 8.45d
+		}
+		{
+			dependencies: ["1FF7FF5FDEA0DEE8"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:johto_glacier_badge"
+			}
+			id: "6C7D18041A39996B"
+			rewards: [
+				{
+					count: 2
+					id: "410BFA68DC0758EF"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "3343FB4CDB501978"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Leader Pryce!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "5F57CF68D14649FF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_alfredo"
+				criterion: ""
+				id: "1F5C5E7A62713C11"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 9.7d
+		}
+		{
+			dependencies: ["6C7D18041A39996B"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:johto_rising_badge"
+			}
+			id: "2282CB396FDBC3D9"
+			rewards: [
+				{
+					count: 2
+					id: "2DACD7951A2E1271"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "756CE2C2C40B0DFD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating Leader Clair!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "6E81CBAB0FFC6024"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_sandra"
+				criterion: ""
+				id: "7CF1D68162CAA010"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 10.95d
+		}
+		{
+			dependencies: ["2282CB396FDBC3D9"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:power_lens"
+			}
+			id: "4A851D87B9471E1D"
+			rewards: [
+				{
+					count: 2
+					id: "1D86619EA181EFC7"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating Elite Four Will!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "44F2C856C26F4507"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_elite_pino"
+				criterion: ""
+				id: "32E431A9E1C56044"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 12.6d
+		}
+		{
+			dependencies: ["4A851D87B9471E1D"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:loaded_dice"
+			}
+			id: "727C74B0A466DE30"
+			rewards: [
+				{
+					count: 2
+					id: "7BAA0B4FFED7B9C8"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating Elite Four Koga!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "70004E65FA0A37D6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_elite_koga"
+				criterion: ""
+				id: "66DD61611BB44964"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 13.9d
+		}
+		{
+			dependencies: ["727C74B0A466DE30"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:muscle_band"
+			}
+			id: "12502E1B9449C909"
+			rewards: [
+				{
+					count: 2
+					id: "249D008E5550246F"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating Elite Four Bruno!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "61A75FC8863E2330"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_elite_bruno"
+				criterion: ""
+				id: "19D53EEF174A2D74"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 15.200000000000001d
+		}
+		{
+			dependencies: ["12502E1B9449C909"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:razor_claw"
+			}
+			id: "1EFF0B0D34E9F11B"
+			rewards: [
+				{
+					count: 2
+					id: "2F15949C0F6881C8"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating Elite Four Karen!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "15C666D4C472A70B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_elite_karen"
+				criterion: ""
+				id: "1A724D4246752AE1"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 16.5d
+		}
+		{
+			dependencies: ["1EFF0B0D34E9F11B"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:johto_league_trophy"
+			}
+			id: "334F3A4AB31B039F"
+			rewards: [
+				{
+					count: 3
+					id: "5D64FEE71F9CF356"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					id: "46368001842DB206"
+					item: {
+						count: 1
+						id: "cobblemon:master_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/champion"
+					id: "10381FEEE8F16B23"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Lance and becoming the new Champion of Johto!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Rare Candies\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Master Ball\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Legend points\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "2F7CB87DE68C9EAE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbleverse:trainer/johto/defeat_champion_lance"
+				criterion: ""
+				id: "2A54834F7BD68E27"
+				type: "advancement"
+			}]
+			x: -0.39999999999999947d
+			y: 18.2d
+		}
+		{
+			dependencies: [
+				"4DAED91342969DEB"
+				"47E2E74EC650DE4D"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobbleversebadges:hoenn_stone_badge"
+			}
+			id: "7BCFE79DA935AB6C"
+			rewards: [
+				{
+					count: 2
+					id: "112FC8BF17500E2B"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "4D6E6360B0392EDD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating Leader Roxanne!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "536C28FD7A605CB1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_petra"
+				criterion: ""
+				id: "39AF6C6AFD29CFA5"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 2.2d
+		}
+		{
+			dependencies: ["7BCFE79DA935AB6C"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:hoenn_knuckle_badge"
+			}
+			id: "172CCDD1A1477277"
+			rewards: [
+				{
+					count: 2
+					id: "7DBD741BD90C6D37"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "094FAF4478AF6453"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Leader Brawly!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "1B48643B3E8B2DF7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_rudi"
+				criterion: ""
+				id: "10A1306979FA3917"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 3.45d
+		}
+		{
+			dependencies: ["172CCDD1A1477277"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:hoenn_dynamo_badge"
+			}
+			id: "74BB92D2C8696AB6"
+			rewards: [
+				{
+					count: 2
+					id: "115867DAAF0C0F2C"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "412D96CCFAE7B16E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating Leader Wattson!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1535EC4005AC4930"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_walter"
+				criterion: ""
+				id: "2A823F5901DF8EC1"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 4.7d
+		}
+		{
+			dependencies: ["74BB92D2C8696AB6"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:hoenn_heat_badge"
+			}
+			id: "5E7410451087A520"
+			rewards: [
+				{
+					count: 2
+					id: "58205706B5560213"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "7A95E8617F4770A1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating Leader Flannery!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "4733BBA625E14A92"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_fiammetta"
+				criterion: ""
+				id: "6FFA0E0A22C01219"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 5.95d
+		}
+		{
+			dependencies: ["5E7410451087A520"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:hoenn_balance_badge"
+			}
+			id: "7C8BF2CAFB40269D"
+			rewards: [
+				{
+					count: 2
+					id: "760A8C9E834A1B7E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "64372F7AC7538324"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating Leader Norman!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5DE1F7A8F4C758EE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_norman"
+				criterion: ""
+				id: "28F74C4F965198AC"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 7.2d
+		}
+		{
+			dependencies: ["7C8BF2CAFB40269D"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:hoenn_feather_badge"
+			}
+			id: "75D679C61E73EBC5"
+			rewards: [
+				{
+					count: 2
+					id: "299AE797D5144F2B"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "5B71DC915EC61B73"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating Leader Winona!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "66DE9809B1F843B9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_alice"
+				criterion: ""
+				id: "3F2F166EE8B9B9B5"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 8.45d
+		}
+		{
+			dependencies: ["75D679C61E73EBC5"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:hoenn_mind_badge"
+			}
+			id: "7A0301B8B6CD39BC"
+			rewards: [
+				{
+					count: 2
+					id: "774DBA2638DE667A"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "4B0C9A8243D4012D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating Leaders Tate & Liza!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2FC9D8B1016D398F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_tell"
+				criterion: ""
+				id: "1CFC8DCEE606A884"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 9.7d
+		}
+		{
+			dependencies: ["7A0301B8B6CD39BC"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:hoenn_rain_badge"
+			}
+			id: "31A29C06440AF392"
+			rewards: [
+				{
+					count: 2
+					id: "70EA98A9C019C82E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "1F8254C78F78153A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating Leader Wallace!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "720753BAB2297BF5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_adriano"
+				criterion: ""
+				id: "4E076617F8779503"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 10.95d
+		}
+		{
+			dependencies: ["31A29C06440AF392"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:dark_bass"
+			}
+			id: "33C17FAE2115B145"
+			rewards: [
+				{
+					count: 2
+					id: "5F13A4A04B9547EA"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating Elite Four Sidney!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "638549E63D688F1A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_elite_fosco"
+				criterion: ""
+				id: "7C4356C846B913DF"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 12.6d
+		}
+		{
+			dependencies: ["33C17FAE2115B145"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:ghost_bloom"
+			}
+			id: "30AE64A2F1CEAC21"
+			rewards: [
+				{
+					count: 2
+					id: "1F933E1751ECBC47"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating Elite Four Phoebe!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "423B9F7DAF8AE53D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_elite_ester"
+				criterion: ""
+				id: "7074357B3483C86F"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 13.9d
+		}
+		{
+			dependencies: ["30AE64A2F1CEAC21"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:ice_necklace"
+			}
+			id: "1F314BCDBD578039"
+			rewards: [
+				{
+					count: 2
+					id: "59CD6B6D2A93A6ED"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Elite Four Glacia!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5C77442BB45022DA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_elite_frida"
+				criterion: ""
+				id: "6CEABB4C23BB4433"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 15.200000000000001d
+		}
+		{
+			dependencies: ["1F314BCDBD578039"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:dragon_cap"
+			}
+			id: "3F991419A7C66623"
+			rewards: [
+				{
+					count: 2
+					id: "6446F6AAC2E5423B"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating Elite Four Drake!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "3CCFC56962D532CD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_elite_drake"
+				criterion: ""
+				id: "1C676394D998EF0F"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3F991419A7C66623"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:hoenn_league_trophy"
+			}
+			id: "36558B7A88827E34"
+			rewards: [
+				{
+					count: 3
+					id: "26CA2021F5A3FB65"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					id: "45ACF885A01E07AB"
+					item: {
+						count: 1
+						id: "cobblemon:master_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/champion"
+					id: "3CFC215D29E770E6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating Steven and becoming the new Champion of Hoenn!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Rare Candies\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Master Ball\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Legend points\", \"color\": \"aqua\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "4C318C68584D777D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbleverse:trainer/hoenn/defeat_champion_rocco"
+				criterion: ""
+				id: "3141CECA9075A61F"
+				type: "advancement"
+			}]
+			x: 3.8000000000000007d
+			y: 18.2d
+		}
+		{
+			dependencies: [
+				"1C51A51363A603BE"
+				"47E2E74EC650DE4D"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobbleversebadges:sinnoh_coal_badge"
+			}
+			id: "6C20B518CE1BF558"
+			rewards: [
+				{
+					count: 2
+					id: "3E918073E9F77DAD"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "48723CA80F57878B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating Leader Roark!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "74FEBA7199762F60"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_pedro"
+				criterion: ""
+				id: "3CE1C632A312F4C4"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 2.2d
+		}
+		{
+			dependencies: ["6C20B518CE1BF558"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:sinnoh_forest_badge"
+			}
+			id: "45043BDFE71B952B"
+			rewards: [
+				{
+					count: 2
+					id: "1453BED25B7DA807"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "5E4D1C108055F46F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating Leader Gardenia!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "59FFD8258ADA1AB2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_gardenia"
+				criterion: ""
+				id: "5793E075E2D3CB6E"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 3.45d
+		}
+		{
+			dependencies: ["45043BDFE71B952B"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:sinnoh_cobble_badge"
+			}
+			id: "23B274AA134A2DAB"
+			rewards: [
+				{
+					count: 2
+					id: "514F93090371ACCC"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "3DD49736F1CB4712"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating Leader Maylene!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "17AB9969332D32E2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_marzia"
+				criterion: ""
+				id: "5252436E0B3B6D56"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 4.7d
+		}
+		{
+			dependencies: ["23B274AA134A2DAB"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:sinnoh_fen_badge"
+			}
+			id: "1E1813E4D06529E9"
+			rewards: [
+				{
+					count: 2
+					id: "41E2F3977682EADE"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "4865EEC74D059145"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Leader Crasher Wake!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "42C4A55EC96CCF6D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_omar"
+				criterion: ""
+				id: "33CA12179130A262"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 5.95d
+		}
+		{
+			dependencies: ["1E1813E4D06529E9"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:sinnoh_relic_badge"
+			}
+			id: "687D4D1E4D051DC2"
+			rewards: [
+				{
+					count: 2
+					id: "3C3339F0C19CC55F"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "741B664034DC8FF9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating Leader Fantina!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1369ED2BAA8BCD3D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_fannie"
+				criterion: ""
+				id: "2AD62071B8E82E66"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 7.2d
+		}
+		{
+			dependencies: ["687D4D1E4D051DC2"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:sinnoh_mine_badge"
+			}
+			id: "24CA20F54CD08375"
+			rewards: [
+				{
+					count: 2
+					id: "5331C9C3780C3F82"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "2F800E5B06AD68DB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating Leader Byron!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3376C638111FDAB6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_ferruccio"
+				criterion: ""
+				id: "11BE318DB57CA0F2"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 8.45d
+		}
+		{
+			dependencies: ["24CA20F54CD08375"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:sinnoh_icicle_badge"
+			}
+			id: "3E22EB9656AB32BE"
+			rewards: [
+				{
+					count: 2
+					id: "37B9F29E1E603FA1"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "075CBEDA3F37A15E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating Leader Candice!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "4A14457E9C71EDDF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_bianca"
+				criterion: ""
+				id: "7070BE72C1C850B3"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 9.7d
+		}
+		{
+			dependencies: ["3E22EB9656AB32BE"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:sinnoh_beacon_badge"
+			}
+			id: "516755656DD3B046"
+			rewards: [
+				{
+					count: 2
+					id: "1717EA122F7404BD"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/badge"
+					id: "316AA5C303FBFB2C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating Leader Volkner!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "15F4F4B4B29F8C3C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_corrado"
+				criterion: ""
+				id: "252BB418BF2CAB4A"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 10.95d
+		}
+		{
+			dependencies: ["516755656DD3B046"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:bug_net"
+			}
+			id: "35D0DCF7EFDE468E"
+			rewards: [
+				{
+					count: 2
+					id: "5847C09C0B38817C"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating Elite Four Aaron!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "659C3CE9917572E1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_elite_aaron"
+				criterion: ""
+				id: "5855FA4BAD8478A9"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 12.6d
+		}
+		{
+			dependencies: ["35D0DCF7EFDE468E"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:ground_shawl"
+			}
+			id: "6F24FE1537461A7C"
+			rewards: [
+				{
+					count: 2
+					id: "3991354A7F812FC2"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating Elite Four Bertha!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "6600E8A579370593"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_elite_terrie"
+				criterion: ""
+				id: "24EFEB7320A215A9"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 13.9d
+		}
+		{
+			dependencies: ["6F24FE1537461A7C"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:fire_flint"
+			}
+			id: "2F43A97AC0522DF0"
+			rewards: [
+				{
+					count: 2
+					id: "404603D66502F535"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Elite Four Flint!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7F2E0A13808CCCD7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_elite_vulcano"
+				criterion: ""
+				id: "2BF1192FF3950E22"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 15.200000000000001d
+		}
+		{
+			dependencies: ["2F43A97AC0522DF0"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:psychic_volume"
+			}
+			id: "3B839D7BCAD2F057"
+			rewards: [
+				{
+					count: 2
+					id: "2BC945237E55A777"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Elite Four Lucian!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "29CF51518AFFCCA6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_elite_luciano"
+				criterion: ""
+				id: "62207DA33BE1D064"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3B839D7BCAD2F057"]
+			disable_toast: true
+			icon: {
+				id: "cobbleversebadges:sinnoh_league_trophy"
+			}
+			id: "37EA04C719A08D94"
+			rewards: [
+				{
+					count: 3
+					id: "52489D8C4D326B31"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					id: "5EDBB24D4ADC319D"
+					item: {
+						count: 1
+						id: "cobblemon:master_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/champion"
+					id: "6E3053B158C872C9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Cynthia and becoming the new Champion of Sinnoh!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Rare Candies\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Master Ball\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Legend points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5D600C37B94C6D0F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_champion_camilla"
+				criterion: ""
+				id: "64F830F8FD8D2E0F"
+				type: "advancement"
+			}]
+			x: 8.000000000000002d
+			y: 18.2d
+		}
+		{
+			dependencies: [
+				"1C51A51363A603BE"
+				"47E2E74EC650DE4D"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "lumymon:verity_proof"
+			}
+			id: "2FD3E578048688EE"
+			rewards: [
+				{
+					count: 2
+					id: "605517878D485662"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating Commander Mars at the Wind Plant to secure a Lake Proof!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "7A330267B0465798"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_commander_mars"
+				criterion: ""
+				id: "2A04132D9BFA00AB"
+				type: "advancement"
+			}]
+			x: 10.400000000000002d
+			y: 2.2d
+		}
+		{
+			dependencies: ["2FD3E578048688EE"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:acuity_proof"
+			}
+			id: "461D9A0A4CEF6104"
+			rewards: [
+				{
+					count: 2
+					id: "28CC2BE0D9F47753"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating Commander Jupiter in the Eterna Building to obtain a Lake Proof!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "1247658EEE7703E9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_commander_jupiter"
+				criterion: ""
+				id: "39F5468F027B49A8"
+				type: "advancement"
+			}]
+			x: 10.400000000000002d
+			y: 3.45d
+		}
+		{
+			dependencies: ["461D9A0A4CEF6104"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:valor_proof"
+			}
+			id: "3A855512F7CDE9FC"
+			rewards: [
+				{
+					count: 2
+					id: "4EFBA51D4FC31DDE"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating Commander Saturn in the Galactic HQ tower and claiming a Lake Proof!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "22564C650EB5E69D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_commander_saturn"
+				criterion: ""
+				id: "5028A8DA645461BB"
+				type: "advancement"
+			}]
+			x: 10.400000000000002d
+			y: 4.7d
+		}
+		{
+			dependencies: ["3A855512F7CDE9FC"]
+			disable_toast: true
+			icon: {
+				id: "lumymon:red_chain"
+			}
+			id: "799ECC0494BB9B48"
+			rewards: [
+				{
+					count: 2
+					id: "6DC7403AD6BA772E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Cyrus at the Galactic HQ and seizing the Red Chain before he can rewrite the laws of the universe!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "40179B5DA100F48E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:trainer/sinnoh/defeat_boss_cyrus"
+				criterion: ""
+				id: "23B4BA9CCC938FDA"
+				type: "advancement"
+			}]
+			x: 10.400000000000002d
+			y: 5.95d
+		}
+	]
+}

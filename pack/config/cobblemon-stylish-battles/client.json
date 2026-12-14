@@ -1,0 +1,57 @@
+// ============================================================================
+//  Cobblemon: Stylish Battles - CLIENT config
+//  Edit the values below and restart the game (or rejoin the world).
+//  Lines starting with // are comments and are ignored.
+// ============================================================================
+{
+  // ---- Look & feel --------------------------------------------------------
+
+  // Background colors of the VS band.
+  //   "ORANGE_BLUE" = light blue (left) + orange (right)   <- default
+  //   "RED_BLUE"    = light blue (left) + red (right)      (the classic look)
+  "colorScheme": "ORANGE_BLUE",
+
+  // Animation speed multiplier. 1.0 = normal, 2.0 = twice as fast (shorter),
+  // 0.5 = half speed (longer). Allowed range: 0.25 to 4.0.
+  // Note: the battle itself starts when the SERVER finishes holding it
+  // (see server.json "durationSeconds"), so very slow speeds may be cut short.
+  "animationSpeed": 1.0,
+
+  // Which battles play the intro animation on your client.
+  //   "ALL"           = trainers/players and wild Pokemon   <- default
+  //   "TRAINERS_ONLY" = only battles against NPC trainers or other players
+  //   "POKEMON_ONLY"  = only battles against wild Pokemon
+  "animationFilter": "ALL",
+
+  // ---- General ------------------------------------------------------------
+
+  // Master switch for the animation on this client.
+  "enabled": true,
+
+  // Show the 3D portraits (player / Pokemon / NPC) inside the band.
+  "showPortraits": true,
+
+  // Let the player skip the animation with Space or Esc.
+  "allowSkip": true,
+
+  // Hide Cobblemon's battle HUD / battle messages while the animation plays.
+  "hideBattleHud": true,
+
+  // ---- Sound --------------------------------------------------------------
+
+  // Play the animation sounds (whoosh, impact, chime).
+  "sound": true,
+
+  // Volume of those sounds, from 0.0 (silent) to 1.0 (full).
+  "soundVolume": 0.8,
+
+  // ---- Advanced -----------------------------------------------------------
+
+  // Force a fixed animation length in seconds (before the speed multiplier).
+  // 0 = use the length sent by the server.
+  "durationOverrideSeconds": 0.0,
+
+  // If the server does not have this mod, start the animation on the client as
+  // soon as a battle begins.
+  "clientSideFallback": true
+}

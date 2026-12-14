@@ -1,0 +1,15 @@
+{
+  "create_version": "30.4.0",
+  "performance": {
+    "lavafall_particles": true,
+    "weeping_obsidian_particles": true
+  },
+  "cosmetic": {
+    "fog_density": 0.75,
+    "thin_armor": true
+  },
+  "rendering": {
+    "blend_biome_music": true
+  },
+  "modify_version": "30.4.0"
+}

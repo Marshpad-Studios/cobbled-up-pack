@@ -1,0 +1,13 @@
+name = "Guard Villagers (Fabric/Quilt)"
+filename = "guardvillagers-2.1.2-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7813/946/guardvillagers-2.1.2-1.21.1.jar"
+hash-format = "sha1"
+hash = "a6c7681a9986497923ddcb1c95d674a1c17bf354"
+
+[update]
+[update.curseforge]
+file-id = 7813946
+project-id = 571503

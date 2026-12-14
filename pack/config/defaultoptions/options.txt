@@ -1,0 +1,36 @@
+version:3955
+biomeBlendRadius:3
+enableVsync:false
+entityShadows:true
+fov:0.25
+gamma:1.0
+guiScale:3
+maxFps:260
+renderDistance:12
+simulationDistance:8
+screenEffectScale:0.65
+operatorItemsTab:true
+realmsNotifications:false
+narratorHotkey:false
+resourcePacks:["vanilla","fabric","cobbreeding:pasturefix","highlight:highlight_extended","betterbeds:fancyconnectedbeds","continuity:default","continuity:glass_pane_culling_fix","cobbreeding:coloredeggs","file/Comforts Modernized - V1.1.zip","file/Cobblemon 3D Pok\u00e9 Rods 1.0.zip","file/Cobblemon Interface v1.6.0.zip","file/Cobblemon Interface Modded v1.9.4.zip","cobblemon:gyaradosjump","cobblemon:uniqueshinyforms","mega_showdown:gyaradosjumpingmega","cobblemon:regionbiasforms","mega_showdown:regionbiasmsd","file/Fully Hisuian Starters 1.1.1.zip","file/Complete Cobblemon Collection.zip","file/CurseForge RP.zip","file/FreshAnimations_v1.10.4.zip","vanillabackport:freshly_animated","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/Icon Fresh 0.4.zip","file/E19 Cobblemon Minimap Icons.zip","file/Cobbled Up - Soundtrack.zip","file/CobbleSounds[Complete]_v1.4.1.zip","file/Cobbled Up - RCTmod Animated Skins.zip","file/RCT Trainers+ [1.7] v2.2.zip","file/[1.6] Enhanced Boss Bars.zip","file/iB - 3D Cobblenav-release-4.zip","file/Enchantment Descriptions Compat 1.4.zip","file/Cobbled Up - Base Resources.zip","file/Cobbled Up - Menu Sound Fix.zip","file/Cobbled Up Enchanted Books.zip","file/Cobbled Up - Dimension Music Only.zip","file/Cobbled Up - Eating Animations.zip","file/Cobbled Up - Text Fixes.zip","file/Cobbled Up - Battle UI.zip"]
+incompatibleResourcePacks:["file/iB - 3D Cobblenav-release-4.zip","file/Enchantment Descriptions Compat 1.4.zip"]
+chatHeightFocused:0.44082856514084506
+chatHeightUnfocused:0.2537687059859155
+skipMultiplayerWarning:true
+debugifyTelemetry:0
+telemetryOptInExtra:false
+onboardAccessibility:false
+modelPart_cape:false
+tutorialStep:none
+fullscreen:true
+soundCategory_master:0.5
+soundCategory_music:0.15
+soundCategory_record:0.6
+soundCategory_weather:0.8
+soundCategory_block:0.3
+soundCategory_hostile:0.2
+soundCategory_neutral:0.5
+soundCategory_player:0.75
+soundCategory_ambient:0.5
+soundCategory_voice:1.0
+joinedFirstServer:true

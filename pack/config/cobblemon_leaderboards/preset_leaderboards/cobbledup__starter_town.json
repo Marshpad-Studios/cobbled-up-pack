@@ -1,0 +1,90 @@
+{
+  "version": "1",
+  "dimension": "cobbledup:starter_town",
+  "leaderboards": [
+    {
+      "key": "dex",
+      "type": "POKEDEX_COMPLETION",
+      "mode": "BOARD",
+      "scope": "LOCAL",
+      "backend": "LOCAL",
+      "dimension": "cobbledup:starter_town",
+      "facing": "south",
+      "mountedFacing": "south",
+      "min": {
+        "x": 131,
+        "y": 72,
+        "z": -17
+      },
+      "max": {
+        "x": 135,
+        "y": 74,
+        "z": -17
+      },
+      "hologramLineCount": 10
+    },
+    {
+      "key": "pvp_streak",
+      "type": "BEST_WIN_STREAK",
+      "mode": "BOARD",
+      "scope": "LOCAL",
+      "backend": "LOCAL",
+      "dimension": "cobbledup:starter_town",
+      "facing": "west",
+      "mountedFacing": "east",
+      "min": {
+        "x": 120,
+        "y": 72,
+        "z": -6
+      },
+      "max": {
+        "x": 120,
+        "y": 74,
+        "z": -2
+      },
+      "hologramLineCount": 10
+    },
+    {
+      "key": "pvp_wins",
+      "type": "PVP_BATTLES_WON",
+      "mode": "BOARD",
+      "scope": "LOCAL",
+      "backend": "LOCAL",
+      "dimension": "cobbledup:starter_town",
+      "facing": "east",
+      "mountedFacing": "west",
+      "min": {
+        "x": 146,
+        "y": 72,
+        "z": -6
+      },
+      "max": {
+        "x": 146,
+        "y": 74,
+        "z": -2
+      },
+      "hologramLineCount": 10
+    },
+    {
+      "key": "trainer_wins",
+      "type": "TRAINER_BATTLES_WON",
+      "mode": "BOARD",
+      "scope": "LOCAL",
+      "backend": "LOCAL",
+      "dimension": "cobbledup:starter_town",
+      "facing": "north",
+      "mountedFacing": "north",
+      "min": {
+        "x": 131,
+        "y": 72,
+        "z": 9
+      },
+      "max": {
+        "x": 135,
+        "y": 74,
+        "z": 9
+      },
+      "hologramLineCount": 10
+    }
+  ]
+}

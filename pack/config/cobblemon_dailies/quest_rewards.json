@@ -1,0 +1,172 @@
+{
+  "questTiers": {
+    "catch_pokemon": {
+      "easy": {
+        "requirement": 1,
+        "rewards": [
+          {
+            "itemId": "cobblemon:poke_ball",
+            "count": 4,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      },
+      "medium": {
+        "requirement": 3,
+        "rewards": [
+          {
+            "itemId": "cobblemon:great_ball",
+            "count": 4,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      },
+      "hard": {
+        "requirement": 5,
+        "rewards": [
+          {
+            "itemId": "cobblemon:ultra_ball",
+            "count": 3,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      }
+    },
+    "gain_pokemon_experience": {
+      "easy": {
+        "requirement": 500,
+        "rewards": [
+          {
+            "itemId": "cobblemon:exp_candy_xs",
+            "count": 2,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      },
+      "medium": {
+        "requirement": 1250,
+        "rewards": [
+          {
+            "itemId": "cobblemon:exp_candy_s",
+            "count": 2,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      },
+      "hard": {
+        "requirement": 2500,
+        "rewards": [
+          {
+            "itemId": "cobblemon:exp_candy_m",
+            "count": 1,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      }
+    },
+    "win_pvp_battle": {
+      "easy": {
+        "requirement": 1,
+        "rewards": [
+          {
+            "itemId": "cobblemon:potion",
+            "count": 2,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      },
+      "medium": {
+        "requirement": 2,
+        "rewards": [
+          {
+            "itemId": "cobblemon:super_potion",
+            "count": 2,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      },
+      "hard": {
+        "requirement": 3,
+        "rewards": [
+          {
+            "itemId": "cobblemon:rare_candy",
+            "count": 1,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      }
+    },
+    "trade_pokemon": {
+      "easy": {
+        "requirement": 1,
+        "rewards": [
+          {
+            "itemId": "cobblemon:oran_berry",
+            "count": 3,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      },
+      "medium": {
+        "requirement": 2,
+        "rewards": [
+          {
+            "itemId": "cobblemon:sitrus_berry",
+            "count": 2,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      },
+      "hard": {
+        "requirement": 3,
+        "rewards": [
+          {
+            "itemId": "cobblemon:revive",
+            "count": 1,
+            "enableScaling": false,
+            "scalingType": "linear",
+            "baseRequirement": 500,
+            "maxScaling": 4.0
+          }
+        ]
+      }
+    }
+  },
+  "enableDailyLimits": true,
+  "dailyResetHour": 6,
+  "timeZone": "UTC",
+  "enableDebugLogging": false
+}

@@ -1,0 +1,13 @@
+name = "Enhanced Boss Bars"
+filename = "[1.6] Enhanced Boss Bars.zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8240/430/%5B1.6%5D%20Enhanced%20Boss%20Bars.zip"
+hash-format = "sha1"
+hash = "a6b76044420deb0fda21ee8748d4079ddf7a1f9f"
+
+[update]
+[update.curseforge]
+file-id = 8240430
+project-id = 580036

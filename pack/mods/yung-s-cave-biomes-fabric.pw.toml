@@ -1,0 +1,13 @@
+name = "YUNG's Cave Biomes (Fabric)"
+filename = "YungsCaveBiomes-1.21.1-Fabric-3.1.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6913/178/YungsCaveBiomes-1.21.1-Fabric-3.1.1.jar"
+hash-format = "sha1"
+hash = "cffaf7a9f2184d6a19255802eac7f9a0b9acaf52"
+
+[update]
+[update.curseforge]
+file-id = 6913178
+project-id = 1112347

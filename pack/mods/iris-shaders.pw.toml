@@ -1,0 +1,13 @@
+name = "Iris Shaders"
+filename = "iris-fabric-1.8.14-beta.1+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8242/801/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "6776c0340845887477bfa463acc736ce7fcb6de5"
+
+[update]
+[update.curseforge]
+file-id = 8242801
+project-id = 455508

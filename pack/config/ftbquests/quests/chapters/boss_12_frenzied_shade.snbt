@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_12_frenzied_shade"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:soul_lantern"
+	}
+	id: "2B6B9C0C7FCA7796"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["51725D4AFA91DEC0"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "50013A9D0D30C1E6"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_12_frenzied_shade/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "76CA979EE03ADBC9"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "4760E47355719C5D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "7D35D49213CB2644"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/old_champion/cleared"
+				criterion: ""
+				id: "59BCB833D7E57FA7"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7D35D49213CB2644"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3CACDD66AF143E0D"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/frenzied_shade/briefed"
+				criterion: ""
+				id: "1E698FED2444700A"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["3CACDD66AF143E0D"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "5DE4FF0CEE8F2717"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5551017E59E57B20"
+					type: "custom"
+				}
+				{
+					id: "5E231FFB9CE38C12"
+					type: "custom"
+				}
+				{
+					id: "7F96B4524AA9DB6E"
+					type: "custom"
+				}
+				{
+					id: "3D2D5F0BBC7AF59A"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["5DE4FF0CEE8F2717"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "558B17B6F33FA44A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "2436118571F57B7F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_12_frenzied_shade/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "173F9FF4F063EDA7"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/frenzied_shade/open"
+				criterion: ""
+				id: "19FB62E119295F1C"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["558B17B6F33FA44A"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "004F6896BCB3B830"
+			rewards: [
+				{
+					count: 6
+					id: "5A1E14A38F34F0BF"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5D5B282466FF4D4E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "78BE72BA8C7C47F8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Frenzied Shade!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"6 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "3D1892FEC13DFC38"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/frenzied_shade/cleared"
+				criterion: ""
+				id: "1F4710A7AA1D41C7"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

@@ -1,0 +1,224 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_03_elder_guardian"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:prismarine_shard"
+	}
+	id: "509A016D41238052"
+	images: [{
+		height: 2.0d
+		id: "63D905A0EFB4BDD3"
+		image: "cobbledup:textures/quests/title_the_elder_guardian.png"
+		rotation: 0.0d
+		width: 20.3636d
+		x: 0.0d
+		y: -4.0d
+	}]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3717C4FB404CFDA7"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:prismarine_shard"
+			}
+			id: "41945A1A45590124"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_03_elder_guardian/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "44C3A50FAC3ECC83"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "3DE636B4FC3CDCF0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["41945A1A45590124"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:prismarine_bricks"
+			}
+			id: "361A911580082CA8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "02D2DDFB0C0C7358"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_03_elder_guardian/find_monument"
+					auto: "invisible"
+					criterion: ""
+					id: "7536AB60BE7957B1"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work finding an Ocean Monument!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "22B1674F4B17BCF1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "701AC4552385AF4C"
+				structure: "betteroceanmonuments:ocean_monument"
+				type: "structure"
+			}]
+			x: -1.2d
+			y: 2.2d
+		}
+		{
+			dependencies: ["361A911580082CA8"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:prismarine_crystals"
+			}
+			id: "2649914E31D5B4E5"
+			rewards: [
+				{
+					count: 2
+					id: "6C9406EE78F1494B"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_03_elder_guardian/elder_guardian"
+					auto: "invisible"
+					criterion: ""
+					id: "77DCB6B6B7180D17"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "6A9A529CA5830DF9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 1 more Elder Guardian!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "7B6704B5F75D8D32"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "4091B72A360E6B80"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.2d
+			y: 2.2d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "624486CFAFA40C38"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/permafrost/cleared"
+				criterion: ""
+				id: "3C4330B7AD7D9CF6"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["624486CFAFA40C38"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "54218944E777116C"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/elder_guardian/briefed"
+				criterion: ""
+				id: "6EC2F6344C5D29BA"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: 0.4d
+		}
+		{
+			dependencies: ["54218944E777116C"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "78F5325DEEA79853"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4AA1A61E04F25DB7"
+					type: "custom"
+				}
+				{
+					id: "10DFB6BC47CC33CD"
+					type: "custom"
+				}
+				{
+					id: "70C01ED7F61003B7"
+					type: "custom"
+				}
+				{
+					id: "0D522EB0184D69AA"
+					type: "custom"
+				}
+			]
+			x: -7.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["78F5325DEEA79853"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "3A6EEF992C899BF0"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/elder_guardian/open"
+				criterion: ""
+				id: "3BC92743E70A652C"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+	]
+}

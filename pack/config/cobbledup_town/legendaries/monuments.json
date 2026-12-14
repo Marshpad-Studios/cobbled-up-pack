@@ -1,0 +1,2500 @@
+{
+  "sanctum_desert": [
+    {
+      "site": "registeel",
+      "name": "Registeel Chamber",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 25.0,
+        "centres": [
+          [
+            -22,
+            96,
+            -128
+          ]
+        ]
+      },
+      "origin": [
+        -39,
+        96,
+        -146
+      ],
+      "legends": [
+        {
+          "id": "registeel",
+          "display": "Registeel",
+          "core": [
+            -22,
+            99,
+            -127
+          ],
+          "dummy": [
+            -21.5,
+            100,
+            -130.5
+          ],
+          "gate": [
+            -25,
+            99,
+            -102
+          ]
+        }
+      ]
+    },
+    {
+      "site": "groundblight",
+      "name": "Groundblight Shrine",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 19.0,
+        "centres": [
+          [
+            96,
+            108,
+            -60
+          ]
+        ]
+      },
+      "origin": [
+        86,
+        109,
+        -73
+      ],
+      "legends": [
+        {
+          "id": "tinglu",
+          "display": "Ting-Lu",
+          "core": [
+            95,
+            110,
+            -74
+          ],
+          "dummy": [
+            95.5,
+            109,
+            -76.5
+          ],
+          "gate": [
+            100,
+            109,
+            -80
+          ]
+        }
+      ]
+    },
+    {
+      "site": "regirock",
+      "name": "Regirock Chamber",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 25.0,
+        "centres": [
+          [
+            -96,
+            71,
+            -20
+          ]
+        ]
+      },
+      "origin": [
+        -113,
+        68,
+        -38
+      ],
+      "legends": [
+        {
+          "id": "regirock",
+          "display": "Regirock",
+          "core": [
+            -96,
+            71,
+            -19
+          ],
+          "dummy": [
+            -95.5,
+            72,
+            -22.5
+          ],
+          "gate": [
+            -91,
+            69,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "site": "split_decision",
+      "name": "Split Decision Temple",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 30.5,
+        "centres": [
+          [
+            70,
+            71,
+            128
+          ]
+        ]
+      },
+      "origin": [
+        46,
+        68,
+        111
+      ],
+      "legends": [
+        {
+          "id": "regidrago",
+          "display": "Regidrago",
+          "core": [
+            78,
+            71,
+            129
+          ],
+          "dummy": [
+            78.5,
+            72,
+            133.5
+          ],
+          "gate": [
+            53,
+            72,
+            154
+          ]
+        },
+        {
+          "id": "regieleki",
+          "display": "Regieleki",
+          "core": [
+            61,
+            71,
+            129
+          ],
+          "dummy": [
+            61.5,
+            72,
+            133.5
+          ],
+          "gate": [
+            53,
+            72,
+            156
+          ]
+        }
+      ]
+    }
+  ],
+  "sanctum_distortion": [
+    {
+      "site": "dawn_tower",
+      "name": "Dawn Tower",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          -22,
+          90,
+          -122
+        ],
+        "max": [
+          23,
+          181,
+          -78
+        ]
+      },
+      "origin": [
+        -22,
+        91,
+        -123
+      ],
+      "legends": [
+        {
+          "id": "necrozma",
+          "display": "Necrozma",
+          "core": [
+            0,
+            170,
+            -112
+          ],
+          "dummy": [
+            0.5,
+            170,
+            -111.5
+          ],
+          "gate": [
+            1,
+            93,
+            -76
+          ]
+        }
+      ]
+    },
+    {
+      "site": "giratina_island",
+      "name": "Giratina Island",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 15.9,
+        "centres": [
+          [
+            114,
+            95,
+            112
+          ]
+        ]
+      },
+      "origin": [
+        97,
+        83,
+        89
+      ],
+      "legends": [
+        {
+          "id": "giratina",
+          "display": "Giratina",
+          "core": [
+            114,
+            95,
+            112
+          ],
+          "dummy": [
+            114.5,
+            95,
+            112.5
+          ],
+          "gate": [
+            95,
+            95,
+            113
+          ]
+        }
+      ]
+    },
+    {
+      "site": "eternatus",
+      "name": "Eternatus Cocoon",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 24.5,
+        "centres": [
+          [
+            -116,
+            95,
+            40
+          ]
+        ]
+      },
+      "origin": [
+        -139,
+        88,
+        17
+      ],
+      "legends": [
+        {
+          "id": "eternatus",
+          "display": "Eternatus",
+          "core": [
+            -116,
+            90,
+            36
+          ],
+          "dummy": [
+            -116.5,
+            93,
+            39.5
+          ],
+          "gate": [
+            -89,
+            95,
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "site": "cocoon_of_destruction",
+      "name": "Cocoon of Destruction",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 19.0,
+        "centres": [
+          [
+            110,
+            109,
+            -102
+          ]
+        ]
+      },
+      "origin": [
+        102,
+        97,
+        -108
+      ],
+      "legends": [
+        {
+          "id": "yveltal",
+          "display": "Yveltal",
+          "core": [
+            109,
+            98,
+            -99
+          ],
+          "dummy": [
+            109.5,
+            97,
+            -94.5
+          ],
+          "gate": [
+            104,
+            97,
+            -84
+          ]
+        }
+      ]
+    },
+    {
+      "site": "turnback",
+      "name": "Turnback Cave",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 6,
+        "centres": [
+          [
+            119,
+            98,
+            25
+          ]
+        ]
+      },
+      "origin": [
+        113,
+        97,
+        17
+      ],
+      "legends": [
+        {
+          "id": "hoopa",
+          "display": "Hoopa",
+          "core": [
+            119,
+            98,
+            25
+          ],
+          "dummy": [
+            121.5,
+            97,
+            25.5
+          ],
+          "gate": [
+            110,
+            97,
+            25
+          ]
+        }
+      ]
+    }
+  ],
+  "sanctum_forest": [
+    {
+      "site": "mew",
+      "name": "Mew Ruins",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 25.5,
+        "centres": [
+          [
+            -12,
+            77,
+            -78
+          ]
+        ]
+      },
+      "origin": [
+        -30,
+        75,
+        -98
+      ],
+      "legends": [
+        {
+          "id": "mew",
+          "display": "Mew",
+          "core": [
+            -12,
+            77,
+            -79
+          ],
+          "dummy": [
+            -11.5,
+            77,
+            -83.5
+          ],
+          "gate": [
+            -13,
+            77,
+            -52
+          ]
+        }
+      ]
+    },
+    {
+      "site": "flower_paradise",
+      "name": "Flower Paradise",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 31.5,
+        "centres": [
+          [
+            112,
+            89,
+            -36
+          ]
+        ]
+      },
+      "origin": [
+        90,
+        89,
+        -59
+      ],
+      "legends": [
+        {
+          "id": "shaymin",
+          "display": "Shaymin",
+          "core": [
+            117,
+            95,
+            -38
+          ],
+          "dummy": [
+            118.5,
+            95,
+            -35.5
+          ],
+          "gate": [
+            80,
+            89,
+            -37
+          ]
+        }
+      ]
+    },
+    {
+      "site": "grasswither",
+      "name": "Grasswither Shrine",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 19.5,
+        "centres": [
+          [
+            -131,
+            80,
+            10
+          ]
+        ]
+      },
+      "origin": [
+        -144,
+        77,
+        0
+      ],
+      "legends": [
+        {
+          "id": "wochien",
+          "display": "Wo-Chien",
+          "core": [
+            -117,
+            78,
+            9
+          ],
+          "dummy": [
+            -114.5,
+            78,
+            9.5
+          ],
+          "gate": [
+            -111,
+            78,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "site": "crown_cemetery",
+      "name": "Crown Cemetery",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 32.0,
+        "centres": [
+          [
+            -96,
+            80,
+            104
+          ]
+        ]
+      },
+      "origin": [
+        -119,
+        74,
+        82
+      ],
+      "legends": [
+        {
+          "id": "spectrier",
+          "display": "Spectrier",
+          "core": [
+            -100,
+            77,
+            92
+          ],
+          "dummy": [
+            -101.5,
+            78,
+            91.5
+          ],
+          "gate": [
+            -63,
+            74,
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "site": "secret_garden",
+      "name": "Secret Garden West",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 28.0,
+        "centres": [
+          [
+            -31,
+            125,
+            -160
+          ],
+          [
+            -31,
+            125,
+            -143
+          ],
+          [
+            -31,
+            125,
+            -126
+          ]
+        ]
+      },
+      "origin": [
+        -55,
+        79,
+        -171
+      ],
+      "legends": [
+        {
+          "id": "latias",
+          "display": "Latias",
+          "core": [
+            -21,
+            120,
+            -142
+          ],
+          "dummy": [
+            -24,
+            120,
+            -142
+          ],
+          "gate": [
+            0,
+            114,
+            -143
+          ]
+        }
+      ]
+    },
+    {
+      "site": "secret_garden_east",
+      "name": "Secret Garden East",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 28.0,
+        "centres": [
+          [
+            43,
+            125,
+            -160
+          ],
+          [
+            43,
+            125,
+            -143
+          ],
+          [
+            43,
+            125,
+            -126
+          ]
+        ]
+      },
+      "origin": [
+        -55,
+        79,
+        -171
+      ],
+      "legends": [
+        {
+          "id": "latios",
+          "display": "Latios",
+          "core": [
+            36,
+            120,
+            -142
+          ],
+          "dummy": [
+            39,
+            120,
+            -142
+          ],
+          "gate": [
+            15,
+            114,
+            -140
+          ]
+        }
+      ]
+    },
+    {
+      "site": "tree_of_life",
+      "name": "Tree of Life",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 17.0,
+        "centres": [
+          [
+            48,
+            76,
+            28
+          ]
+        ]
+      },
+      "origin": [
+        18,
+        76,
+        -2
+      ],
+      "legends": [
+        {
+          "id": "xerneas",
+          "display": "Xerneas",
+          "core": [
+            48,
+            76,
+            16
+          ],
+          "dummy": [
+            48.5,
+            76,
+            15.5
+          ],
+          "gate": [
+            47,
+            76,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "site": "slumbering_weald",
+      "name": "Slumbering Weald",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 24.0,
+        "centres": [
+          [
+            -73,
+            81,
+            -61
+          ]
+        ]
+      },
+      "origin": [
+        -89,
+        75,
+        -77
+      ],
+      "legends": [
+        {
+          "id": "zacian",
+          "display": "Zacian",
+          "core": [
+            -69,
+            76,
+            -60
+          ],
+          "dummy": [
+            -68.5,
+            76,
+            -56.5
+          ],
+          "gate": [
+            -66,
+            75,
+            -35
+          ]
+        },
+        {
+          "id": "zamazenta",
+          "display": "Zamazenta",
+          "core": [
+            -77,
+            76,
+            -60
+          ],
+          "dummy": [
+            -76.5,
+            76,
+            -56.5
+          ],
+          "gate": [
+            -62,
+            75,
+            -36
+          ]
+        }
+      ]
+    }
+  ],
+  "sanctum_frozen": [
+    {
+      "site": "regice",
+      "name": "Regice Chamber",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          -3,
+          74,
+          -87
+        ],
+        "max": [
+          24,
+          92,
+          -51
+        ]
+      },
+      "origin": [
+        -7,
+        76,
+        -91
+      ],
+      "legends": [
+        {
+          "id": "regice",
+          "display": "Regice",
+          "core": [
+            10,
+            79,
+            -72
+          ],
+          "dummy": [
+            10.5,
+            80,
+            -75.5
+          ],
+          "gate": [
+            9,
+            79,
+            -48
+          ]
+        }
+      ]
+    },
+    {
+      "site": "snowpoint",
+      "name": "Snowpoint Temple",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 28.0,
+        "centres": [
+          [
+            -120,
+            87,
+            -30
+          ]
+        ]
+      },
+      "origin": [
+        -139,
+        80,
+        -48
+      ],
+      "legends": [
+        {
+          "id": "regigigas",
+          "display": "Regigigas",
+          "core": [
+            -120,
+            84,
+            -35
+          ],
+          "dummy": [
+            -119.5,
+            83,
+            -25.5
+          ],
+          "gate": [
+            -119,
+            81,
+            -2
+          ]
+        }
+      ]
+    },
+    {
+      "site": "icerend",
+      "name": "Icerend Shrine",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 20.0,
+        "centres": [
+          [
+            40,
+            79,
+            28
+          ]
+        ]
+      },
+      "origin": [
+        30,
+        79,
+        12
+      ],
+      "legends": [
+        {
+          "id": "chienpao",
+          "display": "Chien-Pao",
+          "core": [
+            41,
+            81,
+            45
+          ],
+          "dummy": [
+            41.5,
+            80,
+            47.5
+          ],
+          "gate": [
+            48,
+            81,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "site": "crown_spire",
+      "name": "Crown Spire",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 30.0,
+        "centres": [
+          [
+            128,
+            99,
+            40
+          ]
+        ]
+      },
+      "origin": [
+        108,
+        93,
+        16
+      ],
+      "legends": [
+        {
+          "id": "calyrex",
+          "display": "Calyrex",
+          "core": [
+            125,
+            113,
+            38
+          ],
+          "dummy": [
+            125.5,
+            114,
+            42.5
+          ],
+          "gate": [
+            100,
+            93,
+            52
+          ]
+        },
+        {
+          "id": "glastrier",
+          "display": "Glastrier",
+          "core": [
+            124,
+            95,
+            30
+          ],
+          "dummy": [
+            124.5,
+            96,
+            27.5
+          ],
+          "gate": [
+            101,
+            93,
+            54
+          ]
+        }
+      ]
+    },
+    {
+      "site": "north_wind_spire",
+      "name": "North Wind Spire",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          85,
+          133,
+          -120
+        ],
+        "max": [
+          100,
+          198,
+          -105
+        ]
+      },
+      "origin": [
+        81,
+        134,
+        -122
+      ],
+      "legends": [
+        {
+          "id": "suicune",
+          "display": "Suicune",
+          "core": [
+            92,
+            136,
+            -113
+          ],
+          "dummy": [
+            92.5,
+            136,
+            -112.5
+          ],
+          "gate": [
+            78,
+            135,
+            -114
+          ]
+        }
+      ]
+    },
+    {
+      "site": "giant_chasm",
+      "name": "Giant Chasm",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 32.5,
+        "centres": [
+          [
+            -54,
+            79,
+            55
+          ]
+        ]
+      },
+      "origin": [
+        -84,
+        79,
+        28
+      ],
+      "legends": [
+        {
+          "id": "kyurem",
+          "display": "Kyurem",
+          "core": [
+            -67,
+            71,
+            56
+          ],
+          "dummy": [
+            -62.5,
+            70,
+            56.5
+          ],
+          "gate": [
+            -22,
+            79,
+            61
+          ]
+        }
+      ]
+    }
+  ],
+  "sanctum_johto": [
+    {
+      "site": "bell_tower",
+      "name": "Bell Tower",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          -71,
+          98,
+          -103
+        ],
+        "max": [
+          -48,
+          200,
+          -79
+        ]
+      },
+      "origin": [
+        -72,
+        98,
+        -104
+      ],
+      "legends": [
+        {
+          "id": "hooh",
+          "display": "Ho-Oh",
+          "core": [
+            -60,
+            183,
+            -93
+          ],
+          "dummy": [
+            -59.5,
+            183,
+            -92.5
+          ],
+          "gate": [
+            -60,
+            99,
+            -77
+          ]
+        }
+      ]
+    },
+    {
+      "site": "burned_tower",
+      "name": "Burned Tower",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 25.5,
+        "centres": [
+          [
+            96,
+            93,
+            -63
+          ]
+        ]
+      },
+      "origin": [
+        85,
+        73,
+        -73
+      ],
+      "legends": [
+        {
+          "id": "raikou",
+          "display": "Raikou",
+          "core": [
+            93,
+            75,
+            -64
+          ],
+          "dummy": [
+            93.5,
+            75,
+            -63.5
+          ],
+          "gate": [
+            83,
+            74,
+            -52
+          ]
+        }
+      ]
+    },
+    {
+      "site": "celebi_shrine",
+      "name": "Celebi Shrine",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 18.0,
+        "centres": [
+          [
+            104,
+            74,
+            78
+          ]
+        ]
+      },
+      "origin": [
+        92,
+        74,
+        65
+      ],
+      "legends": [
+        {
+          "id": "celebi",
+          "display": "Celebi",
+          "core": [
+            103,
+            77,
+            77
+          ],
+          "dummy": [
+            103.5,
+            77,
+            77.5
+          ],
+          "gate": [
+            86,
+            74,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "site": "tower_two_fists",
+      "name": "Tower of Two Fists",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 15.5,
+        "centres": [
+          [
+            28,
+            81,
+            -28
+          ]
+        ]
+      },
+      "origin": [
+        20,
+        73,
+        -36
+      ],
+      "legends": [
+        {
+          "id": "kubfu",
+          "display": "Kubfu",
+          "core": [
+            26,
+            75,
+            -28
+          ],
+          "dummy": [
+            30.5,
+            74,
+            -27.5
+          ],
+          "gate": [
+            45,
+            74,
+            -27
+          ]
+        }
+      ]
+    },
+    {
+      "site": "oni_mountain",
+      "name": "Oni Mountain",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 20.5,
+        "centres": [
+          [
+            -76,
+            73,
+            88
+          ]
+        ]
+      },
+      "origin": [
+        -90,
+        73,
+        73
+      ],
+      "legends": [
+        {
+          "id": "ogerpon",
+          "display": "Ogerpon",
+          "core": [
+            -80,
+            80,
+            88
+          ],
+          "dummy": [
+            -77.5,
+            80,
+            88.5
+          ],
+          "gate": [
+            -55,
+            73,
+            88
+          ]
+        },
+        {
+          "id": "pecharunt",
+          "display": "Pecharunt",
+          "core": [
+            -65,
+            74,
+            98
+          ],
+          "dummy": [
+            -63.5,
+            73.5,
+            98.5
+          ],
+          "gate": [
+            -53,
+            73,
+            100
+          ]
+        }
+      ]
+    }
+  ],
+  "sanctum_sea": [
+    {
+      "site": "fullmoon_island",
+      "name": "Fullmoon Island",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          -114,
+          61,
+          -131
+        ],
+        "max": [
+          -56,
+          100,
+          -97
+        ]
+      },
+      "origin": [
+        -132,
+        43,
+        -139
+      ],
+      "legends": [
+        {
+          "id": "cresselia",
+          "display": "Cresselia",
+          "core": [
+            -85,
+            89,
+            -107
+          ],
+          "dummy": [
+            -84.5,
+            89,
+            -104.5
+          ],
+          "gate": [
+            -88,
+            64,
+            -96
+          ]
+        }
+      ]
+    },
+    {
+      "site": "newmoon_island",
+      "name": "Newmoon Island",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          54,
+          62,
+          -132
+        ],
+        "max": [
+          112,
+          100,
+          -98
+        ]
+      },
+      "origin": [
+        34,
+        43,
+        -141
+      ],
+      "legends": [
+        {
+          "id": "darkrai",
+          "display": "Darkrai",
+          "core": [
+            83,
+            89,
+            -108
+          ],
+          "dummy": [
+            83.5,
+            89,
+            -105.5
+          ],
+          "gate": [
+            82,
+            64,
+            -96
+          ]
+        }
+      ]
+    },
+    {
+      "site": "whirl_island",
+      "name": "Whirl Island",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 27.0,
+        "centres": [
+          [
+            -112,
+            63,
+            34
+          ]
+        ]
+      },
+      "origin": [
+        -131,
+        51,
+        15
+      ],
+      "legends": [
+        {
+          "id": "lugia",
+          "display": "Lugia",
+          "core": [
+            -109,
+            66,
+            34
+          ],
+          "dummy": [
+            -114.5,
+            66,
+            34.5
+          ],
+          "gate": [
+            -84,
+            67,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "site": "kyogre",
+      "name": "Kyogre Shrine",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 21.0,
+        "centres": [
+          [
+            0,
+            19,
+            -15
+          ]
+        ]
+      },
+      "origin": [
+        -23,
+        18,
+        -36
+      ],
+      "legends": [
+        {
+          "id": "kyogre",
+          "display": "Kyogre",
+          "core": [
+            0,
+            19,
+            -15
+          ],
+          "dummy": [
+            0.5,
+            19.0,
+            -15.5
+          ],
+          "gate": [
+            -1,
+            20,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "site": "manaphy",
+      "name": "Manaphy Reef",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 12.0,
+        "centres": [
+          [
+            -40,
+            48,
+            92
+          ]
+        ]
+      },
+      "origin": [
+        -46,
+        44,
+        85
+      ],
+      "legends": [
+        {
+          "id": "manaphy",
+          "display": "Manaphy",
+          "core": [
+            -40,
+            46,
+            92
+          ],
+          "dummy": [
+            -39.5,
+            47.5,
+            92.5
+          ],
+          "gate": [
+            -26,
+            47,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "site": "crescent_isle",
+      "name": "Crescent Isle",
+      "kind": "story",
+      "dome": null,
+      "origin": [
+        71,
+        48,
+        17
+      ],
+      "legends": []
+    },
+    {
+      "site": "cerulean_cave",
+      "name": "Cerulean Cave",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 29.5,
+        "centres": [
+          [
+            80,
+            63,
+            139
+          ]
+        ]
+      },
+      "origin": [
+        64,
+        63,
+        120
+      ],
+      "legends": [
+        {
+          "id": "keldeo",
+          "display": "Keldeo",
+          "core": [
+            82,
+            64,
+            139
+          ],
+          "dummy": [
+            78.5,
+            63,
+            139.5
+          ],
+          "gate": [
+            50,
+            67,
+            133
+          ]
+        }
+      ]
+    }
+  ],
+  "sanctum_sinnoh": [
+    {
+      "site": "temple_of_sinnoh",
+      "name": "Temple of Sinnoh",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          -166,
+          78,
+          -90
+        ],
+        "max": [
+          -130,
+          113,
+          -11
+        ]
+      },
+      "origin": [
+        -165,
+        77,
+        -89
+      ],
+      "legends": [
+        {
+          "id": "arceus",
+          "display": "Arceus",
+          "core": [
+            -148,
+            84,
+            -75
+          ],
+          "dummy": [
+            -147.5,
+            84,
+            -74.5
+          ],
+          "gate": [
+            -147,
+            81,
+            -9
+          ]
+        }
+      ]
+    },
+    {
+      "site": "spear_pillar",
+      "name": "Spear Pillar",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 13.0,
+        "centres": [
+          [
+            0,
+            175,
+            -2
+          ]
+        ]
+      },
+      "origin": [
+        -17,
+        169,
+        -69
+      ],
+      "legends": [
+        {
+          "id": "dialga",
+          "display": "Dialga",
+          "core": [
+            6,
+            176,
+            0
+          ],
+          "dummy": [
+            8.5,
+            177,
+            3.5
+          ],
+          "gate": [
+            2,
+            172,
+            -15
+          ]
+        },
+        {
+          "id": "palkia",
+          "display": "Palkia",
+          "core": [
+            -5,
+            176,
+            0
+          ],
+          "dummy": [
+            -6.5,
+            177,
+            3.5
+          ],
+          "gate": [
+            0,
+            172,
+            -15
+          ]
+        }
+      ]
+    },
+    {
+      "site": "lake_verity",
+      "name": "Lake Verity",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 10.0,
+        "centres": [
+          [
+            -117,
+            75,
+            112
+          ]
+        ]
+      },
+      "origin": [
+        -122,
+        75,
+        107
+      ],
+      "legends": [
+        {
+          "id": "mesprit",
+          "display": "Mesprit",
+          "core": [
+            -117,
+            76,
+            112
+          ],
+          "dummy": [
+            -116.5,
+            76,
+            117.5
+          ],
+          "gate": [
+            -112,
+            78,
+            123
+          ]
+        }
+      ]
+    },
+    {
+      "site": "lake_valor",
+      "name": "Lake Valor",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 10.0,
+        "centres": [
+          [
+            153,
+            75,
+            34
+          ]
+        ]
+      },
+      "origin": [
+        148,
+        75,
+        29
+      ],
+      "legends": [
+        {
+          "id": "azelf",
+          "display": "Azelf",
+          "core": [
+            153,
+            76,
+            34
+          ],
+          "dummy": [
+            153.5,
+            76,
+            34.5
+          ],
+          "gate": [
+            141,
+            76,
+            38
+          ]
+        }
+      ]
+    },
+    {
+      "site": "lake_acuity",
+      "name": "Lake Acuity",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 10.0,
+        "centres": [
+          [
+            -39,
+            75,
+            -176
+          ]
+        ]
+      },
+      "origin": [
+        -44,
+        75,
+        -181
+      ],
+      "legends": [
+        {
+          "id": "uxie",
+          "display": "Uxie",
+          "core": [
+            -39,
+            76,
+            -176
+          ],
+          "dummy": [
+            -38.5,
+            76,
+            -170.5
+          ],
+          "gate": [
+            -46,
+            78,
+            -166
+          ]
+        }
+      ]
+    }
+  ],
+  "sanctum_sky": [
+    {
+      "site": "sky_pillar",
+      "name": "Sky Pillar",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          -28,
+          92,
+          -138
+        ],
+        "max": [
+          29,
+          212,
+          -71
+        ]
+      },
+      "origin": [
+        -46,
+        69,
+        -147
+      ],
+      "legends": [
+        {
+          "id": "rayquaza",
+          "display": "Rayquaza",
+          "core": [
+            0,
+            201,
+            -99
+          ],
+          "dummy": [
+            1.5,
+            201,
+            -108.5
+          ],
+          "gate": [
+            2,
+            93,
+            -69
+          ]
+        }
+      ]
+    },
+    {
+      "site": "deoxys",
+      "name": "Deoxys Crater",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 29.0,
+        "centres": [
+          [
+            -118,
+            105,
+            26
+          ]
+        ]
+      },
+      "origin": [
+        -145,
+        87,
+        -1
+      ],
+      "legends": [
+        {
+          "id": "deoxys",
+          "display": "Deoxys",
+          "core": [
+            -128,
+            105,
+            25
+          ],
+          "dummy": [
+            -130.5,
+            106,
+            27.5
+          ],
+          "gate": [
+            -90,
+            105,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "site": "jirachi",
+      "name": "Jirachi Shrine",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 13.0,
+        "centres": [
+          [
+            64,
+            129,
+            124
+          ]
+        ]
+      },
+      "origin": [
+        41,
+        126,
+        114
+      ],
+      "legends": [
+        {
+          "id": "jirachi",
+          "display": "Jirachi",
+          "core": [
+            61,
+            129,
+            127
+          ],
+          "dummy": [
+            60.5,
+            129,
+            127.5
+          ],
+          "gate": [
+            61,
+            129,
+            111
+          ]
+        }
+      ]
+    },
+    {
+      "site": "dragonspiral",
+      "name": "Dragonspiral Tower",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 26.5,
+        "centres": [
+          [
+            118,
+            137,
+            9
+          ]
+        ]
+      },
+      "origin": [
+        108,
+        114,
+        0
+      ],
+      "legends": [
+        {
+          "id": "reshiram",
+          "display": "Reshiram",
+          "core": [
+            120,
+            116,
+            12
+          ],
+          "dummy": [
+            116.5,
+            115,
+            12.5
+          ],
+          "gate": [
+            103,
+            115,
+            8
+          ]
+        },
+        {
+          "id": "zekrom",
+          "display": "Zekrom",
+          "core": [
+            120,
+            116,
+            6
+          ],
+          "dummy": [
+            116.5,
+            115,
+            6.5
+          ],
+          "gate": [
+            103,
+            115,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "site": "altar_sunne_moone",
+      "name": "Altar of Sunne & Moone",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 17.0,
+        "centres": [
+          [
+            64,
+            107,
+            -40
+          ]
+        ]
+      },
+      "origin": [
+        53,
+        106,
+        -51
+      ],
+      "legends": [
+        {
+          "id": "cosmog",
+          "display": "Cosmog",
+          "core": [
+            64,
+            107,
+            -40
+          ],
+          "dummy": [
+            64.5,
+            107,
+            -35.5
+          ],
+          "gate": [
+            62,
+            107,
+            -23
+          ]
+        }
+      ]
+    }
+  ],
+  "sanctum_volcano": [
+    {
+      "site": "groudon",
+      "name": "Groudon Shrine",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 10.0,
+        "centres": [
+          [
+            -12,
+            127,
+            -51
+          ]
+        ]
+      },
+      "origin": [
+        -60,
+        71,
+        -99
+      ],
+      "legends": [
+        {
+          "id": "groudon",
+          "display": "Groudon",
+          "core": [
+            -12,
+            127,
+            -46
+          ],
+          "dummy": [
+            -11.5,
+            127,
+            -50.5
+          ],
+          "gate": [
+            -14,
+            127,
+            -41
+          ]
+        }
+      ]
+    },
+    {
+      "site": "stark",
+      "name": "Stark Mountain",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          64,
+          71,
+          -16
+        ],
+        "max": [
+          158,
+          162,
+          106
+        ]
+      },
+      "origin": [
+        52,
+        75,
+        -28
+      ],
+      "legends": [
+        {
+          "id": "heatran",
+          "display": "Heatran",
+          "core": [
+            82,
+            76,
+            11
+          ],
+          "dummy": [
+            81.5,
+            75,
+            10.5
+          ],
+          "gate": [
+            60,
+            75,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "site": "firescourge",
+      "name": "Firescourge Shrine",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 19.5,
+        "centres": [
+          [
+            -52,
+            71,
+            112
+          ]
+        ]
+      },
+      "origin": [
+        -65,
+        70,
+        102
+      ],
+      "legends": [
+        {
+          "id": "chiyu",
+          "display": "Chi-Yu",
+          "core": [
+            -38,
+            71,
+            111
+          ],
+          "dummy": [
+            -37.5,
+            72,
+            112.5
+          ],
+          "gate": [
+            -35,
+            71,
+            123
+          ]
+        }
+      ]
+    },
+    {
+      "site": "entei_spire",
+      "name": "Entei's Spire",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          -139,
+          74,
+          -57
+        ],
+        "max": [
+          -112,
+          138,
+          -31
+        ]
+      },
+      "origin": [
+        -142,
+        75,
+        -60
+      ],
+      "legends": [
+        {
+          "id": "entei",
+          "display": "Entei",
+          "core": [
+            -126,
+            76,
+            -44
+          ],
+          "dummy": [
+            -125.5,
+            76,
+            -43.5
+          ],
+          "gate": [
+            -126,
+            75,
+            -29
+          ]
+        }
+      ]
+    },
+    {
+      "site": "volcanion_temple",
+      "name": "Steam Spring Temple",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 19.0,
+        "centres": [
+          [
+            -150,
+            119,
+            24
+          ]
+        ]
+      },
+      "origin": [
+        -163,
+        118,
+        11
+      ],
+      "legends": [
+        {
+          "id": "volcanion",
+          "display": "Volcanion",
+          "core": [
+            -157,
+            122,
+            24
+          ],
+          "dummy": [
+            -149.5,
+            122,
+            24.5
+          ],
+          "gate": [
+            -170,
+            119,
+            24
+          ]
+        }
+      ]
+    }
+  ],
+  "sanctum_crater": [
+    {
+      "site": "ancient_outpost",
+      "name": "Ancient Outpost",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 14.5,
+        "centres": [
+          [
+            -128,
+            73,
+            14
+          ]
+        ]
+      },
+      "origin": [
+        -152,
+        71,
+        -10
+      ],
+      "legends": [
+        {
+          "id": "koraidon",
+          "display": "Koraidon",
+          "core": [
+            -128,
+            73,
+            14
+          ],
+          "dummy": [
+            -127.5,
+            73,
+            14.5
+          ],
+          "gate": [
+            -110,
+            72,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "site": "future_outpost",
+      "name": "Future Outpost",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 14.5,
+        "centres": [
+          [
+            128,
+            82,
+            10
+          ]
+        ]
+      },
+      "origin": [
+        104,
+        80,
+        -14
+      ],
+      "legends": [
+        {
+          "id": "miraidon",
+          "display": "Miraidon",
+          "core": [
+            128,
+            82,
+            10
+          ],
+          "dummy": [
+            128.5,
+            82,
+            10.5
+          ],
+          "gate": [
+            110,
+            81,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "site": "zero_lab",
+      "name": "Zero Lab",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 16.5,
+        "centres": [
+          [
+            0,
+            71,
+            -128
+          ]
+        ]
+      },
+      "origin": [
+        -24,
+        70,
+        -152
+      ],
+      "legends": [
+        {
+          "id": "terapagos",
+          "display": "Terapagos",
+          "core": [
+            0,
+            71,
+            -128
+          ],
+          "dummy": [
+            0.5,
+            72,
+            -127.5
+          ],
+          "gate": [
+            0,
+            71,
+            -109
+          ]
+        }
+      ]
+    }
+  ],
+  "sanctum_kanto": [
+    {
+      "site": "articuno_shrine",
+      "name": "Seafoam Roost",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 12.5,
+        "centres": [
+          [
+            -120,
+            172,
+            -99
+          ]
+        ]
+      },
+      "origin": [
+        -132,
+        164,
+        -111
+      ],
+      "legends": [
+        {
+          "id": "articuno",
+          "display": "Articuno",
+          "core": [
+            -120,
+            170,
+            -99
+          ],
+          "dummy": [
+            -119.5,
+            168,
+            -94.5
+          ],
+          "gate": [
+            -119,
+            167,
+            -84
+          ]
+        }
+      ]
+    },
+    {
+      "site": "zapdos_shrine",
+      "name": "Thunder Crown",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 14.5,
+        "centres": [
+          [
+            122,
+            162,
+            -88
+          ]
+        ]
+      },
+      "origin": [
+        110,
+        158,
+        -100
+      ],
+      "legends": [
+        {
+          "id": "zapdos",
+          "display": "Zapdos",
+          "core": [
+            122,
+            164,
+            -88
+          ],
+          "dummy": [
+            122.5,
+            162,
+            -83.5
+          ],
+          "gate": [
+            118,
+            161,
+            -74
+          ]
+        }
+      ]
+    },
+    {
+      "site": "moltres_shrine",
+      "name": "Ember Throne",
+      "kind": "quest",
+      "dome": {
+        "kind": "core",
+        "radius": 13.0,
+        "centres": [
+          [
+            2,
+            162,
+            152
+          ]
+        ]
+      },
+      "origin": [
+        -10,
+        157,
+        145
+      ],
+      "legends": [
+        {
+          "id": "moltres",
+          "display": "Moltres",
+          "core": [
+            2,
+            163,
+            157
+          ],
+          "dummy": [
+            2.5,
+            162,
+            153.5
+          ],
+          "gate": [
+            3,
+            160,
+            137
+          ]
+        }
+      ]
+    }
+  ]
+}

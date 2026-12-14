@@ -1,0 +1,13 @@
+name = "Sounds Be Gone!"
+filename = "soundsbegone-fabric-1.5.2+mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8312/695/soundsbegone-fabric-1.5.2%2Bmc1.21.jar"
+hash-format = "sha1"
+hash = "3ef45517426b434a2ef6092559c494a67ee1aff9"
+
+[update]
+[update.curseforge]
+file-id = 8312695
+project-id = 874633

@@ -1,0 +1,13 @@
+name = "Cobblemon: Stylish Battles"
+filename = "cobblemon-stylish-battles-fabric-3.0.3+1.7.3+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9070/972/cobblemon-stylish-battles-fabric-3.0.3%2B1.7.3%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "566ff3dd1cf6e6781722d35037196023bcbc4f8b"
+
+[update]
+[update.curseforge]
+file-id = 9070972
+project-id = 1701106

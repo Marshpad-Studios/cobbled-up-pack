@@ -1,0 +1,13 @@
+name = "BetterEnd: Remastered"
+filename = "BetterEndRemastered-30.4.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8063/609/BetterEndRemastered-30.4.0.jar"
+hash-format = "sha1"
+hash = "7d04df943d3d367e4621c9b60f27f0ff6ba38d90"
+
+[update]
+[update.curseforge]
+file-id = 8063609
+project-id = 1474279

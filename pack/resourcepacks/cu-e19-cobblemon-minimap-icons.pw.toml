@@ -1,0 +1,8 @@
+name = "E19 Cobblemon Minimap Icons"
+filename = "E19 Cobblemon Minimap Icons.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/f5a2a1fbc584f08e286ecb78e06ae673942b19bd"
+hash-format = "sha256"
+hash = "99caea3d012a714f5e59407485d45632592293f50919beacb2cae133a19a8278"

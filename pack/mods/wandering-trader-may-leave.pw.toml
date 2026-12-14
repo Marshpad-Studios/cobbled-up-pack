@@ -1,0 +1,13 @@
+name = "Wandering Trader May Leave"
+filename = "wanderingtradermayleave-1.21.1-1.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8211/378/wanderingtradermayleave-1.21.1-1.2.jar"
+hash-format = "sha1"
+hash = "2ddd6dec0392744479c4727f5954e7503a346c00"
+
+[update]
+[update.curseforge]
+file-id = 8211378
+project-id = 1210658

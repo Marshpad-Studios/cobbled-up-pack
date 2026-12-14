@@ -1,0 +1,1187 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "explore_underground"
+	group: "6EA3B5B682FC2457"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:mossy_cobblestone"
+	}
+	id: "334B4E54755A746A"
+	images: [
+		{
+			height: 2.0d
+			id: "13E6830D3869FFDC"
+			image: "cobbledup:textures/quests/title_dungeons_and_the_deep.png"
+			rotation: 0.0d
+			width: 23.6364d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			height: 0.7d
+			id: "639B0137D3A820A3"
+			image: "cobbledup:textures/quests/dungeons.png"
+			rotation: 0.0d
+			width: 2.90766d
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			height: 0.7d
+			id: "4BFAB9C62F3ADD1B"
+			image: "cobbledup:textures/quests/deep_places.png"
+			rotation: 0.0d
+			width: 3.87695d
+			x: 4.5d
+			y: 0.4500000000000002d
+		}
+		{
+			height: 0.7d
+			id: "2BEC0305FE27ECA6"
+			image: "cobbledup:textures/quests/trial_chambers.png"
+			rotation: 0.0d
+			width: 4.84617d
+			x: 0.0d
+			y: 7.449999999999999d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "1D95D7C65CC1B333"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "3338ACB6D3484BEA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going finding an upgraded Monster Room!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1062AA7A4DA2459A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "betterdungeons:small_dungeon"
+				criterion: ""
+				id: "6FC19F0CDF7CAF84"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 2.4d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:string"
+			}
+			id: "4FC8D878DF01F345"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "11EE321A22F4312F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, discovering a Spider Cave!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "11B25D7DF3C8F2A0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "betterdungeons:spider_dungeon"
+				criterion: ""
+				id: "5A46208DCE2582A0"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "1184475C5597C4EB"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "46FFB0066D869D0B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, entering a Fortress of the Undead!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "23903BBC308F4C8F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "betterdungeons:skeleton_dungeon"
+				criterion: ""
+				id: "643E134278CA2E33"
+				type: "advancement"
+			}]
+			x: -4.4d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "7429FEB778E56EF6"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "43C2F9BD1ABF87D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work finding a Zombie Dungeon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2ADFF1B3BC210127"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "betterdungeons:zombie_dungeon"
+				criterion: ""
+				id: "25CBB71912AA0C23"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 5.6d
+		}
+		{
+			dependencies: [
+				"1D95D7C65CC1B333"
+				"4FC8D878DF01F345"
+				"1184475C5597C4EB"
+				"7429FEB778E56EF6"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "5647EC910A207CF3"
+			rewards: [
+				{
+					count: 2
+					id: "3D938517BE818204"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, exploring all of the Better Dungeons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "17CE7757AFBE089F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "betterdungeons:all_dungeons"
+				criterion: ""
+				id: "4D1C47513484FE4B"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:rail"
+			}
+			id: "7DE149D33F4F0EF4"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "47066DC97DBC1A96"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/mineshaft"
+					auto: "invisible"
+					criterion: ""
+					id: "184FFB352BF28810"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work finding a Mineshaft!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2444322002D6BBCA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "17616BB2037E7D43"
+				structure: "#minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_bars"
+			}
+			id: "157BF2CFAE3349DE"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "56BB16AA27EC6F02"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/old_refinery"
+					auto: "invisible"
+					criterion: ""
+					id: "1561AE795F70EECE"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work finding an Old Refinery!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "7260DD0532D6E57F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "4532415478EDD5CD"
+				structure: "terralith:underground/old_refinery"
+				type: "structure"
+			}]
+			x: 4.5d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:honeycomb"
+			}
+			id: "69AB953E7EFAC084"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "5C96CE3B8A7E31AB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/underground_hideout"
+					auto: "invisible"
+					criterion: ""
+					id: "7E2D7E7C7AF9537D"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go finding an Underground Hideout!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2A97EBE8CB1546D1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "5FE0344E6B5059CE"
+				structure: "#terralith:underground"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_door"
+			}
+			id: "601466BC55E0CE90"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "177BEE9F48BBBA15"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/bunker"
+					auto: "invisible"
+					criterion: ""
+					id: "4C36C302D551C264"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, finding a Bunker!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "526A513C308980D1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6C6F2582339A2A74"
+				structure: "nova_structures:bunker"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 3.1d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "524386AF7BE544DA"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "0478776B30CA0773"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/deepslate_camp"
+					auto: "invisible"
+					criterion: ""
+					id: "43DEFF7EB74664D2"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding a Deepslate Camp!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "32D0F3FE0C54B520"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "7E10C2C6FC7232C8"
+				structure: "nova_structures:deepslate_camp"
+				type: "structure"
+			}]
+			x: 4.5d
+			y: 3.1d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:sculk"
+			}
+			id: "694208413EFD2624"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 30"
+					id: "379AE59969D0C1E7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/ancient_city_ocean"
+					auto: "invisible"
+					criterion: ""
+					id: "195745A3FCC9EB67"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work finding a Sunken Ancient City!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "1A80D2300279132D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "23282EC03B8728D5"
+				structure: "repurposed_structures:ancient_city_ocean"
+				type: "structure"
+			}]
+			x: 6.0d
+			y: 3.1d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"2651C655DEAFDAE1"
+				"39CF4A4E75CA3D9D"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"6A5F0968A79F3B49"
+				"29E52B6F13440342"
+				"2C9DBEF76ABB4147"
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"1CF878DC1980FC5D"
+				"12B313F735D76E54"
+				"2A0D227263E6A1C5"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"3814C105CAA9C568"
+				"1A19626AF0AF64B1"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"2E5FC96966565774"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+				"23B8971980184A32"
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7125C0797233FD89"
+				"1D98BAB06F98F021"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+			]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:copper_block"
+			}
+			id: "5E66A1E6CBFDBA0D"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "0C20B01AD970EC2C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/trial_chambers"
+					auto: "invisible"
+					criterion: ""
+					id: "25E83D36611A6155"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go finding a Trial Chambers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "7D16201954C38259"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "102BF419C1CAD0B3"
+				structure: "minecraft:trial_chambers"
+				type: "structure"
+			}]
+			x: -4.375d
+			y: 8.6d
+		}
+		{
+			dependencies: ["5E66A1E6CBFDBA0D"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "34A0488E74339615"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "69FEA1036A3EBD63"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/trial_key"
+					auto: "invisible"
+					criterion: ""
+					id: "27F9D930FC4B2099"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Trial Key!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2AA84D9657790900"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "7B88C90A88B4247E"
+				item: { count: 1, id: "minecraft:trial_key" }
+				type: "item"
+			}]
+			x: -2.625d
+			y: 8.6d
+		}
+		{
+			dependencies: ["34A0488E74339615"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:breeze_rod"
+			}
+			id: "172FCBEABFDA4E58"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "22430CE917706B85"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/breeze_rod"
+					auto: "invisible"
+					criterion: ""
+					id: "1EE15622512B2D86"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Breeze Rod!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "77CCC2D3F665771F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "42AA0153198DAAB6"
+				item: { count: 1, id: "minecraft:breeze_rod" }
+				type: "item"
+			}]
+			x: -0.875d
+			y: 8.6d
+		}
+		{
+			dependencies: ["172FCBEABFDA4E58"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:ominous_trial_key"
+			}
+			id: "5F190E375862B2BB"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "696C8166A77CE2D5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/ominous_key"
+					auto: "invisible"
+					criterion: ""
+					id: "12C32C54B7FA738F"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Ominous Trial Key!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "12B602336890E4BA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "215B1A09FADCB73E"
+				item: { count: 1, id: "minecraft:ominous_trial_key" }
+				type: "item"
+			}]
+			x: 0.875d
+			y: 8.6d
+		}
+		{
+			dependencies: ["5F190E375862B2BB"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:heavy_core"
+			}
+			id: "2AE707BF494572CE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 30"
+					id: "6122B44B8BB571D5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/heavy_core"
+					auto: "invisible"
+					criterion: ""
+					id: "3F6DFEB0DCA0B38A"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Heavy Core!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1AA15061BDE66F87"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "50116C097C0E00D4"
+				item: { count: 1, id: "minecraft:heavy_core" }
+				type: "item"
+			}]
+			x: 2.625d
+			y: 8.6d
+		}
+		{
+			dependencies: ["2AE707BF494572CE"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:mace"
+			}
+			id: "1BFA5CF9FA3B0D93"
+			rewards: [
+				{
+					count: 3
+					id: "683E17167B233270"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_underground/mace"
+					auto: "invisible"
+					criterion: ""
+					id: "12DD5EF72487C16A"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting The Mace!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4C89D9BE8AEE6CEF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "7D6452738BE8DE07"
+				item: { count: 1, id: "minecraft:mace" }
+				type: "item"
+			}]
+			x: 4.375d
+			y: 8.6d
+		}
+	]
+}

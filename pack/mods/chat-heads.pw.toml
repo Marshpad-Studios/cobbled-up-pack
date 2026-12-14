@@ -1,0 +1,13 @@
+name = "Chat Heads"
+filename = "chat_heads-0.15.4-fabric-1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8574/916/chat_heads-0.15.4-fabric-1.21.jar"
+hash-format = "sha1"
+hash = "20bba40066571502d2765943374417aa1f65ebef"
+
+[update]
+[update.curseforge]
+file-id = 8574916
+project-id = 407206

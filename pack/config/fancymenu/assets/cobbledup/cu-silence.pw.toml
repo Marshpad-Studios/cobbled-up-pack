@@ -1,0 +1,8 @@
+name = "silence"
+filename = "silence.ogg"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/73d87371b9509b37a0e3083f0a20a142a6907397"
+hash-format = "sha256"
+hash = "c778c1e06db2934bec845c1fe77c90dcf357dcc137e7f69b69d1b167306ffcfb"

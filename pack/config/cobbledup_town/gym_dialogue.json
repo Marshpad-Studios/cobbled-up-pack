@@ -1,0 +1,1303 @@
+{
+  "_comment": "Gym dialogue (dialogue pass Nov 4 2026). Keys per trainer: intro (pages), ready (last question), yes/no (buttons), win, lose, beaten (clicking a leader already beaten). {player} = player name. Trainers not listed use defaults.<gym name>. (#677) Champions also have finale (talking to them after the win: they hand over the trophy) and finale_again (talking again).",
+  "defaults": {
+    "gym_types": {
+      "intro": [
+        "So, {player}, you've made it to my gym. Every badge so far was earned. This one will be too."
+      ],
+      "ready": "Are you ready to face me in battle?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "You beat me fair and square, {player}. Take this badge with pride!"
+      ],
+      "lose": [
+        "Not this time, {player}. Train hard and come back stronger!"
+      ],
+      "beaten": [
+        "You already earned your victory here, {player}. Keep moving forward!"
+      ]
+    },
+    "gym_stadium": {
+      "intro": [
+        "Welcome to the Pokémon League, {player}. Only the strongest trainers make it this far.",
+        "From here on, every battle tests everything you've learned on your journey."
+      ],
+      "ready": "Are you prepared to face the League?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Remarkable. You have proven yourself worthy, {player}. Go on. The next challenge awaits."
+      ],
+      "lose": [
+        "The League is no place for half measures. Gather your strength and return."
+      ],
+      "beaten": [
+        "You have already defeated me, {player}. Your path lies ahead."
+      ]
+    }
+  },
+  "trainers": {
+    "kanto_brock": {
+      "intro": [
+        "Welcome to my gym, {player}. Most trainers start their journey right here, on solid ground.",
+        "Rock-types don't flinch and they don't crumble. Neither do I. Every badge after this one gets harder, so let's see your foundation."
+      ],
+      "ready": "Ready to test your team against a wall of stone?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Well done! You found the cracks in my defense and kept hitting them.",
+        "Take the Boulder Badge. Build on it, the road ahead is steep."
+      ],
+      "lose": [
+        "A strong defense beats a rushed offense every time. Rethink your plan and come back."
+      ],
+      "beaten": [
+        "You already broke through my defense, {player}. The rest of Kanto is waiting for you."
+      ]
+    },
+    "kanto_misty": {
+      "intro": [
+        "So you're the trainer everyone's talking about? Don't expect me to go easy just because you made it past Brock.",
+        "My Water Pokémon are tough AND graceful. Splash around all you like, you'll still end up soaked."
+      ],
+      "ready": "Think you can keep your head above water?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Okay, okay... you're good. Really good.",
+        "Here, the Cascade Badge. Don't let it go to your head!"
+      ],
+      "lose": [
+        "Ha! Washed right out. Dry off, train up, and try again."
+      ],
+      "beaten": [
+        "You already beat me, remember? Go on, the next gym won't wait forever!"
+      ]
+    },
+    "kanto_ltsurge": {
+      "intro": [
+        "Hey, kid! You walked into the wrong gym if you're looking for a gentle warm-up!",
+        "Electric Pokémon saved my hide more than once. Fast, loud, and they hit like a lightning strike."
+      ],
+      "ready": "You got the guts to take a direct hit?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Whoa! You've got a real spark, kid!",
+        "The Thunder Badge is yours. Wear it with pride, soldier!"
+      ],
+      "lose": [
+        "Zapped! Shake off the static and come back when you're charged up."
+      ],
+      "beaten": [
+        "You already took me down, kid. Go show the rest of 'em that spark!"
+      ]
+    },
+    "kanto_erika": {
+      "intro": [
+        "Oh, my... I must have dozed off among the flowers. Welcome, {player}.",
+        "Grass Pokémon are patient. They grow slowly, but once their roots are set, they don't let go."
+      ],
+      "ready": "Shall we see whether your team can weather a garden in full bloom?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "How lovely. You battled with such clarity.",
+        "Please accept the Rainbow Badge. May your journey always find sunlight."
+      ],
+      "lose": [
+        "The garden has spoken. Rest a while, and return when your team has grown."
+      ],
+      "beaten": [
+        "You have already earned my badge, {player}. Do stop to smell the flowers on your way."
+      ]
+    },
+    "kanto_koga": {
+      "intro": [
+        "You found my gym. Most challengers walk straight past the entrance without ever seeing it.",
+        "A ninja wins before the fight begins. Poison, patience and misdirection. That is my art."
+      ],
+      "ready": "Will you step into the shadows and face me?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Impressive. You saw through every trick I laid.",
+        "The Soul Badge is yours. Stay sharp. Not every enemy announces itself."
+      ],
+      "lose": [
+        "Poisoned and outmaneuvered. Study your opponent before you rush in."
+      ],
+      "beaten": [
+        "You have already bested me. Vanish, and continue your path."
+      ]
+    },
+    "kanto_sabrina": {
+      "intro": [
+        "I knew you would come today. I saw you standing exactly where you are now.",
+        "My Psychic Pokémon see your moves before you make them. Strength alone will not be enough."
+      ],
+      "ready": "Do you still wish to battle, knowing how it may end?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "The future shifted... I did not foresee this.",
+        "Take the Marsh Badge. You have earned more than my respect."
+      ],
+      "lose": [
+        "Exactly as I saw it. Clear your mind before you return."
+      ],
+      "beaten": [
+        "You already changed what I foresaw. There is nothing more for us to settle."
+      ]
+    },
+    "kanto_blaine": {
+      "intro": [
+        "Hah! Welcome to the hottest gym in Kanto! Hope you didn't bring any Burn Heals... wait, you should've!",
+        "Fire is passion, and passion is power! My Pokémon burn hotter than a volcano's heart!"
+      ],
+      "ready": "Are you ready to feel the heat?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Ahh! I've burned out! You were the hotter flame today.",
+        "Here's the Volcano Badge. Keep that fire going!"
+      ],
+      "lose": [
+        "Scorched! Cool off, then come back blazing."
+      ],
+      "beaten": [
+        "You already put out my fire! Go find a bigger flame to face."
+      ]
+    },
+    "kanto_giovanni": {
+      "intro": [
+        "So. You are the one who has been collecting badges across my region.",
+        "Ground-type Pokémon are the earth itself. You can't outrun the ground beneath your own feet."
+      ],
+      "ready": "Let's see whether you are worth my time.",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "...You have real power. I underestimated you.",
+        "Take the Earth Badge. We may meet again, {player}."
+      ],
+      "lose": [
+        "Is that all? Come back when you are worth taking seriously."
+      ],
+      "beaten": [
+        "You have my badge. Don't make me regret letting you leave with it."
+      ]
+    },
+    "johto_valerio": {
+      "intro": [
+        "Welcome to the Violet Gym, high above the city. My father taught me that Flying Pokémon are anything but weak.",
+        "I've trained every day to prove it. Today, the sky belongs to me."
+      ],
+      "ready": "Can you keep up with the wind?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "You clipped my wings... Dad would have been impressed by you.",
+        "Take the Zephyr Badge. Fly further than I ever could."
+      ],
+      "lose": [
+        "Grounded! Look up next time. That's where the battle is."
+      ],
+      "beaten": [
+        "You already beat me. Keep flying forward!"
+      ]
+    },
+    "johto_raffaello": {
+      "intro": [
+        "Oh! A challenger! Sorry, I was watching a Kakuna about to evolve. Bug Pokémon are amazing, you know?",
+        "I've studied them all my life. I know every weakness, especially yours!"
+      ],
+      "ready": "Want to see what years of research can do?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Huh, you know your stuff! I'll have to write this down.",
+        "Here's the Hive Badge. Come by any time and talk bugs with me!"
+      ],
+      "lose": [
+        "My research pays off again! Come back once you've studied a little more."
+      ],
+      "beaten": [
+        "You already earned my badge! I'm busy tracking a rare one, but good luck out there!"
+      ]
+    },
+    "johto_chiara": {
+      "intro": [
+        "Hiya! Everybody says Normal-type means boring. Hmph! I'll show you boring!",
+        "My Pokémon are strong, cute, AND they never give up. You're in for a surprise."
+      ],
+      "ready": "Ready? I'm not gonna cry if I lose... probably.",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Waaah... okay, okay, you won fair and square. *sniff*",
+        "Here's your Plain Badge. You'd better win the next one too!"
+      ],
+      "lose": [
+        "Yay! See, I told you Normal-types are tough!"
+      ],
+      "beaten": [
+        "You already beat me... don't rub it in! Go on, get going!"
+      ]
+    },
+    "johto_angelo": {
+      "intro": [
+        "The spirits of this town whispered your name before you arrived.",
+        "I train to see what others cannot. My Ghost Pokémon live between this world and the next."
+      ],
+      "ready": "Will you face what you can't see?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "The fog has lifted. Your bond with your Pokémon is real.",
+        "Take the Fog Badge. The spirits will watch over your path."
+      ],
+      "lose": [
+        "You can't fight what you refuse to see. Return when your eyes are open."
+      ],
+      "beaten": [
+        "You have already passed my trial. The spirits are at peace with you."
+      ]
+    },
+    "johto_furio": {
+      "intro": [
+        "WAHAHAH! A challenger! I was just finishing my thousandth push-up under the waterfall!",
+        "Fighting Pokémon and I train our bodies and spirits together. No shortcuts!"
+      ],
+      "ready": "Let's see your fighting spirit!",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Hrrngh! You're strong! I need to train harder!",
+        "Take the Storm Badge! Your fists of determination earned it!"
+      ],
+      "lose": [
+        "Not tough enough yet! Run laps, then come back!"
+      ],
+      "beaten": [
+        "You already beat me! I'm off to train under the waterfall again!"
+      ]
+    },
+    "johto_jasmine": {
+      "intro": [
+        "Oh... um, hello. I'm Jasmine. I hope I'm not too quiet for a gym leader.",
+        "Steel Pokémon are hard on the outside, but they're gentle inside. I think that makes them strong."
+      ],
+      "ready": "Would you... like to battle now?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "You were wonderful... thank you for being kind to my Pokémon.",
+        "Please, take the Mineral Badge."
+      ],
+      "lose": [
+        "Oh! I won... please don't be discouraged. Try again soon."
+      ],
+      "beaten": [
+        "You already have my badge. Please take care on your journey."
+      ]
+    },
+    "johto_alfredo": {
+      "intro": [
+        "I've walked this path for fifty years. Winters have taught me more than any battle.",
+        "Ice is patient and unforgiving. It does not care how strong you think you are."
+      ],
+      "ready": "Show me whether your heart can endure the cold.",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Your warmth melted my ice. I see a bright future in you.",
+        "Take the Glacier Badge, young one."
+      ],
+      "lose": [
+        "The cold broke your resolve. Come back when you are steadier."
+      ],
+      "beaten": [
+        "You already have my badge. The ice has nothing more to teach you here."
+      ]
+    },
+    "johto_sandra": {
+      "intro": [
+        "I am Clair, of the dragon clan. Do you understand what it means to stand before a dragon master?",
+        "Dragons are proud and dangerous. Only the strongest trainers can command them."
+      ],
+      "ready": "Prove you're worthy to challenge a dragon.",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "...I lost. I won't make excuses.",
+        "Take the Rising Badge. You've earned the right to face the dragons of the League."
+      ],
+      "lose": [
+        "As expected. Come back when you're strong enough to stand before a dragon."
+      ],
+      "beaten": [
+        "You already beat me. Don't let it make you careless. Dragons never forget."
+      ]
+    },
+    "hoenn_petra": {
+      "intro": [
+        "Welcome! I'm Roxanne. I've studied battle theory at the Trainers' School for years.",
+        "Rock-types reward careful planning. Let's see if your strategy is as solid as mine."
+      ],
+      "ready": "Shall we put theory into practice?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "I see, I still have much to learn! What a valuable lesson.",
+        "Here is the Stone Badge. Please keep studying!"
+      ],
+      "lose": [
+        "Textbook! Review your type matchups and try again."
+      ],
+      "beaten": [
+        "You already passed my test with flying colors. On to the next lesson!"
+      ]
+    },
+    "hoenn_rudi": {
+      "intro": [
+        "Hey! I'm Brawly! I've been surfing the big waves all morning, so I'm fired up!",
+        "Fighting Pokémon ride the momentum, just like a surfer on a swell. Can you handle the wave?"
+      ],
+      "ready": "Ready to wipe out?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Whoa, you crushed that wave! Awesome!",
+        "Take the Knuckle Badge! Ride the next one just as hard!"
+      ],
+      "lose": [
+        "Wiped out! Paddle back and catch the next one."
+      ],
+      "beaten": [
+        "You already beat me! I'm going back out to catch some waves."
+      ]
+    },
+    "hoenn_walter": {
+      "intro": [
+        "Wahahahah! Well, well, a challenger! I'm Wattson, and I'm positively buzzing!",
+        "My Electric Pokémon have more voltage than this whole city's power grid!"
+      ],
+      "ready": "Ready to get zapped?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Wahahah! You short-circuited me! Splendid!",
+        "Here's the Dynamo Badge! You've got a real charge to you!"
+      ],
+      "lose": [
+        "Wahahah! Too much voltage for you! Recharge and come back!"
+      ],
+      "beaten": [
+        "You already beat me! Wahahah! I'm off to tinker with my generators!"
+      ]
+    },
+    "hoenn_fiammetta": {
+      "intro": [
+        "W-welcome! I'm Flannery, the new leader here! I'm going to battle with everything I've got!",
+        "My grandfather was a fire master. I want to make him proud, so I won't hold back!"
+      ],
+      "ready": "Get ready to get scorched!",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "I... I lost. But I learned so much from you!",
+        "Take the Heat Badge! I'll keep burning brighter!"
+      ],
+      "lose": [
+        "Yes! I did it! Cool off and come back when you're ready."
+      ],
+      "beaten": [
+        "You already beat me. I'll train even harder for the next challenger!"
+      ]
+    },
+    "hoenn_norman": {
+      "intro": [
+        "So you've come. I'm Norman, the leader of this gym.",
+        "I won't go easy on you just because you're young. A gym leader's duty is to test every trainer equally."
+      ],
+      "ready": "Show me what you've learned on your journey.",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "You've grown into a fine trainer. I'm proud to have battled you.",
+        "Take the Balance Badge. You've earned it."
+      ],
+      "lose": [
+        "A good trainer learns from defeat. Go and grow stronger."
+      ],
+      "beaten": [
+        "You already have my badge. Keep pushing forward, and keep that balance."
+      ]
+    },
+    "hoenn_alice": {
+      "intro": [
+        "I am Winona. I have become one with the Flying Pokémon that soar on the winds.",
+        "The sky has no walls and no limits. Let's see if you can follow us there."
+      ],
+      "ready": "Will you take to the skies with me?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "You soared higher than I did today.",
+        "Take the Feather Badge. May the winds carry you far."
+      ],
+      "lose": [
+        "The wind was not with you today. Come back when you can ride it."
+      ],
+      "beaten": [
+        "You already have my badge. The sky is yours to explore."
+      ]
+    },
+    "hoenn_tell": {
+      "intro": [
+        "Hehehe! Were you surprised? We're twins, and we battle as one!",
+        "Our Psychic Pokémon move together perfectly. Two minds, one battle!"
+      ],
+      "ready": "Can you handle both of us at once?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "We lost... but you were great! The Mind Badge is yours!",
+        "Liza and I will train our teamwork even more!"
+      ],
+      "lose": [
+        "Hehe! Our bond is too strong! Try again!"
+      ],
+      "beaten": [
+        "You already beat us! We're still talking about that battle!"
+      ]
+    },
+    "hoenn_pat": {
+      "intro": [
+        "Fufufu! Did you think you would face only one of us?",
+        "My brother and I share our thoughts. Our Pokémon do too."
+      ],
+      "ready": "Shall we begin, then?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "We lost... but it was a wonderful battle. Take the Mind Badge.",
+        "Tate and I will grow stronger together."
+      ],
+      "lose": [
+        "Fufufu! Our minds are in perfect harmony. Come back again."
+      ],
+      "beaten": [
+        "You already defeated us. We look forward to seeing how far you go."
+      ]
+    },
+    "hoenn_adriano": {
+      "intro": [
+        "Welcome to the Sootopolis Gym. I am Wallace. Water is the purest form of beauty.",
+        "My Pokémon battle with elegance. Let's create a performance worth remembering."
+      ],
+      "ready": "Shall we begin this illusion of water and light?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Bravo! You and your Pokémon were magnificent.",
+        "The Rain Badge is yours. Carry it with elegance."
+      ],
+      "lose": [
+        "Beautiful, but not enough. Refine your style and return."
+      ],
+      "beaten": [
+        "You already earned my badge. Go and show the world your elegance."
+      ]
+    },
+    "sinnoh_pedro": {
+      "intro": [
+        "Hey there! I'm Roark. I spend my days digging in the mines for fossils and rare stones.",
+        "My Rock Pokémon are as tough as the ground they came from. Let's dig in!"
+      ],
+      "ready": "Ready to hit bedrock?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Whew, you dug right through my defense! Great battle!",
+        "Here's the Coal Badge. Keep digging deeper!"
+      ],
+      "lose": [
+        "Ha! You hit solid rock. Dust yourself off and try again."
+      ],
+      "beaten": [
+        "You already beat me! I've got fossils to dig up, but come visit the mine sometime!"
+      ]
+    },
+    "sinnoh_gardenia": {
+      "intro": [
+        "Hi! I'm Gardenia! Did you see the forest on your way? Isn't it amazing?",
+        "My Grass Pokémon grow strong in the sunshine. Let's see if your team can handle the forest's power!"
+      ],
+      "ready": "Ready to get lost in the woods?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Wow! You're really strong! Way to go!",
+        "Here's the Forest Badge! Keep growing strong!"
+      ],
+      "lose": [
+        "The forest wins this time! Come back when your roots are stronger."
+      ],
+      "beaten": [
+        "You already beat me! Go explore the forests out there!"
+      ]
+    },
+    "sinnoh_marzia": {
+      "intro": [
+        "I... I'm Maylene. I've trained every day since I was little.",
+        "My Fighting Pokémon and I fight with everything we've got. Please, don't hold back."
+      ],
+      "ready": "Let's give it our all!",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "You were amazing... I still have so much training to do!",
+        "Please take the Cobble Badge."
+      ],
+      "lose": [
+        "I won! Please, train hard and come challenge me again."
+      ],
+      "beaten": [
+        "You already beat me. I'll keep training until I can stand with you!"
+      ]
+    },
+    "sinnoh_omar": {
+      "intro": [
+        "WHOA! The tidal wave of power, CRASHER WAKE, has arrived!",
+        "My Water Pokémon crash down on challengers like a mighty storm surge!"
+      ],
+      "ready": "Are you ready to be swept away?!",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "What a battle! You rode out the storm!",
+        "Take the Fen Badge! You've got the heart of a champion!"
+      ],
+      "lose": [
+        "Washed away! Swim back stronger, and we'll go again!"
+      ],
+      "beaten": [
+        "You already beat the great Crasher Wake! Go make some waves out there!"
+      ]
+    },
+    "sinnoh_fannie": {
+      "intro": [
+        "Bonjour! I am Fantina. Welcome to my gym, where the spirits come out to dance.",
+        "Ghost Pokémon are full of mystery and grace. You will see, oui?"
+      ],
+      "ready": "Shall we dance with the spirits?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Magnifique! You are truly strong!",
+        "Please, take the Relic Badge."
+      ],
+      "lose": [
+        "Ah, the spirits have won this dance! Come back soon, cheri!"
+      ],
+      "beaten": [
+        "You already won my badge! The spirits still speak of your battle."
+      ]
+    },
+    "sinnoh_ferruccio": {
+      "intro": [
+        "Ah-hah! A challenger has come! I am Byron, and my Steel Pokémon are as strong as iron itself!",
+        "Steel bends for no one. Let's see if your team can make a dent!"
+      ],
+      "ready": "Ready to face unbreakable steel?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Ha! You hammered right through! Well done!",
+        "Take the Mine Badge, young trainer!"
+      ],
+      "lose": [
+        "Ah-hah! Steel stands strong! Come back when you've forged a sharper team."
+      ],
+      "beaten": [
+        "You already beat me! I'm heading to the mines. Good luck out there!"
+      ]
+    },
+    "sinnoh_bianca": {
+      "intro": [
+        "Hi! I'm Candice! When I put my mind to something, I focus, focus, FOCUS!",
+        "My Ice Pokémon are cool, but our hearts are burning. Let's make this a battle to remember!"
+      ],
+      "ready": "Are you ready to chill out?",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "Wow! Great battle! You're totally cool!",
+        "Here's the Icicle Badge. Keep your focus!"
+      ],
+      "lose": [
+        "Brrr! You froze up! Warm up and try again!"
+      ],
+      "beaten": [
+        "You already beat me! I'm going to focus on training even harder!"
+      ]
+    },
+    "sinnoh_corrado": {
+      "intro": [
+        "...A challenger. It's been a while since anyone made it this far.",
+        "I've been bored for a long time. My Electric Pokémon haven't had a real fight in ages."
+      ],
+      "ready": "Light up my gym. Show me something worth waking up for.",
+      "yes": "I'm ready!",
+      "no": "Not yet",
+      "win": [
+        "...Ha. That's the most fun I've had in years.",
+        "Take the Beacon Badge. You reminded me why I battle."
+      ],
+      "lose": [
+        "Hm. Not enough of a spark. Come back when you're really charged."
+      ],
+      "beaten": [
+        "You already beat me. Thanks for that battle. I needed it."
+      ]
+    },
+    "comp_gym_1": {
+      "intro": [
+        "Welcome to the Tide Gym, {player}. This is the Competitive Series. Two of yours against two of mine, every turn.",
+        "My Pelipper calls the rain the moment it lands, and in the rain my team moves twice as fast. Can you keep up?"
+      ],
+      "ready": "Ready to battle in the rain?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "You read the rain and broke it. That's the first lesson of doubles: control the field. Take the Tide Badge."
+      ],
+      "lose": [
+        "Swept away. Think about who sets the weather, and how fast you can take it down."
+      ],
+      "beaten": [
+        "You already have my badge, {player}. The next gym is waiting."
+      ]
+    },
+    "comp_gym_2": {
+      "intro": [
+        "The sun never sets in my gym, {player}. Torkoal brings the drought, and my grass Pokémon wake up twice as fast.",
+        "Weather wars are the heart of doubles. Last gym was the rain. Today, feel the heat."
+      ],
+      "ready": "Ready to take the heat?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Burned out, and beautifully done. You took away my sun. The Solar Badge is yours."
+      ],
+      "lose": [
+        "Too hot to handle? Bring something that can change the weather, or survive it."
+      ],
+      "beaten": [
+        "You already have my badge, {player}. The next gym is waiting."
+      ]
+    },
+    "comp_gym_3": {
+      "intro": [
+        "Sand gets everywhere, {player}. In your eyes, in your plans. My Excadrill doubles its speed in a sandstorm.",
+        "Five Pokémon this time. The Competitive Series only gets harder from here."
+      ],
+      "ready": "Ready to face the sandstorm?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "You dug right through the storm. Steady and smart. Take the Dune Badge."
+      ],
+      "lose": [
+        "Buried. Sand chips at you every turn, so a long fight favours me. End it faster next time."
+      ],
+      "beaten": [
+        "You already have my badge, {player}. The next gym is waiting."
+      ]
+    },
+    "comp_gym_4": {
+      "intro": [
+        "Feel that breeze, {player}? Tailwind doubles my team's speed for four turns. In doubles, whoever moves first wins.",
+        "Whimsicott sets it before you can blink. What will you do about it?"
+      ],
+      "ready": "Can you outrun the wind?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "You rode out the wind. Speed control is half of doubles, and you just learned it. The Gale Badge is yours."
+      ],
+      "lose": [
+        "Blown away. Stall out my Tailwind with Protect, or hit my setters first."
+      ],
+      "beaten": [
+        "You already have my badge, {player}. The next gym is waiting."
+      ]
+    },
+    "comp_gym_5": {
+      "intro": [
+        "Hah! Welcome to the Tempo Gym, {player}. Fake Out on turn one, Intimidate on switch in, and you're always a step behind.",
+        "Doubles isn't about the strongest hit. It's about the right hit at the right time. Show me your rhythm!"
+      ],
+      "ready": "Think you can keep my rhythm?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "You kept your rhythm through all my tricks. Respect! Take the Tempo Badge."
+      ],
+      "lose": [
+        "Out of step! Protect on turn one beats Fake Out. Remember that."
+      ],
+      "beaten": [
+        "You already have my badge, {player}. The next gym is waiting."
+      ]
+    },
+    "comp_gym_6": {
+      "intro": [
+        "Zap! You're in the Surge Gym, {player}. Discharge hits everyone on the field, my own side too.",
+        "Unless my partner drinks the electricity. Volt Absorb, Motor Drive, Lightning Rod. My whole team is built to be hit."
+      ],
+      "ready": "Ready for a shock?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Short-circuited! You found the one who wasn't immune. The Surge Badge is yours."
+      ],
+      "lose": [
+        "Overloaded. Look at my partners' abilities before you attack. Ground types don't hurt either."
+      ],
+      "beaten": [
+        "You already have my badge, {player}. The next gym is waiting."
+      ]
+    },
+    "comp_gym_7": {
+      "intro": [
+        "It's cold in here, {player}. Snow makes Blizzard never miss, and Aurora Veil halves everything you throw at me.",
+        "Six Pokémon and a wall of ice. Break the veil, or freeze behind it."
+      ],
+      "ready": "Ready to break the ice?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "The ice cracked. You hit through the veil like it wasn't there. The Veil Badge is yours."
+      ],
+      "lose": [
+        "Frozen solid. Brick Break and Defog clear a veil. So does a fast KO on Ninetales."
+      ],
+      "beaten": [
+        "You already have my badge, {player}. The next gym is waiting."
+      ]
+    },
+    "comp_gym_8": {
+      "intro": [
+        "The last gym, {player}. In my Warp Gym the slow move first. Trick Room turns your fastest Pokémon into the last to act.",
+        "Every gym before taught you to be fast. I'm going to teach you that fast isn't everything."
+      ],
+      "ready": "Ready to have your world turned around?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "You bent the room back. Eight badges in doubles. Not many trainers get here. Take the Warp Badge, and go find your rival."
+      ],
+      "lose": [
+        "Time ran backwards on you. Stop the setter, wait out the turns, or bring something slower than mine."
+      ],
+      "beaten": [
+        "You already have my badge, {player}. The next gym is waiting."
+      ]
+    },
+    "comp_e4_1": {
+      "intro": [
+        "Welcome to the tournament, {player}. I'm Ivo, the first of the Elite Four.",
+        "My partners take the hits so my sweepers never have to. Follow Me, Rage Powder: you'll attack exactly who I want you to."
+      ],
+      "ready": "Shall we begin?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "My partners couldn't hold you. Go on, {player}. Selka is waiting."
+      ],
+      "lose": [
+        "You hit exactly who I wanted you to. The tournament ends here. Train, and come back."
+      ],
+      "beaten": [
+        "You've already won this round, {player}."
+      ]
+    },
+    "comp_e4_2": {
+      "intro": [
+        "Selka. Second of the Four. On Psychic Terrain, Expanding Force hits both of your Pokémon at once, and hard.",
+        "Priority moves don't work on my field either. Think quickly."
+      ],
+      "ready": "Ready to think fast?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "You thought fast enough. Bram is next."
+      ],
+      "lose": [
+        "Too slow on my terrain. The tournament ends here for you."
+      ],
+      "beaten": [
+        "You've already won this round, {player}."
+      ]
+    },
+    "comp_e4_3": {
+      "intro": [
+        "Bram, third of the Four. You beat a rain gym and a sun gym. Now beat both at once.",
+        "I change the weather when it suits me. Keep up, or drown in it."
+      ],
+      "ready": "Rain or sun. Which will it be?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Rain or shine, you kept up. Kestrel is the last of the Four."
+      ],
+      "lose": [
+        "Washed out by the weather. Come back when you can control the field."
+      ],
+      "beaten": [
+        "You've already won this round, {player}."
+      ]
+    },
+    "comp_e4_4": {
+      "intro": [
+        "Kestrel, last of the Four. No tricks, no weather games. Earthquake next to a partner that flies over it.",
+        "Rock Slide every turn and hope you flinch. Hyper offense. Try to survive it."
+      ],
+      "ready": "Ready to survive it?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "You took everything I threw. Only the Champion stands between you and the title now."
+      ],
+      "lose": [
+        "Hyper offense wins again. The tournament ends here for you."
+      ],
+      "beaten": [
+        "You've already won this round, {player}."
+      ]
+    },
+    "comp_champion": {
+      "intro": [
+        "So you're the trainer who beat all four of them. I'm Aurelia, the Competitive Champion.",
+        "My team has an answer for rain, sun, speed, Trick Room and everything else you've seen. Show me yours."
+      ],
+      "ready": "Show me everything.",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "...You did it. You are the Competitive Champion, {player}. The strongest doubles trainer I have ever faced."
+      ],
+      "lose": [
+        "So close. The tournament ends here, {player}, but you'll be back. I can tell."
+      ],
+      "beaten": [
+        "You hold my title now, {player}. Wear it well."
+      ],
+      "finale": [
+        "You earned every bit of this, {player}. The trophy is yours.",
+        "That door only opens for a Champion. Today, that's you.",
+        "Go light the brazier and make it official."
+      ],
+      "finale_again": [
+        "Don't keep the brazier waiting, Champion."
+      ]
+    },
+    "kanto_league_lorelei": {
+      "intro": [
+        "Welcome to the Pokémon League, {player}. I am the first of the Elite Four.",
+        "My Ice Pokémon are patient. They slow you down, wear you down, and wait for you to crack."
+      ],
+      "ready": "Are you ready to freeze?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "...You kept your head in the cold. Well done. The next of the Four is waiting."
+      ],
+      "lose": [
+        "Frozen solid. Thaw out, and try again."
+      ],
+      "beaten": [
+        "You've already melted my ice, {player}. Keep going."
+      ]
+    },
+    "kanto_league_bruno": {
+      "intro": [
+        "I've lived and trained with my Fighting Pokémon. Together we've pushed our bodies past every limit.",
+        "Nothing you do will break us. Show me what you've got!"
+      ],
+      "ready": "Ready to go toe to toe?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Hoo! You're strong. I'll train even harder. Go on, the next battle awaits."
+      ],
+      "lose": [
+        "Not enough muscle in that team. Train harder and come back."
+      ],
+      "beaten": [
+        "You've already beaten me. I respect that. Move on."
+      ]
+    },
+    "kanto_league_agatha": {
+      "intro": [
+        "Hmph. Another young trainer who thinks they're ready for the League.",
+        "I've battled since before your parents were born. My Ghost Pokémon will show you what real experience looks like."
+      ],
+      "ready": "Well? Shall we?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Hah... you're something special, child. Go on, then. The last of the Four waits."
+      ],
+      "lose": [
+        "Hehehe. Run along home and come back with a tougher team."
+      ],
+      "beaten": [
+        "You've beaten this old lady already. Don't dawdle."
+      ]
+    },
+    "kanto_league_lance": {
+      "intro": [
+        "I've been waiting for you, {player}. I lead the Elite Four, and I am a master of dragons.",
+        "Few trainers ever earn a dragon's trust. Mine have flown with me through every battle I have ever won."
+      ],
+      "ready": "Do you think you can stand against them?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Incredible. You've beaten the Elite Four. The Champion is through that door. Go."
+      ],
+      "lose": [
+        "My dragons are too much for you, for now. Come back stronger."
+      ],
+      "beaten": [
+        "You've already defeated my dragons. The Champion awaits."
+      ]
+    },
+    "kanto_champion_blue": {
+      "intro": [
+        "Hey! So you made it all the way here. Not bad.",
+        "I'm the Champion of Kanto, and I didn't get here by luck. I've got a team nobody else in the world has."
+      ],
+      "ready": "Ready to lose to the best?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "...What? I lost? To you? Huh. Okay. You're the real deal. Kanto has a new Champion."
+      ],
+      "lose": [
+        "Ha! Told you. Being the best takes more than eight badges."
+      ],
+      "beaten": [
+        "Yeah, yeah. You beat me already. Don't rub it in."
+      ],
+      "finale": [
+        "...Alright, alright. A deal's a deal. Here, this is yours now.",
+        "See that door behind me? It only opens for a Champion. Guess that means you, {player}.",
+        "Go up there and light the brazier. Make it official before I change my mind!"
+      ],
+      "finale_again": [
+        "What are you still doing here? The brazier's not going to light itself, Champ."
+      ]
+    },
+    "johto_league_pino": {
+      "intro": [
+        "Welcome to the Pokémon League, {player}. I am the first of the Elite Four.",
+        "I have trained all over the world, making my Psychic Pokémon powerful. And I can finally show you."
+      ],
+      "ready": "Ready to face the power of the mind?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "I... I can't believe it. Go on. The real test is still ahead of you."
+      ],
+      "lose": [
+        "As I expected. Clear your mind, and try again."
+      ],
+      "beaten": [
+        "You've already defeated me. Continue on."
+      ]
+    },
+    "johto_league_koga": {
+      "intro": [
+        "Fwahahaha! I am of the Elite Four now, and my ninja arts are sharper than ever.",
+        "Poison, confusion, paralysis. Every trick has a purpose. You will not see the end coming."
+      ],
+      "ready": "Can you see through my techniques?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "You saw through all of them. Very well. Go, and face the next of the Four."
+      ],
+      "lose": [
+        "Lost in my web of tricks. Study your enemy before you return."
+      ],
+      "beaten": [
+        "You've already broken my techniques. Move on."
+      ]
+    },
+    "johto_league_bruno": {
+      "intro": [
+        "I am the third of the Elite Four. My Fighting Pokémon and I have trained without rest.",
+        "We will grind you down. Prepare yourself!"
+      ],
+      "ready": "Ready to go toe to toe?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Hoo! You're strong. Go on. The last of the Four is waiting."
+      ],
+      "lose": [
+        "Not enough muscle in that team. Train harder and come back."
+      ],
+      "beaten": [
+        "You've already beaten me. I respect that. Move on."
+      ]
+    },
+    "johto_league_karen": {
+      "intro": [
+        "I am Karen of the Elite Four. You must be {player}. How amusing.",
+        "My Dark Pokémon don't need to be the strongest. They only need to be smarter than yours."
+      ],
+      "ready": "Shall we see how skilled you are?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Well, aren't you good. I like that in a trainer. Go on, the Champion is waiting."
+      ],
+      "lose": [
+        "You lost. Think about why, and come back."
+      ],
+      "beaten": [
+        "You've already beaten me. Go and face the Champion."
+      ]
+    },
+    "johto_champion_lance": {
+      "intro": [
+        "I've been waiting for you, {player}. I knew you'd make it this far.",
+        "I am the Champion of Johto. My dragons have never lost here, and a great guardian of the sea fights beside them."
+      ],
+      "ready": "Are you ready for the final battle?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "...It's over. You're a remarkable trainer, {player}. Johto has a new Champion."
+      ],
+      "lose": [
+        "Not yet, {player}. But I have a feeling you'll be back."
+      ],
+      "beaten": [
+        "You've already beaten me, Champion. The League is proud of you."
+      ],
+      "finale": [
+        "You fought with real heart, {player}. This trophy belongs to you now.",
+        "The door behind me opens only for a Champion. From today, that is you.",
+        "Go and light the brazier. Let Johto see its new Champion's flame."
+      ],
+      "finale_again": [
+        "The brazier is waiting, Champion. Go on."
+      ]
+    },
+    "hoenn_league_fosco": {
+      "intro": [
+        "Hey, listen up! I'm the first of the Elite Four, and I like a battle that gets rough.",
+        "My Dark Pokémon fight dirty and they fight to win. Let's see you keep up."
+      ],
+      "ready": "Ready to rumble?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Well, that was a blast. You got me. Go on, there's more where I came from."
+      ],
+      "lose": [
+        "Ha! Too rough for you? Come back when you've toughened up."
+      ],
+      "beaten": [
+        "You already took me down. Go on, get moving."
+      ]
+    },
+    "hoenn_league_ester": {
+      "intro": [
+        "Ahahaha! I'm one of the Elite Four. I trained up on Mt. Pyre, where the spirits are close.",
+        "My Ghost Pokémon and I share a bond that crosses to the other side. Can you feel them watching?"
+      ],
+      "ready": "Shall we dance with the spirits?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Oh, darn. I lost. Go on, the next of the Four is waiting."
+      ],
+      "lose": [
+        "The spirits win this time. Come back again!"
+      ],
+      "beaten": [
+        "You've already beaten me. The spirits remember you."
+      ]
+    },
+    "hoenn_league_frida": {
+      "intro": [
+        "Welcome. I am the third of the Elite Four. I came to Hoenn to train in its heat, and my ice only grew harder.",
+        "Let me show you how cold a battle can be."
+      ],
+      "ready": "Are you prepared to freeze?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "You and your Pokémon... how hot your spirits burn. Go on. The last of the Four waits."
+      ],
+      "lose": [
+        "Frozen through. Warm up, and try again."
+      ],
+      "beaten": [
+        "You've already thawed my ice. Continue on."
+      ]
+    },
+    "hoenn_league_drake": {
+      "intro": [
+        "I am the last of the Elite Four. My dragons and I have weathered every storm the sea could throw.",
+        "To command dragons, a trainer needs one thing above all. Do you know what it is?"
+      ],
+      "ready": "Show me you have it.",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Superb. You have what it takes. The Champion is waiting beyond this room."
+      ],
+      "lose": [
+        "You don't have it yet. Come back when you do."
+      ],
+      "beaten": [
+        "You've already proven yourself. Go to the Champion."
+      ]
+    },
+    "hoenn_champion_rocco": {
+      "intro": [
+        "Welcome, {player}. I've heard about your journey, and I've been looking forward to this.",
+        "I am the Champion of Hoenn. My team is not like any you've faced: the legends of this region stand with me. Two at a time."
+      ],
+      "ready": "Ready for a doubles battle against the Champion?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "...Congratulations. You and your Pokémon are truly strong. Hoenn has a new Champion."
+      ],
+      "lose": [
+        "A fine effort. Grow stronger, and come back to me."
+      ],
+      "beaten": [
+        "You're the Champion now, {player}. I'm glad it was you."
+      ],
+      "finale": [
+        "Congratulations, {player}. I'd like you to have this.",
+        "The door behind me answers only to a Champion, and that's you now.",
+        "Go up and light the brazier. It's tradition, and you've earned it."
+      ],
+      "finale_again": [
+        "Go on, {player}. The brazier is waiting for its Champion."
+      ]
+    },
+    "sinnoh_league_aaron": {
+      "intro": [
+        "I'm the first of the Elite Four. I love Bug Pokémon, and I'll show you how strong they really are.",
+        "Bug Pokémon are beautiful and tough. I'm going to prove it, here and now!"
+      ],
+      "ready": "Ready?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "I lost with the Pokémon I love... Go on. The next of the Four is waiting."
+      ],
+      "lose": [
+        "See? Bug Pokémon are strong! Come back when you believe it."
+      ],
+      "beaten": [
+        "You've already beaten me. I'll keep training my bugs!"
+      ]
+    },
+    "sinnoh_league_vulcano": {
+      "intro": [
+        "Hey! I'm one of the Elite Four. Let's make this hot!",
+        "My Pokémon and I burn with everything we've got. Win or lose, this'll be a battle to remember!"
+      ],
+      "ready": "Ready to feel the heat?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Burned out! That was amazing. Go on, keep that fire going."
+      ],
+      "lose": [
+        "Too hot to handle! Cool off and come back."
+      ],
+      "beaten": [
+        "You've already put out my fire. Go on!"
+      ]
+    },
+    "sinnoh_league_luciano": {
+      "intro": [
+        "Welcome. I am the strongest of the Elite Four. Pardon me while I finish this page.",
+        "...There. My Psychic Pokémon and I have read every move before it is made. Let us begin."
+      ],
+      "ready": "Are you ready?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Remarkable. You may go ahead. The Champion is waiting."
+      ],
+      "lose": [
+        "As I read it. Come back when you have written a better story."
+      ],
+      "beaten": [
+        "You have already defeated me. Your story continues ahead."
+      ]
+    },
+    "sinnoh_league_terrie": {
+      "intro": [
+        "Well, would you look at that. A young trainer, all the way up here!",
+        "I'm one of the Elite Four. My Ground Pokémon have been with me a long, long time. Don't go easy on this old lady."
+      ],
+      "ready": "Ready, dear?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "Oh my, you're strong! Go on, the next battle is waiting for you."
+      ],
+      "lose": [
+        "Ahaha! Not today, dear. Come back and try again."
+      ],
+      "beaten": [
+        "You already beat me, dear. Go on ahead."
+      ]
+    },
+    "sinnoh_champion_camilla": {
+      "intro": [
+        "Welcome, {player}. I'm the Champion of Sinnoh.",
+        "I've studied the old myths of this region all my life, and I've trained with the same partners all that time. We won't hold anything back."
+      ],
+      "ready": "Are you ready?",
+      "yes": "Let's battle!",
+      "no": "Not yet",
+      "win": [
+        "...You're brilliant, {player}. Sinnoh has a new Champion. Thank you for a battle I'll remember."
+      ],
+      "lose": [
+        "That was a wonderful battle. Come back when you're ready to try again."
+      ],
+      "beaten": [
+        "You're the Champion now, {player}. I'm proud of you."
+      ],
+      "finale": [
+        "That was wonderful, {player}. Please, take this. It's yours now.",
+        "The door behind me only opens for a Champion. You are one now.",
+        "Go and light the brazier. I'll remember this day."
+      ],
+      "finale_again": [
+        "The brazier is waiting for you, Champion."
+      ]
+    }
+  }
+}

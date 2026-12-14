@@ -1,0 +1,13 @@
+name = "Cobblemon raiddens addon"
+filename = "cobblemon-raiddens-addon-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8481/317/cobblemon-raiddens-addon-1.1.2.jar"
+hash-format = "sha1"
+hash = "a083c59b3ab21c34f8b102631425ab5abb37e8f0"
+
+[update]
+[update.curseforge]
+file-id = 8481317
+project-id = 1603095

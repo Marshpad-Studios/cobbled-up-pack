@@ -1,0 +1,8 @@
+name = "CurseForge RP"
+filename = "CurseForge RP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/e35dbdce2019b23ac4e67152762d12f476124da9"
+hash-format = "sha256"
+hash = "620f1441af282a9043bc0d062a90662d7e87e28900e8e79212ef90ac751d4dea"

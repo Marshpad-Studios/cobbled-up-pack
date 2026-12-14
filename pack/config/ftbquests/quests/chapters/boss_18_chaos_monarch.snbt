@@ -1,0 +1,201 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_18_chaos_monarch"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:amethyst_shard"
+	}
+	id: "035EC48A4D796C84"
+	images: [ ]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["346A680411ADE4DE"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "03571AEC5F1FD743"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_18_chaos_monarch/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "135B17A76A870E64"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "14B619A55F98DA12"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "4906EFED3578034E"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/wither/cleared"
+				criterion: ""
+				id: "7F1D44775CEDD3E4"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4906EFED3578034E"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "53CA444EE64AD130"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/chaos_monarch/briefed"
+				criterion: ""
+				id: "6CB535D7F05DB93D"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["53CA444EE64AD130"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "314A503223FC7AE7"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1E6662ABEF8FCEEE"
+					type: "custom"
+				}
+				{
+					id: "3A32E8EFE18B1151"
+					type: "custom"
+				}
+				{
+					id: "2F086807CAF4507D"
+					type: "custom"
+				}
+				{
+					id: "252DA0B7A32DDD54"
+					type: "custom"
+				}
+				{
+					id: "14AC42A3F16A36A2"
+					type: "custom"
+				}
+				{
+					id: "433CDC0FA9FBE5A7"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["314A503223FC7AE7"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "3B90B57952377616"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "6585DDADEAC16D46"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_18_chaos_monarch/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "3232A6B210EFF1FC"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/chaos_monarch/open"
+				criterion: ""
+				id: "799AF694A8545993"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["3B90B57952377616"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "05BCD4A8DEF8D35D"
+			rewards: [
+				{
+					count: 8
+					id: "40C47E8E586E0421"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "58533BFA0C22E637"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "1265C72E09F54ADA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Monarch of Chaos!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"8 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "438D66BDFEAE768F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/chaos_monarch/cleared"
+				criterion: ""
+				id: "2BA93AC47907A13F"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

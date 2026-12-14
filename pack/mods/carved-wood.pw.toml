@@ -1,0 +1,13 @@
+name = "Carved Wood"
+filename = "Carved Wood-fabric-1.21.1-1.9.7-B.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8444/854/Carved%20Wood-fabric-1.21.1-1.9.7-B.jar"
+hash-format = "sha1"
+hash = "af0a1cf8ad03421cb3e5522db432b5c224317309"
+
+[update]
+[update.curseforge]
+file-id = 8444854
+project-id = 1335174

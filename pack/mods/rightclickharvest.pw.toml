@@ -1,0 +1,13 @@
+name = "RightClickHarvest"
+filename = "rightclickharvest-fabric-4.6.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7508/748/rightclickharvest-fabric-4.6.1%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "f987a5a1963b5e1dd37a3b4c543369a2b17358a8"
+
+[update]
+[update.curseforge]
+file-id = 7508748
+project-id = 452834

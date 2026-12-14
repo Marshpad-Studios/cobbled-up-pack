@@ -1,0 +1,7 @@
+{
+  "_comment": "Render / simulation distance (chunks) in Cobbled Up dimensions and in all other dimensions. Also in Video Settings. New-player defaults (Lior Nov 23): 12 / 8 normal, 24 / 12 in Cobbled Up places.",
+  "cobbledup_render": 24,
+  "cobbledup_simulation": 12,
+  "normal_render": 12,
+  "normal_simulation": 8
+}

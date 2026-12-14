@@ -1,0 +1,13 @@
+name = "Biome Replacer"
+filename = "biomereplacer-2.1-hippo-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6807/126/biomereplacer-2.1-hippo-fabric.jar"
+hash-format = "sha1"
+hash = "8e3573f3384e7031afa663d7fe3dbbd0011bae9c"
+
+[update]
+[update.curseforge]
+file-id = 6807126
+project-id = 910274

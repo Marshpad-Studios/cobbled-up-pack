@@ -1,0 +1,13 @@
+name = "MakeUp - Ultra Fast | Shaders"
+filename = "MakeUp-UltraFast-9.6.zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9262/57/MakeUp-UltraFast-9.6.zip"
+hash-format = "sha1"
+hash = "e2a930f1ffb7ca6a56cf466c13c9e36193425a38"
+
+[update]
+[update.curseforge]
+file-id = 9262057
+project-id = 431203

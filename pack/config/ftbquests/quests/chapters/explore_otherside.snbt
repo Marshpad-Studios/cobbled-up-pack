@@ -1,0 +1,1218 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "explore_otherside"
+	group: "6EA3B5B682FC2457"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "deeperdarker:sculk_stone"
+	}
+	id: "15C851979E158595"
+	images: [
+		{
+			height: 2.0d
+			id: "6AF45A4B4421EE62"
+			image: "cobbledup:textures/quests/title_the_otherside.png"
+			rotation: 0.0d
+			width: 14.909d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependency: "5A9824C0EBFE7880"
+			height: 0.7d
+			id: "31975450A110843F"
+			image: "cobbledup:textures/quests/the_way_in.png"
+			rotation: 0.0d
+			width: 3.55383d
+			x: 0.0d
+			y: 0.4500000000000002d
+		}
+		{
+			dependency: "5A9824C0EBFE7880"
+			height: 0.7d
+			id: "42F3D38F55A0FABB"
+			image: "cobbledup:textures/quests/biomes.png"
+			rotation: 0.0d
+			width: 2.26156d
+			x: -4.5d
+			y: 3.4499999999999997d
+		}
+		{
+			dependency: "5A9824C0EBFE7880"
+			height: 0.7d
+			id: "35AB3B43B850B0C6"
+			image: "cobbledup:textures/quests/creatures.png"
+			rotation: 0.0d
+			width: 3.2307799999999998d
+			x: 0.0d
+			y: 3.4499999999999997d
+		}
+		{
+			dependency: "5A9824C0EBFE7880"
+			height: 0.7d
+			id: "5F2296952CF10D62"
+			image: "cobbledup:textures/quests/treasures.png"
+			rotation: 0.0d
+			width: 3.2307799999999998d
+			x: 4.5d
+			y: 3.4499999999999997d
+		}
+		{
+			dependency: "42B0F347631D8DA3"
+			height: 0.7d
+			id: "1076A0B1FF86A26B"
+			image: "cobbledup:textures/quests/catching.png"
+			rotation: 0.0d
+			width: 2.90769d
+			x: 0.0d
+			y: 9.3d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1F8A4C4EDCA86E79"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "5A9824C0EBFE7880"
+			rewards: [{
+				advancement: "cobbledup:exploration/explore_otherside/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "1D0C5F21CB427153"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "5FEB529E6CF06E4E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["5A9824C0EBFE7880"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:reinforced_deepslate"
+			}
+			id: "42B0F347631D8DA3"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 30"
+					id: "20B3F9A061EA9059"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go entering the Otherside!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4D7414AC0040EC15"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				advancement: "deeperdarker:main/enter_otherside"
+				criterion: ""
+				id: "5E11DDFBF4B213AB"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: 1.6d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "deeperdarker:cut_sculk_stone"
+			}
+			id: "241E4197134920B9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 30"
+					id: "2273838D16D1C192"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job exploring the depths for a temple!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "46F91B82047EECA2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "deeperdarker:main/find_ancient_temple"
+				criterion: ""
+				id: "5C6831FF6A9A7236"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 1.6d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:sculk_stone"
+			}
+			id: "398C12BCAF7CA75A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "19BB568B2C5DCBDC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_otherside/b_deeplands"
+					auto: "invisible"
+					criterion: ""
+					id: "3244712D3201BE52"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting Deeplands!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "22106D4FF1FCA0AF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "deeperdarker:deeplands"
+				id: "27F95A4ADA65A468"
+				type: "biome"
+			}]
+			x: -5.25d
+			y: 4.6d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:echo_log"
+			}
+			id: "19D46E8EB8193287"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "3ADC3A130BDA5172"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_otherside/b_echoing_forest"
+					auto: "invisible"
+					criterion: ""
+					id: "2432FAA1FEDF088D"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Echoing Forest!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "13E593827E10175A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "deeperdarker:echoing_forest"
+				id: "25806137A55677CD"
+				type: "biome"
+			}]
+			x: -3.75d
+			y: 4.6d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:gloomslate"
+			}
+			id: "3A7125CF95DDBE11"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "3B6D9443D56CF015"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_otherside/b_overcast_columns"
+					auto: "invisible"
+					criterion: ""
+					id: "29436EFB8B4C6201"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Overcast Columns!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4C54CB820AD34379"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "deeperdarker:overcast_columns"
+				id: "1D1D9A3F2C5F9B22"
+				type: "biome"
+			}]
+			x: -5.25d
+			y: 6.1d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:sculk_grime"
+			}
+			id: "6F6BE20228029DFD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "3F4072978C3A5961"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_otherside/b_blooming_caverns"
+					auto: "invisible"
+					criterion: ""
+					id: "21467ED846EAFFA2"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going visiting Blooming Caverns!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "2E9B5D8163AB693E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "deeperdarker:blooming_caverns"
+				id: "49D308A4CD49A7C1"
+				type: "biome"
+			}]
+			x: -3.75d
+			y: 6.1d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:warden_boots"
+			}
+			id: "6C9A76B2D0CF733E"
+			rewards: [
+				{
+					count: 3
+					id: "1DF1226CFB96E905"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work exploring all Otherside biomes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "2B2FD08F9F67CACA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "deeperdarker:main/explore_otherside"
+				criterion: ""
+				id: "387265C025424614"
+				type: "advancement"
+			}]
+			x: -4.5d
+			y: 7.8d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "3E7A73D43FBA4669"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "56B61CA68655CC0F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_otherside/kill_shattered"
+					auto: "invisible"
+					criterion: ""
+					id: "5F28D0E3699D45B6"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 1 more Shattered!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1F2B2544E68055B4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "deeperdarker:shattered"
+				id: "7954543CDD06AB23"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.75d
+			y: 4.6d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "156E42A3C781359B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "2ABBB63BB62A1B6A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_otherside/kill_stalker"
+					auto: "invisible"
+					criterion: ""
+					id: "3DD49A16F48B6090"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 1 more Stalker!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "7B5814137C004BC1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "deeperdarker:stalker"
+				id: "66003F4AEB023312"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.75d
+			y: 4.6d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "48970EA7C052FB2F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "364F74B89DF0508C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_otherside/kill_shriek_worm"
+					auto: "invisible"
+					criterion: ""
+					id: "3D1E74DD73EBFACB"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 1 more Shriek Worm!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3D46A9E980F3BE49"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "deeperdarker:shriek_worm"
+				id: "5407EF88472F4985"
+				type: "kill"
+				value: 1L
+			}]
+			x: -0.75d
+			y: 6.1d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "7BD1CA723171AAFC"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "69E8443CF95321E7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_otherside/kill_sculk_snapper"
+					auto: "invisible"
+					criterion: ""
+					id: "7FDD056A9B747C3D"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 1 more Sculk Snapper!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7CDB749272E99497"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				entity: "deeperdarker:sculk_snapper"
+				id: "2A9ED52486FD57EC"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.75d
+			y: 6.1d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:warden_sword"
+			}
+			id: "6C271C93E1171AC1"
+			rewards: [
+				{
+					count: 2
+					id: "1DDD2C34AA226999"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done killing one of every Sculk monster!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "69AEF76D85A38D63"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "deeperdarker:main/kill_all_sculk_mobs"
+				criterion: ""
+				id: "398ACABAB1347B44"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 7.8d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:reinforced_echo_shard"
+			}
+			id: "40D857B2FF8D0422"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "0FF579B94B0BFF01"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going reinforcing an Echo Shard!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "36B74B24AA4F0E6E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "deeperdarker:main/obtain_reinforced_echo_shard"
+				criterion: ""
+				id: "2E93B72BB61FDA46"
+				type: "advancement"
+			}]
+			x: 3.75d
+			y: 4.6d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:sculk_transmitter"
+			}
+			id: "1E9200DA6F12A654"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "5DD1C166B29D7346"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, making a Sculk Transmitter!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "233BA2AC0A47FFC9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "deeperdarker:main/obtain_sculk_transmitter"
+				criterion: ""
+				id: "5B2EEE6D3ABDAB60"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 4.6d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:sonorous_staff"
+			}
+			id: "6FA977CA27CE1859"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "63D74E7EC15A73FC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting a Sonorous Staff!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "205E2201E5CBA028"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "deeperdarker:main/obtain_sonorous_staff"
+				criterion: ""
+				id: "341AE7BF279AC41B"
+				type: "advancement"
+			}]
+			x: 3.75d
+			y: 6.1d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:warden_chestplate"
+			}
+			id: "3220C22A5851BC95"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "4A5B0DED9F900AD6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done wearing a full set of Warden Armor!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2BCB76A5EA29F168"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "deeperdarker:main/warden_armor"
+				criterion: ""
+				id: "78A48DE5C43AA86F"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 6.1d
+		}
+		{
+			dependencies: ["42B0F347631D8DA3"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "cobblemon:dusk_ball"
+			}
+			id: "477142ADE9AE12F4"
+			rewards: [
+				{
+					count: 5
+					id: "59273A03A6DC911D"
+					item: {
+						count: 1
+						id: "cobblemon:dusk_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "685D262AD8797403"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "57FEF1D4832D4F47"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Your first Otherside catch!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Dusk Balls, 10 Keystones and 20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7F5432407A9EB4D1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: "deeperdarker:otherside"
+				form: ""
+				gender: ""
+				id: "26C737DB5F67FDD0"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 0.0d
+			y: 10.45d
+		}
+		{
+			dependencies: ["477142ADE9AE12F4"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "deeperdarker:sculk_stone"
+			}
+			id: "6B7ADC56F566FBD7"
+			rewards: [
+				{
+					count: 3
+					id: "4B6EFDDAA9B8A851"
+					item: {
+						count: 1
+						id: "cobblemon:dusk_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "3B873DFE367DE1F1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "245F0EA5F00E2F3E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice catch in the Deeplands!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Dusk Balls, 10 Keystones and 15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "604ABB7057341A79"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "deeperdarker:deeplands"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "6068F9BBA41F9513"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -2.25d
+			y: 11.95d
+		}
+		{
+			dependencies: ["477142ADE9AE12F4"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "deeperdarker:echo_log"
+			}
+			id: "4E2AC17FB1E60880"
+			rewards: [
+				{
+					count: 3
+					id: "1C6BC84431F86046"
+					item: {
+						count: 1
+						id: "cobblemon:dusk_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "40AED5807460FEFC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "24C9C13ABB2BC6CA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice catch in the Echoing Forest!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Dusk Balls, 10 Keystones and 15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "15E0D176A7F35CA0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "deeperdarker:echoing_forest"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "481211C82B80421A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -0.75d
+			y: 11.95d
+		}
+		{
+			dependencies: ["477142ADE9AE12F4"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "deeperdarker:gloomslate"
+			}
+			id: "3EE614AF16733370"
+			rewards: [
+				{
+					count: 3
+					id: "710AEFA5BABCCE3E"
+					item: {
+						count: 1
+						id: "cobblemon:dusk_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "467E61808B6A16C4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "503B77A2A69AD0AF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice catch in the Overcast Columns!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Dusk Balls, 10 Keystones and 15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1C17F20488109A41"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "deeperdarker:overcast_columns"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "20AB810C52CC8EA3"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 0.75d
+			y: 11.95d
+		}
+		{
+			dependencies: ["477142ADE9AE12F4"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "deeperdarker:sculk_grime"
+			}
+			id: "3E74962EBFF9C04E"
+			rewards: [
+				{
+					count: 3
+					id: "761929E3998187CD"
+					item: {
+						count: 1
+						id: "cobblemon:dusk_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "1D02D238EC9D24B9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "5FF725CA614BC99A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice catch in the Blooming Caverns!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Dusk Balls, 10 Keystones and 15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "308A07F8A06CC975"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "deeperdarker:blooming_caverns"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "7276B2372732456D"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 2.25d
+			y: 11.95d
+		}
+		{
+			dependencies: ["477142ADE9AE12F4"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "62B071EDFDF38129"
+			rewards: [
+				{
+					count: 3
+					id: "2EACD6DF2A9ADBF6"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 20"
+					id: "59E10EC28BF4393D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 25"
+					id: "77105AE2272CB663"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Noivern, raised in the dark!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls, 20 Keystones and 25 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "308956687C8D50E6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					action: "catch"
+					amount: 1L
+					biome: ""
+					dex_progress: "seen"
+					dimension: "deeperdarker:otherside"
+					form: ""
+					gender: ""
+					id: "7A5AB827C90C5652"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:noibat"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+				{
+					action: "evolve_into"
+					amount: 1L
+					biome: ""
+					dex_progress: "seen"
+					dimension: ""
+					form: ""
+					gender: ""
+					id: "6FD4B143B9D06275"
+					max_level: 0
+					min_level: 0
+					natures: ""
+					poke_ball_used: ""
+					pokemon: "cobblemon:noivern"
+					pokemon_type: ""
+					region: ""
+					shiny: false
+					time_max: 24000L
+					time_min: 0L
+					type: "cobblemon_tasks:cobblemon_task"
+				}
+			]
+			x: -0.75d
+			y: 13.45d
+		}
+		{
+			dependencies: ["477142ADE9AE12F4"]
+			disable_toast: true
+			hide_dependency_lines: false
+			icon: {
+				id: "minecraft:sculk_shrieker"
+			}
+			id: "10C33F060900C8C9"
+			rewards: [
+				{
+					count: 3
+					id: "17D0D640A99D7723"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 25"
+					id: "48F7493CDB26D460"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 40"
+					id: "67AB7B05B6042BE5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You caught Spiritomb!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls, 25 Keystones and 40 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5F5C6E4D52C4B9AE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: "deeperdarker:otherside"
+				form: ""
+				gender: ""
+				id: "1766BEBB44B5F132"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:spiritomb"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 0.75d
+			y: 13.45d
+		}
+	]
+}

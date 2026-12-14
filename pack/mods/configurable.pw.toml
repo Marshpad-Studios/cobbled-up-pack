@@ -1,0 +1,13 @@
+name = "Configurable"
+filename = "configurable-3.5.2+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8438/543/configurable-3.5.2%2B1.21.1-fabric.jar"
+hash-format = "sha1"
+hash = "2c7302944b3dbdb7a20ebdba8425ccae52f7f46a"
+
+[update]
+[update.curseforge]
+file-id = 8438543
+project-id = 1092048

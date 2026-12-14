@@ -1,0 +1,362 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "bosses_side"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:skeleton_skull"
+	}
+	id: "5747099D584BBA24"
+	images: [{
+		height: 2.0d
+		id: "1CB770B9E78718EF"
+		image: "cobbledup:textures/quests/title_hidden_bosses.png"
+		rotation: 0.0d
+		width: 14.909d
+		x: 0.0d
+		y: -4.0d
+	}]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["282D49E69E45E727"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "3DD3A5446C72E426"
+			rewards: [{
+				advancement: "cobbledup:bosses/bosses_side/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "278B830B39698FF5"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "206BD0D7C08C16D1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["3DD3A5446C72E426"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "1F24969B6DC40751"
+			rewards: [
+				{
+					id: "13895AB82B3B3CED"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "74A4FED60FBC4C22"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work slaying the Pharaoh and free the Temple from his curse!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4DBD639DCD6BDE16"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			tasks: [{
+				advancement: "betterdeserttemples:temple_clear"
+				criterion: ""
+				id: "7FE0D71887AB5BA1"
+				type: "advancement"
+			}]
+			x: -2.4d
+			y: 1.8d
+		}
+		{
+			dependencies: ["3DD3A5446C72E426"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:spider_eye"
+			}
+			id: "69689AE6FAAE9D31"
+			rewards: [
+				{
+					id: "60D5D7C6D60B1896"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "0FED61E1AC4519F1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating the Spider Queen!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "392D075A389DC362"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			tasks: [{
+				advancement: "nova_structures:adventure/kill_cave_spider_boss"
+				criterion: ""
+				id: "565F5B4557340DD4"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 1.8d
+		}
+		{
+			dependencies: ["3DD3A5446C72E426"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:prismarine_shard"
+			}
+			id: "5E9780BB29A8A55C"
+			rewards: [
+				{
+					id: "21973CDABA8913FC"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "6D1E70E0052BC126"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Ancient Guardian!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "551A915162602266"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			tasks: [{
+				advancement: "nova_structures:adventure/kill_guardian_boss"
+				criterion: ""
+				id: "6BB81167547A8BCD"
+				type: "advancement"
+			}]
+			x: 2.4d
+			y: 1.8d
+		}
+		{
+			dependencies: ["3DD3A5446C72E426"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:breeze_rod"
+			}
+			id: "1F4E8319DB691AB5"
+			rewards: [
+				{
+					id: "443068384C0A945B"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "1925304CFD87DDF1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating the Freeze!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "79482C6C7B03D001"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			tasks: [{
+				advancement: "nova_structures:adventure/kill_breeze_boss"
+				criterion: ""
+				id: "3972C803AA97CF97"
+				type: "advancement"
+			}]
+			x: -2.4d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DD3A5446C72E426"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "2591E2242C2FF745"
+			rewards: [
+				{
+					id: "5963EACE3A1A89EB"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "2AC58879013C8CDC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work slaying the End Castle's Haunting!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "40CB8CC269766444"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			tasks: [{
+				advancement: "nova_structures:end/kill_phantom_boss"
+				criterion: ""
+				id: "1F84402F6C196208"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DD3A5446C72E426"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "alexsmobs:tab_icon"
+			}
+			id: "17E130A93C83E84C"
+			rewards: [
+				{
+					id: "6A5806E72F60AE1C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "1E24B3292DBA98E6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work slaying the Warped Mosco!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2C525A44C69F094B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/warped_mosco_kill"
+				criterion: ""
+				id: "2685C8899D90D259"
+				type: "advancement"
+			}]
+			x: 2.4d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DD3A5446C72E426"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "3E65ABACE29F9991"
+			rewards: [
+				{
+					count: 3
+					id: "5A933AB19A1858E3"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:bosses/bosses_side/dungeon_master"
+					auto: "invisible"
+					criterion: ""
+					id: "7054DFFE99ABF8FB"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, slaying each Dungeons and Taverns Miniboss once!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "6FE703140CD32DA9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				advancement: "nova_structures:adventure/kill_all_minibosses"
+				criterion: ""
+				id: "45BA5D41C4D1B3AB"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 6.4d
+		}
+	]
+}

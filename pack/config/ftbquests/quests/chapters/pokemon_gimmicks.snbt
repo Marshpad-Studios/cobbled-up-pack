@@ -1,0 +1,1061 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pokemon_gimmicks"
+	group: "5E84E813EF5D372C"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "mega_showdown:keystone"
+	}
+	id: "67356E49DC0BF47E"
+	images: [
+		{
+			height: 2.0d
+			id: "7F90ECF05168C247"
+			image: "cobbledup:textures/quests/title_battle_gimmicks.png"
+			rotation: 0.0d
+			width: 17.091d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependency: "43ACB9396D1914C8"
+			height: 0.55d
+			id: "5D14ADE9D4472896"
+			image: "cobbledup:textures/quests/mega_evolution.png"
+			rotation: 0.0d
+			width: 3.8077050000000003d
+			x: -5.8d
+			y: 1.4d
+		}
+		{
+			dependency: "43ACB9396D1914C8"
+			height: 0.55d
+			id: "6F0AB2E0ABFF62C7"
+			image: "cobbledup:textures/quests/z_moves.png"
+			rotation: 0.0d
+			width: 2.030765d
+			x: -5.8d
+			y: 3.0d
+		}
+		{
+			dependency: "43ACB9396D1914C8"
+			height: 0.55d
+			id: "7873ECEB5484D0A5"
+			image: "cobbledup:textures/quests/dynamax.png"
+			rotation: 0.0d
+			width: 2.030765d
+			x: -5.8d
+			y: 4.6d
+		}
+		{
+			dependency: "43ACB9396D1914C8"
+			height: 0.55d
+			id: "701334DF0A4F0909"
+			image: "cobbledup:textures/quests/terastal.png"
+			rotation: 0.0d
+			width: 2.2845900000000006d
+			x: -5.8d
+			y: 6.199999999999999d
+		}
+		{
+			dependency: "43ACB9396D1914C8"
+			height: 0.55d
+			id: "6C5FF2E95AD1C04E"
+			image: "cobbledup:textures/quests/raid_dens.png"
+			rotation: 0.0d
+			width: 2.5384700000000002d
+			x: -5.8d
+			y: 8.1d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"190BC270A8400AB6"
+				"1590E281623FB8B7"
+				"7BCFE79DA935AB6C"
+				"6C20B518CE1BF558"
+			]
+			dependency_requirement: "one_completed"
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:keystone"
+			}
+			id: "43ACB9396D1914C8"
+			rewards: [{
+				advancement: "cobbledup:pokemon/pokemon_gimmicks/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "6F54BB07A474FE27"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "2A141D276D9441AE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["43ACB9396D1914C8"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "22FD7B3042A79310"
+			rewards: [
+				{
+					id: "118C6358A6CE9F2F"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work finding Megaroid or Mega Site!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "7E456978B6443BD0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/find_mega_structure"
+				criterion: ""
+				id: "6749B0281F204F6D"
+				type: "advancement"
+			}]
+			x: -2.8d
+			y: 1.4d
+		}
+		{
+			dependencies: ["22FD7B3042A79310"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:mega_stone"
+			}
+			id: "6AF64FD730CC28B2"
+			rewards: [
+				{
+					id: "1F034755A288DDF8"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding a Raw Mega Stone!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "5D9F644D86DFF472"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/find_raw_megastone"
+				criterion: ""
+				id: "48FEE3924C4DA79A"
+				type: "advancement"
+			}]
+			x: -1.0499999999999998d
+			y: 1.4d
+		}
+		{
+			dependencies: ["6AF64FD730CC28B2"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:keystone"
+			}
+			id: "54BA49790B52BA03"
+			rewards: [
+				{
+					id: "7D96791699AEBCE3"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work finding a Keystone!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4CF57DE8BDFCE7B2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/find_keystone"
+				criterion: ""
+				id: "2A4D97D8D5D95C3B"
+				type: "advancement"
+			}]
+			x: 0.7000000000000002d
+			y: 1.4d
+		}
+		{
+			dependencies: ["54BA49790B52BA03"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:mega_bracelet"
+			}
+			id: "1F68F65063544B7E"
+			rewards: [
+				{
+					id: "18E650C798EBF7F6"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting any mega bracelet!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4AF452A5360A8B7A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/get_any_mega_bracelet"
+				criterion: ""
+				id: "1E47856F91D9AA9F"
+				type: "advancement"
+			}]
+			x: 2.45d
+			y: 1.4d
+		}
+		{
+			dependencies: ["1F68F65063544B7E"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:charizardite_x"
+			}
+			id: "417EBCEAE6467D4D"
+			rewards: [
+				{
+					id: "2250CDA9526DCA74"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work crafting any mega stone!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "1CA3186CD0E606E4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/get_any_mega_stone"
+				criterion: ""
+				id: "4340C4FFED72E0D1"
+				type: "advancement"
+			}]
+			x: 4.2d
+			y: 1.4d
+		}
+		{
+			dependencies: ["417EBCEAE6467D4D"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:brendan_mega_cuff"
+			}
+			id: "2A28B9301960021D"
+			rewards: [
+				{
+					id: "223DE1630D07E2B5"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, megaing evolve any Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "728389AEB70CC2A0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/mega/mega_evolve"
+				criterion: ""
+				id: "3C37E5D79C30B848"
+				type: "advancement"
+			}]
+			x: 5.95d
+			y: 1.4d
+		}
+		{
+			dependencies: ["43ACB9396D1914C8"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "2B070A3A7D4D67BA"
+			rewards: [
+				{
+					id: "2434407118949AFB"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work finding Observatory or Archaeological Site!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3B53F328D1C6910E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/find_z_structure"
+				criterion: ""
+				id: "262E5C52F44A041E"
+				type: "advancement"
+			}]
+			x: -2.8d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2B070A3A7D4D67BA"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:sparkling_stone_light"
+			}
+			id: "79863718FA32BA08"
+			rewards: [
+				{
+					id: "44FC2CC0A4A79B35"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go obtaining the sparkling stone!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "5CA20A3FC20E0E4E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/get_sparkling_stone"
+				criterion: ""
+				id: "3C4E4D919E71DFB7"
+				type: "advancement"
+			}]
+			x: -1.0499999999999998d
+			y: 3.0d
+		}
+		{
+			dependencies: ["79863718FA32BA08"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:blank_z"
+			}
+			id: "52F9D4F2ABE687BA"
+			rewards: [
+				{
+					id: "19250524F310CED1"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work obtaining the blank-z!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5E96455CDD5D0934"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/get_blank_move"
+				criterion: ""
+				id: "447C34F9344E3B50"
+				type: "advancement"
+			}]
+			x: 0.7000000000000002d
+			y: 3.0d
+		}
+		{
+			dependencies: ["52F9D4F2ABE687BA"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:z_ring"
+			}
+			id: "1CD335ED75143984"
+			rewards: [
+				{
+					id: "1F276A8674015B51"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job crafting a Z-Ring!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "560AAE5676D0CFB6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/get_z_ring"
+				criterion: ""
+				id: "1BFB20B084AE514B"
+				type: "advancement"
+			}]
+			x: 2.45d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1CD335ED75143984"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:normalium_z"
+			}
+			id: "10B719342141BE13"
+			rewards: [
+				{
+					id: "30A5B928186B5BB7"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work obtaining any z move!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "6B2B509EE86AB5F7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/get_z_move"
+				criterion: ""
+				id: "1FB97934EED5B275"
+				type: "advancement"
+			}]
+			x: 4.2d
+			y: 3.0d
+		}
+		{
+			dependencies: ["10B719342141BE13"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:pikanium_z"
+			}
+			id: "2E93D30FD03D059A"
+			rewards: [
+				{
+					id: "26F52FE7FD7B4EB1"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work powering up any Pokémon with a Z-Move!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "15311B4F3EAC5E81"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/z/z_moves"
+				criterion: ""
+				id: "7E415931AE62604A"
+				type: "advancement"
+			}]
+			x: 5.95d
+			y: 3.0d
+		}
+		{
+			dependencies: ["43ACB9396D1914C8"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:glowstone_dust"
+			}
+			id: "51A3C1E9D8F5D954"
+			rewards: [
+				{
+					id: "7142AFC65F34E5B5"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work finding Wishing Weald!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "36682D2360B130AA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/find_dynamax_structure"
+				criterion: ""
+				id: "4BE5FBDCD92B3053"
+				type: "advancement"
+			}]
+			x: -2.8d
+			y: 4.6d
+		}
+		{
+			dependencies: ["51A3C1E9D8F5D954"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:wishing_star"
+			}
+			id: "27FD6E8D53FC5431"
+			rewards: [
+				{
+					id: "2550095A13171AF0"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work finding a Wishing Star!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1D6A68BB92ABC0E1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/find_wishing_star"
+				criterion: ""
+				id: "1FA739665A11D0A4"
+				type: "advancement"
+			}]
+			x: -1.0499999999999998d
+			y: 4.6d
+		}
+		{
+			dependencies: ["27FD6E8D53FC5431"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:power_spot"
+			}
+			id: "41CFE1EED476E36A"
+			rewards: [
+				{
+					id: "6821161F396C80FE"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work crafting a Power Spot!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "17A8013EE1E7F655"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/get_power_spot"
+				criterion: ""
+				id: "11C8E711988F182F"
+				type: "advancement"
+			}]
+			x: 0.7000000000000002d
+			y: 4.6d
+		}
+		{
+			dependencies: ["41CFE1EED476E36A"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:dynamax_band"
+			}
+			id: "76F77136C5C33854"
+			rewards: [
+				{
+					id: "10F438B29998C0C4"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done crafting a Dynamax Band!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "56BBC9683FFD828E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/get_dynamax_band"
+				criterion: ""
+				id: "708D57DD34C204AE"
+				type: "advancement"
+			}]
+			x: 2.45d
+			y: 4.6d
+		}
+		{
+			dependencies: ["76F77136C5C33854"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:max_mushroom"
+			}
+			id: "3BB553E1616CD5E1"
+			rewards: [
+				{
+					id: "3755F2DEED6BAEF1"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, dynamaxing any Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "21DB43141AD33D75"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/dynamax"
+				criterion: ""
+				id: "46871CF66A21E278"
+				type: "advancement"
+			}]
+			x: 4.2d
+			y: 4.6d
+		}
+		{
+			dependencies: ["3BB553E1616CD5E1"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:max_soup"
+			}
+			id: "75D7CD849061321E"
+			rewards: [
+				{
+					id: "76259DECF4D3AEF2"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work gigantamaxing any Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2CCD5C8357D030B9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/dynamax/gigantamax"
+				criterion: ""
+				id: "25C99098CDBC04E0"
+				type: "advancement"
+			}]
+			x: 5.95d
+			y: 4.6d
+		}
+		{
+			dependencies: ["43ACB9396D1914C8"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "mega_showdown:tera_orb"
+			}
+			id: "7AEB71CA4CF3ACD3"
+			rewards: [
+				{
+					id: "21F8817B25FE3C77"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work crafting a Tera Orb!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "67953BDA28A53A41"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/tera/get_tera_orb"
+				criterion: ""
+				id: "4B839E3AC34502BC"
+				type: "advancement"
+			}]
+			x: -2.8d
+			y: 6.199999999999999d
+		}
+		{
+			dependencies: ["7AEB71CA4CF3ACD3"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:normal_tera_shard"
+			}
+			id: "6237F44ABE7BF794"
+			rewards: [
+				{
+					id: "74046D5F97209437"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, terastallizing any Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "3C45DBFDF5F10961"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/tera/terastallized"
+				criterion: ""
+				id: "28DB2E9C6825CD34"
+				type: "advancement"
+			}]
+			x: -1.0499999999999998d
+			y: 6.199999999999999d
+		}
+		{
+			dependencies: ["6237F44ABE7BF794"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:ghost_tera_shard"
+			}
+			id: "7B46142C70D6B0BF"
+			rewards: [
+				{
+					id: "16596D1814CD89AC"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go changing Tera Type of any Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "20A392E4407414EF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "mega_showdown:mega_showdown/tera/change_tera"
+				criterion: ""
+				id: "1769C861302BACB2"
+				type: "advancement"
+			}]
+			x: 0.7000000000000002d
+			y: 6.199999999999999d
+		}
+		{
+			dependencies: ["43ACB9396D1914C8"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemonraiddens:raid_crystal_block"
+			}
+			id: "2C32A66036CF037D"
+			rewards: [
+				{
+					count: 2
+					id: "4EF018C5412F7828"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go joining your first raid!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Great Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3AE4748E48EFE11D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemonraiddens:join_raid"
+				criterion: ""
+				id: "3ABDE9832BE1C06D"
+				type: "advancement"
+			}]
+			x: -2.8d
+			y: 8.1d
+		}
+		{
+			dependencies: ["2C32A66036CF037D"]
+			disable_toast: true
+			icon: {
+				id: "cobblemonraiddens:raid_crystal_block"
+			}
+			id: "40E20BA5019ADE77"
+			rewards: [
+				{
+					count: 2
+					id: "501E4FFDF44A7A59"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating a tier one raid!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "78F4CE49F1D62A7A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemonraiddens:tier_one"
+				criterion: ""
+				id: "1D47CC6040F63B2F"
+				type: "advancement"
+			}]
+			x: -1.0499999999999998d
+			y: 8.1d
+		}
+		{
+			dependencies: ["40E20BA5019ADE77"]
+			disable_toast: true
+			icon: {
+				id: "cobblemonraiddens:raid_crystal_block"
+			}
+			id: "100CFB0D2ACEF92C"
+			rewards: [
+				{
+					count: 2
+					id: "2D050BA858BBAF05"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating a tier two raid!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "42FF03669FD648CC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemonraiddens:tier_two"
+				criterion: ""
+				id: "2C9C4280A70826D1"
+				type: "advancement"
+			}]
+			x: 0.7000000000000002d
+			y: 8.1d
+		}
+		{
+			dependencies: ["100CFB0D2ACEF92C"]
+			disable_toast: true
+			icon: {
+				id: "cobblemonraiddens:raid_crystal_block"
+			}
+			id: "623CD6768452E4F7"
+			rewards: [
+				{
+					count: 2
+					id: "28517B12D59610C3"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating a tier three raid!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "17CCD3A559FBCA48"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemonraiddens:tier_three"
+				criterion: ""
+				id: "2BD4F192D25A4963"
+				type: "advancement"
+			}]
+			x: 2.45d
+			y: 8.1d
+		}
+		{
+			dependencies: ["623CD6768452E4F7"]
+			disable_toast: true
+			icon: {
+				id: "cobblemonraiddens:raid_crystal_block"
+			}
+			id: "26BEE2FE9B5DA36D"
+			rewards: [
+				{
+					count: 2
+					id: "7DC5CEC27C42AA94"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating a tier four raid!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "49182A9081211928"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemonraiddens:tier_four"
+				criterion: ""
+				id: "73E8FE140B0CB971"
+				type: "advancement"
+			}]
+			x: 4.2d
+			y: 8.1d
+		}
+		{
+			dependencies: ["26BEE2FE9B5DA36D"]
+			disable_toast: true
+			icon: {
+				id: "cobblemonraiddens:raid_crystal_block"
+			}
+			id: "69D4EFEEE2956A64"
+			rewards: [
+				{
+					count: 2
+					id: "3A96FD6D6B989E11"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating a tier five raid!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Rare Candies\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "224272ECA1528211"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemonraiddens:tier_five"
+				criterion: ""
+				id: "5B85B02F21FFE64A"
+				type: "advancement"
+			}]
+			x: 5.95d
+			y: 8.1d
+		}
+	]
+}

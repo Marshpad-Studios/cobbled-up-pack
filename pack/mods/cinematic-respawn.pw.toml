@@ -1,0 +1,13 @@
+name = "Cinematic Respawn"
+filename = "cinematic_respawn-1.21.1-fabric-1.4.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9334/934/cinematic_respawn-1.21.1-fabric-1.4.3.jar"
+hash-format = "sha1"
+hash = "949c5a039cf0f874921dd85eff582ce001040c7b"
+
+[update]
+[update.curseforge]
+file-id = 9334934
+project-id = 1579853

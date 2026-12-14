@@ -1,0 +1,13 @@
+name = "Particular ✨ Reforged"
+filename = "particular-1.21.1-Fabric-1.5.5.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8275/90/particular-1.21.1-Fabric-1.5.5.jar"
+hash-format = "sha1"
+hash = "de3740c49c41a32c6034d2cdc817f3aea96b4bb1"
+
+[update]
+[update.curseforge]
+file-id = 8275090
+project-id = 1219053

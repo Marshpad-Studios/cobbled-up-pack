@@ -1,0 +1,8 @@
+name = "COBBLEVERSE-RCT-DP-v20"
+filename = "COBBLEVERSE-RCT-DP-v20.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/3e59be38bd26832ad01ba9d702047b69ff8d2d45"
+hash-format = "sha256"
+hash = "ca9efe3f64831a4f32ba398e2e0f6bf76a6ab5ce77f067acf5fa7f74053151d2"

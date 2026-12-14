@@ -1,0 +1,13 @@
+name = "Auto Third Person"
+filename = "auto_third_person-fabric-1.21.1-2.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6557/336/auto_third_person-fabric-1.21.1-2.2.jar"
+hash-format = "sha1"
+hash = "f356c101526a8b0cfd1e35d78a0676a897fd11aa"
+
+[update]
+[update.curseforge]
+file-id = 6557336
+project-id = 297818

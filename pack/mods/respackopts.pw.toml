@@ -1,0 +1,13 @@
+name = "Respackopts"
+filename = "respackopts-4.11.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5799/816/respackopts-4.11.3.jar"
+hash-format = "sha1"
+hash = "a83c7cd89fc2ac4326c45a2570cfbf8c40f4efa7"
+
+[update]
+[update.curseforge]
+file-id = 5799816
+project-id = 430090

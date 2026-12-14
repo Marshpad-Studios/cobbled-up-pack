@@ -1,0 +1,2499 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "pokemon_collections"
+	group: "5E84E813EF5D372C"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "cobblemon:great_ball"
+	}
+	id: "2A175307FB7F94C8"
+	images: [
+		{
+			height: 2.0d
+			id: "30804B101D4FF6AC"
+			image: "cobbledup:textures/quests/title_collections.png"
+			rotation: 0.0d
+			width: 12.7272d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			height: 0.7d
+			id: "4BF8CAB6271E6F12"
+			image: "cobbledup:textures/quests/every_type.png"
+			rotation: 0.0d
+			width: 3.55383d
+			x: -7.0d
+			y: 0.5999999999999996d
+		}
+		{
+			height: 0.7d
+			id: "4D82B69A3FB5C8F8"
+			image: "cobbledup:textures/quests/starters.png"
+			rotation: 0.0d
+			width: 2.90766d
+			x: 2.0d
+			y: 0.6d
+		}
+		{
+			height: 0.5d
+			id: "1C978292D7A2FC34"
+			image: "cobbledup:textures/quests/kanto_label_gold.png"
+			rotation: 0.0d
+			width: 1.3846d
+			x: -0.4d
+			y: 2.0d
+		}
+		{
+			height: 0.5d
+			id: "3663C8D18E7BF317"
+			image: "cobbledup:textures/quests/johto_label_gold.png"
+			rotation: 0.0d
+			width: 1.3846d
+			x: -0.4d
+			y: 3.5d
+		}
+		{
+			height: 0.5d
+			id: "7845244E4DD0AD71"
+			image: "cobbledup:textures/quests/hoenn_label_gold.png"
+			rotation: 0.0d
+			width: 1.3846d
+			x: -0.4d
+			y: 5.0d
+		}
+		{
+			height: 0.5d
+			id: "20D8468B27C58F9F"
+			image: "cobbledup:textures/quests/sinnoh_label_gold.png"
+			rotation: 0.0d
+			width: 1.6154d
+			x: -0.4d
+			y: 6.5d
+		}
+		{
+			height: 0.7d
+			id: "7849BE4D15BF90E3"
+			image: "cobbledup:textures/quests/eeveelutions.png"
+			rotation: 0.0d
+			width: 4.199999999999999d
+			x: 8.5d
+			y: 1.6d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:normal_gem"
+			}
+			id: "65FED561968D5B26"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "0631D2A9C6F17170"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_normal"
+					auto: "invisible"
+					criterion: ""
+					id: "599AAD6A4927652E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching a Normal-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "48B010CEF05302A7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "36F4EB314AB8B39A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "normal"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -7.0d
+			y: 1.7000000000000002d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:fire_gem"
+			}
+			id: "6FF685F652CD48D8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "27CCCBA4B74559F9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_fire"
+					auto: "invisible"
+					criterion: ""
+					id: "1875D60B5D3A497C"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching a Fire-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "3D94E545F10CE39F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1135D66AB2933525"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "fire"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.871333527025293d
+			y: 1.8990143514065028d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:water_gem"
+			}
+			id: "61CF5F9809690B1D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "60C2C4234CEEC5C4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_water"
+					auto: "invisible"
+					criterion: ""
+					id: "53A23990C4C9C2CF"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching a Water-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "118147F692640602"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "25642B4E9DED7593"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "water"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -4.87880088803442d
+			y: 2.4720533377073726d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:grass_gem"
+			}
+			id: "564B9082F4CC200E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "659FC83E0ECA9F4A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_grass"
+					auto: "invisible"
+					criterion: ""
+					id: "38867C1CE5D5E6D3"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching a Grass-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "25FED08716774DCD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "4FC1D0E9DE54300B"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "grass"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -4.142116167511352d
+			y: 3.3500000000000005d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:electric_gem"
+			}
+			id: "4A435471F03B5342"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "6AC2707780F9394E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_electric"
+					auto: "invisible"
+					criterion: ""
+					id: "41C804B03B8A6374"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching an Electric-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "7B218E65721FEB88"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "343D7207E0DC56C5"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "electric"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.750134415059714d
+			y: 4.42696101369913d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:ice_gem"
+			}
+			id: "1D42379EAA0B694C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "2B9A418D5DA76AEB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_ice"
+					auto: "invisible"
+					criterion: ""
+					id: "7EB376C837EF881A"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching an Ice-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "42617D69F86361CE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "3C0F7913C59C6F62"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "ice"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.750134415059714d
+			y: 5.57303898630087d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:fighting_gem"
+			}
+			id: "77DE1B4A73082F19"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "34CB752F2E5B192F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_fighting"
+					auto: "invisible"
+					criterion: ""
+					id: "7441A5D62CDD0CDE"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching a Fighting-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "245D97DF9D29DB88"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "2299EB92555B2B83"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "fighting"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -4.142116167511352d
+			y: 6.6499999999999995d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:poison_gem"
+			}
+			id: "14AD8EFEB599E364"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "1A705CC2869BF5B4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_poison"
+					auto: "invisible"
+					criterion: ""
+					id: "6E43492014EF80BA"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching a Poison-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "245BD5BFF694AEA9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "71812B7B17C156D6"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "poison"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -4.87880088803442d
+			y: 7.527946662292628d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:ground_gem"
+			}
+			id: "290298592C4C45C3"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "3B33369732EE1244"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_ground"
+					auto: "invisible"
+					criterion: ""
+					id: "745B4219DD24E7CC"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching a Ground-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "410EBDA23095CC78"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "39BD314794A40C6C"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "ground"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.871333527025293d
+			y: 8.100985648593497d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:flying_gem"
+			}
+			id: "1D21F6043E7C6491"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "32B6B0FCF1A07C7A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_flying"
+					auto: "invisible"
+					criterion: ""
+					id: "495A6B81D482B03D"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching a Flying-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "4A7DC2B2496D74A7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "28B49E9CB756009B"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "flying"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -7.0d
+			y: 8.3d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:psychic_gem"
+			}
+			id: "2ACD451D4A60B68B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "1C96339C706BBA96"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_psychic"
+					auto: "invisible"
+					criterion: ""
+					id: "6042A533610AD98B"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work catching a Psychic-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5D4764A2865664D1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "6A21B17810D2D131"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "psychic"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -8.128666472974707d
+			y: 8.100985648593497d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:bug_gem"
+			}
+			id: "277B60D6BF793B93"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "08ADE1C51218D76F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_bug"
+					auto: "invisible"
+					criterion: ""
+					id: "27788B43473BE993"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching a Bug-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "40BD640E07BA5318"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1F658E009E4C6728"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "bug"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -9.12119911196558d
+			y: 7.527946662292628d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:rock_gem"
+			}
+			id: "792056B407A75248"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "276BED23FE7AEEF0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_rock"
+					auto: "invisible"
+					criterion: ""
+					id: "6DCD53B51BF5EDBE"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching a Rock-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2792DF35FCB6F727"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "7DFB9311EFBAD3EE"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "rock"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -9.857883832488648d
+			y: 6.6499999999999995d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:ghost_gem"
+			}
+			id: "61A24A3372F42C76"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "4AE45E326250076F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_ghost"
+					auto: "invisible"
+					criterion: ""
+					id: "5ABD9D2DA5C94AFA"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, catching a Ghost-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "7D7F78BBD05BBD1B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "68E4EA0B161941C3"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "ghost"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -10.249865584940286d
+			y: 5.57303898630087d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:dragon_gem"
+			}
+			id: "14E5BB594AE61B9E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "1B18A044AB430A4F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_dragon"
+					auto: "invisible"
+					criterion: ""
+					id: "76BE462955A28D2E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, catching a Dragon-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3C5E9C0FA587A25C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "190DEE87640759AB"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "dragon"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -10.249865584940286d
+			y: 4.426961013699129d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:dark_gem"
+			}
+			id: "212C42A23798EA76"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "2081F026F1C034AA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_dark"
+					auto: "invisible"
+					criterion: ""
+					id: "3A826D8D92AA0F78"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work catching a Dark-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2314CD925FDB23A6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "602951999C129B5C"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "dark"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -9.857883832488646d
+			y: 3.3499999999999996d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:steel_gem"
+			}
+			id: "1945FAE60831E07E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "3CCD0C8E81F6851E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_steel"
+					auto: "invisible"
+					criterion: ""
+					id: "2C22BE88CF953736"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching a Steel-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "2CC824A64920A1DB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "128236A130D57F05"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "steel"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -9.12119911196558d
+			y: 2.472053337707373d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:fairy_gem"
+			}
+			id: "49CB447CC0885D22"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "49BA54121F22E53D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_fairy"
+					auto: "invisible"
+					criterion: ""
+					id: "2676EF2AC23EE696"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching a Fairy-type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "1D92A3A222179C77"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "32DC87D36C08F421"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "fairy"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -8.128666472974706d
+			y: 1.8990143514065023d
+		}
+		{
+			dependencies: [
+				"65FED561968D5B26"
+				"6FF685F652CD48D8"
+				"61CF5F9809690B1D"
+				"564B9082F4CC200E"
+				"4A435471F03B5342"
+				"1D42379EAA0B694C"
+				"77DE1B4A73082F19"
+				"14AD8EFEB599E364"
+				"290298592C4C45C3"
+				"1D21F6043E7C6491"
+				"2ACD451D4A60B68B"
+				"277B60D6BF793B93"
+				"792056B407A75248"
+				"61A24A3372F42C76"
+				"14E5BB594AE61B9E"
+				"212C42A23798EA76"
+				"1945FAE60831E07E"
+				"49CB447CC0885D22"
+			]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:master_ball"
+			}
+			id: "219805D64E4C3A5E"
+			rewards: [
+				{
+					id: "180935BC60BEB770"
+					item: {
+						count: 1
+						id: "cobblemon:master_ball"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/type_master"
+					auto: "invisible"
+					criterion: ""
+					id: "23D7A0B4C7CEAEEA"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, catching a Pokémon of every type!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Master Ball\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "6D09CCAF75C1711C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "78C4C10C8D60DD80"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:bulbasaur"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2B09EDB18F15BE61"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "275EF9FD9E9A4676"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_bulbasaur"
+					auto: "invisible"
+					criterion: ""
+					id: "2A7C7C830E0E9A15"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, catching Bulbasaur!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "13299B4471942C25"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "317397BBF15F61DA"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:bulbasaur"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 1.3d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:charmander"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2E33B50E07390F23"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "58E12D4CC5765165"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_charmander"
+					auto: "invisible"
+					criterion: ""
+					id: "261A66C288AA57C9"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching Charmander!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "4B46C75FE5C0027E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "29D023531F27FE79"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:charmander"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 2.55d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:squirtle"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "32CA22834248D093"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "5758733879346641"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_squirtle"
+					auto: "invisible"
+					criterion: ""
+					id: "18BFDC556B8FFA0E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done catching Squirtle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "315FCAA45133935A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "441B1273F8F351E9"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:squirtle"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.8d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:chikorita"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3AEC18BDC11DE203"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "7097180A26C891DB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_chikorita"
+					auto: "invisible"
+					criterion: ""
+					id: "2F9EDA339D85D375"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, catching Chikorita!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "5F23337059D3C295"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "70208C9F44F4354E"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:chikorita"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 1.3d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:cyndaquil"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "39A88706BE3A7B9C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "2F96BF8CE2E12F02"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_cyndaquil"
+					auto: "invisible"
+					criterion: ""
+					id: "611DB656232DEB45"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching Cyndaquil!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "758836C05DF0FBE2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1C30502124A7B4D0"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:cyndaquil"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 2.55d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:totodile"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2896B0E6FEED5105"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "7D3996D686BC165C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_totodile"
+					auto: "invisible"
+					criterion: ""
+					id: "2CE6FA7F59AA736E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Totodile!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1B0B960EE2E37B33"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "6A99E9A85815E465"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:totodile"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.8d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:treecko"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "724798C0B5637E47"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "0BE836ED6DDC1BBB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_treecko"
+					auto: "invisible"
+					criterion: ""
+					id: "497DF1940C708084"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching Treecko!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "63E5847227A1F805"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "7C15E5248DBF783E"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:treecko"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 1.3d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:torchic"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7921D117E217C8B1"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "5151279319F84477"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_torchic"
+					auto: "invisible"
+					criterion: ""
+					id: "19DA9AEBA37A063B"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work catching Torchic!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "57323E147408E360"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "3968C3FBEE32EEED"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:torchic"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 2.55d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:mudkip"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "38C9D8CC2EC109A2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "1D32DD67FFDB60B3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_mudkip"
+					auto: "invisible"
+					criterion: ""
+					id: "3EFB27D961B75BD2"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching Mudkip!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "2B085ED6CD95CE92"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "7B072DC9D8D58A0B"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:mudkip"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.8d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:turtwig"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "52B5F8AD66C638D9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "06A1B6B1DA5589A5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_turtwig"
+					auto: "invisible"
+					criterion: ""
+					id: "43D41012B045AD2A"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching Turtwig!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "13D4836D8FF79428"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "10C7CDEC95ACA44D"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:turtwig"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 1.3d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:chimchar"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2644862EA6817860"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "15F282FC26748642"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_chimchar"
+					auto: "invisible"
+					criterion: ""
+					id: "35E594273E4F8CC9"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done catching Chimchar!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "297B855CF870B5CA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "57123717B80A0604"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:chimchar"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 2.55d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:piplup"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7AA387B7916E8601"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "400E3411E18D1E51"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/starter_piplup"
+					auto: "invisible"
+					criterion: ""
+					id: "4AEB56CBCD3708E5"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done catching Piplup!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "6CA593BA3307A919"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "3E650FB1CD7D28A6"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:piplup"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.8d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:eevee"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7F085276E3E63BF6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "3206C305BC1BAA72"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/eevee"
+					auto: "invisible"
+					criterion: ""
+					id: "2B5014B2A5F84731"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching an Eevee!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "778A515CB97F9131"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "12F848EBB12A8536"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:eevee"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 8.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7F085276E3E63BF6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:vaporeon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "6F04D8996D478F68"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "4F6E6716DD95BDF9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/ev_vaporeon"
+					auto: "invisible"
+					criterion: ""
+					id: "2936833168207BBC"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job obtaining Vaporeon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "5081AA5DC2CA0F8E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "evolve_into"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "4051B2AC55CBE01A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:vaporeon"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 8.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["7F085276E3E63BF6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:jolteon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "281E542721657024"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "6E3C351121DCE474"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/ev_jolteon"
+					auto: "invisible"
+					criterion: ""
+					id: "1C5B7A4E89384760"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done obtaining Jolteon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "73E00CCFBCCDBAC6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "evolve_into"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "454EF2DAE022DE9C"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:jolteon"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 10.12634559672906d
+			y: 3.3736544032709412d
+		}
+		{
+			dependencies: ["7F085276E3E63BF6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:flareon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4A25C5E4F0E91178"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "114A78BB9DE9C383"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/ev_flareon"
+					auto: "invisible"
+					criterion: ""
+					id: "6DD649D0E9A5EE15"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done obtaining Flareon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3C6418604E29B28D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "evolve_into"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "162E0ADD1BA65045"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:flareon"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 10.8d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7F085276E3E63BF6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:espeon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3C39A3BB1FB0F8ED"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "00C0C2DCAD04CDCC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/ev_espeon"
+					auto: "invisible"
+					criterion: ""
+					id: "4A89655E4D86D8F1"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, obtaining Espeon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2D0BE5992A0744B5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "evolve_into"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "16D48059C8476CA1"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:espeon"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 10.12634559672906d
+			y: 6.626345596729059d
+		}
+		{
+			dependencies: ["7F085276E3E63BF6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:umbreon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "292E8F4521A9ACAD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "3E22DE0AD21F13F8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/ev_umbreon"
+					auto: "invisible"
+					criterion: ""
+					id: "77978CB82EE859D2"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, obtaining Umbreon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "63167A8BFF42BCFC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "evolve_into"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1DB7EDC9A3335218"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:umbreon"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 8.5d
+			y: 7.3d
+		}
+		{
+			dependencies: ["7F085276E3E63BF6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:leafeon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1A247A8D9716DA67"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "77E844E5324A62DC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/ev_leafeon"
+					auto: "invisible"
+					criterion: ""
+					id: "2743E03FF3E91E7C"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, obtaining Leafeon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "24509E51C92B41BA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "evolve_into"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "72C6708488353168"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:leafeon"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 6.873654403270941d
+			y: 6.62634559672906d
+		}
+		{
+			dependencies: ["7F085276E3E63BF6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:glaceon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "6399D7BCCDEFDC9A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "27CE57FE50A2F279"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/ev_glaceon"
+					auto: "invisible"
+					criterion: ""
+					id: "782CB839D5EF18AD"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work obtaining Glaceon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "56B84EA4A279947A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "evolve_into"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "643F3706F1329774"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:glaceon"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 6.2d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7F085276E3E63BF6"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:sylveon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3980FBD0943D8095"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "1300F2C807683A8B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_collections/ev_sylveon"
+					auto: "invisible"
+					criterion: ""
+					id: "17908ABCF293015E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work obtaining Sylveon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "27EE23FD7F885D5A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "evolve_into"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "4987AB75D2C068C4"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:sylveon"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 6.87365440327094d
+			y: 3.3736544032709412d
+		}
+	]
+}

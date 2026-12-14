@@ -1,0 +1,45 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1793849428825
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:9a1b3673-9050-43ca-9ad2-a4b9f29d3107-1793849429288] = [groups:][instances:]
+}
+
+menu_background {
+  instance_identifier = a3cf89e8-d949-4382-882a-4b3518e3c47b-1793849429289
+  background_type = color_fancymenu
+  show_background = true
+  color = #00000000
+}
+
+scroll_list_customization {
+  apply_vanilla_background_blur = false
+  show_screen_background_overlay_on_custom_background = false
+}
+
+layout_action_executable_blocks {
+}
+vanilla_button {
+  button_element_executable_block_identifier = a800b940-e60c-40d6-9ab4-4cbf72cea965-1793849429285
+  [executable_block:a800b940-e60c-40d6-9ab4-4cbf72cea965-1793849429285][type:generic] = [executables:]
+  widget_active_state_requirement_container_identifier = 39662c92-e34b-412e-ae8d-722a68225f22-1793849429286
+  [loading_requirement_container_meta:39662c92-e34b-412e-ae8d-722a68225f22-1793849429286] = [groups:][instances:]
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  anchor_point = vanilla
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  element_loading_requirement_container_identifier = fa1df35f-c022-4ba7-93b5-8b6fdcb3a22d-1793849429287
+  [loading_requirement_container_meta:fa1df35f-c022-4ba7-93b5-8b6fdcb3a22d-1793849429287] = [groups:][instances:]
+  is_hidden = true
+  automated_button_clicks = 0
+}

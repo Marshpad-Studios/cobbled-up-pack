@@ -1,0 +1,13 @@
+name = "Cobblemon Pasture Loot"
+filename = "pastureLoot-1.0.5+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7893/511/pastureLoot-1.0.5%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "cc6bbf60b6a08d5b4f5c6416aa0279d92f761c73"
+
+[update]
+[update.curseforge]
+file-id = 7893511
+project-id = 1507970

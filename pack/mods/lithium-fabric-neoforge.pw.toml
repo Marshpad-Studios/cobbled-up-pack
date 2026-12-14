@@ -1,0 +1,13 @@
+name = "Lithium (Fabric/NeoForge)"
+filename = "lithium-fabric-0.15.4+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8330/364/lithium-fabric-0.15.4%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "7d82a004403b7780d4443d8e40361a55cfd0ae63"
+
+[update]
+[update.curseforge]
+file-id = 8330364
+project-id = 360438

@@ -1,0 +1,197 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_17_returning_knight"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:iron_sword"
+	}
+	id: "359A56F0A04A0CE7"
+	images: [ ]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["08D8DC6E7BCEDF97"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "45087B47627DEB3F"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_17_returning_knight/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "068980FFBE058590"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "1DA7686520ADDFB7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "79B03CDD309D55CA"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/solar_creeper/cleared"
+				criterion: ""
+				id: "2D777053C03DC425"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["79B03CDD309D55CA"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "134B81E6B6E79DB9"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/returning_knight/briefed"
+				criterion: ""
+				id: "0E3492022A90B5AB"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["134B81E6B6E79DB9"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "0B4791AD2B8DEE09"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "30956F6599F5641E"
+					type: "custom"
+				}
+				{
+					id: "07CFF1AD36C23E86"
+					type: "custom"
+				}
+				{
+					id: "68470C4833D9E14B"
+					type: "custom"
+				}
+				{
+					id: "5B6B54D1E7D582CA"
+					type: "custom"
+				}
+				{
+					id: "71F087AE66105C73"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["0B4791AD2B8DEE09"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "6CB94E96D8F1AD36"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "29B5F7B5C8889A24"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_17_returning_knight/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "06F42007E6CA30F5"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/returning_knight/open"
+				criterion: ""
+				id: "408DB0A0D6283C67"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["6CB94E96D8F1AD36"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "00E507CB6EDBB9C6"
+			rewards: [
+				{
+					count: 7
+					id: "7D89820669F5B6C5"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "170B0803C6ED4916"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "50191BC59A63B2C0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Returning Knight!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"7 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "432A1CDBE72C203A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/returning_knight/cleared"
+				criterion: ""
+				id: "50F0EFFC60B6108D"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

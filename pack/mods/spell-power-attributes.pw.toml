@@ -1,0 +1,13 @@
+name = "Spell Power Attributes"
+filename = "spell_power-fabric-1.6.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8634/88/spell_power-fabric-1.6.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "8d8b356d56aa63b29701ab256e113bb720f9cea1"
+
+[update]
+[update.curseforge]
+file-id = 8634088
+project-id = 771265

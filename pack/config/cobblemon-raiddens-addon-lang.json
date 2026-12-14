@@ -1,0 +1,12 @@
+{
+  "screen.raidcinematic.team.title": "Prepare Raid",
+  "screen.raidcinematic.team.boss_label": "RAID BOSS",
+  "screen.raidcinematic.team.tiers": "TIERS",
+  "screen.raidcinematic.team.select": "Choose your team",
+  "screen.raidcinematic.team.rules.party": "Up to %s Pokémon",
+  "screen.raidcinematic.team.rules.lives": "%s faint allowed",
+  "screen.raidcinematic.team.rules.lives_shared": "%s faints (shared)",
+  "screen.raidcinematic.team.players": "%s/%s players",
+  "screen.raidcinematic.team.start": "Start Raid",
+  "screen.raidcinematic.team.leave": "Leave"
+}

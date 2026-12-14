@@ -1,0 +1,13 @@
+name = "CobbleDollars [Cobblemon Addon]"
+filename = "CobbleDollars-fabric-2.0.0+Beta-5.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6604/561/CobbleDollars-fabric-2.0.0%2BBeta-5.1%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "48a2a30fb22e088ca9357fc95bdb4247ddc80b17"
+
+[update]
+[update.curseforge]
+file-id = 6604561
+project-id = 859232

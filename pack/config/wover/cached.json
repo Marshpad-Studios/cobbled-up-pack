@@ -1,0 +1,8 @@
+{
+  "create_version": "30.4.0",
+  "version": {
+    "last_check_date": "2026-12-11T06:33:08.862850600Z",
+    "last_json": "eyJtYyI6IjEuMjEuMSIsImxvYWRlciI6ImZhYnJpYyIsIm1vZHMiOlt7Im4iOiJ3b3ZlciIsInYiOiIyMS4wLjEzIn0seyJuIjoiYmNsaWIiLCJ2IjoiMjEuMC4xMyJ9LHsibiI6ImJldHRlcmVuZCIsInYiOiIyMS4wLjExIn0seyJuIjoiYmV0dGVybmV0aGVyIiwidiI6IjIxLjAuMTEifSx7Im4iOiJ3dW5kZXJyZWljaCIsInYiOiIyMS4wLjQifV19"
+  },
+  "modify_version": "30.4.0"
+}

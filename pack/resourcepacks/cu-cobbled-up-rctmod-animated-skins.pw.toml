@@ -1,0 +1,8 @@
+name = "Cobbled Up - RCTmod Animated Skins"
+filename = "Cobbled Up - RCTmod Animated Skins.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/a5a28e9c33f6dc217f275e7eafb0bd49f13a7379"
+hash-format = "sha256"
+hash = "2cec17def69ce520b07fab67eea8c51a94a410a981d50ca4673e463453530e7b"

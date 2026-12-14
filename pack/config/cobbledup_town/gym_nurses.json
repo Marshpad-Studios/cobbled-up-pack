@@ -1,0 +1,7 @@
+{
+  "_comment": "Gym Nurse in every gym (heals + sells potions/battle items). enabled: on/off. min/max_distance: how far from the leader's spawner she stands. pinned: trainer id -> [dx, dy, dz, yaw] from the spawner block, to fix one gym by hand.",
+  "enabled": true,
+  "min_distance": 3,
+  "max_distance": 7,
+  "pinned": {}
+}

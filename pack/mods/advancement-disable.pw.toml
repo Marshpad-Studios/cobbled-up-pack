@@ -1,0 +1,13 @@
+name = "Advancement Disable"
+filename = "advancementdisable-fabric-1.0.1+1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5510/149/advancementdisable-fabric-1.0.1%2B1.21.jar"
+hash-format = "sha1"
+hash = "8bff07c3254e04ed4926051684f3af92151c650f"
+
+[update]
+[update.curseforge]
+file-id = 5510149
+project-id = 1055905

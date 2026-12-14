@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_14_starlight_golem"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:copper_bulb"
+	}
+	id: "565C6ADA9A211CD4"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1F8A4C4EDCA86E79"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:copper_bulb"
+			}
+			id: "4BFD6C724560E9BB"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_14_starlight_golem/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "1A4D09E9227B4D11"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "48E5F63E3E7D0EE2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "616C0958F111D81B"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/warden/cleared"
+				criterion: ""
+				id: "192C491BC6652CC0"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["616C0958F111D81B"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4667E114EAFED361"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/starlight_golem/briefed"
+				criterion: ""
+				id: "2D5D6BD72966190E"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["4667E114EAFED361"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "513942D68F0B4E16"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "596FB858ED8CE850"
+					type: "custom"
+				}
+				{
+					id: "013E11D7563D719E"
+					type: "custom"
+				}
+				{
+					id: "6BEED38DB05292E6"
+					type: "custom"
+				}
+				{
+					id: "06265C07D30CCC05"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["513942D68F0B4E16"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "107A31007B5BB690"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "156CE4F6081F3825"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_14_starlight_golem/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "4D63360F05A118F3"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/starlight_golem/open"
+				criterion: ""
+				id: "5072AAE3790801ED"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["107A31007B5BB690"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:copper_bulb"
+			}
+			id: "6EC7A6775EFFE2AC"
+			rewards: [
+				{
+					count: 6
+					id: "4D9D95C50700E101"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6D74B11AFD14453A"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "0C8641413F77ED02"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Starlight Golem!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"6 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "64DEA99A3A381C45"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/starlight_golem/cleared"
+				criterion: ""
+				id: "3845A6861856B2F2"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

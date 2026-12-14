@@ -1,0 +1,13 @@
+name = "Accessories"
+filename = "accessories-fabric-1.1.0-beta.53+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7583/323/accessories-fabric-1.1.0-beta.53%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "fa0b11de088893bb14aff945d0e8efdee165457b"
+
+[update]
+[update.curseforge]
+file-id = 7583323
+project-id = 938917

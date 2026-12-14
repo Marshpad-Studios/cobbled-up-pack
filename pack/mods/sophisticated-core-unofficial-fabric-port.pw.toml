@@ -1,0 +1,13 @@
+name = "Sophisticated Core (Unofficial Fabric port)"
+filename = "sophisticatedcore-1.21.1-1.2.9.21.168.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7344/653/sophisticatedcore-1.21.1-1.2.9.21.168.jar"
+hash-format = "sha1"
+hash = "857b3862af8a55b635c2f3b03ad92b2e3f3dfdeb"
+
+[update]
+[update.curseforge]
+file-id = 7344653
+project-id = 979317

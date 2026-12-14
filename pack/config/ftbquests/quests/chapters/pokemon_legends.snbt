@@ -1,0 +1,2161 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pokemon_legends"
+	group: "5E84E813EF5D372C"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "cobblemon:master_ball"
+	}
+	id: "6F327FCEFCD571E4"
+	images: [
+		{
+			height: 2.0d
+			id: "3679324E2BF2CD32"
+			image: "cobbledup:textures/quests/title_legends.png"
+			rotation: 0.0d
+			width: 8.3636d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependency: "27CB3F0A8AF0260C"
+			height: 0.7d
+			id: "5070C71E8F864A8C"
+			image: "cobbledup:textures/quests/kanto.png"
+			rotation: 0.0d
+			width: 1.93844d
+			x: 0.0d
+			y: 1.2d
+		}
+		{
+			dependency: "334F3A4AB31B039F"
+			height: 0.7d
+			id: "0ED994556F1AA4EA"
+			image: "cobbledup:textures/quests/johto.png"
+			rotation: 0.0d
+			width: 1.93844d
+			x: 0.0d
+			y: 4.1d
+		}
+		{
+			dependency: "36558B7A88827E34"
+			height: 0.7d
+			id: "5BE1F992FF3584A7"
+			image: "cobbledup:textures/quests/hoenn.png"
+			rotation: 0.0d
+			width: 1.93844d
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependency: "37EA04C719A08D94"
+			height: 0.7d
+			id: "4650353A10B51157"
+			image: "cobbledup:textures/quests/sinnoh.png"
+			rotation: 0.0d
+			width: 2.26156d
+			x: 0.0d
+			y: 11.4d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"27CB3F0A8AF0260C"
+				"334F3A4AB31B039F"
+				"36558B7A88827E34"
+				"37EA04C719A08D94"
+			]
+			dependency_requirement: "one_completed"
+			disable_toast: true
+			icon: {
+				id: "cobblemon:master_ball"
+			}
+			id: "3759042577304748"
+			rewards: [{
+				advancement: "cobbledup:pokemon/pokemon_legends/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "5ED5F2BC1F0A513C"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "164D452349DF4259"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: [
+				"27CB3F0A8AF0260C"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:articuno"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "75E157E35BA5AE36"
+			rewards: [
+				{
+					count: 3
+					id: "3A3D7E0514230418"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "2CACB6F7DE781D98"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching Articuno, the Legendary Ice Bird!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "55C3E8DD45AD6557"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/articuno/caught"
+				criterion: ""
+				id: "210E49EF424366BE"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"27CB3F0A8AF0260C"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:zapdos"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7D7867DC12C326DD"
+			rewards: [
+				{
+					count: 3
+					id: "4995E118D5B3E906"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "61D1E3992A89BE09"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Zapdos, the Legendary Thunder Bird!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1B9BF317648A8A39"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/zapdos/caught"
+				criterion: ""
+				id: "57B7BD02EBA0FE13"
+				type: "advancement"
+			}]
+			x: -2.4d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"27CB3F0A8AF0260C"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:moltres"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5F552F3BB85547E9"
+			rewards: [
+				{
+					count: 3
+					id: "52C3B4CCF5717B85"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "705D58E743AF0C69"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Moltres, the Legendary Fire Bird!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7C35C568A7952F71"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/moltres/caught"
+				criterion: ""
+				id: "7639A73163332B79"
+				type: "advancement"
+			}]
+			x: -0.8d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"27CB3F0A8AF0260C"
+				"3759042577304748"
+			]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:mew"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "687E46827FCD4472"
+			rewards: [
+				{
+					count: 3
+					id: "566C5F1C47FEFE2E"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "64E7F803A8653B40"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching Mew!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "76BA4A9D0646DC7E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/mew/caught"
+				criterion: ""
+				id: "2AB2BBDFF936C45D"
+				type: "advancement"
+			}]
+			x: 0.8d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"27CB3F0A8AF0260C"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "lumymon:ancient_dna"
+			}
+			id: "2839DCEBC4F777E3"
+			rewards: [
+				{
+					count: 3
+					id: "6E2A459CEC43774A"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job claiming the essence of the Ancestor of all Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "3543C360F47CCECC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:item/obtain_mew_dna"
+				criterion: ""
+				id: "50190F9C588B8F36"
+				type: "advancement"
+			}]
+			x: 2.4d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2839DCEBC4F777E3"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:mewtwo"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2946299D5CC36632"
+			rewards: [
+				{
+					count: 3
+					id: "2CFA0C6AD5619A76"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "1CDF83E92BD14576"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going reviving Mewtwo!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "369BFBE77A9ED0F3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/legend/mewtwo_cloned"
+				criterion: ""
+				id: "501025CA796C13BF"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"334F3A4AB31B039F"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:lugia"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "65A816E894C74C20"
+			rewards: [
+				{
+					count: 3
+					id: "273050D05B45BC4A"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "6F35234333FAB0BB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work catching Lugia, the Guardian of the Seas!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "53A60D2CB6E45207"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/lugia/caught"
+				criterion: ""
+				id: "72CA75198518E53A"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 5.3999999999999995d
+		}
+		{
+			dependencies: [
+				"334F3A4AB31B039F"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:hooh"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1A15F72A051937C2"
+			rewards: [
+				{
+					count: 3
+					id: "533400A33F6416FA"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "68D7F95FF983E5D4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching Ho-Oh, the Guardian of the Skies!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "6147F6166750D03F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/hooh/caught"
+				criterion: ""
+				id: "293C76877ECD6BCD"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 5.3999999999999995d
+		}
+		{
+			dependencies: [
+				"334F3A4AB31B039F"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:celebi"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5D0BD0FAB00E41DD"
+			rewards: [
+				{
+					count: 3
+					id: "146916205CA36EC8"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "09479E72495D5090"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Celebi!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "562AFB301BCA6B47"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/celebi/caught"
+				criterion: ""
+				id: "353661B6FA75523E"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 5.3999999999999995d
+		}
+		{
+			dependencies: [
+				"36558B7A88827E34"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:groudon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "17F2B0F2F3A888D1"
+			rewards: [
+				{
+					count: 3
+					id: "4E05B3B48D4E13DC"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "6022F999CF01A22C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching Groudon, the Creator of Continents!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "246F377B84F1AA1E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/groudon/caught"
+				criterion: ""
+				id: "3D9C5973BA97F931"
+				type: "advancement"
+			}]
+			x: -6.4d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"36558B7A88827E34"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:kyogre"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7F0F8AC94E91CBBF"
+			rewards: [
+				{
+					count: 3
+					id: "7DD6D9C14175F414"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "222840927AD8BEFD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Kyogre, the Creator of Oceans!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "6643195A899F1618"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/kyogre/caught"
+				criterion: ""
+				id: "60FF7FF85952FEDF"
+				type: "advancement"
+			}]
+			x: -4.800000000000001d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"36558B7A88827E34"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:rayquaza"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2EBE5723A3796DB9"
+			rewards: [
+				{
+					count: 3
+					id: "4BEDEDF3A105FFFC"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "144AB7C210B82429"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching Mega Rayquaza on the top of Sky Pillar!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "5C1CCFEFBE2BFA33"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbleverse:pokemon/catch_rayquaza_mega"
+				criterion: ""
+				id: "103BB9B73873CD88"
+				type: "advancement"
+			}]
+			x: -3.2d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"36558B7A88827E34"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:regirock"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5CC272910D36FB7A"
+			rewards: [
+				{
+					count: 3
+					id: "7E6CD51BF4D621DB"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "15B25D4973C7D07C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done catching Regirock, the Rock Peak Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "2E7D27BF816AB72E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/regirock/caught"
+				criterion: ""
+				id: "30A229192A3BF322"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"36558B7A88827E34"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:regice"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4D65B0C8629D98BA"
+			rewards: [
+				{
+					count: 3
+					id: "3110E58DBCF87D66"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "4FE0D26087470D0F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Regice, the Iceberg Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "1C428FAD7DD79A65"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/regice/caught"
+				criterion: ""
+				id: "485187D475E7A03C"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"36558B7A88827E34"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:registeel"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "10A67E7918EFB36E"
+			rewards: [
+				{
+					count: 3
+					id: "2B749EF63D1166E4"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "6061535D176D9C8A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Registeel, the Iron Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "656FB6189A0E4A59"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/registeel/caught"
+				criterion: ""
+				id: "237B1368B10A763F"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"36558B7A88827E34"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:latias"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "62F4696CF8BE9E3E"
+			rewards: [
+				{
+					count: 3
+					id: "2174FD729B51C143"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "72ECBF940360F40D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Latias, the Female Eon Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2FE78451B6752202"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/latias/caught"
+				criterion: ""
+				id: "25031179F50F74C5"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"36558B7A88827E34"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:latios"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2A7DC9D5BBEC3602"
+			rewards: [
+				{
+					count: 3
+					id: "322E4EB3D736B1B9"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "06D8F911D5968EC9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching Latios, the Male Eon Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "2880404D428CFAF2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/latios/caught"
+				criterion: ""
+				id: "75A5743D05B26053"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"36558B7A88827E34"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:jirachi"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4E6BE9BDC759B8D2"
+			rewards: [
+				{
+					count: 3
+					id: "43457B2FD775B1BF"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "5AE45C176D87F498"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work summoning Jirachi at its Shrine with the Melodic Tape (Vol.1) and catching it!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "492AA3B5A8AED9AF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/jirachi/caught"
+				criterion: ""
+				id: "2F6A84933AF8B2CD"
+				type: "advancement"
+			}]
+			x: 6.4d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"36558B7A88827E34"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:deoxys"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7D35D8902FE077E9"
+			rewards: [
+				{
+					count: 3
+					id: "1531F029369C0196"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "39A9BC8975250C92"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, finding its Meteorite and catching Deoxys!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "64D3C7AC44C4A0E8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/deoxys/caught"
+				criterion: ""
+				id: "649CE3811B2B3552"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 9.8d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:uxie"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "10EB13E593CF9748"
+			rewards: [
+				{
+					count: 3
+					id: "2F24A95C79AB3F69"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "05834E6027B9B5F3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching Uxie!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5C468F9EE0C1D6B6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/uxie/caught"
+				criterion: ""
+				id: "177C23487181E4F5"
+				type: "advancement"
+			}]
+			x: -6.4d
+			y: 12.700000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:mesprit"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "241D213D712398C4"
+			rewards: [
+				{
+					count: 3
+					id: "7E53C108A87355C4"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "56DFC18333D47802"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching Mesprit!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3BC205E71E8C0D60"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/mesprit/caught"
+				criterion: ""
+				id: "3FEE7A1542EAA5BC"
+				type: "advancement"
+			}]
+			x: -4.800000000000001d
+			y: 12.700000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:azelf"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "48CDB516CFE448E8"
+			rewards: [
+				{
+					count: 3
+					id: "1AF7B0BC73DDE2E8"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "029D713F5D6587DE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, catching Azelf!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "25FF7577AD975E59"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/azelf/caught"
+				criterion: ""
+				id: "3110FA53477D4764"
+				type: "advancement"
+			}]
+			x: -3.2d
+			y: 12.700000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:dialga"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4ED7577A1515EF89"
+			rewards: [
+				{
+					count: 3
+					id: "382D1A5C3320AF68"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "34D04C2DC90E617C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching Dialga!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "4C846712152B42CB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/dialga/caught"
+				criterion: ""
+				id: "528C287FBCF664E6"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 12.700000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:palkia"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "457B5115AB538923"
+			rewards: [
+				{
+					count: 3
+					id: "2114137A73FB7CE0"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "4453867BFA1BF01E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching Palkia!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1D2605EDDE0AAC07"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/palkia/caught"
+				criterion: ""
+				id: "4B52F99DC5CAF63F"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 12.700000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:giratina"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "44A73A51910F0292"
+			rewards: [
+				{
+					count: 3
+					id: "589D1DB97D1FAFFD"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "44EA426260AF0EA7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Giratina!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "3CAC3ABC0CAB28B0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/giratina/caught"
+				criterion: ""
+				id: "374B024D634422EF"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 12.700000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:heatran"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "38B0270BD9FB3CA3"
+			rewards: [
+				{
+					count: 3
+					id: "389A107AB2549147"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "73AC8F11FA213D12"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching Heatran!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "6BF94C1F016A934E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/heatran/caught"
+				criterion: ""
+				id: "2AD564CDC06AFDAB"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: 12.700000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:cresselia"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "4D808D710351608E"
+			rewards: [
+				{
+					count: 3
+					id: "1396F6A4680194D9"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "311C6FCF2F27A5D7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching Cresselia!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "5769FFB6BEDE2659"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/cresselia/caught"
+				criterion: ""
+				id: "209E9A1DC9AE931F"
+				type: "advancement"
+			}]
+			x: 4.800000000000001d
+			y: 12.700000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:darkrai"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3F22FCA8F9DC0528"
+			rewards: [
+				{
+					count: 3
+					id: "72AFDD2A846959CA"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "7F4DE463039D6753"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Darkrai!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "685DC4188107D477"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/darkrai/caught"
+				criterion: ""
+				id: "140A2CBE493EEE77"
+				type: "advancement"
+			}]
+			x: 6.4d
+			y: 12.700000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:shaymin"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "6F21E33CDD2496D9"
+			rewards: [
+				{
+					count: 3
+					id: "55C8C00E1CDCCE3B"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "043BF9A7255EC8FD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done catching Shaymin!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "5CB2A5A226D2590B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/shaymin/caught"
+				criterion: ""
+				id: "2311534F03BFFD47"
+				type: "advancement"
+			}]
+			x: -5.6000000000000005d
+			y: 14.200000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:regigigas"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "40D319F79AFC22A5"
+			rewards: [
+				{
+					count: 3
+					id: "4DA3C0DB34F5DF2E"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "4619B1E703584D21"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching Regigigas!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "7D86D2E5C83A2E96"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/regigigas/caught"
+				criterion: ""
+				id: "2F56100C2CEA5449"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 14.200000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:regieleki"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "15510C68849AA30F"
+			rewards: [
+				{
+					count: 3
+					id: "6C1B81E635A5068B"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "6B7924E12F990194"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching Regieleki!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2EAA0A1CF14A2618"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/regieleki/caught"
+				criterion: ""
+				id: "56C4D55B36419B1C"
+				type: "advancement"
+			}]
+			x: -2.4000000000000004d
+			y: 14.200000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:regidrago"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "61D7E8F20A76A8A3"
+			rewards: [
+				{
+					count: 3
+					id: "214E5209C0F4E373"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "69AA93566762EFD9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Regidrago!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "6263E8CB1CF124A5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/regidrago/caught"
+				criterion: ""
+				id: "289027B78F7FDBAD"
+				type: "advancement"
+			}]
+			x: -0.8d
+			y: 14.200000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobbreeding:version": "2.0.3"
+				}
+				id: "cobbreeding:manaphy_egg"
+			}
+			id: "19092E3593E0D14D"
+			rewards: [
+				{
+					count: 3
+					id: "40A4D12FBDA9223E"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work obtaining the rare Manaphy Egg!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "6CBC12413E58ED02"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:item/obtain_manaphy_egg"
+				criterion: ""
+				id: "13E0DB74E8DCC8B2"
+				type: "advancement"
+			}]
+			x: 0.8d
+			y: 14.200000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:phione"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1FD5F45904A30D86"
+			rewards: [
+				{
+					count: 3
+					id: "4342C6065DA481B8"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done hatching Phione from an egg and welcome it to your team!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2A419B2462A73190"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:pokemon/hatch_phione"
+				criterion: ""
+				id: "6CA9488C06232887"
+				type: "advancement"
+			}]
+			x: 2.4000000000000004d
+			y: 14.200000000000001d
+		}
+		{
+			dependencies: [
+				"37EA04C719A08D94"
+				"3759042577304748"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "lumymon:azure_flute"
+			}
+			id: "7ABE2C210062A30D"
+			rewards: [
+				{
+					count: 3
+					id: "5E4105F7C4903EEC"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work forging the Azure Flute!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5FDCD9A862BBFB58"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbleverse:item/craft_azure_flute"
+				criterion: ""
+				id: "6A923DFA3390E85E"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 14.200000000000001d
+		}
+		{
+			dependencies: ["7ABE2C210062A30D"]
+			disable_toast: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:arceus"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "2AD3B3DA799C601B"
+			rewards: [
+				{
+					count: 3
+					id: "6302AFB396BA53C3"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "0BD02DA4BC8F5A69"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Arceus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "66D51F66BE6DAF92"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/arceus/caught"
+				criterion: ""
+				id: "658E124A1094337D"
+				type: "advancement"
+			}]
+			x: 5.6000000000000005d
+			y: 14.200000000000001d
+		}
+		{
+			dependencies: ["3759042577304748"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:keldeo"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3DC78AB51AD1F9E0"
+			rewards: [
+				{
+					count: 3
+					id: "484B0019AC451494"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/legendary"
+					id: "4B4B9F3DDF25D2DA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work catching Keldeo, the young swordsman!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "6DB14C2C9EFCFB49"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "octagon"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:legend/keldeo/caught"
+				criterion: ""
+				id: "2E59D228D0471D7F"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 15.9d
+		}
+		{
+			dependencies: ["3759042577304748"]
+			disable_toast: true
+			icon: {
+				id: "cobbledup:sanctum_gate_crater"
+			}
+			id: "4D3F0ED0711C5258"
+			shape: "diamond"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:story/crater/note"
+				criterion: ""
+				id: "741F2B5D53562D3E"
+				type: "advancement"
+			}]
+			x: -3.2d
+			y: 18.2d
+		}
+		{
+			dependencies: ["4D3F0ED0711C5258"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:written_book"
+			}
+			id: "615D45F7C4CB699B"
+			shape: "diamond"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:story/crater/log"
+				criterion: ""
+				id: "4456F5891C6AA0F4"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 18.2d
+		}
+		{
+			dependencies: ["615D45F7C4CB699B"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "44DEDC1E6523F221"
+			shape: "diamond"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:story/crater/surveys"
+				criterion: ""
+				id: "6B806A982361DD79"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 18.2d
+		}
+		{
+			dependencies: ["44DEDC1E6523F221"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:tera_orb"
+			}
+			id: "3D0F78D29F038F41"
+			shape: "diamond"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:story/crater/lab"
+				criterion: ""
+				id: "7BD4D0F2F4D9D487"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 18.2d
+		}
+		{
+			dependencies: ["3D0F78D29F038F41"]
+			disable_toast: true
+			icon: {
+				id: "mega_showdown:stellar_tera_shard"
+			}
+			id: "67B3F362721E9E28"
+			shape: "diamond"
+			size: 1.15d
+			tasks: [{
+				advancement: "cobbledup:story/crater/done"
+				criterion: ""
+				id: "591820EC1ABF7A33"
+				type: "advancement"
+			}]
+			x: 3.2d
+			y: 18.2d
+		}
+	]
+}

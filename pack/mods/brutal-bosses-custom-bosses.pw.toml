@@ -1,0 +1,13 @@
+name = "Brutal Bosses - Custom Bosses"
+filename = "brutalbosses-fabric-1.21-8.5.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7654/719/brutalbosses-fabric-1.21-8.5.jar"
+hash-format = "sha1"
+hash = "eea7c6cdf02d1994383a92ecff8a86f257415f7c"
+
+[update]
+[update.curseforge]
+file-id = 7654719
+project-id = 557999

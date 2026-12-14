@@ -1,0 +1,13 @@
+name = "Cobblemon Quests"
+filename = "cobblemon_quests-[1.21.1]-fabric-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7257/239/cobblemon_quests-%5B1.21.1%5D-fabric-1.2.0.jar"
+hash-format = "sha1"
+hash = "fe7624abe1bf1c2995bb10653ea8c5a7609fe65a"
+
+[update]
+[update.curseforge]
+file-id = 7257239
+project-id = 922979

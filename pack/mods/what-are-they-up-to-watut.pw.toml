@@ -1,0 +1,13 @@
+name = "What Are They Up To (Watut)"
+filename = "watut-fabric-1.21.0-1.2.7.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6418/565/watut-fabric-1.21.0-1.2.7.jar"
+hash-format = "sha1"
+hash = "31d06c335b9a3a9fd649e8f4518aaf5a65630f57"
+
+[update]
+[update.curseforge]
+file-id = 6418565
+project-id = 945479

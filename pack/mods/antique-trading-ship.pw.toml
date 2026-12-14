@@ -1,0 +1,13 @@
+name = "Antique Trading Ship"
+filename = "antiquetradingship-1.0.0-Fabric 1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7553/570/antiquetradingship-1.0.0-Fabric%201.21.1.jar"
+hash-format = "sha1"
+hash = "22cedd7d87ebcf7b1d5f7d90829ce394e239bd08"
+
+[update]
+[update.curseforge]
+file-id = 7553570
+project-id = 1034045

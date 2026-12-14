@@ -1,0 +1,13 @@
+name = "Serene Seasons"
+filename = "SereneSeasons-fabric-1.21.1-10.1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6182/595/SereneSeasons-fabric-1.21.1-10.1.0.3.jar"
+hash-format = "sha1"
+hash = "b2c666d1b48974d2a34658612062b7c71cebcaeb"
+
+[update]
+[update.curseforge]
+file-id = 6182595
+project-id = 291874

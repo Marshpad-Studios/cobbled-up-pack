@@ -1,0 +1,13 @@
+name = "Pokeblocks"
+filename = "pokeblocks-1.4.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6376/530/pokeblocks-1.4.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "74a6bb7102596b326d07f64281ee80aca0eedaa6"
+
+[update]
+[update.curseforge]
+file-id = 6376530
+project-id = 1078431

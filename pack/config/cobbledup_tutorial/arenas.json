@@ -1,0 +1,38 @@
+{
+  "sam": {
+    "npc": "",
+    "name": "Sam",
+    "trainer": {
+      "dim": "cobbledup:starter_town",
+      "x": 312.5,
+      "y": 62.0,
+      "z": -3.5,
+      "yaw": 90.0
+    },
+    "player": {
+      "dim": "cobbledup:starter_town",
+      "x": 248.5,
+      "y": 62.0,
+      "z": -3.5,
+      "yaw": -90.0
+    }
+  },
+  "ezra": {
+    "npc": "ezra",
+    "name": "Ezra",
+    "trainer": {
+      "dim": "cobbledup:starter_town",
+      "x": -157.5,
+      "y": 66.0,
+      "z": 1.5,
+      "yaw": 90.0
+    },
+    "player": {
+      "dim": "cobbledup:starter_town",
+      "x": -171.5,
+      "y": 66.0,
+      "z": 1.5,
+      "yaw": -90.0
+    }
+  }
+}

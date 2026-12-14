@@ -1,0 +1,13 @@
+name = "FerriteCore (Fabric)"
+filename = "ferritecore-7.0.3-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7524/152/ferritecore-7.0.3-fabric.jar"
+hash-format = "sha1"
+hash = "a8a6a34fcda177da2828cedef44e0e538cf78aad"
+
+[update]
+[update.curseforge]
+file-id = 7524152
+project-id = 459857

@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_13_lunar_monstrosity"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:red_mushroom"
+	}
+	id: "05260807625DA5FA"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2649914E31D5B4E5"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:red_mushroom"
+			}
+			id: "523443339B7E2D98"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_13_lunar_monstrosity/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "1D634F9BE9DC85F4"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "097939421E059178"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "00AA523469C3A07F"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/elder_guardian/cleared"
+				criterion: ""
+				id: "55A64D26FD3D93F5"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["00AA523469C3A07F"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "45913AF32736F483"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/lunar_monstrosity/briefed"
+				criterion: ""
+				id: "71EC3C8303844006"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["45913AF32736F483"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "4951BB91E72E5976"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3DA8960404306219"
+					type: "custom"
+				}
+				{
+					id: "194EED141A1B1755"
+					type: "custom"
+				}
+				{
+					id: "5B846814CC59F5D5"
+					type: "custom"
+				}
+				{
+					id: "63C050E4ECA5A158"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["4951BB91E72E5976"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "5EE9E4CF4AFC39DE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "091A34D02A16E542"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_13_lunar_monstrosity/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "484C7ACFD0D2788D"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/lunar_monstrosity/open"
+				criterion: ""
+				id: "55D735010A033139"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["5EE9E4CF4AFC39DE"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:red_mushroom"
+			}
+			id: "28FFF1135AD014BF"
+			rewards: [
+				{
+					count: 5
+					id: "6416D17B29ECA7C8"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "64BFE188D8BBE248"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "3A8F0115AEE2CECE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Lunar Monstrosity!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "2BCACA3923F264BC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/lunar_monstrosity/cleared"
+				criterion: ""
+				id: "11D7E8E484C66664"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

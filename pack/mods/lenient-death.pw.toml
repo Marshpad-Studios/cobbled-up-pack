@@ -1,0 +1,13 @@
+name = "Lenient Death"
+filename = "lenientdeath-1.2.5+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5619/920/lenientdeath-1.2.5%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "cca7eb614db1053e9b8f8f413bc7bc82edcd472a"
+
+[update]
+[update.curseforge]
+file-id = 5619920
+project-id = 506536

@@ -1,0 +1,13 @@
+name = "Spell Engine"
+filename = "spell_engine-fabric-1.10.9+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9011/554/spell_engine-fabric-1.10.9%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "b785721e86f49ed1baa6e029deedf26ca09adb8e"
+
+[update]
+[update.curseforge]
+file-id = 9011554
+project-id = 807653

@@ -1,0 +1,31 @@
+{
+  "_readme": "Cobbled Up legendary rules. n1 = quest legendaries never spawn naturally for a player who has not caught them through their quest; level gate = natural legendaries do not spawn while the player's RCT level cap is below (spawn level - margin); master core = every wins_per_core trainer wins gives a Master Core. Quest species come from config/cobbledup_town/legendaries/legends.json (each entry's species) plus extra_quest_species (evolutions and legendaries whose quest is not built yet).",
+  "n1_enabled": true,
+  "level_gate_enabled": true,
+  "master_core_enabled": true,
+  "extra_quest_species": {
+    "cosmoem": "cosmog",
+    "solgaleo": "cosmog",
+    "lunala": "cosmog",
+    "urshifu": "kubfu",
+    "koraidon": "koraidon",
+    "miraidon": "miraidon",
+    "terapagos": "terapagos",
+    "mewtwo": "mewtwo"
+  },
+  "level_gate_margin": 5,
+  "gated_labels": [
+    "legendary",
+    "mythical",
+    "ultra_beast",
+    "paradox"
+  ],
+  "level_gate_overrides": {},
+  "owner_despawn_distance": 128,
+  "crater_dex_caught": 300,
+  "crater_extra_text": "beat the Champion",
+  "wins_per_core": 100,
+  "progress_note_every": 25,
+  "msg_not_ready": "You are not ready for this challenge yet.",
+  "msg_gate_hint": "You sense something powerful nearby... it is not ready to face you yet."
+}

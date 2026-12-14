@@ -1,0 +1,13 @@
+name = "Catch Indicator [Cobblemon Addon]"
+filename = "catchindicator-fabric-3.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8834/37/catchindicator-fabric-3.0.jar"
+hash-format = "sha1"
+hash = "440dcbb949962185e64e1573ab98f97335ff9236"
+
+[update]
+[update.curseforge]
+file-id = 8834037
+project-id = 1431831

@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_23_gravebound_warden"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:chain"
+	}
+	id: "62E8336821EEC288"
+	images: [ ]
+	order_index: 24
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["44C408CD9D1994C8"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "128FFBB44FCC0998"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_23_gravebound_warden/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "6EE211978B232E79"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "351BBA594B58F081"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "149DD2D49C712564"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/ossukage/cleared"
+				criterion: ""
+				id: "5CE389CC534E0778"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["149DD2D49C712564"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "749D052840848502"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/gravebound_warden/briefed"
+				criterion: ""
+				id: "3A52BE267973B68E"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["749D052840848502"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "3EB297B3794C1A88"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6DB20684E58D0110"
+					type: "custom"
+				}
+				{
+					id: "7F348C62AF481334"
+					type: "custom"
+				}
+				{
+					id: "7601FC128EA05B60"
+					type: "custom"
+				}
+				{
+					id: "67D284C0A6753232"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["3EB297B3794C1A88"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "43FD9724DFB81823"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "114487A8513C544D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_23_gravebound_warden/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "55665AE17CD562EB"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/gravebound_warden/open"
+				criterion: ""
+				id: "267261494124B708"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["43FD9724DFB81823"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "1D184AED2E168850"
+			rewards: [
+				{
+					count: 10
+					id: "134A70FFDC6EFFE6"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "68D1A9716B63D4D1"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "147DDEBF78609418"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Gravebound Warden!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"4 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "61D9F6814BCA2487"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/gravebound_warden/cleared"
+				criterion: ""
+				id: "3311F0ACDC004668"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "cobbledup_upgraded-1.0.0"
+filename = "cobbledup_upgraded-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/7c1bafb32cb9c867461267d8116fb2088ae1907d"
+hash-format = "sha256"
+hash = "80fa8b3a928bb450a7f563991c2d76acad333bc6e42f0b2a3401ef47c5ca8079"

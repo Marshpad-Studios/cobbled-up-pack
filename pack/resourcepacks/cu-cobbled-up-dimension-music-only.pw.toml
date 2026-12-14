@@ -1,0 +1,8 @@
+name = "Cobbled Up - Dimension Music Only"
+filename = "Cobbled Up - Dimension Music Only.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/eb688dae395235ad8b4fd65f3e19c6f5ff35956d"
+hash-format = "sha256"
+hash = "b6696b6e3a64a4efecf55da79f1b4c8259c0f2d0fc14e7e8f877f4735778b34c"

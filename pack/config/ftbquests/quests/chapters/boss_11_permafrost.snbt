@@ -1,0 +1,197 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_11_permafrost"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:packed_ice"
+	}
+	id: "2103A034BC233C48"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6AA98E306287319B"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "5374F26C51AC1E26"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_11_permafrost/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "207F3571DAA569B0"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "487FCD93C074B472"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "103A9CF1C3316E81"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/lich/cleared"
+				criterion: ""
+				id: "4A71599E10CE675D"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["103A9CF1C3316E81"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "27C3D0AB74B2857B"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/permafrost/briefed"
+				criterion: ""
+				id: "60638C599347D4F2"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["27C3D0AB74B2857B"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "0D2DED9F76494E2F"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5D557DA665CD213C"
+					type: "custom"
+				}
+				{
+					id: "2CAB6FB84400B947"
+					type: "custom"
+				}
+				{
+					id: "2E1EEBA9899B132A"
+					type: "custom"
+				}
+				{
+					id: "0E7F8415F24E31E7"
+					type: "custom"
+				}
+				{
+					id: "5060566AF1B769D8"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["0D2DED9F76494E2F"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "245E1ED30FA46FC1"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "34BDBD168549823F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_11_permafrost/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "2B51E4AC2ED49D27"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/permafrost/open"
+				criterion: ""
+				id: "2BFB694B7BBC4679"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["245E1ED30FA46FC1"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "3717C4FB404CFDA7"
+			rewards: [
+				{
+					count: 4
+					id: "03FCE84FEF69612F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "50D12EAE08DD9D30"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "2CF67693261EB5B4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Permafrost!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"4 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "6A1AA820757F9072"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/permafrost/cleared"
+				criterion: ""
+				id: "0B438657E27AB48A"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

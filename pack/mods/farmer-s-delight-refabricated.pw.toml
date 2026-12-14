@@ -1,0 +1,13 @@
+name = "Farmer's Delight Refabricated"
+filename = "FarmersDelight-1.21.1-3.3.6+refabricated.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8779/534/FarmersDelight-1.21.1-3.3.6%2Brefabricated.jar"
+hash-format = "sha1"
+hash = "6d75a472d56c7cf0e9abc7e654861076e8eff389"
+
+[update]
+[update.curseforge]
+file-id = 8779534
+project-id = 993166

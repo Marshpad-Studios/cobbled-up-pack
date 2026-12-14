@@ -1,0 +1,13 @@
+name = "Simply Swords [Fabric & Forge]"
+filename = "simplyswords-fabric-1.63.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7704/401/simplyswords-fabric-1.63.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "e0b3d5c7c7b5ba29ccf392e357860e2951a7ecfe"
+
+[update]
+[update.curseforge]
+file-id = 7704401
+project-id = 659887

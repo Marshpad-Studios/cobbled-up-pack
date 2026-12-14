@@ -1,0 +1,13 @@
+name = "SuperMartijn642's Core Lib"
+filename = "supermartijn642corelib-1.1.21-fabric-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7783/365/supermartijn642corelib-1.1.21-fabric-mc1.21.jar"
+hash-format = "sha1"
+hash = "0091085edb9435f6eefc2ff562fcc8cffbc05981"
+
+[update]
+[update.curseforge]
+file-id = 7783365
+project-id = 454372

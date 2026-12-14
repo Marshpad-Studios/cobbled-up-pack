@@ -1,0 +1,13 @@
+name = "ModernFix"
+filename = "modernfix-fabric-5.25.1+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7200/210/modernfix-fabric-5.25.1%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "4ab39e9c736e7204146792c545ec5b29fc0a3872"
+
+[update]
+[update.curseforge]
+file-id = 7200210
+project-id = 790626

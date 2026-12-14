@@ -1,0 +1,373 @@
+{
+ "_settings": {
+  "cooldown_minutes": 30,
+  "domes_for_all": false,
+  "_note": "Phase 2 (Nov 2026): every sanctum legendary has a catch environment (see environments.json)."
+ },
+ "regirock": {
+  "props": "regirock",
+  "level": 40,
+  "env": "regi_chamber",
+  "type": "rock"
+ },
+ "registeel": {
+  "props": "registeel",
+  "level": 40,
+  "env": "regi_chamber",
+  "type": "steel"
+ },
+ "regidrago": {
+  "props": "regidrago",
+  "level": 60,
+  "env": "regi_chamber",
+  "type": "dragon"
+ },
+ "regieleki": {
+  "props": "regieleki",
+  "level": 60,
+  "env": "regi_chamber",
+  "type": "electric"
+ },
+ "tinglu": {
+  "props": "tinglu",
+  "level": 65,
+  "env": "ruinous_shrine",
+  "type": "dark"
+ },
+ "eternatus": {
+  "props": "eternatus",
+  "level": 75,
+  "env": "power_spot",
+  "type": "poison"
+ },
+ "giratina": {
+  "props": "giratina",
+  "level": 75,
+  "env": "distortion_world",
+  "type": "ghost"
+ },
+ "necrozma": {
+  "props": "necrozma",
+  "level": 75,
+  "env": "ultra_space",
+  "type": "psychic"
+ },
+ "yveltal": {
+  "props": "yveltal",
+  "level": 70,
+  "env": "cocoon_of_destruction",
+  "type": "dark"
+ },
+ "mew": {
+  "props": "mew",
+  "level": 55,
+  "env": "primeval_grove",
+  "type": "psychic"
+ },
+ "shaymin": {
+  "props": "shaymin",
+  "level": 50,
+  "env": "primeval_grove",
+  "type": "grass"
+ },
+ "wochien": {
+  "props": "wochien",
+  "level": 65,
+  "env": "ruinous_shrine",
+  "type": "dark"
+ },
+ "spectrier": {
+  "props": "spectrier",
+  "level": 65,
+  "env": "crown_shrine",
+  "type": "ghost"
+ },
+ "xerneas": {
+  "props": "xerneas",
+  "level": 70,
+  "env": "primeval_grove",
+  "type": "fairy"
+ },
+ "zacian": {
+  "props": "zacian",
+  "level": 70,
+  "env": "slumbering_weald",
+  "type": "fairy"
+ },
+ "zamazenta": {
+  "props": "zamazenta",
+  "level": 70,
+  "env": "slumbering_weald",
+  "type": "fighting"
+ },
+ "regice": {
+  "props": "regice",
+  "level": 40,
+  "env": "regi_chamber",
+  "type": "ice"
+ },
+ "regigigas": {
+  "props": "regigigas",
+  "level": 70,
+  "env": "regi_chamber",
+  "type": "normal"
+ },
+ "chienpao": {
+  "props": "chienpao",
+  "level": 65,
+  "env": "ruinous_shrine",
+  "type": "dark"
+ },
+ "calyrex": {
+  "props": "calyrex",
+  "level": 70,
+  "env": "crown_shrine",
+  "type": "psychic"
+ },
+ "glastrier": {
+  "props": "glastrier",
+  "level": 65,
+  "env": "crown_shrine",
+  "type": "ice"
+ },
+ "kyurem": {
+  "props": "kyurem",
+  "level": 70,
+  "env": "giant_chasm",
+  "type": "dragon"
+ },
+ "hooh": {
+  "props": "hooh",
+  "level": 60,
+  "env": "tin_tower_roof",
+  "type": "fire"
+ },
+ "celebi": {
+  "props": "celebi",
+  "level": 55,
+  "env": "primeval_grove",
+  "type": "grass"
+ },
+ "kubfu": {
+  "props": "kubfu",
+  "level": 10,
+  "env": "two_fists",
+  "type": "fighting"
+ },
+ "ogerpon": {
+  "props": "ogerpon",
+  "level": 60,
+  "env": "oni_mountain",
+  "type": "grass"
+ },
+ "pecharunt": {
+  "props": "pecharunt",
+  "level": 70,
+  "env": "oni_mountain",
+  "type": "poison"
+ },
+ "lugia": {
+  "props": "lugia",
+  "level": 60,
+  "env": "sea_cavern",
+  "type": "psychic"
+ },
+ "cresselia": {
+  "props": "cresselia",
+  "level": 60,
+  "env": "moonlit_dream",
+  "type": "psychic"
+ },
+ "darkrai": {
+  "props": "darkrai",
+  "level": 70,
+  "env": "moonlit_dream",
+  "type": "dark"
+ },
+ "kyogre": {
+  "props": "kyogre",
+  "level": 70,
+  "env": "sea_cavern",
+  "type": "water"
+ },
+ "manaphy": {
+  "props": "manaphy",
+  "level": 50,
+  "env": "sea_cavern",
+  "type": "water"
+ },
+ "keldeo": {
+  "props": "keldeo",
+  "level": 60,
+  "env": "cerulean_cave",
+  "type": "water"
+ },
+ "arceus": {
+  "props": "arceus",
+  "level": 90,
+  "env": "spear_pillar",
+  "type": "normal"
+ },
+ "dialga": {
+  "props": "dialga",
+  "level": 70,
+  "env": "spear_pillar",
+  "type": "steel"
+ },
+ "palkia": {
+  "props": "palkia",
+  "level": 70,
+  "env": "spear_pillar",
+  "type": "water"
+ },
+ "mesprit": {
+  "props": "mesprit",
+  "level": 50,
+  "env": "lake_cave",
+  "type": "psychic"
+ },
+ "azelf": {
+  "props": "azelf",
+  "level": 50,
+  "env": "lake_cave",
+  "type": "psychic"
+ },
+ "uxie": {
+  "props": "uxie",
+  "level": 50,
+  "env": "lake_cave",
+  "type": "psychic"
+ },
+ "rayquaza": {
+  "props": "rayquaza",
+  "level": 75,
+  "env": "sky_summit",
+  "type": "dragon"
+ },
+ "deoxys": {
+  "props": "deoxys",
+  "level": 75,
+  "env": "sky_summit",
+  "type": "psychic"
+ },
+ "jirachi": {
+  "props": "jirachi",
+  "level": 55,
+  "env": "sky_summit",
+  "type": "steel"
+ },
+ "reshiram": {
+  "props": "reshiram",
+  "level": 70,
+  "env": "dragonspiral",
+  "type": "dragon"
+ },
+ "zekrom": {
+  "props": "zekrom",
+  "level": 70,
+  "env": "dragonspiral",
+  "type": "dragon"
+ },
+ "cosmog": {
+  "props": "cosmog",
+  "level": 5,
+  "env": "sky_summit",
+  "type": "psychic"
+ },
+ "groudon": {
+  "props": "groudon",
+  "level": 70,
+  "env": "volcanic_caldera",
+  "type": "ground"
+ },
+ "heatran": {
+  "props": "heatran",
+  "level": 65,
+  "env": "volcanic_caldera",
+  "type": "fire"
+ },
+ "chiyu": {
+  "props": "chiyu",
+  "level": 65,
+  "env": "ruinous_shrine",
+  "type": "dark"
+ },
+ "suicune": {
+  "props": "suicune",
+  "level": 50,
+  "env": "burned_tower",
+  "type": "water"
+ },
+ "latias": {
+  "props": "latias",
+  "level": 55,
+  "env": "secret_garden",
+  "type": "dragon"
+ },
+ "latios": {
+  "props": "latios",
+  "level": 55,
+  "env": "secret_garden",
+  "type": "dragon"
+ },
+ "entei": {
+  "props": "entei",
+  "level": 50,
+  "env": "burned_tower",
+  "type": "fire"
+ },
+ "raikou": {
+  "props": "raikou",
+  "level": 50,
+  "env": "burned_tower",
+  "type": "electric"
+ },
+ "volcanion": {
+  "props": "volcanion",
+  "level": 60,
+  "env": "volcanic_caldera",
+  "type": "fire"
+ },
+ "koraidon": {
+  "props": "koraidon",
+  "level": 75,
+  "env": "area_zero",
+  "type": "fighting"
+ },
+ "miraidon": {
+  "props": "miraidon",
+  "level": 75,
+  "env": "area_zero",
+  "type": "electric"
+ },
+ "terapagos": {
+  "props": "terapagos",
+  "level": 85,
+  "env": "area_zero",
+  "type": "normal"
+ },
+ "hoopa": {
+  "props": "hoopa",
+  "level": 80,
+  "env": "distortion_world",
+  "type": "psychic"
+ },
+ "articuno": {
+  "props": "articuno",
+  "level": 60,
+  "env": "seafoam_roost",
+  "type": "ice"
+ },
+ "zapdos": {
+  "props": "zapdos",
+  "level": 60,
+  "env": "thunder_crown",
+  "type": "electric"
+ },
+ "moltres": {
+  "props": "moltres",
+  "level": 60,
+  "env": "ember_throne",
+  "type": "fire"
+ }
+}

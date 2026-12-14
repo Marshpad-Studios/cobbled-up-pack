@@ -1,0 +1,1439 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pokemon_basics"
+	group: "5E84E813EF5D372C"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "cobblemon:poke_ball"
+	}
+	id: "57F4BEF40C21384F"
+	images: [
+		{
+			height: 2.0d
+			id: "5FCD7894C1A3B806"
+			image: "cobbledup:textures/quests/title_trainers_journey.png"
+			rotation: 0.0d
+			width: 18.1818d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependency: "1296837BDA619744"
+			height: 0.7d
+			id: "32EEC5CCA95FB292"
+			image: "cobbledup:textures/quests/catching.png"
+			rotation: 0.0d
+			width: 2.90766d
+			x: -6.5d
+			y: 0.3999999999999999d
+		}
+		{
+			dependency: "2E999AAA36FD8C09"
+			height: 0.7d
+			id: "6FC321B7FA1AA002"
+			image: "cobbledup:textures/quests/healing.png"
+			rotation: 0.0d
+			width: 2.5846099999999996d
+			x: 0.0d
+			y: 0.3999999999999999d
+		}
+		{
+			dependency: "77C0A03F2E5DF4D7"
+			height: 0.7d
+			id: "1056D5882D85652E"
+			image: "cobbledup:textures/quests/training.png"
+			rotation: 0.0d
+			width: 2.90766d
+			x: 6.5d
+			y: 0.3999999999999999d
+		}
+		{
+			dependency: "26D5013CED85F15D"
+			height: 0.7d
+			id: "73CF933F3B246088"
+			image: "cobbledup:textures/quests/cooking_and_fishing.png"
+			rotation: 0.0d
+			width: 6.4615599999999995d
+			x: 6.5d
+			y: 6.4d
+		}
+		{
+			dependency: "649864C4C952AD51"
+			height: 0.7d
+			id: "676D6618267C8A77"
+			image: "cobbledup:textures/quests/wild_crops.png"
+			rotation: 0.0d
+			width: 3.55383d
+			x: 0.0d
+			y: 6.4d
+		}
+		{
+			dependency: "396DCF5F0EE2329C"
+			height: 0.7d
+			id: "69CCB0D75CF23F71"
+			image: "cobbledup:textures/quests/fossils.png"
+			rotation: 0.0d
+			width: 2.5846099999999996d
+			x: -6.5d
+			y: 6.4d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			disable_toast: true
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "1296837BDA619744"
+			rewards: [{
+				advancement: "cobbledup:pokemon/pokemon_basics/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "636E924EC0802E0F"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "164D0167FF02BA62"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["1296837BDA619744"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "2E999AAA36FD8C09"
+			rewards: [
+				{
+					count: 5
+					id: "45F03C0AD4E07EB2"
+					item: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job using a Poké Ball and catching your first Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Poké Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "38B16FD316B98345"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:catching/first_catch"
+				criterion: ""
+				id: "11551DB9A6F9E005"
+				type: "advancement"
+			}]
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:white_apricorn"
+			}
+			id: "709AF63A315F3940"
+			rewards: [
+				{
+					count: 3
+					id: "30485405B2FF87F5"
+					item: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job picking an Apricorn!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Poké Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2422F2F0106ED916"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/harvest_apricorn"
+				criterion: ""
+				id: "22BAE7EC9F242DE5"
+				type: "advancement"
+			}]
+			x: -5.383208020644301d
+			y: 1.4628677106876d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "3522DDC53A72BC48"
+			rewards: [
+				{
+					count: 3
+					id: "1B09A3D4272D0CB4"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, crafting your first Poké Ball!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Great Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "62EC147E92EBC1A1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:stats/craft_poke_ball_1"
+				criterion: ""
+				id: "66B8BADF50FBDD99"
+				type: "advancement"
+			}]
+			x: -4.692992619039209d
+			y: 3.5871322893124002d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:pc"
+			}
+			id: "103F1222C2637A89"
+			rewards: [
+				{
+					count: 5
+					id: "17188ADE5743E247"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching more Pokémon and making a full party of 6!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Great Balls\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "2E50F04C55607F9C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:catching/full_party"
+				criterion: ""
+				id: "1AAF9288F75C633D"
+				type: "advancement"
+			}]
+			x: -6.5d
+			y: 4.9d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:link_cable"
+			}
+			id: "7FBDDF6F5C274844"
+			rewards: [
+				{
+					count: 5
+					id: "20F9A1E750DA636E"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, catching your first Shiny Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "518537FDF7C2C527"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:catching/first_shiny_catch"
+				criterion: ""
+				id: "61F4E6B721F10125"
+				type: "advancement"
+			}]
+			x: -8.307007380960792d
+			y: 3.5871322893124002d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:link_cable"
+			}
+			id: "4A0402116E1C6073"
+			rewards: [
+				{
+					id: "3E019E6C1E6034D3"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work trading a Pokémon with another Trainer!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "1B74C020909BA23A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:catching/trade_pokemon"
+				criterion: ""
+				id: "18001CE8891F5B47"
+				type: "advancement"
+			}]
+			x: -7.616791979355699d
+			y: 1.4628677106876d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:healing_machine"
+			}
+			id: "77C0A03F2E5DF4D7"
+			rewards: [
+				{
+					count: 3
+					id: "622E22D1808E0163"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going healing your party at a Healing Machine!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "5181E80EF4D9E4F5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_healing_machine"
+				criterion: ""
+				id: "631B8E79215F4456"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["77C0A03F2E5DF4D7"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:medicinal_leek"
+			}
+			id: "3377ED5193055587"
+			rewards: [
+				{
+					count: 2
+					id: "6F791FAF8CA94429"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go obtaining a Medicinal Leek!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7EB260D58C4A2E3B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:c18/obtain_leek"
+				criterion: ""
+				id: "71A2AB3918234541"
+				type: "advancement"
+			}]
+			x: 0.9500000000000002d
+			y: 1.3545517328095666d
+		}
+		{
+			dependencies: ["77C0A03F2E5DF4D7"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:medicinal_brew"
+			}
+			id: "2393E0450951D0E2"
+			rewards: [
+				{
+					count: 2
+					id: "194C71D4DA1558C7"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job brewing a Medicinal Leek to create the basis for your healing needs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2909417A0F5CAF32"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/brew_medicinal_brew"
+				criterion: ""
+				id: "1F7312A15C2CB677"
+				type: "advancement"
+			}]
+			x: 1.9d
+			y: 3.0d
+		}
+		{
+			dependencies: ["77C0A03F2E5DF4D7"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:potion"
+			}
+			id: "5C7A4C4F4C3617BE"
+			rewards: [
+				{
+					count: 2
+					id: "320A1BA48723EE26"
+					item: {
+						count: 1
+						id: "cobblemon:super_potion"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done brewing an Oran Berry into Medicinal Brew to create a Potion!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Super Potions\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "619FC3FAB8DC7667"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/brew_potion"
+				criterion: ""
+				id: "12DB1B4CC1235AA3"
+				type: "advancement"
+			}]
+			x: 0.9500000000000002d
+			y: 4.645448267190433d
+		}
+		{
+			dependencies: ["77C0A03F2E5DF4D7"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:remedy"
+			}
+			id: "68F3A13A07E9397A"
+			rewards: [
+				{
+					count: 2
+					id: "546415CCD7243F52"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job crafting a Remedy!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "426CA4B1287FDC28"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:c18/craft_remedy"
+				criterion: ""
+				id: "10BA1E07C7D4B19E"
+				type: "advancement"
+			}]
+			x: -0.9499999999999995d
+			y: 4.645448267190433d
+		}
+		{
+			dependencies: ["77C0A03F2E5DF4D7"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:revive"
+			}
+			id: "3F6BE59EC6E7F275"
+			rewards: [
+				{
+					count: 2
+					id: "77AF9D66026017BA"
+					item: {
+						count: 1
+						id: "cobblemon:revive"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going using a Revive!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Revives\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "2FC02AE8950F98E6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_revive"
+				criterion: ""
+				id: "782BC8E9BC35FB0A"
+				type: "advancement"
+			}]
+			x: -1.9d
+			y: 3.0000000000000004d
+		}
+		{
+			dependencies: ["77C0A03F2E5DF4D7"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:full_restore"
+			}
+			id: "1AE1AFC3453ED003"
+			rewards: [
+				{
+					count: 2
+					id: "4383F76111AC2EB7"
+					item: {
+						count: 1
+						id: "cobblemon:hyper_potion"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, following the brewing tree and creating a Full Restore with a Lum Berry and Max Potion!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Hyper Potions\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7A49593471FA233E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/brew_full_restore"
+				criterion: ""
+				id: "2BC69AD5E6716809"
+				type: "advancement"
+			}]
+			x: -0.9500000000000008d
+			y: 1.354551732809567d
+		}
+		{
+			dependencies: ["77C0A03F2E5DF4D7"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:black_belt"
+			}
+			id: "26D5013CED85F15D"
+			rewards: [
+				{
+					count: 2
+					id: "1CCF0A7A26CBCB4D"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work winning your first trainer battle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "231F81DFEEBFF2A5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobbledup:c18/first_battle_victory"
+				criterion: ""
+				id: "1877CA287DECD1DC"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["26D5013CED85F15D"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "1EB8237DE110BF66"
+			rewards: [
+				{
+					count: 2
+					id: "192F3C29784D9BE6"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, evolving a Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7C00F910FD60FF02"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:catching/first_evolution"
+				criterion: ""
+				id: "7B7EB03AB3741659"
+				type: "advancement"
+			}]
+			x: 7.45d
+			y: 1.3545517328095666d
+		}
+		{
+			dependencies: ["26D5013CED85F15D"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_xl"
+			}
+			id: "2F9AAFAC28537DB1"
+			rewards: [
+				{
+					id: "10D3D06B2F7427A6"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done using any XP Candy on a Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "1EB0EA5499DC73EB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_exp_candy"
+				criterion: ""
+				id: "2A783BB707B62C95"
+				type: "advancement"
+			}]
+			x: 8.4d
+			y: 3.0d
+		}
+		{
+			dependencies: ["26D5013CED85F15D"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:health_candy"
+			}
+			id: "55BDE3F0226D62C8"
+			rewards: [
+				{
+					id: "3476F4C56F215AAE"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work using any candy that alters the potential of Individual Values on a Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "625FFB4F6BE1585C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_iv_candy"
+				criterion: ""
+				id: "1009667272E42661"
+				type: "advancement"
+			}]
+			x: 7.45d
+			y: 4.645448267190433d
+		}
+		{
+			dependencies: ["26D5013CED85F15D"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "1AF616EDE0A1E38F"
+			rewards: [
+				{
+					count: 2
+					id: "170E907DE888FC9E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xs"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work riding a Pokémon for the first time!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XS)\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "19928E7952AFDF11"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:catching/ride_pokemon"
+				criterion: ""
+				id: "18413DCB998A37F3"
+				type: "advancement"
+			}]
+			x: 5.550000000000001d
+			y: 4.645448267190433d
+		}
+		{
+			dependencies: ["26D5013CED85F15D"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:pasture"
+			}
+			id: "69A874B413ABA317"
+			rewards: [
+				{
+					count: 2
+					id: "3D40056413C86389"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xs"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going crafting a Pasture Block and allow your friends to wander!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XS)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "205D286C8EB8AEB9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:catching/use_pasture"
+				criterion: ""
+				id: "2788F64C8F22EF6D"
+				type: "advancement"
+			}]
+			x: 4.6d
+			y: 3.0000000000000004d
+		}
+		{
+			dependencies: ["26D5013CED85F15D"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:shears"
+			}
+			id: "2C5AC581347C4485"
+			rewards: [
+				{
+					count: 2
+					id: "2253889B3C204B2C"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xs"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going using one of your many tools to procure resources from your Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XS)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "719BEFD4FDBB54B1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:catching/interact_with_pokemon"
+				criterion: ""
+				id: "6E355861E74E5D2D"
+				type: "advancement"
+			}]
+			x: 5.549999999999999d
+			y: 1.354551732809567d
+		}
+		{
+			dependencies: ["26D5013CED85F15D"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:campfire_pot_black"
+			}
+			id: "649864C4C952AD51"
+			rewards: [
+				{
+					count: 2
+					id: "422FCCCAA0649C79"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xs"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going placing down a Campfire Pot on a lit Campfire!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XS)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "26FFC95DCB4D5986"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:agriculture/place_campfire_pot"
+				criterion: ""
+				id: "4AE16A43ED764D6F"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["649864C4C952AD51"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:poke_snack"
+			}
+			id: "656B8D0B65E059CE"
+			rewards: [
+				{
+					count: 3
+					id: "110A577E15ED6EC2"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, baking a Poké Snack!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Great Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "65346A73C2641521"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/cook_poke_snack"
+				criterion: ""
+				id: "3805B81EDD605976"
+				type: "advancement"
+			}]
+			x: 7.616791979355699d
+			y: 7.4628677106876005d
+		}
+		{
+			dependencies: ["649864C4C952AD51"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "144FD92E1CDEFB58"
+			rewards: [
+				{
+					count: 3
+					id: "79240EB63E9CFDA7"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work making a Poké Rod!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Great Balls\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "1052A5C94DE85C49"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:catching/craft_rod"
+				criterion: ""
+				id: "6E9D2225D9EE469C"
+				type: "advancement"
+			}]
+			x: 8.307007380960792d
+			y: 9.5871322893124d
+		}
+		{
+			dependencies: ["649864C4C952AD51"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:poke_bait"
+			}
+			id: "104567B6CD872AC6"
+			rewards: [
+				{
+					count: 2
+					id: "337CB4006EE393CB"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work reeling in a Pokémon with Poké Bait!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "232D31D188B81318"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:catching/use_poke_bait"
+				criterion: ""
+				id: "233F772FC6957D64"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: 10.9d
+		}
+		{
+			dependencies: ["649864C4C952AD51"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:saccharine_sapling"
+			}
+			id: "7EB0B3789C0CCDE2"
+			rewards: [
+				{
+					count: 3
+					id: "57EBE0072FD59498"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job smearing a bottle of honey on the log of a Saccharine tree and enticing certain Pokémon to appear!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Great Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2A50522A00CA0B2F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:catching/slather_saccharine"
+				criterion: ""
+				id: "4059E51006DC9E59"
+				type: "advancement"
+			}]
+			x: 4.692992619039209d
+			y: 9.5871322893124d
+		}
+		{
+			dependencies: ["649864C4C952AD51"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:resist_mochi"
+			}
+			id: "1B6F885D94E852B9"
+			rewards: [
+				{
+					id: "3B699152744ADDD9"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going cooking every flavor of mochi!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (L)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "25178AD23BC8B560"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/cook_all_ev_mochi"
+				criterion: ""
+				id: "525DC218DFF3F95F"
+				type: "advancement"
+			}]
+			x: 5.383208020644301d
+			y: 7.4628677106876005d
+		}
+		{
+			dependencies: ["649864C4C952AD51"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:oran_berry"
+			}
+			id: "396DCF5F0EE2329C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "4AB4ABA4FFC6AA9C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go finding your first Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "32082E19C1D9DCE3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:agriculture/obtain_berry"
+				criterion: ""
+				id: "48AA6CC4AB76D2E5"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["396DCF5F0EE2329C"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:cyan_mint_leaf"
+			}
+			id: "76B72D6058997F74"
+			rewards: [
+				{
+					count: 2
+					id: "29CBA2AFA44BF066"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work obtaining a Nature Mint!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3D2AC7C0A822FB66"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:c18/obtain_mint"
+				criterion: ""
+				id: "19107F4D8FF90DAB"
+				type: "advancement"
+			}]
+			x: 1.1167919793556988d
+			y: 7.4628677106876005d
+		}
+		{
+			dependencies: ["396DCF5F0EE2329C"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:big_root"
+			}
+			id: "29BAEE1F24875F97"
+			rewards: [
+				{
+					count: 2
+					id: "593921CC0397B7BE"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work obtaining a Big Root!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "20CE4C15C84C9226"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:c18/obtain_big_root"
+				criterion: ""
+				id: "2A8F9E8CBCEF766B"
+				type: "advancement"
+			}]
+			x: 1.8070073809607916d
+			y: 9.5871322893124d
+		}
+		{
+			dependencies: ["396DCF5F0EE2329C"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:revival_herb"
+			}
+			id: "603515FA12899F4E"
+			rewards: [
+				{
+					id: "719453C9CC168D7E"
+					item: {
+						count: 1
+						id: "cobblemon:revive"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go obtaining a Revival Herb!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Revive\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "7A59F47E5737085D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/obtain_revival_herb"
+				criterion: ""
+				id: "1DAA01E2AFDC7DA8"
+				type: "advancement"
+			}]
+			x: 1.1634144591899854E-16d
+			y: 10.9d
+		}
+		{
+			dependencies: ["396DCF5F0EE2329C"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:red_apricorn_seed"
+			}
+			id: "18834D75FB037B89"
+			rewards: [
+				{
+					count: 5
+					id: "27D33530B9A8AC33"
+					item: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work planting an Apricorn seed!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Poké Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3AE64B142B07D289"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:c18/harvest_apricorn_seed"
+				criterion: ""
+				id: "41FD0AEB5F5384F9"
+				type: "advancement"
+			}]
+			x: -1.8070073809607916d
+			y: 9.5871322893124d
+		}
+		{
+			dependencies: ["396DCF5F0EE2329C"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:surprise_mulch"
+			}
+			id: "7E8BEB4B06A1D812"
+			rewards: [
+				{
+					id: "4D448BAD42B5243B"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, planting Berry Trees of different types next to each other and witnessing Mutation in action!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"an Exp. Candy (M)\", \"color\": \"gold\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "55D4043CA361BE7E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/obtain_mutated_berry"
+				criterion: ""
+				id: "2C1DD00BBFCE53D4"
+				type: "advancement"
+			}]
+			x: -1.116791979355699d
+			y: 7.4628677106876005d
+		}
+		{
+			dependencies: ["396DCF5F0EE2329C"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:helix_fossil"
+			}
+			id: "279D69C2EBD15AC1"
+			rewards: [
+				{
+					count: 2
+					id: "7C373E9E7D17A39A"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work discovering a fossil buried deep in the time-worn ground!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "138FC5C60F104238"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:geological/obtain_fossil"
+				criterion: ""
+				id: "2AD8956A7B13DE5A"
+				type: "advancement"
+			}]
+			x: -6.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["279D69C2EBD15AC1"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:restoration_tank"
+			}
+			id: "11959E1072ACF0A4"
+			rewards: [
+				{
+					count: 2
+					id: "306EF40EA29BFDC3"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, obtaining a Fossil Pokémon from a Resurrection Machine!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "708C4D33C78A2383"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:geological/resurrect_pokemon"
+				criterion: ""
+				id: "7BA9C8458801F891"
+				type: "advancement"
+			}]
+			x: -5.15649711574556d
+			y: 7.65649711574556d
+		}
+		{
+			dependencies: ["279D69C2EBD15AC1"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:fossilized_fish"
+			}
+			id: "31838816E7823D6B"
+			rewards: [
+				{
+					count: 2
+					id: "4ADD9F15BF8F968E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work resurrecting a Fossil Pokémon made from a Fossilized Bird or Fish and Fossilized Drake or Dino!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "74AB27A641453C80"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:geological/resurrect_galar_fossil"
+				criterion: ""
+				id: "754CA3CC6D296D6F"
+				type: "advancement"
+			}]
+			x: -5.15649711574556d
+			y: 10.34350288425444d
+		}
+		{
+			dependencies: ["279D69C2EBD15AC1"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:tumblestone"
+			}
+			id: "78F70A8341ADFF99"
+			rewards: [
+				{
+					count: 3
+					id: "14AC8100F450A514"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work digging up a Tumblestone!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Great Balls\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "20C9BF3D6E1E78F9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:geological/obtain_tumblestone"
+				criterion: ""
+				id: "62E6E98D36969B6D"
+				type: "advancement"
+			}]
+			x: -7.84350288425444d
+			y: 10.343502884254441d
+		}
+		{
+			dependencies: ["279D69C2EBD15AC1"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:tumblestone_cluster"
+			}
+			id: "40225C571CD318F4"
+			rewards: [
+				{
+					count: 3
+					id: "23B5D19457AE155B"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go placing a Tumblestone near Lava or Magma to grow it over time!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Great Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "3B1A2CEA2118CF97"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:geological/plant_tumblestone"
+				criterion: ""
+				id: "192D4AF1218296F3"
+				type: "advancement"
+			}]
+			x: -7.84350288425444d
+			y: 7.65649711574556d
+		}
+	]
+}

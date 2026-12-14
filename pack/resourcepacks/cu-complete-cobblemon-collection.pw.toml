@@ -1,0 +1,8 @@
+name = "Complete Cobblemon Collection"
+filename = "Complete Cobblemon Collection.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/b3447e10f8f8ce5ec7e99f5452cd815755deeee8"
+hash-format = "sha256"
+hash = "68ed3492d5eecc576845c6abe4b430e874ce6d1426f29f0bc7efee9ee14f613d"

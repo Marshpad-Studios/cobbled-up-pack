@@ -1,0 +1,1472 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "explore_biomes"
+	group: "6EA3B5B682FC2457"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:spyglass"
+	}
+	id: "20D9CAE2241A96D9"
+	images: [
+		{
+			height: 2.0d
+			id: "076172460379A1A2"
+			image: "cobbledup:textures/quests/title_wonders_of_the_world.png"
+			rotation: 0.0d
+			width: 22.5454d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			height: 0.7d
+			id: "7214C03DA0CAE1A1"
+			image: "cobbledup:textures/quests/surface.png"
+			rotation: 0.0d
+			width: 2.5846099999999996d
+			x: 0.0d
+			y: 0.45d
+		}
+		{
+			height: 0.7d
+			id: "74FBEA85A6ABE9C8"
+			image: "cobbledup:textures/quests/underground.png"
+			rotation: 0.0d
+			width: 3.87695d
+			x: 0.0d
+			y: 5.950000000000001d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "6186F0D62985DD12"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "4A681BA451915C27"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_yellowstone"
+					auto: "invisible"
+					criterion: ""
+					id: "5C3F34B03A42334C"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work visiting Ancient Sands!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "10F5D13513176A15"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:ancient_sands"
+				id: "2FBF5AB16D6C8BCE"
+				type: "biome"
+			}]
+			x: -4.8999999999999995d
+			y: 1.6d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:prismarine"
+			}
+			id: "2B980DF1AD389201"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "24A506EDC5847226"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_mirage_isles"
+					auto: "invisible"
+					criterion: ""
+					id: "6BDEC143053FAC8E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Mirage Isles!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "61AD56EBBC540F9A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:mirage_isles"
+				id: "2818F07149FF0803"
+				type: "biome"
+			}]
+			x: -3.5d
+			y: 1.6d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "7E405CE98CBFCC42"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "642010A15BDB1A63"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_skylands_summer"
+					auto: "invisible"
+					criterion: ""
+					id: "535D6931B4912B11"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting Lavender Forest!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5EF92CC135EB4F95"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:lavender_forest"
+				id: "6F18C28836419E1E"
+				type: "biome"
+			}]
+			x: -2.0999999999999996d
+			y: 1.6d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "65D9FBAFA574B020"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "2108C53EB3DFF8BF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_volcanic_crater"
+					auto: "invisible"
+					criterion: ""
+					id: "7E3B7B36114A4968"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work visiting Volcanic Crater!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "68E9EBF5DFC4EFF6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:volcanic_crater"
+				id: "2690167BFE9CE39B"
+				type: "biome"
+			}]
+			x: -0.7d
+			y: 1.6d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:glow_berries"
+			}
+			id: "6733818599EA7CB8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "1C7181490ECB8D52"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_moonlight_grove"
+					auto: "invisible"
+					criterion: ""
+					id: "777D2E4D9A826CD1"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Moonlight Grove!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "358E4344559C003A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:moonlight_grove"
+				id: "28D28DBB7510B475"
+				type: "biome"
+			}]
+			x: 0.7d
+			y: 1.6d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:cherry_sapling"
+			}
+			id: "42459555DDF2B99D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "5A67A67A0626144D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_sakura_grove"
+					auto: "invisible"
+					criterion: ""
+					id: "3D52CC7304CED5AC"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go visiting Sakura Grove!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "44CE6FF92A4A5DFE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:sakura_grove"
+				id: "24F1845B8B869212"
+				type: "biome"
+			}]
+			x: 2.0999999999999996d
+			y: 1.6d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "758A5B274DCD8489"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "643DD776FF0522C2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_glacial_chasm"
+					auto: "invisible"
+					criterion: ""
+					id: "6CF45B945BFD8B12"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Glacial Chasm!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "71171E9A1E75BC02"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:glacial_chasm"
+				id: "66E15D5E9ED1F870"
+				type: "biome"
+			}]
+			x: 3.5d
+			y: 1.6d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "20ACD746E543D7FC"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "31C002512CE28FF7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_amethyst_canyon"
+					auto: "invisible"
+					criterion: ""
+					id: "50DAE590CC7F7BB0"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting Amethyst Canyon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "516846A822C21AC7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:amethyst_canyon"
+				id: "7F148D0488996153"
+				type: "biome"
+			}]
+			x: 4.8999999999999995d
+			y: 1.6d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:red_sandstone"
+			}
+			id: "45A3DA6A13311ADE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "5298A710D1573DF6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_bryce_canyon"
+					auto: "invisible"
+					criterion: ""
+					id: "4000C2E48BF8C338"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going visiting Bryce Canyon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "74AC60719615CDFC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:bryce_canyon"
+				id: "796295F6D0E61705"
+				type: "biome"
+			}]
+			x: -4.8999999999999995d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "14D2A1BF69156E94"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "32AF1191A46AC125"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_emerald_peaks"
+					auto: "invisible"
+					criterion: ""
+					id: "38DB94A916EE3A1F"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go visiting Alpine Highlands!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5705E58648C3B32A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:alpine_highlands"
+				id: "2210D8B43A8DAA9D"
+				type: "biome"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:calcite"
+			}
+			id: "2F8E4EE783B32D18"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "48E6C9F7AC3B6D7C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_white_cliffs"
+					auto: "invisible"
+					criterion: ""
+					id: "2BD49A9DEC28BB5D"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting White Cliffs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "61F9ED33B970658E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:white_cliffs"
+				id: "6ECF7211537E99EC"
+				type: "biome"
+			}]
+			x: -2.0999999999999996d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:lilac"
+			}
+			id: "173A996F824038BF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "57DB24748DADE6A4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_lavender_valley"
+					auto: "invisible"
+					criterion: ""
+					id: "31DE8ACE7B27BD77"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, visiting Lavender Valley!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "705854C896091A66"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:lavender_valley"
+				id: "4700AEC031F5208B"
+				type: "biome"
+			}]
+			x: -0.7d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:jungle_sapling"
+			}
+			id: "749F04004774CF4F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "652287CDB448E39B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_desert_oasis"
+					auto: "invisible"
+					criterion: ""
+					id: "56197872BE526441"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting Desert Oasis!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7BAE4831133D15B6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:desert_oasis"
+				id: "7BAE902653D796B8"
+				type: "biome"
+			}]
+			x: 0.7d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:tuff"
+			}
+			id: "19864E91A16626B4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "04E659D6F921BAB7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_haze_mountain"
+					auto: "invisible"
+					criterion: ""
+					id: "6867E1FCF23F4A4B"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work visiting Rocky Mountains!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "2E913B18BBD985AB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:rocky_mountains"
+				id: "75D47F5826E004A2"
+				type: "biome"
+			}]
+			x: 2.0999999999999996d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:warped_fungus"
+			}
+			id: "4D6E90321FDD974B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "1CD819D7DCB4ACCF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_warped_mesa"
+					auto: "invisible"
+					criterion: ""
+					id: "446F38BE29B991B4"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Desert Canyon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "2F4816F249CB1CCD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:desert_canyon"
+				id: "360EF5F69322BBCB"
+				type: "biome"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "52B5D1A9E5747EC3"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "0C5E0DE2DE2ED2AA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_cloud_forest"
+					auto: "invisible"
+					criterion: ""
+					id: "3A378C160ACDF7A8"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Cloud Forest!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "2E3AF3D027258744"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:cloud_forest"
+				id: "21C515A47E4C9B93"
+				type: "biome"
+			}]
+			x: 4.8999999999999995d
+			y: 3.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:blue_orchid"
+			}
+			id: "24C0F5F44AEF7EEE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "215F942B1908F45B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_orchid_swamp"
+					auto: "invisible"
+					criterion: ""
+					id: "7AC5A78078A76E43"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work visiting Orchid Swamp!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "35EF96B9B95890D0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:orchid_swamp"
+				id: "1D7D161B7A06331B"
+				type: "biome"
+			}]
+			x: -4.8999999999999995d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:granite"
+			}
+			id: "3B0FFBD7CB91641E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "4E9612DAD1FE579E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_yosemite_cliffs"
+					auto: "invisible"
+					criterion: ""
+					id: "5FE2F80E2FB8257B"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Yosemite Cliffs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "722FDDF958F05BB0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:yosemite_cliffs"
+				id: "44CD3C381BA2F6B8"
+				type: "biome"
+			}]
+			x: -3.5d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:crimson_roots"
+			}
+			id: "52EE1026C657EB8D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "35AE4FAB7BC135DE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_scarlet_mountains"
+					auto: "invisible"
+					criterion: ""
+					id: "2E3B9B9A7DDC9092"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, visiting Blooming Plateau!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2ABCF70D0B93F25E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:blooming_plateau"
+				id: "6565C790580146A7"
+				type: "biome"
+			}]
+			x: -2.0999999999999996d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:basalt"
+			}
+			id: "21F75B4734EAD4DA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "759B52A59101ED65"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_caldera"
+					auto: "invisible"
+					criterion: ""
+					id: "59A6530744986A1E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Caldera!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "2A7F16ECA9C0DCA7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:caldera"
+				id: "2E2F140483D9356B"
+				type: "biome"
+			}]
+			x: -0.7d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:red_mushroom"
+			}
+			id: "5EAEF7D1890A8401"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "031DBD366D578883"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_mushroom_fields"
+					auto: "invisible"
+					criterion: ""
+					id: "74734271326A1AC0"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Mushroom Fields!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "60B12D4DFB80B63E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "minecraft:mushroom_fields"
+				id: "5962ACEDDF6E37AB"
+				type: "biome"
+			}]
+			x: 0.7d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "24142ABD6F7A28A0"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "2BCB8153791AA195"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_ice_spikes"
+					auto: "invisible"
+					criterion: ""
+					id: "6D7501F081E9A134"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, visiting Ice Spikes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "224DAEB7737C2BE6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "minecraft:ice_spikes"
+				id: "11BF1965ADAF8A92"
+				type: "biome"
+			}]
+			x: 2.0999999999999996d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:pale_oak_sapling"
+			}
+			id: "16C1416BBA7B12F5"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "75C0A5BEBE18FBB5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_pale_garden"
+					auto: "invisible"
+					criterion: ""
+					id: "3F6C3CFA57D8DB07"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go visiting Pale Garden!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "56D0DB7686B0F2CE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "minecraft:pale_garden"
+				id: "7D221BA9205AFFD9"
+				type: "biome"
+			}]
+			x: 3.5d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:cherry_leaves"
+			}
+			id: "2C5DD24ADD9043A1"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "33CDFF486BE9ECC9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/b_cherry_grove"
+					auto: "invisible"
+					criterion: ""
+					id: "429C327085B26734"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Cherry Grove!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "5BA23031C8299CBC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "minecraft:cherry_grove"
+				id: "1A2B3E50E3554B6D"
+				type: "biome"
+			}]
+			x: 4.8999999999999995d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:moss_block"
+			}
+			id: "2378E989F9BDC347"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "7E84033E0E868732"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/c_lush_caves"
+					auto: "invisible"
+					criterion: ""
+					id: "11CE405FE7E71C4D"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work visiting Lush Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "2FD70DC60C36690B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "minecraft:lush_caves"
+				id: "1465C8D5C1B1DA34"
+				type: "biome"
+			}]
+			x: -3.5d
+			y: 7.1000000000000005d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:pointed_dripstone"
+			}
+			id: "541F68C2FB448A7D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "00E08F24A1B897F8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/c_dripstone_caves"
+					auto: "invisible"
+					criterion: ""
+					id: "1F581E0FC126001A"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Dripstone Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "20F9239C515430AA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "minecraft:dripstone_caves"
+				id: "4B23AB6F54B43BB4"
+				type: "biome"
+			}]
+			x: -2.0999999999999996d
+			y: 7.1000000000000005d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:vine"
+			}
+			id: "29E023C4D4CC71E4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "71E2E0B0F9DF3C5A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/c_underground_jungle"
+					auto: "invisible"
+					criterion: ""
+					id: "30E57574121788D1"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting Underground Jungle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "3D6D95280A9BE15A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:cave/underground_jungle"
+				id: "5B56A56EECBCCD12"
+				type: "biome"
+			}]
+			x: -0.7d
+			y: 7.1000000000000005d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:ice"
+			}
+			id: "210F9FA341702603"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "0D69B3AFEFF4ECF6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/c_frostfire_caves"
+					auto: "invisible"
+					criterion: ""
+					id: "1AD25E3A6D8BC720"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Frostfire Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "29BC7A1EE8DE09A0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:cave/frostfire_caves"
+				id: "1F19CF2B2A20EB32"
+				type: "biome"
+			}]
+			x: 0.7d
+			y: 7.1000000000000005d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:magma_cream"
+			}
+			id: "5CEB9BC9C07ECF0D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "2DCD320A69F52B49"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/c_thermal_caves"
+					auto: "invisible"
+					criterion: ""
+					id: "3D70855E884FAF3A"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Sulfur Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "70F71FC7A61312A1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "minecraft:sulfur_caves"
+				id: "44EE5925842383B3"
+				type: "biome"
+			}]
+			x: 2.0999999999999996d
+			y: 7.1000000000000005d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:infested_stone"
+			}
+			id: "22635D800ABC9485"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "2AC7B229ADEAF343"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/c_infested_caves"
+					auto: "invisible"
+					criterion: ""
+					id: "19AFE204049149AE"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Andesite Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3D01D906A0EFDBFA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:cave/andesite_caves"
+				id: "7EDDB9B38F34BA82"
+				type: "biome"
+			}]
+			x: 3.5d
+			y: 7.1000000000000005d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:deepslate"
+			}
+			id: "74B53C9504983856"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "0E361812A8C667CF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/c_mantle_caves"
+					auto: "invisible"
+					criterion: ""
+					id: "3641D790375CBB98"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work visiting Granite Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "2FA17A14D4200DAB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:cave/granite_caves"
+				id: "48B9912C3218C2AD"
+				type: "biome"
+			}]
+			x: -3.5d
+			y: 8.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:brown_mushroom"
+			}
+			id: "28CEE52D0E8D88EA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "49FF329EAFBA89B9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/c_fungal_caves"
+					auto: "invisible"
+					criterion: ""
+					id: "7FE4A2DF982FEE29"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Fungal Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1ECB918CD3F47201"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:cave/fungal_caves"
+				id: "5B90A4BA6F8BFF5E"
+				type: "biome"
+			}]
+			x: -2.0999999999999996d
+			y: 8.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:cobbled_deepslate"
+			}
+			id: "60F80F0115FF348B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "5A5991A3304D53A8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/c_deep_caves"
+					auto: "invisible"
+					criterion: ""
+					id: "34FE8166799C15C6"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Deep Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4BF35A37E8C1E158"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "terralith:cave/deep_caves"
+				id: "5D1417299716DD41"
+				type: "biome"
+			}]
+			x: -0.7d
+			y: 8.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:tuff_bricks"
+			}
+			id: "4EBFB2E8EC321DCB"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 10"
+					id: "5F6B79433B263FE5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:exploration/explore_biomes/c_tuff_caves"
+					auto: "invisible"
+					criterion: ""
+					id: "6EADA4266FD02B55"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Deep Dark!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "53606EA0DFCB66DD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				biome: "minecraft:deep_dark"
+				id: "690EAAAD990775AD"
+				type: "biome"
+			}]
+			x: 0.7d
+			y: 8.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "yungscavebiomes:icicle"
+			}
+			id: "28C1CC4EDD8B747B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "514E57BC180A2498"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done discovering the Frosted Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "611B9F533E317420"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "yungscavebiomes:frosted_caves"
+				criterion: ""
+				id: "582B059D84D5DA53"
+				type: "advancement"
+			}]
+			x: 2.0999999999999996d
+			y: 8.5d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "yungscavebiomes:chiseled_ancient_sandstone"
+			}
+			id: "73EF626DE7507B5C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "63AC9ECCD14C57F7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going visiting the Lost Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "3D57DD5A86AD1E62"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "yungscavebiomes:lost_caves"
+				criterion: ""
+				id: "6F0D40204D46AEFE"
+				type: "advancement"
+			}]
+			x: 3.5d
+			y: 8.5d
+		}
+	]
+}

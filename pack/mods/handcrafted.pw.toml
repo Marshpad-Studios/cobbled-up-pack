@@ -1,0 +1,13 @@
+name = "Handcrafted"
+filename = "handcrafted-fabric-1.21.1-4.0.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6330/32/handcrafted-fabric-1.21.1-4.0.3.jar"
+hash-format = "sha1"
+hash = "a9579fecd7ed429c282be21d5c921d220197acc6"
+
+[update]
+[update.curseforge]
+file-id = 6330032
+project-id = 538214

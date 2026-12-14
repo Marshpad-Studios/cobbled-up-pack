@@ -1,0 +1,13 @@
+name = "Sodium"
+filename = "sodium-fabric-0.8.12+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8382/327/sodium-fabric-0.8.12%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "70381d969eb63c0aa09dc581ef4b9a79782c0123"
+
+[update]
+[update.curseforge]
+file-id = 8382327
+project-id = 394468

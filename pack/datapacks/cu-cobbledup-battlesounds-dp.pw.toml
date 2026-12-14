@@ -1,0 +1,8 @@
+name = "CobbledUp-BattleSounds-DP"
+filename = "CobbledUp-BattleSounds-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/7ed428add177f99440a69e7cccd195f6c4d08536"
+hash-format = "sha256"
+hash = "bd6af75d541e81249fb8186dec18a6b2371ee9d51f9fd562fcf5cbfc5486bef9"

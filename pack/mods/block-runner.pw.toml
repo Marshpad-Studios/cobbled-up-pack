@@ -1,0 +1,13 @@
+name = "Block Runner"
+filename = "BlockRunner-v21.1.2-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6215/38/BlockRunner-v21.1.2-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "69e239c520765691a78ccbbd80ae003c735b974f"
+
+[update]
+[update.curseforge]
+file-id = 6215038
+project-id = 442842

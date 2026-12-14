@@ -1,0 +1,55 @@
+{
+  "config_version": 3,
+  "enabled": true,
+  "encounter_chance": 0.2,
+  "win_cooldown_seconds": 600,
+  "loss_cooldown_seconds": 1800,
+  "disconnect_cooldown_seconds": 60,
+  "leave_area_cooldown_seconds": 120,
+  "max_encounter_distance": 100.0,
+  "single_battle_weight": 0.85,
+  "double_battle_weight": 0.15,
+  "competitive_level_gap": 20,
+  "trainer_level_penalty_min": 2,
+  "trainer_level_penalty_max": 6,
+  "trainer_team_level_variance": 5,
+  "trainer_level_min": 5,
+  "trainer_level_max": 100,
+  "min_trainer_party_size": 1,
+  "max_trainer_party_size": 4,
+  "allow_duplicate_trainer_species": true,
+  "debug_logging": false,
+  "trainer_ai": {
+    "skill": 3
+  },
+  "victory_reward_pool": [
+    {
+      "item_id": "minecraft:gold_ingot",
+      "min_amount": 2,
+      "max_amount": 7,
+      "weight": 10,
+      "enabled": true
+    },
+    {
+      "item_id": "minecraft:emerald",
+      "min_amount": 1,
+      "max_amount": 5,
+      "weight": 6,
+      "enabled": true
+    },
+    {
+      "item_id": "minecraft:diamond",
+      "min_amount": 1,
+      "max_amount": 3,
+      "weight": 3,
+      "enabled": true
+    },
+    {
+      "item_id": "cobblemon:relic_coin",
+      "min_amount": 2,
+      "max_amount": 10,
+      "weight": 7,
+      "enabled": true
+    }
+  ]
+}

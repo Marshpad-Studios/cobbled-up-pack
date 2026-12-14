@@ -1,0 +1,328 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_08_obsidilith"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "bosses_of_mass_destruction:obsidian_heart"
+	}
+	id: "2D458D8F0F3C7C25"
+	images: [{
+		height: 2.0d
+		id: "4BCC98EE6BB9FDBF"
+		image: "cobbledup:textures/quests/title_the_obsidilith.png"
+		rotation: 0.0d
+		width: 16.0d
+		x: 0.0d
+		y: -4.0d
+	}]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7E07073A8750A869"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:obsidian_heart"
+			}
+			id: "3101F4B02EE6CE34"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_08_obsidilith/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "22E7B4A43AB27E87"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "36E0E578B6AF2AAA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "03160749C3849845"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/fallen_icon/cleared"
+				criterion: ""
+				id: "17719E38B9893A70"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["03160749C3849845"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "1CF438ABAE7F64FC"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/obsidilith/briefed"
+				criterion: ""
+				id: "314B398160BCBAEA"
+				type: "advancement"
+			}]
+			x: -4.4d
+			y: 0.4d
+		}
+		{
+			dependencies: ["1CF438ABAE7F64FC"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "6751964C580C55CF"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "1557F601821E1B85"
+					type: "custom"
+				}
+				{
+					id: "2393136C9E991B7A"
+					type: "custom"
+				}
+				{
+					id: "30CDCFCB12640BE1"
+					type: "custom"
+				}
+				{
+					id: "2DE2BCED157A9BE8"
+					type: "custom"
+				}
+				{
+					id: "62A5502C7B6E1306"
+					type: "custom"
+				}
+			]
+			x: -4.4d
+			y: 2.2d
+		}
+		{
+			dependencies: ["6751964C580C55CF"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "4CAF8FCCF8A6DEAB"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "1492C2A25DFEE9B6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_08_obsidilith/find_obsidilith"
+					auto: "invisible"
+					criterion: ""
+					id: "2694E8D2F60B40E6"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/obsidilith/open"
+				criterion: ""
+				id: "2F82FC595E787708"
+				type: "advancement"
+			}]
+			x: -1.2d
+			y: 2.2d
+		}
+		{
+			dependencies: ["4CAF8FCCF8A6DEAB"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:obsidian_heart"
+			}
+			id: "103B316E64BDEA39"
+			rewards: [
+				{
+					count: 4
+					id: "71060A84E8E30CF9"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "7B675A7CADD725B5"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "5EF5C920DDBBC43B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating the Obsidilith Boss!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"4 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "11B9FC5C34F8FA8B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "bosses_of_mass_destruction:end/obsidilith_defeat"
+				criterion: ""
+				id: "1453E48FFD4240B5"
+				type: "advancement"
+			}]
+			x: 1.2d
+			y: 2.2d
+		}
+		{
+			dependencies: ["103B316E64BDEA39"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:earthdive_spear"
+			}
+			id: "6C440927E63CAB9B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "720D3F2AD0DFADBA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_08_obsidilith/earthdive_spear"
+					auto: "invisible"
+					criterion: ""
+					id: "208349E8EA5E07DE"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Earthdive Spear!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "797B6CB637D1A2A2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1D6146AF876F5BDB"
+				item: { count: 1, id: "bosses_of_mass_destruction:earthdive_spear" }
+				type: "item"
+			}]
+			x: -2.2d
+			y: 4.6d
+		}
+		{
+			dependencies: ["103B316E64BDEA39"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:mob_ward"
+			}
+			id: "22917F2FFDE68867"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "76A80796F71D8011"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_08_obsidilith/mob_ward"
+					auto: "invisible"
+					criterion: ""
+					id: "32A2B4050ADB6A8F"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Mob Ward!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "3D327DBC6E2AAE44"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2C86C8B98BF849D8"
+				item: { count: 1, id: "bosses_of_mass_destruction:mob_ward" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["103B316E64BDEA39"]
+			disable_toast: true
+			icon: {
+				id: "bosses_of_mass_destruction:monolith_block"
+			}
+			id: "556842784DDB5BF2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "2E8C691C2F3F097D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_08_obsidilith/blast_amplifier"
+					auto: "invisible"
+					criterion: ""
+					id: "3D2823C11050C454"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Blast Amplifier!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "15A01F22E8198229"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "7CB0D2BB163101CF"
+				item: { count: 1, id: "bosses_of_mass_destruction:monolith_block" }
+				type: "item"
+			}]
+			x: 2.2d
+			y: 4.6d
+		}
+	]
+}

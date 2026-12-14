@@ -1,0 +1,6 @@
+{
+  "_info": "Fog in the Cobbled Up dimensions (client side). enabled false = BCLib's fog everywhere, as before 1.12.0. terrain_fog: vanilla_edge = Minecraft's own fog in the last tenth of the render distance (or Distant Horizons' fog on its far terrain), none = no terrain fog at all. dimensions: ids or namespace:*. Other dimensions keep their fog.",
+  "enabled": true,
+  "terrain_fog": "vanilla_edge",
+  "dimensions": ["cobbledup:*"]
+}

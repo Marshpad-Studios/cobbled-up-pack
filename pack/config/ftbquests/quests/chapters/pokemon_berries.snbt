@@ -1,0 +1,3025 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "pokemon_berries"
+	group: "5E84E813EF5D372C"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "cobblemon:oran_berry"
+	}
+	id: "542D1EA11D7F02E5"
+	images: [{
+		height: 2.0d
+		id: "5BECD49227F007EE"
+		image: "cobbledup:textures/quests/title_berry_collection.png"
+		rotation: 0.0d
+		width: 18.1818d
+		x: 0.0d
+		y: -4.0d
+	}]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["396DCF5F0EE2329C"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:oran_berry"
+			}
+			id: "1591BDF04FD474A9"
+			rewards: [{
+				advancement: "cobbledup:pokemon/pokemon_berries/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "5371C4D4E113C99A"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "2EE29276BFCCD62D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:aguav_berry"
+			}
+			id: "7BBF6DF418954689"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "228D6BAB0BD64735"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_aguav_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "3B3765FBC9BEBD71"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Aguav Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "48A8F9B1D32DF4D2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "76CD021889C7D2D3"
+				item: { count: 1, id: "cobblemon:aguav_berry" }
+				type: "item"
+			}]
+			x: -7.15d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:apicot_berry"
+			}
+			id: "3E3CD632EBB6C8DD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "46E2366FA845525F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_apicot_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "5992D0AB1A22A89C"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Apicot Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2BA54D94E347DC70"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "355E2BA899250751"
+				item: { count: 1, id: "cobblemon:apicot_berry" }
+				type: "item"
+			}]
+			x: -6.050000000000001d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:aspear_berry"
+			}
+			id: "405BA1908F0BD84D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "7D2CB1B4CD517CC2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_aspear_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "2C5F198491F53491"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Aspear Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "122BD14A115F93B8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "25E6BC8C21B5A700"
+				item: { count: 1, id: "cobblemon:aspear_berry" }
+				type: "item"
+			}]
+			x: -4.95d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:babiri_berry"
+			}
+			id: "1B16019F36F311BE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "709AAAB71EE74D5F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_babiri_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "7AC7EF7EE3D8249A"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Babiri Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "7B82E4EAE8B3BDF3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "315779BCE54C3483"
+				item: { count: 1, id: "cobblemon:babiri_berry" }
+				type: "item"
+			}]
+			x: -3.8500000000000005d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:belue_berry"
+			}
+			id: "3113CF2CEAE1B85E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "59C84C294B23AE3B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_belue_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "583E2F8D6EC88DC8"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Belue Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "3DDDD024F1609550"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1719F9B0CED1595A"
+				item: { count: 1, id: "cobblemon:belue_berry" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:bluk_berry"
+			}
+			id: "28D8B2A76872D2DB"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "059E00E23468ED6E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_bluk_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "24CD7D8A4D06ACB3"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Bluk Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "333CA59A467AA0EA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2C09A046007ADB0B"
+				item: { count: 1, id: "cobblemon:bluk_berry" }
+				type: "item"
+			}]
+			x: -1.6500000000000001d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:charti_berry"
+			}
+			id: "23BC54609CA0FB5C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "3B9B6DC602ED1266"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_charti_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "25644DDEF3433C5C"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Charti Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4AD96F71C75411D1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "46948A409B10AD92"
+				item: { count: 1, id: "cobblemon:charti_berry" }
+				type: "item"
+			}]
+			x: -0.55d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:cheri_berry"
+			}
+			id: "24DDEB0F2960E887"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "796CD4208EFE8E8F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_cheri_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "2859656A06F8D47C"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Cheri Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5C35CA827E10F323"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "3815AF64C91F58A9"
+				item: { count: 1, id: "cobblemon:cheri_berry" }
+				type: "item"
+			}]
+			x: 0.55d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:chesto_berry"
+			}
+			id: "1FF1956C8332DFA4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "251B069B092516F1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_chesto_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "322F3639FFEB69DB"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Chesto Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2030A18E6354D81F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "20762173DB7DCFE4"
+				item: { count: 1, id: "cobblemon:chesto_berry" }
+				type: "item"
+			}]
+			x: 1.6500000000000001d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:chilan_berry"
+			}
+			id: "102BD0A2BDF12BD5"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "76D551D95FE55F69"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_chilan_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "2888BD380EC5A763"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Chilan Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "5C2A18FE397E516E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "3ED3A79A253A91FB"
+				item: { count: 1, id: "cobblemon:chilan_berry" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:chople_berry"
+			}
+			id: "6E753B648D5639E7"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "366C2B27352159FA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_chople_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "47B245A15F73785D"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Chople Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "410F2EDB3745708E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "58E77AA44ED37FCB"
+				item: { count: 1, id: "cobblemon:chople_berry" }
+				type: "item"
+			}]
+			x: 3.8500000000000005d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:coba_berry"
+			}
+			id: "126B83E6DAE42EEE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "574CF647C2EC6AD2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_coba_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "54F079AB6CD5BAA8"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Coba Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5DD52DB5F9A83655"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "4A7A3D4B4614E969"
+				item: { count: 1, id: "cobblemon:coba_berry" }
+				type: "item"
+			}]
+			x: 4.95d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:colbur_berry"
+			}
+			id: "62C205EC613E4F0A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "7D6EEB824C62921C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_colbur_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "17D93C0386FDD83C"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Colbur Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5395E60CB694532D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "356D5A577BA74142"
+				item: { count: 1, id: "cobblemon:colbur_berry" }
+				type: "item"
+			}]
+			x: 6.050000000000001d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:cornn_berry"
+			}
+			id: "49C470C594AD2290"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "431DB7C1665A1AE3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_cornn_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "17B4549D119D64CA"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Cornn Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "5802CEB2CD792ACE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "54575EFA50903757"
+				item: { count: 1, id: "cobblemon:cornn_berry" }
+				type: "item"
+			}]
+			x: 7.15d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:custap_berry"
+			}
+			id: "47183A6BE71F9947"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "4A408FC6ECC2AE11"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_custap_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "43FE09F564128ED1"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Custap Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5F3C8F1BCB75B943"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "262BCDC1B1FDFFD6"
+				item: { count: 1, id: "cobblemon:custap_berry" }
+				type: "item"
+			}]
+			x: -7.15d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:durin_berry"
+			}
+			id: "777DBCE442BD3533"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "2EDD6D8A4F63E012"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_durin_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "198BF203AAD3904E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Durin Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "6AB50D09F7738FCE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "48C912D609905C6E"
+				item: { count: 1, id: "cobblemon:durin_berry" }
+				type: "item"
+			}]
+			x: -6.050000000000001d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:eggant_berry"
+			}
+			id: "112342EA3B755675"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "5642836E6CA57A8D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_eggant_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "766A939F724D1CD8"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Eggant Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "32C3DFD579EDFAFA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "68558A2133753BB8"
+				item: { count: 1, id: "cobblemon:eggant_berry" }
+				type: "item"
+			}]
+			x: -4.95d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:enigma_berry"
+			}
+			id: "6A36CB9CC7F8C553"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "5545BEF8AF6F4A81"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_enigma_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "7D80C7FFA95B7324"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Enigma Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "393F718BA1BE13FA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "420183E41AAD13AC"
+				item: { count: 1, id: "cobblemon:enigma_berry" }
+				type: "item"
+			}]
+			x: -3.8500000000000005d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:figy_berry"
+			}
+			id: "34B81110AE582EAA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "5AC49CC67A91B5B0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_figy_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "30C5D355727ADE0C"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Figy Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "42925BFF2A55D9C7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1217D26BFAF27A5A"
+				item: { count: 1, id: "cobblemon:figy_berry" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:ganlon_berry"
+			}
+			id: "11CA1C763AA46FB6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "32BA8D173FCF168D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_ganlon_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "77CAB4B4FB41BDA3"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Ganlon Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "694A81A8443348D2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "36E886105BD96107"
+				item: { count: 1, id: "cobblemon:ganlon_berry" }
+				type: "item"
+			}]
+			x: -1.6500000000000001d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:grepa_berry"
+			}
+			id: "2D000C0B664C33D8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "3BE3463161ABF890"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_grepa_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "146C1DF81D8BF2C6"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Grepa Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "3E9FB195E46D7B3F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "351AA665F0BC53B4"
+				item: { count: 1, id: "cobblemon:grepa_berry" }
+				type: "item"
+			}]
+			x: -0.55d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:haban_berry"
+			}
+			id: "5F9E1F8C7BE5D91C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "1810CFBCB57C39B4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_haban_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "64845EF6A2CF078B"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Haban Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "2E09D449A74DB1D7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2016A5A55F89B090"
+				item: { count: 1, id: "cobblemon:haban_berry" }
+				type: "item"
+			}]
+			x: 0.55d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:hondew_berry"
+			}
+			id: "242CAD0574639D22"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "237236D18DB03765"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_hondew_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "1E885EAF96FE0BEC"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Hondew Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "7CA7940DEB815345"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "209F5F782E3A083B"
+				item: { count: 1, id: "cobblemon:hondew_berry" }
+				type: "item"
+			}]
+			x: 1.6500000000000001d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:hopo_berry"
+			}
+			id: "6BADDD6518B129E8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "15756DFDECDC5B6B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_hopo_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "6D44813305545393"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Hopo Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2BEB06553E7282F1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "4281E9908F4C421B"
+				item: { count: 1, id: "cobblemon:hopo_berry" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:iapapa_berry"
+			}
+			id: "27192A745E1B9465"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "631133490066BFA9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_iapapa_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "4568F2480B57ED53"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Iapapa Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "612154C0765FEF40"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "48A3E6075C441E38"
+				item: { count: 1, id: "cobblemon:iapapa_berry" }
+				type: "item"
+			}]
+			x: 3.8500000000000005d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:jaboca_berry"
+			}
+			id: "214C32BE50F36751"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "782B6A19CD9B6D4E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_jaboca_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "7BBB503DF02F7440"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Jaboca Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "47EA46E41E0FDDBB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "27E999AC548E5877"
+				item: { count: 1, id: "cobblemon:jaboca_berry" }
+				type: "item"
+			}]
+			x: 4.95d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:kasib_berry"
+			}
+			id: "1AC01884646FBD8B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "3B419EE5730C9F74"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_kasib_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "1AB0DA8DD96C6F65"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Kasib Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5FECB77F91063672"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "697A3F0FA257F947"
+				item: { count: 1, id: "cobblemon:kasib_berry" }
+				type: "item"
+			}]
+			x: 6.050000000000001d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:kebia_berry"
+			}
+			id: "6CA927B010699C22"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "66737BC51B92BD0F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_kebia_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "3EF5CB787EE30A97"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Kebia Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "460F62169C5C0159"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "67233FCC0B6565DA"
+				item: { count: 1, id: "cobblemon:kebia_berry" }
+				type: "item"
+			}]
+			x: 7.15d
+			y: 2.1d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:kee_berry"
+			}
+			id: "52F05D4E89BED97F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "2AE8C43B759CA847"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_kee_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "442F1C8B6EEE5362"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Kee Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "15FA623D9D1D1AB4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "7D94B5BCF6E25504"
+				item: { count: 1, id: "cobblemon:kee_berry" }
+				type: "item"
+			}]
+			x: -7.15d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:kelpsy_berry"
+			}
+			id: "2F1CCF1987708FA2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "16E31AF7ACED67ED"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_kelpsy_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "228D70500FEE6B15"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Kelpsy Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "55D9518E21284B0C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2730D55C27950781"
+				item: { count: 1, id: "cobblemon:kelpsy_berry" }
+				type: "item"
+			}]
+			x: -6.050000000000001d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:lansat_berry"
+			}
+			id: "49D6A67F989DAF39"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "7D9E16A1BFB126F4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_lansat_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "41ECBC08FBAF9FCA"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Lansat Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2E7F6BD4CAE87A91"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "60D7F2DE2592980B"
+				item: { count: 1, id: "cobblemon:lansat_berry" }
+				type: "item"
+			}]
+			x: -4.95d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:leppa_berry"
+			}
+			id: "1F1DA60F6251937F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "22BC8B43865F520B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_leppa_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "55B1E0D2C77FC1CA"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Leppa Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "4B230D5339A5FE9D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "4A16A6FB4610002B"
+				item: { count: 1, id: "cobblemon:leppa_berry" }
+				type: "item"
+			}]
+			x: -3.8500000000000005d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:liechi_berry"
+			}
+			id: "49F67DDC66ADB7B8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "3B530DEFFB4691F6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_liechi_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "569E94E176185728"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Liechi Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7B7C1E931A885AD3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2129105858D268E2"
+				item: { count: 1, id: "cobblemon:liechi_berry" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:lum_berry"
+			}
+			id: "4B3A26A636BC234D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "6BA99DAC1A8D867C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_lum_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "28C5395CAF3BF6AF"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Lum Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "3AE43AC78ECD3F94"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1DA3A388BF448FEB"
+				item: { count: 1, id: "cobblemon:lum_berry" }
+				type: "item"
+			}]
+			x: -1.6500000000000001d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:mago_berry"
+			}
+			id: "33B5A6BF0DCCB6B8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "2EF19CDF8559AE47"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_mago_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "24208C7850C3B38D"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Mago Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "38F4F67CA59CE2BE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "5E46E152B99BCE47"
+				item: { count: 1, id: "cobblemon:mago_berry" }
+				type: "item"
+			}]
+			x: -0.55d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:magost_berry"
+			}
+			id: "3E14E2AF04C9BC15"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "3CF2355B25C2512B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_magost_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "7E19C9DE06B39ED4"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Magost Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "345B29C84478E911"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "3F796F14BA1F1908"
+				item: { count: 1, id: "cobblemon:magost_berry" }
+				type: "item"
+			}]
+			x: 0.55d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:maranga_berry"
+			}
+			id: "69E5242EA104CD8A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "3421DE2A97F49DB5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_maranga_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "23B1A69236AFB1A7"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Maranga Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "1C2504BB69685FC7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "74891D4E5FCD0BA4"
+				item: { count: 1, id: "cobblemon:maranga_berry" }
+				type: "item"
+			}]
+			x: 1.6500000000000001d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:micle_berry"
+			}
+			id: "66A19158E3FB0986"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "2472CA2DA68C9F25"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_micle_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "1C99657B385B058E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Micle Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "7E72C427B60DBF80"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1799274E0D0979E7"
+				item: { count: 1, id: "cobblemon:micle_berry" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:nanab_berry"
+			}
+			id: "39E50897A6260B34"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "2064465E52AC418F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_nanab_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "503894F95345377E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Nanab Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "50609C55AC3252D6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "42CA94203257C23F"
+				item: { count: 1, id: "cobblemon:nanab_berry" }
+				type: "item"
+			}]
+			x: 3.8500000000000005d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:nomel_berry"
+			}
+			id: "7117BEB3C8C74017"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "63C188DA474600AF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_nomel_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "2FF14A48A2ABDCEF"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Nomel Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "36FD07BFD1850887"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1BE5F7E4B97C7560"
+				item: { count: 1, id: "cobblemon:nomel_berry" }
+				type: "item"
+			}]
+			x: 4.95d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:occa_berry"
+			}
+			id: "1D2D1E6B96BB320D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "336DDEE528EB116C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_occa_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "4DF59ACC69AD7846"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Occa Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3877097F539ED797"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "68300A049FF9FA90"
+				item: { count: 1, id: "cobblemon:occa_berry" }
+				type: "item"
+			}]
+			x: 6.050000000000001d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:oran_berry"
+			}
+			id: "5FB94F6014B7CF23"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "5C6C9136F208D20E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_oran_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "577ECD9A247B2371"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Oran Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "519B2FB0CB0198C3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "4183EC4FBB35FBBB"
+				item: { count: 1, id: "cobblemon:oran_berry" }
+				type: "item"
+			}]
+			x: 7.15d
+			y: 3.2d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:pamtre_berry"
+			}
+			id: "357F141CA03CB093"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "1E7CEB614F502BA1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_pamtre_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "1CA107F7146CC485"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Pamtre Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "38C1DC5D44DA8A91"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "1FEEEC90F83CAB44"
+				item: { count: 1, id: "cobblemon:pamtre_berry" }
+				type: "item"
+			}]
+			x: -7.15d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:passho_berry"
+			}
+			id: "44DADC2B36CC21B1"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "7099C7B89950AA63"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_passho_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "6CC11DCDC37AC9BB"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Passho Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2BB4B6E1929DE4BC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "49998EFE5A1D8028"
+				item: { count: 1, id: "cobblemon:passho_berry" }
+				type: "item"
+			}]
+			x: -6.050000000000001d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:payapa_berry"
+			}
+			id: "6A4394129E56FE70"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "391F3276D39BE723"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_payapa_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "5B2D01790096FA0F"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Payapa Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "15729FBD49316ADC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2CDECB6CF395AA2D"
+				item: { count: 1, id: "cobblemon:payapa_berry" }
+				type: "item"
+			}]
+			x: -4.95d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:pecha_berry"
+			}
+			id: "5C43AC9AD26CC269"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "2D5B96ED439D4D0D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_pecha_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "6799596289211C2B"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Pecha Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3125AB5224284A41"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "22AEF8A702DFA022"
+				item: { count: 1, id: "cobblemon:pecha_berry" }
+				type: "item"
+			}]
+			x: -3.8500000000000005d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:persim_berry"
+			}
+			id: "77A4DBC77FFA3F34"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "303F4A6B1E6E3C40"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_persim_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "15069F8B489FF24A"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Persim Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "12D7E32B588C371A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2ECEB6CFB07730DD"
+				item: { count: 1, id: "cobblemon:persim_berry" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:petaya_berry"
+			}
+			id: "418193943E87722D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "01BEC70C7AC662FC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_petaya_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "523CDC06F935C22F"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Petaya Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "696D25A121DEC3E7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "192A130007B5C625"
+				item: { count: 1, id: "cobblemon:petaya_berry" }
+				type: "item"
+			}]
+			x: -1.6500000000000001d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:pinap_berry"
+			}
+			id: "4E0D128BB3657535"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "5F93D5FD769F5294"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_pinap_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "1D655A1F1A708736"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Pinap Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "27D028DBB7A53403"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "543CA5A6333D48D4"
+				item: { count: 1, id: "cobblemon:pinap_berry" }
+				type: "item"
+			}]
+			x: -0.55d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:pomeg_berry"
+			}
+			id: "15C3F45D01A5B394"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "233C4081E763441A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_pomeg_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "440FB6EA4BC95A69"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Pomeg Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "34E48671E0B87B45"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "62C1AA57C2E03B67"
+				item: { count: 1, id: "cobblemon:pomeg_berry" }
+				type: "item"
+			}]
+			x: 0.55d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:qualot_berry"
+			}
+			id: "78A4BDB5C983E1E4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "4B2C2FB4301504D1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_qualot_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "6FEEA57B98362BC4"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Qualot Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "54E7CCDDE1DC4BFB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2FB10FC8457B4C37"
+				item: { count: 1, id: "cobblemon:qualot_berry" }
+				type: "item"
+			}]
+			x: 1.6500000000000001d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:rabuta_berry"
+			}
+			id: "1FA8B3692F5375B0"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "3CBA497BEC190464"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_rabuta_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "3460C1B4ECCCD3F3"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Rabuta Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "20B0BA150303D14C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "42583E6890E474C7"
+				item: { count: 1, id: "cobblemon:rabuta_berry" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:rawst_berry"
+			}
+			id: "669F1C8114E802D4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "0E7799DC5FA72294"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_rawst_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "3733C7634FBA9A32"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Rawst Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "45BCE99409BC07D3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "19EA5A80CEF600DF"
+				item: { count: 1, id: "cobblemon:rawst_berry" }
+				type: "item"
+			}]
+			x: 3.8500000000000005d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:razz_berry"
+			}
+			id: "1DF941E1783603F7"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "60999F2975F9924D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_razz_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "2766A70E9B09C41F"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Razz Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "6E63400E3EA73362"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "4595622F18F05C97"
+				item: { count: 1, id: "cobblemon:razz_berry" }
+				type: "item"
+			}]
+			x: 4.95d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:rindo_berry"
+			}
+			id: "6BDECF642D82EFE7"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "45BD56EDA7C725E3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_rindo_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "47F4C49BD19F3437"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Rindo Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "785D1FB67E43F828"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6322FE174C0E11FD"
+				item: { count: 1, id: "cobblemon:rindo_berry" }
+				type: "item"
+			}]
+			x: 6.050000000000001d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:roseli_berry"
+			}
+			id: "71F9D38037DC2C48"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "2D1357EACB68A353"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_roseli_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "16182082E0C674E9"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Roseli Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "22E06891450AAA9B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "25D5495D13ED5604"
+				item: { count: 1, id: "cobblemon:roseli_berry" }
+				type: "item"
+			}]
+			x: 7.15d
+			y: 4.300000000000001d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:rowap_berry"
+			}
+			id: "5B4A159371200BA9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "60E80EA256FB69F7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_rowap_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "74D7DA6A00C894A4"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Rowap Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "25DA6C8D0D416592"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6BD5A987CFAC492A"
+				item: { count: 1, id: "cobblemon:rowap_berry" }
+				type: "item"
+			}]
+			x: -7.15d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:salac_berry"
+			}
+			id: "2465384B43FA85AE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "572DAC369CB84213"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_salac_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "6BA76E2031832491"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Salac Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "79D1E5B2E161157D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "7B297E9C704BABDF"
+				item: { count: 1, id: "cobblemon:salac_berry" }
+				type: "item"
+			}]
+			x: -6.050000000000001d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:shuca_berry"
+			}
+			id: "3E589C5A1CF630BF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "385C764FD5B8536E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_shuca_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "2F7F18BD4DCA32BC"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Shuca Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1E5C035BEF05BBA2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "78F08EEEF0026F16"
+				item: { count: 1, id: "cobblemon:shuca_berry" }
+				type: "item"
+			}]
+			x: -4.95d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:sitrus_berry"
+			}
+			id: "629D5659ADD46FD9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "6A99A6AAC0B5389B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_sitrus_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "1702369750E8F86C"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Sitrus Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "19AE73C7B3CE3F09"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "3FCF4F627FA595E2"
+				item: { count: 1, id: "cobblemon:sitrus_berry" }
+				type: "item"
+			}]
+			x: -3.8500000000000005d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:spelon_berry"
+			}
+			id: "695BACA16DEBCFD2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "01B75BFAF0DC7BA2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_spelon_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "12BE1BF16F9F5482"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Spelon Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "2A8882617BE8CD21"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "418DF9F658CD19F1"
+				item: { count: 1, id: "cobblemon:spelon_berry" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:starf_berry"
+			}
+			id: "4EA9E7C8EEEF28B9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "46DF565943A05C55"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_starf_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "57FB6B1F62EAE334"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Starf Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "1205E1061F14DD7D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "591711B9C452475D"
+				item: { count: 1, id: "cobblemon:starf_berry" }
+				type: "item"
+			}]
+			x: -1.6500000000000001d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:tamato_berry"
+			}
+			id: "6544E8FAF5E61DA4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "70840CDC4EC8CD7B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_tamato_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "30E1DDF78DDA3B7A"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Tamato Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "112C325A3C38A2DB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "34F1EFAE843DB245"
+				item: { count: 1, id: "cobblemon:tamato_berry" }
+				type: "item"
+			}]
+			x: -0.55d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:tanga_berry"
+			}
+			id: "108FD491CB544CE9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "452D10BA150FB527"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_tanga_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "62B40A233C87214F"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Tanga Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "3B47F3E39E220355"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "74742FEFAEDFCEB1"
+				item: { count: 1, id: "cobblemon:tanga_berry" }
+				type: "item"
+			}]
+			x: 0.55d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:touga_berry"
+			}
+			id: "4CBFADABDF7314DE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "15B506F155C97927"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_touga_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "6886AE2150EF5E80"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Touga Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "3DCC9FA01C6E6A6D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "79ECF1672D155FF5"
+				item: { count: 1, id: "cobblemon:touga_berry" }
+				type: "item"
+			}]
+			x: 1.6500000000000001d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:wacan_berry"
+			}
+			id: "5A5CAB1231436A68"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "61A41296DD23B3A8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_wacan_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "1B29EC00787E9666"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Wacan Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "363ADE26C2FBFA77"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "225F6D04ACF81CA4"
+				item: { count: 1, id: "cobblemon:wacan_berry" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:watmel_berry"
+			}
+			id: "763F8F623F5B689D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "6D5FE6AD53895AF0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_watmel_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "7EA311FDC9C0D00E"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Watmel Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "54D42811529964F5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "7034E14FF78B437F"
+				item: { count: 1, id: "cobblemon:watmel_berry" }
+				type: "item"
+			}]
+			x: 3.8500000000000005d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:wepear_berry"
+			}
+			id: "1A8360EEDD0D8411"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "5747A92474D4341F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_wepear_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "7CE48FAAA14D2BC1"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Wepear Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "6D4BA025502538EA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6D3D13C89BE87573"
+				item: { count: 1, id: "cobblemon:wepear_berry" }
+				type: "item"
+			}]
+			x: 4.95d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:wiki_berry"
+			}
+			id: "105CD87255189979"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "098B6D0C84D72493"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_wiki_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "1B18E3981A350102"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Wiki Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "59E01E0994264D1C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "2815588A69C7E082"
+				item: { count: 1, id: "cobblemon:wiki_berry" }
+				type: "item"
+			}]
+			x: 6.050000000000001d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:yache_berry"
+			}
+			id: "5D34CA7D98AB79FE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 5"
+					id: "3134E43776B22E8E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_berries/berry_yache_berry"
+					auto: "invisible"
+					criterion: ""
+					id: "179D5FEAE858B853"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Yache Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "21422626B0D8D12D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "40362584C9C02DB5"
+				item: { count: 1, id: "cobblemon:yache_berry" }
+				type: "item"
+			}]
+			x: 7.15d
+			y: 5.4d
+		}
+		{
+			dependencies: ["1591BDF04FD474A9"]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "cobblemon:enigma_berry"
+			}
+			id: "382A1F839096FF66"
+			rewards: [
+				{
+					count: 2
+					id: "633DCF549283353A"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go obtaining one of every Berry in Cobblemon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Rare Candies\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "51B314022343C616"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobblemon:agriculture/obtain_all_berries"
+				criterion: ""
+				id: "313FDCEFE018096F"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+	]
+}

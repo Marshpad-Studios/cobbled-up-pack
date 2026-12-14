@@ -1,0 +1,13 @@
+name = "Icon Fresh"
+filename = "Icon Fresh 0.4.zip"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7402/610/Icon%20Fresh%200.4.zip"
+hash-format = "sha1"
+hash = "b9ddfb4614220612c7492666db730393954435b8"
+
+[update]
+[update.curseforge]
+file-id = 7402610
+project-id = 1159273

@@ -1,0 +1,215 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_04_warden"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "deeperdarker:heart_of_the_deep"
+	}
+	id: "6421342691CBEC82"
+	images: [{
+		height: 2.0d
+		id: "0911AF3144F6A8AC"
+		image: "cobbledup:textures/quests/title_the_warden.png"
+		rotation: 0.0d
+		width: 11.6364d
+		x: 0.0d
+		y: -4.0d
+	}]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["28FFF1135AD014BF"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "4DB2D15B1C37F531"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_04_warden/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "3824CACD7F2F16BB"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "47EF3C313FF17C1E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["4DB2D15B1C37F531"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:deepslate_tiles"
+			}
+			id: "6F0EFEFF5C5CA846"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "62193B28E3327636"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, finding an Ancient City!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "136DC4A64B2AD4CB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "deeperdarker:main/find_ancient_city"
+				criterion: ""
+				id: "559FA2BD9291ED0B"
+				type: "advancement"
+			}]
+			x: -1.2d
+			y: 2.2d
+		}
+		{
+			dependencies: ["6F0EFEFF5C5CA846"]
+			disable_toast: true
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "1F8A4C4EDCA86E79"
+			rewards: [
+				{
+					count: 3
+					id: "4B8F4C463314E02D"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "60E1C511C546C8B9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done slaying the Warden and taking its heart!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "423EE06CCA1B43D7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "deeperdarker:main/kill_warden"
+				criterion: ""
+				id: "74E308C7E7CEB541"
+				type: "advancement"
+			}]
+			x: 1.2d
+			y: 2.2d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "4669190B77E18FBB"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/lunar_monstrosity/cleared"
+				criterion: ""
+				id: "363E6D38C8CD62F0"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4669190B77E18FBB"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "716CBD50923B8DCE"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/warden/briefed"
+				criterion: ""
+				id: "159A69A7A8EC08A9"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: 0.4d
+		}
+		{
+			dependencies: ["716CBD50923B8DCE"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "62C8DB6DF701634C"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "47E32D4CCEAE25C4"
+					type: "custom"
+				}
+				{
+					id: "46CD63ED81BF7788"
+					type: "custom"
+				}
+				{
+					id: "65AE544BA8EDFCB9"
+					type: "custom"
+				}
+				{
+					id: "22F9F5A1E1847750"
+					type: "custom"
+				}
+				{
+					id: "7979585D317A4898"
+					type: "custom"
+				}
+			]
+			x: -7.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["62C8DB6DF701634C"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "3684F52817EFAEBA"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/warden/open"
+				criterion: ""
+				id: "58BDE894E28B4351"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+	]
+}

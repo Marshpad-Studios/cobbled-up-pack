@@ -1,0 +1,13 @@
+name = "LibZ"
+filename = "libz-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7697/851/libz-1.1.0.jar"
+hash-format = "sha1"
+hash = "4c6571cb656cce8e5337ac8a17ba99e81bf52d4c"
+
+[update]
+[update.curseforge]
+file-id = 7697851
+project-id = 841617

@@ -1,0 +1,8 @@
+name = "menu_opening"
+filename = "menu_opening.ogg"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/afa4dd02e0291d20731afd02b540ca55d5192676"
+hash-format = "sha256"
+hash = "1d5f5bc119bcb11943859b4d01ed65f5bac9dc459f6371cbd4fd8e0c40ebd698"

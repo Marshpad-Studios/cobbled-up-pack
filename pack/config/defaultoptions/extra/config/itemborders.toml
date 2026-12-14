@@ -1,0 +1,21 @@
+# Cobbled Up (#45): borders ONLY on things that come in tiers (Lior). Auto borders are off, so items that merely have a
+# vanilla rarity colour (maps, Pokédex, ...) get none. Gear: matched by the exact TieredZ name colour (unique hex values).
+# Only gear with a TieredZ rarity (stats change with rarity) gets a border (Lior, #47). Common gets none.
+[client]
+
+	[client.options]
+		hotbar = true
+		show_for_common = false
+		square_corners = true
+		full_border = false
+		over_items = false
+		extra_glow = true
+		auto_borders = false
+		legendary_tooltips_sync = false
+
+		[client.options.manual_borders]
+			"#2EB82E" = ["#2EB82E"]
+			"#4F7BFF" = ["#4F7BFF"]
+			"#A64DFF" = ["#A64DFF"]
+			"#FFAA22" = ["#FFAA22"]
+			"#E8664F" = ["#E8664F"]

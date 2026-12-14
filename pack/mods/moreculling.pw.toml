@@ -1,0 +1,13 @@
+name = "MoreCulling"
+filename = "moreculling-fabric-1.21.1-1.0.8.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8087/868/moreculling-fabric-1.21.1-1.0.8.jar"
+hash-format = "sha1"
+hash = "fcacddf1cecc0fdc9ba937197c74402fd436e9c7"
+
+[update]
+[update.curseforge]
+file-id = 8087868
+project-id = 630104

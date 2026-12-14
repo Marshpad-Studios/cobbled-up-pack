@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_16_solar_creeper"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:creeper_head"
+	}
+	id: "1650644451F9D8B9"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6FD4852580C4DE05"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			id: "60E09245588D14DC"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_16_solar_creeper/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "3BF7CB0CF233138A"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "51F6018143216291"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "56829C4E319FC7CD"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/gauntlet/cleared"
+				criterion: ""
+				id: "5A3622506C835884"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["56829C4E319FC7CD"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "1A852D7D72B6DEB8"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/solar_creeper/briefed"
+				criterion: ""
+				id: "3EF493199B48696E"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["1A852D7D72B6DEB8"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "0D031FEA0D3F092B"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3D2ADB55AF763CBE"
+					type: "custom"
+				}
+				{
+					id: "769A70F2B203964E"
+					type: "custom"
+				}
+				{
+					id: "02CF7BD7D90B2247"
+					type: "custom"
+				}
+				{
+					id: "6700DBD1F0BAB10E"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["0D031FEA0D3F092B"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "2AE81D95D45ECCA5"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "5B22936556D94B7A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_16_solar_creeper/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "207885816B3F5702"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/solar_creeper/open"
+				criterion: ""
+				id: "11C462AF230562D6"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["2AE81D95D45ECCA5"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			id: "08D8DC6E7BCEDF97"
+			rewards: [
+				{
+					count: 7
+					id: "52D2CE08F7237FB3"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2DC3792A5BADB53E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "142608EE029D9DEB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Solar Creeper!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"7 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "509260DFC1406345"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/solar_creeper/cleared"
+				criterion: ""
+				id: "6D1FC5D8FF0F3BC6"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

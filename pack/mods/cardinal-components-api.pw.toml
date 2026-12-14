@@ -1,0 +1,13 @@
+name = "Cardinal Components API"
+filename = "cardinal-components-api-6.1.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7250/871/cardinal-components-api-6.1.3.jar"
+hash-format = "sha1"
+hash = "e762f5205c0fd0f9bed1c04432bf9b51ec832882"
+
+[update]
+[update.curseforge]
+file-id = 7250871
+project-id = 318449

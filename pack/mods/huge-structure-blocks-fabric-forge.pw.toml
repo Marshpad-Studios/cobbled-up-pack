@@ -1,0 +1,13 @@
+name = "Huge Structure Blocks [Fabric & Forge]"
+filename = "huge-structure-blocks-fabric-1.1.6.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7065/479/huge-structure-blocks-fabric-1.1.6.jar"
+hash-format = "sha1"
+hash = "e47182aa7c96a04e79eab7db8851f4d7615d3f40"
+
+[update]
+[update.curseforge]
+file-id = 7065479
+project-id = 474114

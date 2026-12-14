@@ -1,0 +1,8 @@
+name = "COBBLEVERSE-DP-v21-CF"
+filename = "COBBLEVERSE-DP-v21-CF.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/e69401ef745ba199d6347edbe7ed368c49f69aa9"
+hash-format = "sha256"
+hash = "b17015f9968299a390244b31924f86c3fa5df8917a80d9de4ec0cc6391c03fec"

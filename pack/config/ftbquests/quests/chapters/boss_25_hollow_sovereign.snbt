@@ -1,0 +1,209 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_25_hollow_sovereign"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:golden_helmet"
+	}
+	id: "54EBA4C11676FF3C"
+	images: [ ]
+	order_index: 26
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7395F592A5D69EE5"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
+			id: "37E3B957E89282FF"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_25_hollow_sovereign/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "58A97BDDECE34A9F"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "3E1597234735EF82"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "2B38B9F492316921"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/forgotten_watcher/cleared"
+				criterion: ""
+				id: "633FC10E47214A48"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2B38B9F492316921"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4F6E1CDCC2217434"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/hollow_sovereign/briefed"
+				criterion: ""
+				id: "67C21F1DC816AD2C"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["4F6E1CDCC2217434"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "5B97104F022DB4C4"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6FD88BA23E172D68"
+					type: "custom"
+				}
+				{
+					id: "76594DEE7093C761"
+					type: "custom"
+				}
+				{
+					id: "560AEBA31F95C86D"
+					type: "custom"
+				}
+				{
+					id: "4EC6D37AF2EAB0FF"
+					type: "custom"
+				}
+				{
+					id: "08DF378912D172C8"
+					type: "custom"
+				}
+				{
+					id: "3D6EFC999A969A24"
+					type: "custom"
+				}
+				{
+					id: "2D7EB94A9B9E6E53"
+					type: "custom"
+				}
+				{
+					id: "404418F943182C76"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["5B97104F022DB4C4"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "40A5D986AE9CCF46"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "6FD59553FA340E9E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_25_hollow_sovereign/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "7F14E511936F6FF2"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/hollow_sovereign/open"
+				criterion: ""
+				id: "76301398B59A72D5"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["40A5D986AE9CCF46"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
+			id: "76727D2D1470D0E0"
+			rewards: [
+				{
+					count: 16
+					id: "3F4A3FCFCB5F2623"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "74474DE5DBB16B63"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "72256D2A74CC0E81"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Hollow Sovereign!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"16 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"6 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "5F677B560BACE71C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/hollow_sovereign/cleared"
+				criterion: ""
+				id: "14C29598525BB06F"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

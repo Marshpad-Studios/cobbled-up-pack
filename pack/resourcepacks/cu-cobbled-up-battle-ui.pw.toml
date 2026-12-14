@@ -1,0 +1,8 @@
+name = "Cobbled Up - Battle UI"
+filename = "Cobbled Up - Battle UI.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/074fa74314e34d0ce3cf1b4b4c03441dee9b12e7"
+hash-format = "sha256"
+hash = "9f58494e372ed48c43a9b925ee4ae3a8d0a06f0a19cbde01da6c4f6ae7428d2e"

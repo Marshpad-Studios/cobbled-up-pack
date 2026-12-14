@@ -1,0 +1,377 @@
+// Remnants: RPG Mobs 3.0: mob levels.
+// Edit and run /remnants reload, or restart. Missing keys are restored with their defaults.
+{
+  // Master switch. When false, new mobs get no level, rank or traits.
+  "enabled": true,
+
+  // Also level passive and neutral creatures (they never get ranks).
+  "affect_passive": false,
+
+  // Level range for dimensions not listed under dimensions.
+  "default_band": {
+    "min": 1,
+    "max": 60,
+    "distance_scale": 1.0
+  },
+
+  // Level range per dimension, and distance_scale: how much faster (above 1) or slower distance
+  // raises the threat there.
+  "dimensions": {
+    "minecraft:overworld": {
+      "min": 1,
+      "max": 100,
+      "distance_scale": 1.0
+    },
+    "minecraft:the_nether": {
+      "min": 15,
+      "max": 100,
+      "distance_scale": 1.0
+    },
+    "minecraft:the_end": {
+      "min": 35,
+      "max": 100,
+      "distance_scale": 1.0
+    },
+    "remnant_bosses:eclipsed_realm": {
+      "min": 30,
+      "max": 100,
+      "distance_scale": 1.0
+    },
+    "cobbledup:boss_void_blossom": {
+      "min": 20,
+      "max": 20,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_gatekeeper": {
+      "min": 23,
+      "max": 23,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_lich": {
+      "min": 27,
+      "max": 27,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_permafrost": {
+      "min": 30,
+      "max": 30,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_elder_guardian": {
+      "min": 33,
+      "max": 33,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_lunar_monstrosity": {
+      "min": 37,
+      "max": 37,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_warden": {
+      "min": 40,
+      "max": 40,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_starlight_golem": {
+      "min": 43,
+      "max": 43,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_old_champion": {
+      "min": 47,
+      "max": 47,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_frenzied_shade": {
+      "min": 50,
+      "max": 50,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_gauntlet": {
+      "min": 53,
+      "max": 53,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_solar_creeper": {
+      "min": 57,
+      "max": 57,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_returning_knight": {
+      "min": 60,
+      "max": 60,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_wither": {
+      "min": 63,
+      "max": 63,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_chaos_monarch": {
+      "min": 67,
+      "max": 67,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_ender_dragon": {
+      "min": 70,
+      "max": 70,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_fallen_icon": {
+      "min": 73,
+      "max": 73,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_obsidilith": {
+      "min": 77,
+      "max": 77,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_decaying_king": {
+      "min": 80,
+      "max": 80,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_eclipse_twins": {
+      "min": 83,
+      "max": 83,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_void_worm": {
+      "min": 87,
+      "max": 87,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_ossukage": {
+      "min": 90,
+      "max": 90,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_gravebound_warden": {
+      "min": 93,
+      "max": 93,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_forgotten_watcher": {
+      "min": 97,
+      "max": 97,
+      "distance_scale": 0.0
+    },
+    "cobbledup:boss_hollow_sovereign": {
+      "min": 100,
+      "max": 100,
+      "distance_scale": 0.0
+    },
+    "cobbledup:starter_town": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:gym_types": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:gym_stadium": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:meridian_engine": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_crater": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_desert": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_distortion": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_forest": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_frozen": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_kanto": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_johto": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_sea": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_sinnoh": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_sky": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    },
+    "cobbledup:sanctum_volcano": {
+      "min": 1,
+      "max": 1,
+      "distance_scale": 0.0
+    }
+  },
+
+  // Threat grows by one level every blocks_per_level blocks (horizontal) from world spawn. Distance
+  // is measured in Overworld blocks, so one Nether block counts as eight.
+  "distance": {
+    "blocks_per_level": 128
+  },
+
+  // ...and by one level every days_per_level in-game days, up to max_levels.
+  "time": {
+    "days_per_level": 4,
+    "max_levels": 15
+  },
+
+  // ...and by one level every blocks_per_level blocks below start_y, up to max_levels.
+  "depth": {
+    "start_y": 32,
+    "blocks_per_level": 12,
+    "max_levels": 8
+  },
+
+  // Each mob's level varies by up to this much around the threat of its spawn point.
+  "spread": 2,
+
+  // Minimum level of mobs spawning inside these structures.
+  "structures": {
+    "minecraft:ancient_city": 40,
+    "minecraft:end_city": 50,
+    "minecraft:bastion_remnant": 30,
+    "minecraft:mansion": 30,
+    "minecraft:stronghold": 25,
+    "minecraft:monument": 25,
+    "minecraft:fortress": 20,
+    "minecraft:trial_chambers": 20,
+    "minecraft:pillager_outpost": 12
+  },
+
+  // Player progression. source: "ras" (RPG Attribute System level), "vanilla" (experience level)
+  // or "none". mode: "average", "nearest" or "highest" of the players within radius blocks.
+  // weight 0 ignores players; 1 makes mobs match the players' level; 0.35 pulls the threat a third
+  // of the way toward it.
+  "players": {
+    "source": "cobbledup",
+    "mode": "average",
+    "radius": 128,
+    "weight": 0.7
+  },
+
+  // What a level does. mode "additive": +per_level per level, up to max.
+  // "percent": +per_level% of the mob's base value per level, up to max%.
+  // "multiplicative": compounds per_level% per level, up to max%.
+  "attributes": [
+    {
+      "attribute": "minecraft:max_health",
+      "mode": "percent",
+      "per_level": 6.0,
+      "max": 600.0
+    },
+    {
+      "attribute": "minecraft:attack_damage",
+      "mode": "percent",
+      "per_level": 5.0,
+      "max": 815.0
+    },
+    {
+      "attribute": "minecraft:armor",
+      "mode": "additive",
+      "per_level": 0.15,
+      "max": 15.0
+    },
+    {
+      "attribute": "minecraft:armor_toughness",
+      "mode": "additive",
+      "per_level": 0.05,
+      "max": 6.0
+    },
+    {
+      "attribute": "minecraft:knockback_resistance",
+      "mode": "additive",
+      "per_level": 0.005,
+      "max": 0.5
+    },
+    {
+      "attribute": "minecraft:follow_range",
+      "mode": "percent",
+      "per_level": 0.5,
+      "max": 50.0
+    }
+  ],
+
+  // Arrows, tridents and fireballs of leveled mobs scale like attack_damage.
+  "scale_projectile_damage": true,
+
+  // exclude: entity ids, #entity_type tags or "namespace:" prefixes that never get levels.
+  // level_locks: entity id -> fixed level. boss_stats: bosses (#remnant_mobs:bosses) get a level shown
+  // on their plate; set true to also scale their stats.
+  "mobs": {
+    "exclude": [
+      "eternal_starlight:",
+      "soulsweapons:",
+      "cobbledup_bosses:",
+      "bosses_of_mass_destruction:",
+      "alexsmobs:void_worm",
+      "alexsmobs:void_worm_part",
+      "remnant_bosses:",
+      "remnants:ossukage",
+      "remnants:ossukage_rune_effect",
+      "remnants:kunai",
+      "remnants:hollow_sovereign",
+      "remnants:sovereign_pauldron",
+      "remnants:spectral_crescent",
+      "remnants:royal_blade_mark",
+      "remnants:spectral_royal_guard",
+      "remnants:gravebound_warden",
+      "remnants:warden_chain",
+      "remnants:chain_anchor",
+      "remnants:forgotten_watcher",
+      "remnants:watcher_illusion",
+      "remnants:memory_bolt",
+      "remnants:soul_wisp",
+      "remnants:ember_bolt",
+      "remnants:crystal_bolt"
+    ],
+    "level_locks": {},
+    "boss_stats": false
+  },
+
+  // On full-moon nights, chance that a Hunter's Moon rises: mobs spawn level_bonus levels
+  // higher, ranks are rank_chance_multiplier times likelier and shards drop shard_multiplier times as
+  // often, until dawn.
+  "hunters_moon": {
+    "enabled": true,
+    "chance": 0.35,
+    "level_bonus": 5,
+    "rank_chance_multiplier": 2.0,
+    "shard_multiplier": 2.0
+  }
+}

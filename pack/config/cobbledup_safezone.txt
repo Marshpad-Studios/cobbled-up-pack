@@ -1,0 +1,17 @@
+# Cobbled Up safe dimensions: players here take no damage and do not get hungry.
+# Pokemon battles and Weapon Arts still work. /kill and the void still count.
+# One dimension id per line; delete a line to turn it off. Restart the game after editing.
+cobbledup:starter_town
+cobbledup:sanctum_volcano
+cobbledup:sanctum_frozen
+cobbledup:sanctum_kanto
+cobbledup:sanctum_sea
+cobbledup:sanctum_forest
+cobbledup:sanctum_sky
+cobbledup:sanctum_johto
+cobbledup:sanctum_sinnoh
+cobbledup:sanctum_desert
+cobbledup:sanctum_distortion
+cobbledup:sanctum_crater
+cobbledup:gym_types
+cobbledup:gym_stadium

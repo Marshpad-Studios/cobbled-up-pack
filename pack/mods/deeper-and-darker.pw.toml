@@ -1,0 +1,13 @@
+name = "Deeper and Darker"
+filename = "deeperdarker-fabric-1.21-1.3.3-plus-b.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7291/663/deeperdarker-fabric-1.21-1.3.3-plus-b.jar"
+hash-format = "sha1"
+hash = "aa5617f608fedd5415f12af459e4e9966b50ef8c"
+
+[update]
+[update.curseforge]
+file-id = 7291663
+project-id = 659011

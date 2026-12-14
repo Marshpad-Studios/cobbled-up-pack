@@ -1,0 +1,13 @@
+name = "Debugify"
+filename = "Debugify-1.21.1+1.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5691/544/Debugify-1.21.1%2B1.0.jar"
+hash-format = "sha1"
+hash = "6fb7d4ec9c2d2dc5b58577324b47671d3e28d7a4"
+
+[update]
+[update.curseforge]
+file-id = 5691544
+project-id = 596224

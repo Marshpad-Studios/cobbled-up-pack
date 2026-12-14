@@ -1,0 +1,13 @@
+name = "Radical Cobblemon Trainers API"
+filename = "rctapi-fabric-1.21.1-0.16.2-beta.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9149/488/rctapi-fabric-1.21.1-0.16.2-beta.jar"
+hash-format = "sha1"
+hash = "3514532fea28e2e1160894428302eb1000af8459"
+
+[update]
+[update.curseforge]
+file-id = 9149488
+project-id = 1152792

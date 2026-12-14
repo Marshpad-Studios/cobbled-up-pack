@@ -1,0 +1,13 @@
+name = "Cobblemon Pufferfish's Skills API"
+filename = "cobblemon_pufferfish_api_fabric-0.9.1-beta.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7972/870/cobblemon_pufferfish_api_fabric-0.9.1-beta.jar"
+hash-format = "sha1"
+hash = "fd6054ea17f9d2d3829057412404aebdd8edb196"
+
+[update]
+[update.curseforge]
+file-id = 7972870
+project-id = 1522734

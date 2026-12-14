@@ -1,0 +1,15 @@
+type = listener_instances
+
+listener_instance {
+  listener_instance_identifier = d9854c3a-8f37-4f46-baad-ea2300b3ce23-1793849429290
+  listener_provider_identifier = keyboard_key_pressed
+  listener_instance_action_script_identifier = 04545a56-0bf2-44f3-8805-fb83811888f0-1793849429291
+  listener_instance_display_name = Cobbled Up press start (any key)
+  [executable_block:daeb9b47-91e6-4d1f-aa72-121bf779b978-1793849429292][type:if] = [executables:f7cd0f47-6bfa-48e1-acd5-28c293104ba7-1793849429295;]
+  [if_executable_block_body:daeb9b47-91e6-4d1f-aa72-121bf779b978-1793849429292] = c06403c2-1600-4afc-97a2-97c0927228d0-1793849429293
+  [loading_requirement_container_meta:c06403c2-1600-4afc-97a2-97c0927228d0-1793849429293] = [groups:][instances:3b5307d6-3d6f-416a-889e-14d3464ade97-1793849429294;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if_not][req_id:3b5307d6-3d6f-416a-889e-14d3464ade97-1793849429294] = cu_started:1
+  [if_executable_block_collapsed:daeb9b47-91e6-4d1f-aa72-121bf779b978-1793849429292] = false
+  [executable_action_instance:f7cd0f47-6bfa-48e1-acd5-28c293104ba7-1793849429295][action_type:set_variable] = cu_started:1
+  [executable_block:04545a56-0bf2-44f3-8805-fb83811888f0-1793849429291][type:generic] = [executables:daeb9b47-91e6-4d1f-aa72-121bf779b978-1793849429292;]
+}

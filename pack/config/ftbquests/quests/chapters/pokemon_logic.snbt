@@ -1,0 +1,124 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pokemon_logic"
+	group: "5E84E813EF5D372C"
+	icon: {
+		id: "minecraft:barrier"
+	}
+	id: "745B6BF3A3A2A043"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			disable_toast: true
+			id: "6EB16D9B3F0B8503"
+			max_completable_dependents: 1
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:pokemon/root"
+				criterion: ""
+				id: "54AF320BCE4D474E"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			id: "102BE6CB849D994A"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:league/chose_kanto"
+				criterion: ""
+				id: "2553E63FFB65F1D8"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			disable_toast: true
+			id: "331E612B3BD9AE13"
+			max_completable_dependents: 1
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:pokemon/root"
+				criterion: ""
+				id: "376C705F61B751A0"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			id: "1ECDD9139B82D4CF"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:league/chose_johto"
+				criterion: ""
+				id: "3000F62C08BBDF25"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			disable_toast: true
+			id: "7B242CF2EB63D147"
+			max_completable_dependents: 1
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:pokemon/root"
+				criterion: ""
+				id: "3B0F45356E260995"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			id: "4DAED91342969DEB"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:league/chose_hoenn"
+				criterion: ""
+				id: "5DFFFEC3524EA2D7"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			disable_toast: true
+			id: "3FB279BCD58F095B"
+			max_completable_dependents: 1
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:pokemon/root"
+				criterion: ""
+				id: "4DB43AB00AC628B0"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			id: "1C51A51363A603BE"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:league/chose_sinnoh"
+				criterion: ""
+				id: "5189E155688FD727"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+	]
+}

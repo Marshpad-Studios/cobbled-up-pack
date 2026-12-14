@@ -1,0 +1,304 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_07_dragon"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:dragon_head"
+	}
+	id: "1530E4350E4CD0E6"
+	images: [{
+		height: 2.0d
+		id: "3B76426A1B88DB87"
+		image: "cobbledup:textures/quests/title_the_ender_dragon.png"
+		rotation: 0.0d
+		width: 18.1818d
+		x: 0.0d
+		y: -4.0d
+	}]
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["05BCD4A8DEF8D35D"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "703B6137E1F441A9"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_07_dragon/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "7AB487A995575CC5"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "2B9784D397540955"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			dependencies: ["703B6137E1F441A9"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "22853983D4D55DC2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "10314260300AB901"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_07_dragon/eyes"
+					auto: "invisible"
+					criterion: ""
+					id: "3C525C15D0E2A345"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going collecting 12x 12 Eyes of Ender!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "3D4BC88D8492C65A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				count: 12L
+				id: "6E5689260D32CFBE"
+				item: { count: 1, id: "minecraft:ender_eye" }
+				type: "item"
+			}]
+			x: -2.4d
+			y: 2.2d
+		}
+		{
+			dependencies: ["22853983D4D55DC2"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:end_portal_frame"
+			}
+			id: "223A52F386A8909B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 40"
+					id: "4079D10623D5357E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_07_dragon/stronghold"
+					auto: "invisible"
+					criterion: ""
+					id: "4A5B69B6E5CEFCA3"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, finding a Stronghold!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "339E4DBFDA1B36C7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "758E0C0026A94E7F"
+				structure: "betterstrongholds:stronghold"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["223A52F386A8909B"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "268F4A51621D2563"
+			rewards: [
+				{
+					count: 3
+					id: "7D52251C5BC0696C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "0764E9C83C92CDB6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating the Ender Dragon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "75AE6D11064B59A4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "minecraft:end/kill_dragon"
+				criterion: ""
+				id: "7D0FD544E1D5B069"
+				type: "advancement"
+			}]
+			x: 2.4d
+			y: 2.2d
+		}
+		{
+			dependencies: ["268F4A51621D2563"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:dragon_egg"
+			}
+			id: "5C33082657C5D3BD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 55"
+					id: "1C7A26A2793D861F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_07_dragon/dragon_egg"
+					auto: "invisible"
+					criterion: ""
+					id: "6A7D4154125EED10"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Dragon Egg!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"55 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "3CE3E11716E26023"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "6B4932A87F8BE64A"
+				item: { count: 1, id: "minecraft:dragon_egg" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.6d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "24CFF1EF1315CB5C"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/chaos_monarch/cleared"
+				criterion: ""
+				id: "42F551B1660273FE"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["24CFF1EF1315CB5C"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6A5BFF0BC9FAB276"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/ender_dragon/briefed"
+				criterion: ""
+				id: "18353E999789AD97"
+				type: "advancement"
+			}]
+			x: -7.6d
+			y: 0.4d
+		}
+		{
+			dependencies: ["6A5BFF0BC9FAB276"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "3BD6FC80BFB9EBF2"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "310C252F5756C660"
+					type: "custom"
+				}
+				{
+					id: "6F59F8A4DB879708"
+					type: "custom"
+				}
+				{
+					id: "23C16515AC735D1E"
+					type: "custom"
+				}
+				{
+					id: "67256C24AB728EC9"
+					type: "custom"
+				}
+				{
+					id: "178B025DC9CFC6DD"
+					type: "custom"
+				}
+			]
+			x: -7.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["3BD6FC80BFB9EBF2"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "7ABAC05B15809A89"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/ender_dragon/open"
+				criterion: ""
+				id: "60202F2923DB5443"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+	]
+}

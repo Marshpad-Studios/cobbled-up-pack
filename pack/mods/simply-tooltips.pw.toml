@@ -1,0 +1,13 @@
+name = "Simply Tooltips"
+filename = "SimplyTooltips-fabric-0.1.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7718/625/SimplyTooltips-fabric-0.1.3.jar"
+hash-format = "sha1"
+hash = "acc69000edb207aaa1745430381945611ca4673f"
+
+[update]
+[update.curseforge]
+file-id = 7718625
+project-id = 1475755

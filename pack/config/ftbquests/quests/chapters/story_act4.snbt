@@ -1,0 +1,118 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "story_act4"
+	group: "72F013933B382533"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:crying_obsidian"
+	}
+	id: "1D09092C43F30A26"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6B7511A687E3E95A"]
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "2BB4AD3CCD1FF72B"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/act4/start"
+				criterion: ""
+				id: "4B94723D8AF72C11"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2BB4AD3CCD1FF72B"]
+			icon: {
+				id: "minecraft:iron_door"
+			}
+			id: "13D59601146ED2C4"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/a4_choice"
+				criterion: ""
+				id: "6DEE636BDE7E9692"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13D59601146ED2C4"]
+			icon: {
+				id: "minecraft:tnt"
+			}
+			id: "3EC7FA0364ECB604"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act4/badges_2"
+				criterion: ""
+				id: "1533EF69C1C7FA88"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3EC7FA0364ECB604"]
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
+			id: "7940B63EDDB55A80"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act4/badges_6"
+				criterion: ""
+				id: "116439993A3F1C90"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7940B63EDDB55A80"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "34848AE6AB1E877C"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/act4/champion"
+				criterion: ""
+				id: "5CD72D69C1D25827"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34848AE6AB1E877C"]
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "4ECAF33FECD7392A"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/act4/ending_done"
+				criterion: ""
+				id: "23D2D40051BED62E"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

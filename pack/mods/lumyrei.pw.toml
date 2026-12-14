@@ -1,0 +1,13 @@
+name = "LumyREI"
+filename = "LumyREI-1.1.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7864/606/LumyREI-1.1.3.jar"
+hash-format = "sha1"
+hash = "072739522438162a2d30f120a0415b5def96cd4b"
+
+[update]
+[update.curseforge]
+file-id = 7864606
+project-id = 1399760

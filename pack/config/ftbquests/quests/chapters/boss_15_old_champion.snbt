@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_15_old_champion"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:skeleton_skull"
+	}
+	id: "22112B722A7A3CB6"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6EC7A6775EFFE2AC"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "271A09227F909DD0"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_15_old_champion/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "798770A7B0AD1E19"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "6F465E66F0F6B86E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "4043AB1A1AB30FE5"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/starlight_golem/cleared"
+				criterion: ""
+				id: "7F82D5D0456C0E61"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4043AB1A1AB30FE5"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6BFDF2E8B723F508"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/old_champion/briefed"
+				criterion: ""
+				id: "0D73BD0C31DBBA08"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["6BFDF2E8B723F508"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "48ECF1CA2A17CFC1"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "632691AC001D6A5E"
+					type: "custom"
+				}
+				{
+					id: "5F81F18238E965EA"
+					type: "custom"
+				}
+				{
+					id: "3FA9AA9783C3FAB0"
+					type: "custom"
+				}
+				{
+					id: "5E4A24C1D7EBA9F4"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["48ECF1CA2A17CFC1"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "35A36E702E9306E0"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "309E09DBF548147A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_15_old_champion/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "23E9BCA1A8B8962C"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/old_champion/open"
+				criterion: ""
+				id: "394BB82392C091EB"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["35A36E702E9306E0"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "51725D4AFA91DEC0"
+			rewards: [
+				{
+					count: 6
+					id: "091E6399F4B51FAB"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4BDD47D7E5F87C3C"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "1DA9DC6D6E770967"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Old Champion's Remains!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"6 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "1865081D2548111A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/old_champion/cleared"
+				criterion: ""
+				id: "56F5BD9751555818"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

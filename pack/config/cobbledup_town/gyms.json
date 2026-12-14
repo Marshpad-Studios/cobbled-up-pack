@@ -1,0 +1,256 @@
+{
+ "_comment": "Gym arenas. Trainers listed here (or with a listed RCT type) battle in the arena dimension instead of on the spot. Each slot is one arena copy: slot k of variant v is centred on x = k*slot_spacing, z = v*variant_spacing. gym_types has one variant per leader type (the 16 type gyms, #92); a trainer not listed in any variant uses variant 0. Spots are relative to the arena centre (field centre at 0 64 0).",
+ "busy_message": "Someone is fighting the gym leader right now. Please wait until the gym leader is available.",
+ "gyms": [
+  {
+   "name": "gym_types",
+   "title": "Gym Battle",
+   "dimension": "cobbledup:gym_types",
+   "slots": 4,
+   "slot_spacing": 1024,
+   "challenger": {
+    "x": 30.5,
+    "y": 65.0,
+    "z": 0.5,
+    "yaw": 90.0
+   },
+   "leader": {
+    "x": -29.5,
+    "y": 65.0,
+    "z": 0.5,
+    "yaw": -90.0
+   },
+   "trainers": [
+    "kanto_brock",
+    "kanto_misty",
+    "kanto_ltsurge",
+    "kanto_erika",
+    "kanto_koga",
+    "kanto_sabrina",
+    "kanto_blaine",
+    "kanto_giovanni",
+    "johto_valerio",
+    "johto_raffaello",
+    "johto_chiara",
+    "johto_angelo",
+    "johto_furio",
+    "johto_jasmine",
+    "johto_alfredo",
+    "johto_sandra",
+    "hoenn_petra",
+    "hoenn_rudi",
+    "hoenn_walter",
+    "hoenn_fiammetta",
+    "hoenn_norman",
+    "hoenn_alice",
+    "hoenn_tell",
+    "hoenn_pat",
+    "hoenn_adriano",
+    "sinnoh_pedro",
+    "sinnoh_gardenia",
+    "sinnoh_marzia",
+    "sinnoh_fannie",
+    "sinnoh_omar",
+    "sinnoh_ferruccio",
+    "sinnoh_bianca",
+    "sinnoh_corrado",
+    "comp_gym_1",
+    "comp_gym_2",
+    "comp_gym_3",
+    "comp_gym_4",
+    "comp_gym_5",
+    "comp_gym_6",
+    "comp_gym_7",
+    "comp_gym_8"
+   ],
+   "trainer_types": [
+    "leader"
+   ],
+   "variant_spacing": 1024,
+   "variants": [
+    {
+     "name": "rock",
+     "trainers": [
+      "kanto_brock",
+      "hoenn_petra",
+      "sinnoh_pedro"
+     ]
+    },
+    {
+     "name": "ground",
+     "trainers": [
+      "kanto_giovanni",
+      "comp_gym_3"
+     ]
+    },
+    {
+     "name": "steel",
+     "trainers": [
+      "johto_jasmine",
+      "sinnoh_ferruccio"
+     ]
+    },
+    {
+     "name": "fighting",
+     "trainers": [
+      "johto_furio",
+      "hoenn_rudi",
+      "sinnoh_marzia",
+      "comp_gym_5"
+     ]
+    },
+    {
+     "name": "fire",
+     "trainers": [
+      "kanto_blaine",
+      "hoenn_fiammetta",
+      "comp_gym_2"
+     ]
+    },
+    {
+     "name": "water",
+     "trainers": [
+      "kanto_misty",
+      "hoenn_adriano",
+      "sinnoh_omar",
+      "comp_gym_1"
+     ]
+    },
+    {
+     "name": "ice",
+     "trainers": [
+      "johto_alfredo",
+      "sinnoh_bianca",
+      "comp_gym_7"
+     ]
+    },
+    {
+     "name": "electric",
+     "trainers": [
+      "kanto_ltsurge",
+      "hoenn_walter",
+      "sinnoh_corrado",
+      "comp_gym_6"
+     ]
+    },
+    {
+     "name": "grass",
+     "trainers": [
+      "kanto_erika",
+      "sinnoh_gardenia"
+     ]
+    },
+    {
+     "name": "bug",
+     "trainers": [
+      "johto_raffaello"
+     ]
+    },
+    {
+     "name": "poison",
+     "trainers": [
+      "kanto_koga"
+     ]
+    },
+    {
+     "name": "flying",
+     "trainers": [
+      "johto_valerio",
+      "hoenn_alice",
+      "comp_gym_4"
+     ]
+    },
+    {
+     "name": "psychic",
+     "trainers": [
+      "kanto_sabrina",
+      "hoenn_tell",
+      "hoenn_pat",
+      "comp_gym_8"
+     ]
+    },
+    {
+     "name": "ghost",
+     "trainers": [
+      "johto_angelo",
+      "sinnoh_fannie"
+     ]
+    },
+    {
+     "name": "normal",
+     "trainers": [
+      "johto_chiara",
+      "hoenn_norman"
+     ]
+    },
+    {
+     "name": "dragon",
+     "trainers": [
+      "johto_sandra"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "gym_stadium",
+   "title": "Pok\u00e9mon League",
+   "dimension": "cobbledup:gym_stadium",
+   "slots": 3,
+   "slot_spacing": 1024,
+   "challenger": {
+    "x": 29.5,
+    "y": 65.0,
+    "z": 0.5,
+    "yaw": 90.0
+   },
+   "leader": {
+    "x": -28.5,
+    "y": 65.0,
+    "z": 0.5,
+    "yaw": -90.0
+   },
+   "trainers": [
+    "kanto_league_lorelei",
+    "kanto_league_bruno",
+    "kanto_league_agatha",
+    "kanto_league_lance",
+    "kanto_champion_blue",
+    "johto_league_pino",
+    "johto_league_koga",
+    "johto_league_bruno",
+    "johto_league_karen",
+    "johto_champion_lance",
+    "hoenn_league_fosco",
+    "hoenn_league_ester",
+    "hoenn_league_frida",
+    "hoenn_league_drake",
+    "hoenn_champion_rocco",
+    "sinnoh_league_aaron",
+    "sinnoh_league_vulcano",
+    "sinnoh_league_luciano",
+    "sinnoh_league_terrie",
+    "sinnoh_champion_camilla",
+    "comp_e4_1",
+    "comp_e4_2",
+    "comp_e4_3",
+    "comp_e4_4",
+    "comp_champion"
+   ],
+   "trainer_types": [
+    "e4",
+    "champ"
+   ],
+   "variant_spacing": 1024,
+   "variants": [],
+   "chains": [
+    [
+     "comp_e4_1",
+     "comp_e4_2",
+     "comp_e4_3",
+     "comp_e4_4",
+     "comp_champion"
+    ]
+   ]
+  }
+ ]
+}

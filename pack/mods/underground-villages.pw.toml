@@ -1,0 +1,13 @@
+name = "Underground Villages"
+filename = "UndergroundVillages-fabric-1.21.1-4.0.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6722/724/UndergroundVillages-fabric-1.21.1-4.0.3.jar"
+hash-format = "sha1"
+hash = "6e28ff3a36af5ef8e5a109bd38daf83ddc0b7920"
+
+[update]
+[update.curseforge]
+file-id = 6722724
+project-id = 606989

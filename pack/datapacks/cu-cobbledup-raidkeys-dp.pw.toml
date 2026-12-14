@@ -1,0 +1,8 @@
+name = "CobbledUp-RaidKeys-DP"
+filename = "CobbledUp-RaidKeys-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/9e5db8ac2df86d180e2a7cd538ba6156703c3769"
+hash-format = "sha256"
+hash = "43557619d1d200894592fbe669a4ff2a93a74ff5ad60d9bd41d39a5dee7a90ec"

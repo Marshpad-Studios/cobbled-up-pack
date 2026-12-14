@@ -1,0 +1,13 @@
+name = "Distraction Free Recipes (EMI / REI / JEI)"
+filename = "distraction_free_recipes-fabric-1.2.2-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7411/493/distraction_free_recipes-fabric-1.2.2-1.21.1.jar"
+hash-format = "sha1"
+hash = "9f27028ffa04c01a3ed9703b431677aabaf54398"
+
+[update]
+[update.curseforge]
+file-id = 7411493
+project-id = 1167848

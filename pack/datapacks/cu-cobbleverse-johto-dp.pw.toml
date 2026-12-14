@@ -1,0 +1,8 @@
+name = "COBBLEVERSE-Johto-DP"
+filename = "COBBLEVERSE-Johto-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/72f4f85910fe0730e95909e7ae2e616d22ddd482"
+hash-format = "sha256"
+hash = "3f1e3bd5e0aae0b98278fd359c92f5b9295b56ebae8cee5ca6a8d95f7367088d"

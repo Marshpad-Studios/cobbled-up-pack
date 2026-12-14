@@ -1,0 +1,13 @@
+name = "Sophisticated Storage (Unofficial Fabric port)"
+filename = "sophisticatedstorage-1.21.1-1.3.7.9.139.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7344/673/sophisticatedstorage-1.21.1-1.3.7.9.139.jar"
+hash-format = "sha1"
+hash = "bfdf71e189715206733692d7c1f60af589e79d23"
+
+[update]
+[update.curseforge]
+file-id = 7344673
+project-id = 979326

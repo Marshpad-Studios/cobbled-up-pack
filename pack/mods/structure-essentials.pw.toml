@@ -1,0 +1,13 @@
+name = "Structure Essentials"
+filename = "structureessentials-fabric-1.21-5.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7962/589/structureessentials-fabric-1.21-5.0.jar"
+hash-format = "sha1"
+hash = "288325cab1dd28bd43ab44a212f25114f04bc4c1"
+
+[update]
+[update.curseforge]
+file-id = 7962589
+project-id = 832882

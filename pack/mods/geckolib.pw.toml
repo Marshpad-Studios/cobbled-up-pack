@@ -1,0 +1,13 @@
+name = "GeckoLib"
+filename = "geckolib-fabric-1.21.1-4.9.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8350/58/geckolib-fabric-1.21.1-4.9.2.jar"
+hash-format = "sha1"
+hash = "b95b1d631baeada54c6773ca8f6ede40d57fea46"
+
+[update]
+[update.curseforge]
+file-id = 8350058
+project-id = 388172

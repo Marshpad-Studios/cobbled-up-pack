@@ -1,0 +1,13 @@
+name = "Cobbled Up"
+author = "Lior"
+version = "1.0.33"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6d01fa2f6f7e3e07613f077d552d77a98740c61cdb3d42bbe8289a5989d04173"
+
+[versions]
+fabric = "0.19.5"
+minecraft = "1.21.1"

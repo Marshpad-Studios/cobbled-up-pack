@@ -1,0 +1,315 @@
+{
+  "xOffset": -61,
+  "yOffset": 10,
+  "panelOffsetX": -130,
+  "panelOffsetY": 0,
+  "creativeXOffset": -23,
+  "creativeYOffset": 7,
+  "guiStyle": "COMPACT",
+  "hoverIconAnimation": true,
+  "enableColorCodedValues": true,
+  "enableGlowEffects": false,
+  "enableSmoothValueTransition": false,
+  "valueTransitionDurationMs": 300,
+  "positiveWhenHigher": [
+    "minecraft:generic.attack_damage",
+    "minecraft:generic.attack_speed",
+    "minecraft:generic.armor",
+    "minecraft:generic.armor_toughness",
+    "minecraft:generic.max_health",
+    "minecraft:generic.movement_speed",
+    "minecraft:generic.luck"
+  ],
+  "positiveWhenLower": [
+    "minecraft:generic.burning_time",
+    "minecraft:generic.fall_damage_multiplier",
+    "spell_engine:damage_taken"
+  ],
+  "percentAttributes": [
+    "kevslibrary:armor_penetration",
+    "minecraft:generic.burning_time",
+    "minecraft:generic.explosion_knockback_resistance",
+    "minecraft:generic.fall_damage_multiplier",
+    "minecraft:generic.knockback_resistance",
+    "minecraft:generic.movement_efficiency",
+    "minecraft:generic.water_movement_efficiency",
+    "minecraft:player.sneaking_speed",
+    "minecraft:player.submerged_mining_speed",
+    "minecraft:player.sweeping_damage_ratio"
+  ],
+  "percentAttributesBase100": [
+    "critical_strike:chance",
+    "critical_strike:damage",
+    "kevslibrary:arcane_rupture_damage",
+    "kevslibrary:armor_penetration",
+    "kevslibrary:cleave_damage_multiplier",
+    "kevslibrary:damage",
+    "kevslibrary:multistrike_damage",
+    "kevslibrary:pet_inheritance_ratio",
+    "kevslibrary:soul_link_damage",
+    "kevslibrary:thorns_amp",
+    "kevslibrary:trident_damage_multiplier",
+    "minecraft:generic.jump_strength",
+    "puffish_attributes:stamina",
+    "ranged_weapon:haste",
+    "spell_engine:damage_taken",
+    "spell_engine:evasion_chance",
+    "spell_engine:healing_taken",
+    "spell_power:arcane",
+    "spell_power:critical_chance",
+    "spell_power:critical_damage",
+    "spell_power:fire",
+    "spell_power:frost",
+    "spell_power:haste",
+    "spell_power:healing",
+    "spell_power:lightning",
+    "spell_power:soul"
+  ],
+  "percentKeywords": [
+    "chance"
+  ],
+  "percentBase100Keywords": [
+    "overload_chance",
+    "chance"
+  ],
+  "multiplierAttributesBase100": [],
+  "multiplierAttributesBase1": [
+    "minecraft:player.block_break_speed"
+  ],
+  "multiplierAttributesBase0": [],
+  "multiplierBase100Keywords": [],
+  "multiplierBase1Keywords": [],
+  "multiplierBase0Keywords": [],
+  "forceTrackVisibleAttributes": true,
+  "compact": {
+    "headers": [
+      {
+        "header": "\u00a76Vitality [cobbledup:textures/stats/vitality.png]",
+        "attributes": [
+          {
+            "id": "minecraft:generic.max_health",
+            "icon": "cobbledup:textures/stats/pip_vitality.png"
+          },
+          {
+            "id": "minecraft:generic.armor",
+            "icon": "cobbledup:textures/stats/pip_vitality.png"
+          },
+          {
+            "id": "minecraft:generic.armor_toughness",
+            "icon": "cobbledup:textures/stats/pip_vitality.png"
+          },
+          {
+            "id": "spell_power:healing",
+            "icon": "cobbledup:textures/stats/pip_vitality.png"
+          },
+          {
+            "id": "puffish_attributes:stamina",
+            "icon": "cobbledup:textures/stats/pip_vitality.png"
+          },
+          {
+            "id": "minecraft:generic.knockback_resistance",
+            "icon": "cobbledup:textures/stats/pip_vitality.png"
+          },
+          {
+            "id": "minecraft:generic.explosion_knockback_resistance",
+            "icon": "cobbledup:textures/stats/pip_vitality.png"
+          },
+          {
+            "id": "minecraft:generic.burning_time",
+            "icon": "cobbledup:textures/stats/pip_vitality.png"
+          },
+          {
+            "id": "minecraft:generic.oxygen_bonus",
+            "icon": "cobbledup:textures/stats/pip_vitality.png"
+          }
+        ],
+        "blacklist": []
+      },
+      {
+        "header": "\u00a76Combat [cobbledup:textures/stats/warfare.png]",
+        "attributes": [
+          {
+            "id": "minecraft:generic.attack_damage",
+            "icon": "cobbledup:textures/stats/pip_combat.png"
+          },
+          {
+            "id": "minecraft:generic.attack_speed",
+            "icon": "cobbledup:textures/stats/pip_combat.png"
+          },
+          {
+            "id": "minecraft:player.entity_interaction_range",
+            "icon": "cobbledup:textures/stats/pip_combat.png"
+          },
+          {
+            "id": "spell_power:fire",
+            "icon": "cobbledup:textures/stats/pip_combat.png"
+          },
+          {
+            "id": "spell_power:lightning",
+            "icon": "cobbledup:textures/stats/pip_combat.png"
+          },
+          {
+            "id": "minecraft:player.sweeping_damage_ratio",
+            "icon": "cobbledup:textures/stats/pip_combat.png"
+          },
+          {
+            "id": "spell_power:soul",
+            "icon": "cobbledup:textures/stats/pip_combat.png"
+          },
+          {
+            "id": "tiered:generic.crit_chance",
+            "icon": "cobbledup:textures/stats/pip_combat.png"
+          },
+          {
+            "id": "tiered:generic.range_attack_damage",
+            "icon": "cobbledup:textures/stats/pip_combat.png"
+          }
+        ],
+        "blacklist": []
+      },
+      {
+        "header": "\u00a76Gathering [cobbledup:textures/stats/delving.png]",
+        "attributes": [
+          {
+            "id": "minecraft:player.block_break_speed",
+            "icon": "cobbledup:textures/stats/pip_gathering.png"
+          },
+          {
+            "id": "minecraft:player.mining_efficiency",
+            "icon": "cobbledup:textures/stats/pip_gathering.png"
+          },
+          {
+            "id": "spell_power:frost",
+            "icon": "cobbledup:textures/stats/pip_gathering.png"
+          },
+          {
+            "id": "tiered:generic.dig_speed",
+            "icon": "cobbledup:textures/stats/pip_gathering.png"
+          },
+          {
+            "id": "minecraft:player.submerged_mining_speed",
+            "icon": "cobbledup:textures/stats/pip_gathering.png"
+          },
+          {
+            "id": "spell_power:generic",
+            "icon": "cobbledup:textures/stats/pip_gathering.png"
+          },
+          {
+            "id": "minecraft:generic.luck",
+            "icon": "cobbledup:textures/stats/pip_gathering.png"
+          },
+          {
+            "id": "spell_power:arcane",
+            "icon": "cobbledup:textures/stats/pip_gathering.png"
+          },
+          {
+            "id": "minecraft:player.block_interaction_range",
+            "icon": "cobbledup:textures/stats/pip_gathering.png"
+          }
+        ],
+        "blacklist": []
+      },
+      {
+        "header": "\u00a76Movement [cobbledup:textures/stats/wayfinding.png]",
+        "attributes": [
+          {
+            "id": "minecraft:player.sneaking_speed",
+            "icon": "cobbledup:textures/stats/pip_movement.png"
+          },
+          {
+            "id": "minecraft:generic.movement_efficiency",
+            "icon": "cobbledup:textures/stats/pip_movement.png"
+          },
+          {
+            "id": "minecraft:generic.water_movement_efficiency",
+            "icon": "cobbledup:textures/stats/pip_movement.png"
+          },
+          {
+            "id": "minecraft:generic.jump_strength",
+            "icon": "cobbledup:textures/stats/pip_movement.png"
+          },
+          {
+            "id": "minecraft:generic.safe_fall_distance",
+            "icon": "cobbledup:textures/stats/pip_movement.png"
+          },
+          {
+            "id": "minecraft:generic.fall_damage_multiplier",
+            "icon": "cobbledup:textures/stats/pip_movement.png"
+          }
+        ],
+        "blacklist": []
+      }
+    ],
+    "otherHeaderName": "\u00a77Other",
+    "globalBlacklist": [
+      "puffish_attributes:magic_damage",
+      "puffish_attributes:melee_damage",
+      "puffish_attributes:ranged_damage",
+      "puffish_attributes:tamed_damage",
+      "puffish_attributes:sword_damage",
+      "puffish_attributes:axe_damage",
+      "puffish_attributes:trident_damage",
+      "puffish_attributes:mace_damage",
+      "puffish_attributes:fortune",
+      "puffish_attributes:healing",
+      "puffish_attributes:jump",
+      "puffish_attributes:resistance",
+      "puffish_attributes:magic_resistance",
+      "puffish_attributes:melee_resistance",
+      "puffish_attributes:ranged_resistance",
+      "puffish_attributes:breaking_speed",
+      "puffish_attributes:mining_speed",
+      "puffish_attributes:pickaxe_speed",
+      "puffish_attributes:axe_speed",
+      "puffish_attributes:shovel_speed",
+      "puffish_attributes:sprinting_speed",
+      "puffish_attributes:mount_speed",
+      "puffish_attributes:consuming_speed",
+      "puffish_attributes:knockback",
+      "puffish_attributes:repair_cost",
+      "puffish_attributes:armor_shred",
+      "puffish_attributes:toughness_shred",
+      "puffish_attributes:protection_shred",
+      "puffish_attributes:resistance_shred",
+      "puffish_attributes:tamed_resistance",
+      "puffish_attributes:magic_resistance_shred",
+      "puffish_attributes:melee_resistance_shred",
+      "puffish_attributes:ranged_resistance_shred",
+      "puffish_attributes:natural_regeneration",
+      "puffish_attributes:damage_reflection",
+      "puffish_attributes:stealth",
+      "puffish_attributes:life_steal",
+      "puffish_attributes:fall_reduction",
+      "puffish_attributes:bow_projectile_speed",
+      "puffish_attributes:crossbow_projectile_speed",
+      "puffish_attributes:experience",
+      "spell_power:critical_chance",
+      "spell_power:critical_damage",
+      "spell_power:haste",
+      "spell_power:*resistance*",
+      "spell_engine:*",
+      "minecraft:generic.movement_speed",
+      "minecraft:generic.step_height",
+      "minecraft:generic.attack_knockback",
+      "minecraft:generic.scale",
+      "minecraft:generic.gravity",
+      "minecraft:generic.max_absorption",
+      "minecraft:generic.flying_speed",
+      "minecraft:generic.follow_range",
+      "minecraft:generic.tempt_range",
+      "*:zombie.*",
+      "*air_drag_modifier",
+      "*bounciness",
+      "*friction_modifier"
+    ],
+    "disableOtherHeader": true,
+    "disableBonusesHeader": true,
+    "bonusesHeaderName": "Skill Bonuses",
+    "sidePadding": 12,
+    "textScale": 0.75,
+    "textTheme": "DARK",
+    "statHoverEffect": true,
+    "altCalcTooltip": false,
+    "otherHeaderIcon": "cobbledup:textures/stats/other.png"
+  }
+}

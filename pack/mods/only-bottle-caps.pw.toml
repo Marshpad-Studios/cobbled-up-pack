@@ -1,0 +1,13 @@
+name = "Only Bottle Caps"
+filename = "Only Bottle Caps-1.5.0-fabric.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8822/277/Only%20Bottle%20Caps-1.5.0-fabric.jar"
+hash-format = "sha1"
+hash = "50e3a86132bbbb07f23fcfd9016d9b31fa8f8535"
+
+[update]
+[update.curseforge]
+file-id = 8822277
+project-id = 1299655

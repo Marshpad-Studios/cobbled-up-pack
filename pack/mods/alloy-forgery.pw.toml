@@ -1,0 +1,13 @@
+name = "Alloy Forgery"
+filename = "alloy-forgery-2.4.1+1.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/5611/901/alloy-forgery-2.4.1%2B1.21.jar"
+hash-format = "sha1"
+hash = "9f7e0f14c5c61a01f11ebec9b62dc1cf3397ece2"
+
+[update]
+[update.curseforge]
+file-id = 5611901
+project-id = 438718

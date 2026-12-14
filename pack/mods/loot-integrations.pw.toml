@@ -1,0 +1,13 @@
+name = "Loot Integrations"
+filename = "lootintegrations-fabric-1.21-4.7.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/6641/45/lootintegrations-fabric-1.21-4.7.jar"
+hash-format = "sha1"
+hash = "c49967152f302b18a1e0e2e556a729dee8b477b4"
+
+[update]
+[update.curseforge]
+file-id = 6641045
+project-id = 580689

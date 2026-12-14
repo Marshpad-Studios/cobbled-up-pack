@@ -1,0 +1,1629 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pokemon_milestones"
+	group: "5E84E813EF5D372C"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "cobblemon:ultra_ball"
+	}
+	id: "3DFC7DB604D03D9F"
+	images: [
+		{
+			height: 2.0d
+			id: "265069B0C3CDCED1"
+			image: "cobbledup:textures/quests/title_trainer_milestones.png"
+			rotation: 0.0d
+			width: 20.3636d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependency: "2E999AAA36FD8C09"
+			height: 0.7d
+			id: "1D152423E950E74F"
+			image: "cobbledup:textures/quests/catch.png"
+			rotation: 0.0d
+			width: 1.93844d
+			x: -6.0d
+			y: 9.6d
+		}
+		{
+			dependency: "2E999AAA36FD8C09"
+			height: 0.7d
+			id: "23AF42F022D08F0B"
+			image: "cobbledup:textures/quests/defeat.png"
+			rotation: 0.0d
+			width: 2.26156d
+			x: -3.0d
+			y: 9.6d
+		}
+		{
+			dependency: "2E999AAA36FD8C09"
+			height: 0.7d
+			id: "2E66B730CBAC18C4"
+			image: "cobbledup:textures/quests/evolve.png"
+			rotation: 0.0d
+			width: 2.26156d
+			x: 0.0d
+			y: 9.6d
+		}
+		{
+			dependency: "2E999AAA36FD8C09"
+			height: 0.7d
+			id: "7FD21B7C0A2BA79D"
+			image: "cobbledup:textures/quests/shiny.png"
+			rotation: 0.0d
+			width: 1.93844d
+			x: 3.0d
+			y: 9.6d
+		}
+		{
+			dependency: "2E999AAA36FD8C09"
+			height: 0.7d
+			id: "1B4F40AD25BC5808"
+			image: "cobbledup:textures/quests/level.png"
+			rotation: 0.0d
+			width: 1.93844d
+			x: 6.0d
+			y: 9.6d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "17D1E4CB7F6B8163"
+			rewards: [
+				{
+					count: 5
+					id: "4F4EC59CC42B9BB8"
+					item: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/catch_10"
+					auto: "invisible"
+					criterion: ""
+					id: "52871DC6DA07E0E7"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills skills unlock @s cobbledup:trainer mastery_1"
+					id: "1AFC0AAAB945210B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills points add @s cobbledup:trainer 2 cobbledup:quests"
+					id: "2BC806DD5FCEDC2D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching 10 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Poké Balls\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a gold Trainer feat plus 2 Trainer skill points\", \"color\": \"aqua\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "581EA87CE959FDAA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 10L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "247619D22CF60154"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["17D1E4CB7F6B8163"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:great_ball"
+			}
+			id: "4FC6BFE337B2DE46"
+			rewards: [
+				{
+					count: 5
+					id: "7A6D08E7ED29D4A3"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/catch_50"
+					auto: "invisible"
+					criterion: ""
+					id: "6473744344A1AE58"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills skills unlock @s cobbledup:trainer mastery_2"
+					id: "6BF4894D7C16FEC9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills points add @s cobbledup:trainer 2 cobbledup:quests"
+					id: "2CDD842669BCDA27"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching 50 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Great Balls\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a gold Trainer feat plus 2 Trainer skill points\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "50E7AA4C6776BCD2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 50L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "4B17CABF9521D777"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -6.0d
+			y: 6.25d
+		}
+		{
+			dependencies: ["4FC6BFE337B2DE46"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "52EB8EA9242A6D5E"
+			rewards: [
+				{
+					count: 5
+					id: "4089F6A6A803E4A9"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/catch_100"
+					auto: "invisible"
+					criterion: ""
+					id: "66DC78EA42550C2B"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills skills unlock @s cobbledup:trainer mastery_3"
+					id: "270D8E4BBD41B9C0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills points add @s cobbledup:trainer 2 cobbledup:quests"
+					id: "64A2EFA77A39FEB6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching 100 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a gold Trainer feat plus 2 Trainer skill points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1B7A42844C84FA76"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 100L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "2BCD3B3E9F0031DD"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["52EB8EA9242A6D5E"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "131DFE2C4A155BDC"
+			rewards: [
+				{
+					count: 10
+					id: "43E98D6337B9D2C3"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/catch_250"
+					auto: "invisible"
+					criterion: ""
+					id: "63ADF94D36959552"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills skills unlock @s cobbledup:trainer mastery_4"
+					id: "0C757BB32AAAE840"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills points add @s cobbledup:trainer 2 cobbledup:quests"
+					id: "4A84068C42BEA097"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching 250 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a gold Trainer feat plus 2 Trainer skill points\", \"color\": \"aqua\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "46A9B220B9D448A1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 250L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "7D646F575D066AEE"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -6.0d
+			y: 2.75d
+		}
+		{
+			dependencies: ["131DFE2C4A155BDC"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:master_ball"
+			}
+			id: "7225BDCEC93A7602"
+			rewards: [
+				{
+					id: "25E21AD2A084B326"
+					item: {
+						count: 1
+						id: "cobblemon:master_ball"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/catch_500"
+					auto: "invisible"
+					criterion: ""
+					id: "1721675B52269442"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills skills unlock @s cobbledup:trainer mastery_5"
+					id: "60E5D84900C4748E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills points add @s cobbledup:trainer 2 cobbledup:quests"
+					id: "7187775EAEB4F8A2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, catching 500 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Master Ball\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a gold Trainer feat plus 2 Trainer skill points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "5E5992F2CB91E98D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				action: "catch"
+				amount: 500L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "5A8BC80946C8F844"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_s"
+			}
+			id: "4B661C5CE5EAF4B8"
+			rewards: [
+				{
+					count: 3
+					id: "2DF1D631FF78EFA8"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/defeat_25"
+					auto: "invisible"
+					criterion: ""
+					id: "1C5139123EAECBD5"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 25 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "6C4FB2172EFD3A1E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 25L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "6B30D73F2060FBEF"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4B661C5CE5EAF4B8"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_m"
+			}
+			id: "3D0F4F8171C93DA6"
+			rewards: [
+				{
+					count: 3
+					id: "4D6E2C80A5E33833"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/defeat_100"
+					auto: "invisible"
+					criterion: ""
+					id: "6989B1FEF78CAF14"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 100 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "226E8A729540DD4D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 100L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "52A03745180046B5"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.0d
+			y: 6.25d
+		}
+		{
+			dependencies: ["3D0F4F8171C93DA6"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_l"
+			}
+			id: "3CF5850CEF703FF0"
+			rewards: [
+				{
+					count: 3
+					id: "208E7FAD8A512887"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/defeat_250"
+					auto: "invisible"
+					criterion: ""
+					id: "5BEBFF81839FE672"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 250 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "176E8C740B7BCB87"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 250L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "6FEEE72396A50646"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3CF5850CEF703FF0"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_xl"
+			}
+			id: "7A812A0F35D8AF49"
+			rewards: [
+				{
+					count: 2
+					id: "49DBC5F42BED6E84"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/defeat_500"
+					auto: "invisible"
+					criterion: ""
+					id: "7CDC5C28F948E0FD"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 500 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1116C6B09E1B004C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 500L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "7752C0CE6CEA2BDC"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.0d
+			y: 2.75d
+		}
+		{
+			dependencies: ["7A812A0F35D8AF49"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "2C05E0B933F8719B"
+			rewards: [
+				{
+					count: 3
+					id: "7C6115348C930AAF"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/defeat_1000"
+					auto: "invisible"
+					criterion: ""
+					id: "52B275D5BA1C23FB"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 1000 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Rare Candies\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "7481480FA0331A0F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				action: "defeat"
+				amount: 1000L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1C3730249606953A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_s"
+			}
+			id: "52AF91F4813EC8E0"
+			rewards: [
+				{
+					count: 2
+					id: "5AD33AE617146F34"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_s"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/evolve_1"
+					auto: "invisible"
+					criterion: ""
+					id: "18BF8023D4EC6E2C"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go evolving 1 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (S)\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "618F6B7E78220F46"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "evolve"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "7D6B0753736F09EA"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["52AF91F4813EC8E0"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_m"
+			}
+			id: "17365FBC0138CB4E"
+			rewards: [
+				{
+					count: 2
+					id: "1FEC51F37AD572AF"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/evolve_10"
+					auto: "invisible"
+					criterion: ""
+					id: "5A2EF6741FBCA3ED"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done evolving 10 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "284EC6F11488496F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "evolve"
+				amount: 10L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1ACF0CC73B8F20A3"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 0.0d
+			y: 6.25d
+		}
+		{
+			dependencies: ["17365FBC0138CB4E"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_l"
+			}
+			id: "26300B9080E5C064"
+			rewards: [
+				{
+					count: 2
+					id: "2C598182009004C2"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/evolve_25"
+					auto: "invisible"
+					criterion: ""
+					id: "1D35C593DFB74BE1"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, evolving 25 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "27538FC63CD71CBD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "evolve"
+				amount: 25L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "232F125429B2BC46"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["26300B9080E5C064"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "251E3FD04964BBD1"
+			rewards: [
+				{
+					count: 2
+					id: "34542D1FE79558D0"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/evolve_50"
+					auto: "invisible"
+					criterion: ""
+					id: "4CA0A6DE9ACF8017"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go evolving 50 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Rare Candies\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
+					id: "374E252FDA7208A1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "evolve"
+				amount: 50L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "400E5EEFB02ABCFB"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 0.0d
+			y: 2.75d
+		}
+		{
+			dependencies: ["251E3FD04964BBD1"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "2F40E337B5550A49"
+			rewards: [
+				{
+					count: 4
+					id: "5F0E2D57977A255D"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/evolve_100"
+					auto: "invisible"
+					criterion: ""
+					id: "441A772E91401A84"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work evolving 100 Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"4 Rare Candies\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "27EF664A81E73C80"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				action: "evolve"
+				amount: 100L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "324354771A6B3360"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "221E979EE248BAB6"
+			rewards: [
+				{
+					count: 5
+					id: "3CDD3F0A844396DA"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/shiny_1"
+					auto: "invisible"
+					criterion: ""
+					id: "224863DCDB0923C5"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching a Shiny Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "1E14C97F289809C4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "28B11A7FA595953E"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: true
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["221E979EE248BAB6"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "67AF1E0923B0C080"
+			rewards: [
+				{
+					count: 10
+					id: "68B99B27CEADEC94"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/shiny_3"
+					auto: "invisible"
+					criterion: ""
+					id: "39D7507F11DAAC24"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work catching 3 Shiny Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
+					id: "4913B10D71748DF6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 3L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "4C369718A0D8087A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: true
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.0d
+			y: 6.25d
+		}
+		{
+			dependencies: ["67AF1E0923B0C080"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_xl"
+			}
+			id: "71839A4B39C2A05A"
+			rewards: [
+				{
+					count: 2
+					id: "382C9EB222A63A05"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/shiny_5"
+					auto: "invisible"
+					criterion: ""
+					id: "60201E360074F0A4"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching 5 Shiny Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "4F3A5FE0C2A35EC5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 5L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "49332085F9A88B33"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: true
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["71839A4B39C2A05A"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "76FB28B379214490"
+			rewards: [
+				{
+					count: 3
+					id: "38C9919547F3EB81"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/shiny_10"
+					auto: "invisible"
+					criterion: ""
+					id: "61243A25AED78EF9"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching 10 Shiny Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Rare Candies\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "559E0798821239B0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 10L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1004267C60B0A334"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: true
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.0d
+			y: 2.75d
+		}
+		{
+			dependencies: ["76FB28B379214490"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:master_ball"
+			}
+			id: "5A7BDF937E321304"
+			rewards: [
+				{
+					id: "71D4521EE221E6D2"
+					item: {
+						count: 1
+						id: "cobblemon:master_ball"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/shiny_25"
+					auto: "invisible"
+					criterion: ""
+					id: "6FAD83329A0C4721"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching 25 Shiny Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Master Ball\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "32AABA266C120623"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				action: "catch"
+				amount: 25L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "4D52575EF6A24BFC"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: true
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2E999AAA36FD8C09"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_m"
+			}
+			id: "7FD211EA76FB33ED"
+			rewards: [
+				{
+					count: 2
+					id: "540C013DDBC5B631"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_m"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/level_20"
+					auto: "invisible"
+					criterion: ""
+					id: "49BE882DC869E231"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work reaching Level 20!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (M)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "1B748791EA89C44D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "level_up_to"
+				amount: 20L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "18A4E1D3D732ED94"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7FD211EA76FB33ED"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_l"
+			}
+			id: "2E8C5E703FACE2DA"
+			rewards: [
+				{
+					count: 2
+					id: "5780EC30E032070E"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/level_40"
+					auto: "invisible"
+					criterion: ""
+					id: "64D07E00548B3264"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, reaching Level 40!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "3A82BB6DB0160420"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "level_up_to"
+				amount: 40L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "21AFDD4DFB1741EC"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 6.0d
+			y: 6.25d
+		}
+		{
+			dependencies: ["2E8C5E703FACE2DA"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_l"
+			}
+			id: "2AAFCE17C059104C"
+			rewards: [
+				{
+					count: 3
+					id: "52AF20BCF6ED35B4"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_l"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/level_60"
+					auto: "invisible"
+					criterion: ""
+					id: "3FA5298782CA926D"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, reaching Level 60!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "3B2D798C6C371DE9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "level_up_to"
+				amount: 60L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "283C874358EC654C"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2AAFCE17C059104C"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:exp_candy_xl"
+			}
+			id: "367C0922B88D69CA"
+			rewards: [
+				{
+					count: 2
+					id: "25A3E8E778469710"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/level_80"
+					auto: "invisible"
+					criterion: ""
+					id: "18BC35813BF58336"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done reaching Level 80!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					id: "41386E5EB3C8F752"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				action: "level_up_to"
+				amount: 80L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "71387BF58A610907"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 6.0d
+			y: 2.75d
+		}
+		{
+			dependencies: ["367C0922B88D69CA"]
+			disable_toast: true
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "18C9857836788097"
+			rewards: [
+				{
+					count: 3
+					id: "580ED1554248177F"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					advancement: "cobbledup:pokemon/pokemon_milestones/level_100"
+					auto: "invisible"
+					criterion: ""
+					id: "23A69CD428C2EE90"
+					type: "advancement"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go reaching Level 100!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Rare Candies\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
+					id: "20B9DE0FCF047134"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				action: "level_up_to"
+				amount: 100L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "2530CABC6EACEC77"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+	]
+}

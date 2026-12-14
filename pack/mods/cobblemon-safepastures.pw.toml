@@ -1,0 +1,13 @@
+name = "Cobblemon: SafePastures"
+filename = "SafePastures(Fabric)-1.1.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8875/651/SafePastures%28Fabric%29-1.1.2%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "1db0a38759addd86260b23d6beff0fa61dfae43b"
+
+[update]
+[update.curseforge]
+file-id = 8875651
+project-id = 1248185

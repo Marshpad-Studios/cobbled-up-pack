@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "boss_22_ossukage"
+	group: "4EC6052336A88AD1"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:bone"
+	}
+	id: "75E49B1404907F31"
+	images: [ ]
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["36C96B2A307A0710"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "22818E62F1D67245"
+			rewards: [{
+				advancement: "cobbledup:bosses/boss_22_ossukage/intro"
+				auto: "invisible"
+				criterion: ""
+				id: "1C03F206BD0220A4"
+				type: "advancement"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "100D7191A11BF2F3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:barrier"
+			}
+			id: "2F0D68D495F1C7F8"
+			invisible: true
+			shape: "circle"
+			size: 0.5d
+			tasks: [{
+				advancement: "cobbledup:dungeon/void_worm/cleared"
+				criterion: ""
+				id: "675E88DDB4B586AA"
+				type: "advancement"
+			}]
+			x: -7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2F0D68D495F1C7F8"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "005518D7E98340C3"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/ossukage/briefed"
+				criterion: ""
+				id: "7493042DB0D0CFF5"
+				type: "advancement"
+			}]
+			x: -4.8d
+			y: 0.4d
+		}
+		{
+			dependencies: ["005518D7E98340C3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "089417D0E5A1E548"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "114222C618AC0C5D"
+					type: "custom"
+				}
+				{
+					id: "61A481FBFEE4DB52"
+					type: "custom"
+				}
+				{
+					id: "1C8D53938C12E983"
+					type: "custom"
+				}
+				{
+					id: "582A29B9BA2C1803"
+					type: "custom"
+				}
+			]
+			x: -4.8d
+			y: 2.2d
+		}
+		{
+			dependencies: ["089417D0E5A1E548"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "13EAE606599C1978"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 25"
+					id: "6391DFD77DA8BF48"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:bosses/boss_22_ossukage/gate"
+					auto: "invisible"
+					criterion: ""
+					id: "34E99C22AE0129AE"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:dungeon/ossukage/open"
+				criterion: ""
+				id: "68ED7737F490126C"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 2.2d
+		}
+		{
+			dependencies: ["13EAE606599C1978"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "44C408CD9D1994C8"
+			rewards: [
+				{
+					count: 10
+					id: "6EF94ABFADF418D9"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3495567F09C60CCA"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xl"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "function cobbledup:skills/legend/boss"
+					id: "48C531FA90CF3B1E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating Ossukage!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"4 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					id: "37AD17724194AFCF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				advancement: "cobbledup:dungeon/ossukage/cleared"
+				criterion: ""
+				id: "77E51E9882D27DB3"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 2.2d
+		}
+	]
+}

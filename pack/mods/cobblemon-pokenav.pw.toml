@@ -1,0 +1,13 @@
+name = "Cobblemon PokeNav"
+filename = "cobblenav-fabric-2.4.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9156/11/cobblenav-fabric-2.4.2.jar"
+hash-format = "sha1"
+hash = "3cc7b24e9a62c82191de5473764283333b1b4d76"
+
+[update]
+[update.curseforge]
+file-id = 9156011
+project-id = 976014
