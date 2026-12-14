@@ -16,6 +16,9 @@ $BootUrl  = 'https://github.com/packwiz/packwiz-installer-bootstrap/releases/lat
 $InstName = 'Cobbled Up'
 
 function Say($t) { Write-Host $t -ForegroundColor Cyan }
+$NoBom = New-Object System.Text.UTF8Encoding $false
+function WriteText($path, $text) { [IO.File]::WriteAllText($path, $text, $NoBom) }
+$ThemeUrl = 'https://raw.githubusercontent.com/Marshpad-Studios/cobbled-up-pack/main/setup/prism-theme'
 
 # 1. Prism Launcher
 $prismData = Join-Path $env:APPDATA 'PrismLauncher'
@@ -41,20 +44,21 @@ if (Test-Path $inst) {
 }
 New-Item -ItemType Directory -Force -Path $mc | Out-Null
 
-@"
+$cfg = @"
 [General]
 ConfigVersion=1.2
 InstanceType=OneSix
 name=$InstName
-iconKey=default
+iconKey=cobbledup
 OverrideCommands=true
 PreLaunchCommand="\"`$INST_JAVA\" -jar packwiz-installer-bootstrap.jar $PackUrl"
 OverrideMemory=true
 MinMemAlloc=4096
 MaxMemAlloc=8192
-"@ | Set-Content -Encoding UTF8 (Join-Path $inst 'instance.cfg')
+"@
+WriteText (Join-Path $inst 'instance.cfg') $cfg
 
-@'
+$pack = @'
 {
     "components": [
         { "uid": "net.minecraft", "version": "1.21.1", "important": true },
@@ -63,7 +67,8 @@ MaxMemAlloc=8192
     ],
     "formatVersion": 1
 }
-'@ | Set-Content -Encoding UTF8 (Join-Path $inst 'mmc-pack.json')
+'@
+WriteText (Join-Path $inst 'mmc-pack.json') $pack
 
 Say 'Downloading the pack updater...'
 Invoke-WebRequest -UseBasicParsing -Uri $BootUrl -OutFile (Join-Path $mc 'packwiz-installer-bootstrap.jar')
@@ -92,6 +97,57 @@ if ($src) {
     Write-Host "Your CurseForge copy was not changed. You can keep it as a backup." -ForegroundColor Green
 } else {
     Say 'No CurseForge copy of Cobbled Up found - starting fresh with the pack defaults.'
+}
+
+# 4. Cobbled Up look for Prism (theme, background art, chest icon, cleaner layout, bigger window)
+Say 'Applying the Cobbled Up look to Prism...'
+$running = Get-Process -Name 'prismlauncher' -ErrorAction SilentlyContinue
+if ($running) {
+    Say 'Closing Prism for a moment so the new look sticks...'
+    $running | ForEach-Object { $_.CloseMainWindow() | Out-Null }
+    Start-Sleep -Seconds 3
+    Get-Process -Name 'prismlauncher' -ErrorAction SilentlyContinue | Stop-Process -Force
+}
+try {
+    foreach ($f in @('themes/CobbledUp/theme.json', 'themes/CobbledUp/themeStyle.css', 'catpacks/CobbledUp/catpack.json', 'catpacks/CobbledUp/background.png', 'icons/cobbledup.png')) {
+        $dest = Join-Path $prismData ($f -replace '/', '\')
+        New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
+        Invoke-WebRequest -UseBasicParsing -Uri "$ThemeUrl/$f" -OutFile $dest
+    }
+
+    # Window: about 1500x900 (smaller on small screens), centred on the main screen
+    Add-Type -AssemblyName System.Windows.Forms
+    $wa = [System.Windows.Forms.Screen]::PrimaryScreen.WorkingArea
+    $sw = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds.Width
+    $w = [Math]::Min(1500, [int]($wa.Width * 0.85)); $h = [Math]::Min(900, [int]($wa.Height * 0.85))
+    $x = $wa.X + [int](($wa.Width - $w) / 2); $y = $wa.Y + [int](($wa.Height - $h) / 2) + 15
+    $ms = New-Object IO.MemoryStream; $bw = New-Object IO.BinaryWriter $ms
+    function BE([int]$v) { $b = [BitConverter]::GetBytes($v); [Array]::Reverse($b); $bw.Write($b) }
+    function BE16([int]$v) { $b = [BitConverter]::GetBytes([int16]$v); [Array]::Reverse($b); $bw.Write($b) }
+    BE 0x1D9D0CB; BE16 3; BE16 0
+    BE $x; BE ($y - 31); BE ($x + $w - 1); BE ($y + $h - 1)
+    BE $x; BE $y; BE ($x + $w - 1); BE ($y + $h - 1)
+    BE 0; $bw.Write([byte]0); $bw.Write([byte]0); BE $sw
+    BE $x; BE $y; BE ($x + $w - 1); BE ($y + $h - 1)
+    $bw.Flush(); $geo = [Convert]::ToBase64String($ms.ToArray())
+
+    $want = [ordered]@{
+        ApplicationTheme = 'CobbledUp'; BackgroundCat = 'CobbledUp'; TheCat = 'true'; CatFit = 'fill'; CatOpacity = '100'
+        StatusBarVisible = 'false'; ToolbarsLocked = 'true'; SelectedInstance = $InstName; MainWindowGeometry = $geo
+    }
+    $cfgPath = Join-Path $prismData 'prismlauncher.cfg'
+    $lines = @()
+    if (Test-Path $cfgPath) { $lines = @(Get-Content $cfgPath) }
+    if (-not ($lines -match '^\[General\]')) { $lines = @('[General]', 'ConfigVersion=1.3') + $lines }
+    $seen = @{}
+    $out = @(foreach ($l in $lines) {
+        $k = ($l -split '=', 2)[0]
+        if ($want.Contains($k)) { "$k=$($want[$k])"; $seen[$k] = 1 } else { $l }
+    })
+    foreach ($k in $want.Keys) { if (-not $seen[$k]) { $out += "$k=$($want[$k])" } }
+    WriteText $cfgPath (($out -join "`r`n") + "`r`n")
+} catch {
+    Write-Host 'Could not apply the Cobbled Up look (Prism still works with its normal look).' -ForegroundColor Yellow
 }
 
 Write-Host ''

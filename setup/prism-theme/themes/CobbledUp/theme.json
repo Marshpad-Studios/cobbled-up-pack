@@ -1,0 +1,22 @@
+{
+    "name": "Cobbled Up",
+    "widgets": "Fusion",
+    "qssFilePath": "themeStyle.css",
+    "colors": {
+        "Window": "#141c38",
+        "WindowText": "#ece4cc",
+        "Base": "#0d1329",
+        "AlternateBase": "#172144",
+        "Text": "#ece4cc",
+        "BrightText": "#fbe9a4",
+        "Button": "#1e2a5a",
+        "ButtonText": "#f3e8c6",
+        "Highlight": "#d1b262",
+        "HighlightedText": "#0e1228",
+        "Link": "#e5c97c",
+        "ToolTipBase": "#0e1228",
+        "ToolTipText": "#f3e8c6",
+        "fadeAmount": 0.5,
+        "fadeColor": "#5f6076"
+    }
+}

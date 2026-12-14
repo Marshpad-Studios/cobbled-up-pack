@@ -1,0 +1,248 @@
+/* Cobbled Up theme for Prism Launcher: navy + gold, matching the pack menus */
+
+QToolTip {
+    color: #f3e8c6;
+    background-color: #0e1228;
+    border: 1px solid #aa8a42;
+    padding: 4px;
+}
+
+QMainWindow, QDialog {
+    background-color: #141c38;
+}
+
+/* Top toolbar */
+QToolBar {
+    background-color: #0e1430;
+    border: none;
+    border-bottom: 1px solid #aa8a42;
+    spacing: 4px;
+    padding: 3px;
+}
+QToolBar QToolButton {
+    color: #f3e8c6;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+QToolBar QToolButton:hover {
+    background-color: #1e2a5a;
+    border: 1px solid #aa8a42;
+}
+QToolBar QToolButton:pressed, QToolBar QToolButton:checked {
+    background-color: #2a3a75;
+    border: 1px solid #e5c97c;
+}
+
+/* Buttons */
+QPushButton {
+    color: #f3e8c6;
+    background-color: #1e2a5a;
+    border: 1px solid #aa8a42;
+    border-radius: 6px;
+    padding: 5px 14px;
+    min-height: 18px;
+}
+QPushButton:hover {
+    background-color: #2a3a75;
+    border-color: #e5c97c;
+}
+QPushButton:pressed {
+    background-color: #d1b262;
+    color: #0e1228;
+}
+QPushButton:default {
+    border: 2px solid #e5c97c;
+}
+QPushButton:disabled {
+    color: #6c7089;
+    background-color: #161d3a;
+    border-color: #3a4160;
+}
+
+/* Text boxes and drop-downs */
+QLineEdit, QComboBox, QSpinBox, QPlainTextEdit, QTextEdit {
+    color: #ece4cc;
+    background-color: #0d1329;
+    border: 1px solid #3b4760;
+    border-radius: 5px;
+    padding: 3px 5px;
+    selection-background-color: #d1b262;
+    selection-color: #0e1228;
+}
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QPlainTextEdit:focus, QTextEdit:focus {
+    border: 1px solid #e5c97c;
+}
+
+/* Lists and the instance grid */
+QListView, QTreeView, QTableView {
+    background-color: #0d1329;
+    border: 1px solid #2c3554;
+    border-radius: 6px;
+    selection-background-color: #d1b262;
+    selection-color: #0e1228;
+}
+QHeaderView::section {
+    color: #e5c97c;
+    background-color: #141c38;
+    border: none;
+    border-bottom: 1px solid #aa8a42;
+    padding: 4px;
+}
+
+/* Tabs */
+QTabBar::tab {
+    color: #cfc6ab;
+    background-color: #141c38;
+    border: 1px solid #2c3554;
+    border-bottom: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    padding: 5px 12px;
+    margin-right: 2px;
+}
+QTabBar::tab:selected {
+    color: #0e1228;
+    background-color: #d1b262;
+    border-color: #e5c97c;
+}
+QTabBar::tab:hover:!selected {
+    color: #fbe9a4;
+    background-color: #1e2a5a;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    background: #0d1329;
+    width: 11px;
+    margin: 0;
+    border: none;
+}
+QScrollBar:horizontal {
+    background: #0d1329;
+    height: 11px;
+    margin: 0;
+    border: none;
+}
+QScrollBar::handle:vertical, QScrollBar::handle:horizontal {
+    background: #3b4760;
+    border-radius: 5px;
+    min-height: 24px;
+    min-width: 24px;
+}
+QScrollBar::handle:hover {
+    background: #aa8a42;
+}
+QScrollBar::add-line, QScrollBar::sub-line {
+    width: 0;
+    height: 0;
+}
+QScrollBar::add-page, QScrollBar::sub-page {
+    background: none;
+}
+
+/* Progress bars (downloads, updates) */
+QProgressBar {
+    color: #f3e8c6;
+    background-color: #0d1329;
+    border: 1px solid #aa8a42;
+    border-radius: 6px;
+    text-align: center;
+}
+QProgressBar::chunk {
+    background-color: #d1b262;
+    border-radius: 5px;
+}
+
+/* Status bar and menus */
+QStatusBar {
+    color: #cfc6ab;
+    background-color: #0e1430;
+    border-top: 1px solid #2c3554;
+}
+QMenu {
+    color: #ece4cc;
+    background-color: #0e1228;
+    border: 1px solid #aa8a42;
+    padding: 4px;
+}
+QMenu::item {
+    padding: 5px 22px;
+    border-radius: 4px;
+}
+QMenu::item:selected {
+    color: #0e1228;
+    background-color: #d1b262;
+}
+QMenu::separator {
+    height: 1px;
+    background: #3b4760;
+    margin: 4px 6px;
+}
+QGroupBox {
+    border: 1px solid #2c3554;
+    border-radius: 6px;
+    margin-top: 10px;
+    padding-top: 6px;
+}
+QGroupBox::title {
+    color: #e5c97c;
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 4px;
+}
+
+/* ---- Clean layout: hide buttons players don't need (still in menus / right-click) ---- */
+QToolBar QToolButton[text="Folders"],
+QToolBar QToolButton[text="Help"],
+QToolBar QToolButton[text="Update"],
+QToolBar QToolButton[text="Meow"],
+QToolBar QToolButton[text="Change Group"],
+QToolBar QToolButton[text="Export"],
+QToolBar QToolButton[text="Copy"],
+QToolBar QToolButton[text="Delete"],
+QToolBar QToolButton[text="Create Shortcut"],
+QToolBar QToolButton[text="Kill"] {
+    max-width: 0px;
+    max-height: 0px;
+    min-width: 0px;
+    min-height: 0px;
+    padding: 0px;
+    margin: 0px;
+    border: none;
+}
+
+/* News strip at the bottom */
+QToolBar#newsToolBar {
+    max-height: 0px;
+    min-height: 0px;
+    padding: 0px;
+    border: none;
+}
+
+/* Bigger, friendlier Launch button */
+QToolBar#instanceToolBar QToolButton[text="Launch"] {
+    color: #0e1228;
+    background-color: #d1b262;
+    border: 1px solid #e5c97c;
+    border-radius: 8px;
+    padding: 10px 8px;
+    font-weight: bold;
+    font-size: 15px;
+}
+QToolBar#instanceToolBar QToolButton[text="Launch"]:hover {
+    background-color: #fbe9a4;
+}
+QToolBar#instanceToolBar {
+    border: none;
+    border-left: 1px solid #2c3554;
+    padding: 8px;
+    spacing: 6px;
+}
+
+/* Instance names a little bigger */
+InstanceView {
+    font-size: 14px;
+    border: none;
+}
