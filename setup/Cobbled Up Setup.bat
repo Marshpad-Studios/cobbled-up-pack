@@ -99,6 +99,10 @@ if ($src) {
     Say 'No CurseForge copy of Cobbled Up found - starting fresh with the pack defaults.'
 }
 
+# Server list: if there is none yet, add the Cobbled Up server
+$sd = Join-Path $mc 'servers.dat'
+if (-not (Test-Path $sd)) { [IO.File]::WriteAllBytes($sd, [Convert]::FromBase64String('CgAACQAHc2VydmVycwoAAAABCAAEbmFtZQAKQ29iYmxlZCBVcAgAAmlwABVjb2JibGVkdXAuZHVja2Rucy5vcmcBAAZoaWRkZW4AAAA=')) }
+
 # 4. Cobbled Up look for Prism (theme, background art, chest icon, cleaner layout, bigger window)
 Say 'Applying the Cobbled Up look to Prism...'
 $running = Get-Process -Name 'prismlauncher' -ErrorAction SilentlyContinue
