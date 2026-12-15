@@ -1,0 +1,8 @@
+name = "cobbledup_client-1.0.36"
+filename = "cobbledup_client-1.0.36.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/8f1e8c0dbdc3fdb13e665e37c0a9938a5928c636"
+hash-format = "sha256"
+hash = "7c0b9f6340f6c5a0ecc6dac12440f4c0a09ec70279808a1e65fcc78bd1a63b26"

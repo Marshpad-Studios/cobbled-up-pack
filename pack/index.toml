@@ -357,6 +357,14 @@ file = "config/cobbledup_fixes/raid_key_loot.json"
 hash = "7a09fa8996f752ba81f8b2cd20e5283334c022d3e601d5f298766a6348c33b20"
 
 [[files]]
+file = "config/cobbledup_hiddenkeys.txt"
+hash = "49d0faaee8f89e8bed388922ac516f535f4289c7f41bc41937db2e6c695335e2"
+
+[[files]]
+file = "config/cobbledup_keylayout.txt"
+hash = "c323c263c4809c3a7e6f6351674f40cf3c214c597bf1c3564d1cb96712475409"
+
+[[files]]
 file = "config/cobbledup_legends/rules.json"
 hash = "fb403a14b786646c3975bc8c9c295efbef4ee203f67d2e5084a7a3c54f2a295a"
 
@@ -2470,7 +2478,7 @@ hash = "7048e08c818a28558dfe8b2fffa33dc3fb2ccd89f92ba6873cab50c23071c2bc"
 
 [[files]]
 file = "config/cobblemon/main.json"
-hash = "42d7c230cd135e829aa5408689f52712b1cf5721e16a69db762babd4d07a0f39"
+hash = "77648e9a9d8ec8e71aa8071aa70676624a9c9c66370f1ca6e7419d6cf525dab3"
 
 [[files]]
 file = "config/cobblemon/spawning/best-spawner-config.json"
@@ -2602,7 +2610,7 @@ hash = "4913eeb294325183f61b4e8e1b01d55ce841136acb8ee1b681d20a25913495d7"
 
 [[files]]
 file = "config/defaultoptions/extra/config/itemborders.toml"
-hash = "e09957b80304e23484abee5fb09eb9ac81f3575ba3fc236aeec40014ce7f8653"
+hash = "baab6335227a3504a8d244e879b52e570e39dd71abf9ed136854addd6457e168"
 
 [[files]]
 file = "config/defaultoptions/extra/config/xaero/minimap/client.cfg"
@@ -3762,6 +3770,10 @@ hash = "093c04c35ceaa61b2c2cf77bb5768905a661ab88eb170e2b61361eeba97d1d7b"
 preserve = true
 
 [[files]]
+file = "config/itemborders.toml"
+hash = "baab6335227a3504a8d244e879b52e570e39dd71abf9ed136854addd6457e168"
+
+[[files]]
 file = "config/jade/hide-blocks.json"
 hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
 
@@ -4015,7 +4027,7 @@ hash = "8a96937df45c45e6a46ecd19861be221712aca417d1eebf9c9ff8862d9aa74ac"
 
 [[files]]
 file = "config/remnant_mobs/ranks.json"
-hash = "9049edac1dbf5225fe1a08790633e70c7108b9ef3b58c70208597d816a33cf05"
+hash = "643cf6d7013e4f9b87b1d7dc15feca9a8d8546eacdcfa3e35fe49d52270adb12"
 
 [[files]]
 file = "config/remnant_mobs/rewards.json"
@@ -4023,7 +4035,7 @@ hash = "6b0d43124c8320295435e568447bae39544ab3dc37f7873220bcde092d45429b"
 
 [[files]]
 file = "config/remnant_mobs/traits.json"
-hash = "df15f9370b60e4ba3dc6d6403dd447fcdf22035148cf4d408a623b1c00494a72"
+hash = "6458dfe084db7f70e51375da503ff6701bd2d0218d7cc489d65eb2acd2a04fbd"
 
 [[files]]
 file = "config/repurposed_structures.json"
@@ -4087,7 +4099,7 @@ hash = "9c2a19fe10a7b6cb5ce5bec7da83bd37d348eeace71157c76697ff9371b172d7"
 
 [[files]]
 file = "config/rpg_series/loot_scrolls_v2.json"
-hash = "97635814eddfe6c691c13cc25c01345b9da87a7588e3b5af11d1903d6e52cf9e"
+hash = "f067c789bb0760a1c00ce5708e5284ed2e8283e561b89cb374f77769fafc7c8d"
 
 [[files]]
 file = "config/rpg_series/tag_cache.json"
@@ -4391,7 +4403,7 @@ hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
 
 [[files]]
 file = "config/spell_engine/client.json5"
-hash = "dfc6ea44d9478265883959c64dd5e73b08e74d88aa76db830b7dbd83ea1fd20c"
+hash = "67b1070d8e1004c2864a93331923b2cf6b949a94cd54b595c1e43eb1844736e9"
 
 [[files]]
 file = "config/spell_engine/elemental_weaknesses.json"
@@ -4403,7 +4415,7 @@ hash = "e45ce3886fca1df734a12682c0571e093c1008ef3761797af97eb5fe4ab00542"
 
 [[files]]
 file = "config/spell_engine/server.json5"
-hash = "a1f8cb3071bf9db94ff246eb94607be6e206ae58798555eec04c7ec53ebe0db6"
+hash = "f1452a413ea5c25a07abfc6848cd916de3b9d5c55a7b1a7a2697977cd08d95cf"
 
 [[files]]
 file = "config/spell_engine/weapon_fallback.json"
@@ -4617,7 +4629,7 @@ preserve = true
 
 [[files]]
 file = "config/xaero/world-map/profiles/cobbleverse.cfg"
-hash = "fe04774d8ec8cf89c3a28f2213d19de59ed5c112d4a4c44cdb1daae6d9029ac0"
+hash = "07d98141c8e6e493c13c65946b58241ad3c509bb764adb95eb90da66eb7680f3"
 preserve = true
 
 [[files]]
@@ -4696,7 +4708,7 @@ metafile = true
 
 [[files]]
 file = "datapacks/cu-cobbledup-tweaks-dp.pw.toml"
-hash = "d9247d4fdf52e400fe072a4c021844a115b34639c32338d0b152b1c2f993fc9e"
+hash = "3810a0255cdade3548054e7d02a107fcf25b084a883f964e1dabfb334592851c"
 metafile = true
 
 [[files]]
@@ -5618,13 +5630,13 @@ hash = "b3acbd31281f6ba09e13bb78792f4dd6fe31c8636dc60a39fbd8b0920bade1f2"
 metafile = true
 
 [[files]]
-file = "mods/cu-cobbledup-client-1-0-33.pw.toml"
-hash = "d0f76c1dbcb08f2b396f31bcfb7d18f231fe9140a965463cb6f9f46059711e68"
+file = "mods/cu-cobbledup-client-1-0-36.pw.toml"
+hash = "d64b473d3e4b5d504063645dabc6f68254699ba32b348a8961e9cea5f9aa26db"
 metafile = true
 
 [[files]]
-file = "mods/cu-cobbledup-core-1-0-33.pw.toml"
-hash = "6bcece578a8bf5fa6db4dede25de80683e0e9f90ff769c78834a01b81bef1463"
+file = "mods/cu-cobbledup-core-1-0-36.pw.toml"
+hash = "054745f6706ba45d2af6514d9daee5c3f2605e780fc27bafce355e9431593c31"
 metafile = true
 
 [[files]]
@@ -6504,7 +6516,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/cu-cobbled-up-text-fixes.pw.toml"
-hash = "b5f37ae0da12d55a0bf2b76b1b2ac786e1463e4b16d9c6236471eeeaea579141"
+hash = "4ee03a19267b98b7fc8d45c26ae15882800a25f3e4dcab01527b28b8a04cde18"
 metafile = true
 
 [[files]]

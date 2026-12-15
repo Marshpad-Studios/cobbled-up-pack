@@ -98,8 +98,8 @@
     "weight": 8,
     "min_rank": "elite",
     "exclude": [],
-    "shield_fraction": 0.15,
-    "regrow_seconds": 10
+    "shield_fraction": 0.2,
+    "regrow_seconds": 8
   },
 
   // Regains per_second of its max health each second, in_combat while hurt in the last combat_seconds.
@@ -109,7 +109,7 @@
     "min_rank": "veteran",
     "exclude": [],
     "per_second": 0.02,
-    "in_combat": 0.002,
+    "in_combat": 0.003,
     "combat_seconds": 3
   },
 

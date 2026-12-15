@@ -1,0 +1,54 @@
+# Cobbled Up: keys taken out of Controls and kept unbound (#803).
+# One key id per line (the part after "key_" in options.txt). A line ending in * hides every key starting with it.
+# Lines below are grouped by why they are hidden. To bring a key back, delete its line.
+
+# Turned off on purpose (Lior Dec 15)
+key.ftbquests.*
+key.ftbteams.open_gui
+key.lumymon.access_pc
+key.lumymon.dismount
+keybindings.spell_engine.bypass_spell_hotbar
+keybindings.spell_engine.spell_hotbar_2
+keybindings.spell_engine.spell_hotbar_3
+keybindings.spell_engine.spell_hotbar_4
+keybindings.spell_engine.spell_hotbar_5
+keybindings.spell_engine.spell_hotbar_6
+keybindings.spell_engine.spell_hotbar_7
+keybindings.spell_engine.spell_hotbar_8
+keybindings.spell_engine.spell_hotbar_9
+keybindings.spell_engine.tooltip_details
+key.toms_storage.open_terminal
+keybinds.bettercombat.feint
+keybinds.bettercombat.toggle_mine_with_weapons
+key.catchindicator.open_config
+key.catchrate.*
+gui.xaero_minimap_server_profiles
+gui.xaero_world_map_server_settings
+
+# Clutter: mod settings screens and debug/creative-only keys
+key.spectatorOutlines
+key.saveToolbarActivator
+key.loadToolbarActivator
+key.dynamic_fps.toggle_forced
+key.dynamic_fps.toggle_disabled
+key.autothirdperson.toggle
+autothirdperson.toggle
+key.entityculling.toggle
+key.jade.toggle_liquid
+key.jade.narrate
+key.jade.show_details_alternative
+key.modmenu.open_menu
+key.more_cobblemon_tweaks.open_config
+key.musicnotification.open_screen
+key.pingwheel.open_settings
+desc.seasonhud.keybind.options
+key.simplytooltips.capture_gif
+soundsbegone.config
+gui.xaero_toggle_slime
+gui.xaero_toggle_light_overlay
+gui.xaero_toggle_entity_radar
+gui.xaero_reverse_entity_radar
+gui.xaero_alternative_list_players
+gui.xaero_toggle_pac_chunk_claims
+iris.keybind.reload
+iris.keybind.wireframe
