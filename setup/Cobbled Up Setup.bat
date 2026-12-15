@@ -91,12 +91,31 @@ if ($src) {
         if (Test-Path $p) {
             $dest = Join-Path $mc $d
             New-Item -ItemType Directory -Force -Path $dest | Out-Null
-            Copy-Item (Join-Path $p '*') $dest -Recurse -Force
+            # The pack ships the COBBLEVERSE shaders as .zip files; CurseForge has them as folders, so skip those (no double entries)
+            Get-ChildItem $p -Force | Where-Object { -not ($d -eq 'shaderpacks' -and $_.Name -like 'COBBLEVERSE - Shaders*' -and $_.Name -notlike '*.zip*') } |
+                ForEach-Object { Copy-Item $_.FullName $dest -Recurse -Force }
         }
     }
     Write-Host "Your CurseForge copy was not changed. You can keep it as a backup." -ForegroundColor Green
 } else {
     Say 'No CurseForge copy of Cobbled Up found - starting fresh with the pack defaults.'
+}
+
+# Shaders: move out COBBLEVERSE shader folders left by an older setup (the pack has them as .zip), point Iris at the .zip
+$sp = Join-Path $mc 'shaderpacks'
+if (Test-Path $sp) {
+    $dup = @(Get-ChildItem $sp -Force | Where-Object { $_.Name -like 'COBBLEVERSE - Shaders*' -and $_.Name -notlike '*.zip*' })
+    if ($dup.Count -gt 0) {
+        $old = Join-Path $inst 'old_shader_folders'
+        New-Item -ItemType Directory -Force -Path $old | Out-Null
+        foreach ($x in $dup) { Move-Item $x.FullName (Join-Path $old $x.Name) -Force }
+    }
+}
+$ip = Join-Path $mc 'config\iris.properties'
+if (Test-Path $ip) {
+    $t = [IO.File]::ReadAllText($ip)
+    $n = [regex]::Replace($t, '(?m)^shaderPack=(COBBLEVERSE - Shaders(?: \(High Quality\))?)\r?$', { param($m) $m.Value.TrimEnd("`r") + '.zip' + $(if ($m.Value.EndsWith("`r")) { "`r" } else { '' }) })
+    if ($n -ne $t) { WriteText $ip $n }
 }
 
 # Server list: if there is none yet, add the Cobbled Up server
