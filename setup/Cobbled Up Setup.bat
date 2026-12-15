@@ -39,7 +39,8 @@ if (-not $prismExe) {
 $instances = Join-Path $prismData 'instances'
 $inst = Join-Path $instances $InstName
 $mc = Join-Path $inst 'minecraft'
-if (Test-Path $inst) {
+$fresh = -not (Test-Path $inst)
+if (-not $fresh) {
     Say "A '$InstName' instance already exists in Prism - keeping it and only refreshing the updater."
 }
 New-Item -ItemType Directory -Force -Path $mc | Out-Null
@@ -76,8 +77,21 @@ Invoke-WebRequest -UseBasicParsing -Uri $BootUrl -OutFile (Join-Path $mc 'packwi
 # 3. Bring over settings from a CurseForge copy, if there is one
 $cfRoot = Join-Path $env:USERPROFILE 'curseforge\minecraft\Instances'
 $src = $null
-if (Test-Path $cfRoot) {
-    $src = Get-ChildItem $cfRoot -Directory | Where-Object { $_.Name -like 'Cobbled Up*' -and (Test-Path (Join-Path $_.FullName 'options.txt')) } |
+# Only a real, recent Cobbled Up copy counts (core mod 1.0.30 or newer), so old test builds are never used,
+# and only when the Prism copy is brand new (running the setup again never copies over your Prism settings)
+function IsCurrentPack($dir) {
+    $m = Join-Path $dir 'mods'
+    if (-not (Test-Path $m)) { return $false }
+    foreach ($j in Get-ChildItem $m -Filter 'cobbledup_core-*.jar') {
+        if ($j.Name -match '^cobbledup_core-(\d+)\.(\d+)\.(\d+)\.jar$') {
+            $v = [int]$matches[1] * 1000000 + [int]$matches[2] * 1000 + [int]$matches[3]
+            if ($v -ge 1000030) { return $true }
+        }
+    }
+    return $false
+}
+if ($fresh -and (Test-Path $cfRoot)) {
+    $src = Get-ChildItem $cfRoot -Directory | Where-Object { $_.Name -like 'Cobbled Up*' -and (Test-Path (Join-Path $_.FullName 'options.txt')) -and (IsCurrentPack $_.FullName) } |
         Sort-Object { (Get-Item (Join-Path $_.FullName 'options.txt')).LastWriteTime } -Descending | Select-Object -First 1
 }
 if ($src) {
@@ -86,19 +100,18 @@ if ($src) {
         $p = Join-Path $src.FullName $f
         if (Test-Path $p) { Copy-Item $p $mc -Force }
     }
-    foreach ($d in @('xaero', 'XaeroWaypoints', 'XaeroWorldMap', 'screenshots', 'resourcepacks', 'shaderpacks', 'config\xaero')) {
+    # Resource packs and shaders come from the pack itself, so they are not copied
+    foreach ($d in @('xaero', 'XaeroWaypoints', 'XaeroWorldMap', 'screenshots', 'config\xaero')) {
         $p = Join-Path $src.FullName $d
         if (Test-Path $p) {
             $dest = Join-Path $mc $d
             New-Item -ItemType Directory -Force -Path $dest | Out-Null
-            # The pack ships the COBBLEVERSE shaders as .zip files; CurseForge has them as folders, so skip those (no double entries)
-            Get-ChildItem $p -Force | Where-Object { -not ($d -eq 'shaderpacks' -and $_.Name -like 'COBBLEVERSE - Shaders*' -and $_.Name -notlike '*.zip*') } |
-                ForEach-Object { Copy-Item $_.FullName $dest -Recurse -Force }
+            Copy-Item (Join-Path $p '*') $dest -Recurse -Force
         }
     }
     Write-Host "Your CurseForge copy was not changed. You can keep it as a backup." -ForegroundColor Green
-} else {
-    Say 'No CurseForge copy of Cobbled Up found - starting fresh with the pack defaults.'
+} elseif ($fresh) {
+    Say 'No current CurseForge copy of Cobbled Up found - starting fresh with the pack defaults.'
 }
 
 # Shaders: move out COBBLEVERSE shader folders left by an older setup (the pack has them as .zip), point Iris at the .zip
@@ -120,6 +133,9 @@ if (Test-Path $ip) {
 
 # Server list: if there is none yet, add the Cobbled Up server
 $sd = Join-Path $mc 'servers.dat'
+if ((Test-Path $sd) -and -not ([Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($sd)).Contains('cobbledup.duckdns.org'))) {
+    Move-Item $sd (Join-Path $mc 'servers_old.dat') -Force   # a list without our server: keep it aside, start from ours
+}
 if (-not (Test-Path $sd)) { [IO.File]::WriteAllBytes($sd, [Convert]::FromBase64String('CgAACQAHc2VydmVycwoAAAABCAAEbmFtZQAKQ29iYmxlZCBVcAgAAmlwABVjb2JibGVkdXAuZHVja2Rucy5vcmcBAAZoaWRkZW4AAAA=')) }
 
 # 4. Cobbled Up look for Prism (theme, background art, chest icon, cleaner layout, bigger window)
