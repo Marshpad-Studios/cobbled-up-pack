@@ -2478,7 +2478,7 @@ hash = "7048e08c818a28558dfe8b2fffa33dc3fb2ccd89f92ba6873cab50c23071c2bc"
 
 [[files]]
 file = "config/cobblemon/main.json"
-hash = "77648e9a9d8ec8e71aa8071aa70676624a9c9c66370f1ca6e7419d6cf525dab3"
+hash = "487443e3af92fbf1fe196f5a768915f199b0b8ad18586ece9e1b181364944305"
 
 [[files]]
 file = "config/cobblemon/spawning/best-spawner-config.json"
@@ -4708,7 +4708,7 @@ metafile = true
 
 [[files]]
 file = "datapacks/cu-cobbledup-tweaks-dp.pw.toml"
-hash = "a974a17b0e722145366bd33c81da442e29f436f476b2a37dbe8da8cf0ce01237"
+hash = "d5adafe93e8545f5b55472ae90232de4abeba9522dc8f03e949eabb0869a2a81"
 metafile = true
 
 [[files]]
@@ -5630,13 +5630,13 @@ hash = "b3acbd31281f6ba09e13bb78792f4dd6fe31c8636dc60a39fbd8b0920bade1f2"
 metafile = true
 
 [[files]]
-file = "mods/cu-cobbledup-client-1-0-42.pw.toml"
-hash = "7d7fbe89b4bd91484d71b26d48c3ebfc889fd58c01463b8f2d31d4b34f8a6404"
+file = "mods/cu-cobbledup-client-1-0-44.pw.toml"
+hash = "485dae31674d68654fae4f6e5aa0c5b9bc0f0e265401868822d76b7ab8bbf88b"
 metafile = true
 
 [[files]]
-file = "mods/cu-cobbledup-core-1-0-42.pw.toml"
-hash = "b37f57ab83d88dcd51bd50580b13600dd452ffcd9a9169e12c93a7c5c8690299"
+file = "mods/cu-cobbledup-core-1-0-44.pw.toml"
+hash = "d0d1c7a1cce9bcb8e7e8701b53054e053b036576d6cd336da71d43376af6bd8f"
 metafile = true
 
 [[files]]
@@ -6521,7 +6521,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/cu-cobbled-up-text-fixes.pw.toml"
-hash = "86629dbb10270182d80b5014b91e8364003dcf0af04f0bf9935f15b310275e0b"
+hash = "6eac8761d115c594df359ddbce0ff0b91bf1d9d88149bb9cea159378182f8a8d"
 metafile = true
 
 [[files]]
