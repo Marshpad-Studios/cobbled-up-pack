@@ -1,0 +1,8 @@
+name = "Cut Through"
+filename = "CutThrough-v21.1.0-1.21.1-Fabric.jar"
+side = "client"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/4e6baee203e61e03fa1932c810891d782757385d"
+hash-format = "sha256"
+hash = "fbaf7b231fa5c1158af3669a35b99bfcb42eaf5e956293a38484d22681afac6e"

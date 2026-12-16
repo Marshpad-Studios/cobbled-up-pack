@@ -358,7 +358,7 @@ hash = "7a09fa8996f752ba81f8b2cd20e5283334c022d3e601d5f298766a6348c33b20"
 
 [[files]]
 file = "config/cobbledup_hiddenkeys.txt"
-hash = "49d0faaee8f89e8bed388922ac516f535f4289c7f41bc41937db2e6c695335e2"
+hash = "d1707d11d04f125a6eb265055826375817bfa291ef0f547adaf148b3eec2bed2"
 
 [[files]]
 file = "config/cobbledup_keylayout.txt"
@@ -4698,7 +4698,7 @@ metafile = true
 
 [[files]]
 file = "datapacks/cu-cobbledup-story-dp.pw.toml"
-hash = "ca0714b51718a64c63076785d2f55c0ccc31e294c2c37beb9c34152349978e06"
+hash = "a70267976120a6bb648eafd044ea75006d4ded692d19785feb9febc72394042a"
 metafile = true
 
 [[files]]
@@ -4708,7 +4708,7 @@ metafile = true
 
 [[files]]
 file = "datapacks/cu-cobbledup-tweaks-dp.pw.toml"
-hash = "3810a0255cdade3548054e7d02a107fcf25b084a883f964e1dabfb334592851c"
+hash = "a974a17b0e722145366bd33c81da442e29f436f476b2a37dbe8da8cf0ce01237"
 metafile = true
 
 [[files]]
@@ -5630,18 +5630,23 @@ hash = "b3acbd31281f6ba09e13bb78792f4dd6fe31c8636dc60a39fbd8b0920bade1f2"
 metafile = true
 
 [[files]]
-file = "mods/cu-cobbledup-client-1-0-36.pw.toml"
-hash = "d64b473d3e4b5d504063645dabc6f68254699ba32b348a8961e9cea5f9aa26db"
+file = "mods/cu-cobbledup-client-1-0-42.pw.toml"
+hash = "7d7fbe89b4bd91484d71b26d48c3ebfc889fd58c01463b8f2d31d4b34f8a6404"
 metafile = true
 
 [[files]]
-file = "mods/cu-cobbledup-core-1-0-36.pw.toml"
-hash = "054745f6706ba45d2af6514d9daee5c3f2605e780fc27bafce355e9431593c31"
+file = "mods/cu-cobbledup-core-1-0-42.pw.toml"
+hash = "b37f57ab83d88dcd51bd50580b13600dd452ffcd9a9169e12c93a7c5c8690299"
 metafile = true
 
 [[files]]
 file = "mods/cu-cobbledup-upgraded-1-0-0.pw.toml"
 hash = "db4020b1f441f88f741f89db2f2ee7f0e8c1469e34c30a276923b847034c2199"
+metafile = true
+
+[[files]]
+file = "mods/cu-cutthrough.pw.toml"
+hash = "c4e000209b8c7c0d816403bae48d6bf88b8ff0fe38abb34d954f84a5bc6c6aa5"
 metafile = true
 
 [[files]]
@@ -6476,7 +6481,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/cu-cobbled-up-battle-ui.pw.toml"
-hash = "25052d521e64f3816c5a22b9d735c13d96dac0f5c5892ec22938179acd3a0b70"
+hash = "596462c619bdbbed7ec5c1c60b581a5429f006ab258e4d5e549106cdbf49d664"
 metafile = true
 
 [[files]]
@@ -6516,7 +6521,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/cu-cobbled-up-text-fixes.pw.toml"
-hash = "4ee03a19267b98b7fc8d45c26ae15882800a25f3e4dcab01527b28b8a04cde18"
+hash = "86629dbb10270182d80b5014b91e8364003dcf0af04f0bf9935f15b310275e0b"
 metafile = true
 
 [[files]]
