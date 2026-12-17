@@ -1,0 +1,2012 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "juniper_field_work"
+	group: "6EA3B5B682FC2457"
+	icon: {
+		id: "alexsmobs:animal_dictionary"
+	}
+	id: "1602C5AD2B3EBB48"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6C9280513D79D7DC"
+				"219683203FD04495"
+				"14B401FE56CE2228"
+				"68E62A45E562270B"
+				"2D453FD3C013BA7F"
+				"1CF634D389FB76DE"
+				"5D7FB98FD5B3B03C"
+				"23EBEB932E3D77FF"
+				"182C25667E840D6A"
+				"4B9D4AB80861E80E"
+				"3F89779F3A3A2A80"
+				"4D1D32662DE16717"
+				"4E890C54C27BD630"
+				"6BB7103358C553B8"
+				"690BA442BD78758B"
+				"4C772785A20A55AC"
+				"20B64790489FA139"
+				"3258A621E6403C01"
+				"1C8999DADD94276B"
+				"1AA650802A0A4D66"
+				"4DC583F3B1165FDA"
+				"33D4216FB88F485E"
+				"5EB1123B6966989E"
+				"1268E83C946CFFFA"
+				"7CE9606A047891BA"
+				"1325BB4096E905E3"
+				"49CBEBA888976AED"
+				"4FFC4FEB0C1F8EC2"
+				"7564D869975A17BA"
+				"242E483997994458"
+				"538526869A503910"
+				"23D20BD8C67B2A62"
+				"73AB3AB587A0840E"
+				"1E7E4440557AFED2"
+				"3FE725405BCE19C2"
+				"5B8B581FF437C311"
+				"5D74E229CD293DB2"
+				"5183BC650848EAB3"
+				"3BE9B53FFFC2E089"
+				"426A0FF595001DAE"
+				"7B006BD8D3C91B04"
+				"5D3422315CD52A51"
+				"413ECF7AF5FDD68B"
+				"191091C41DB2E77B"
+				"671E16C5BCF171B7"
+				"35844B184A7B9BBB"
+				"6B9D6BF06C4C6923"
+				"3CDB017D50DABD44"
+				"306872DB7D94A35C"
+				"1DC8077EB0CE2702"
+				"377EFDB30038F317"
+				"174A9A3CCA2DF4F6"
+				"720CF72A4C0F83B6"
+				"6AD865AE5521E285"
+				"1CCAF7DBD3F0D1E3"
+				"7B76771B3A422410"
+				"304BC95A267768BD"
+				"307F28E02A7CC09A"
+				"1615F2FD3FAD36E0"
+				"35158599039FDE27"
+				"2D2C1905986855C9"
+				"16742AD8EA334150"
+				"33523B1D217565A2"
+				"6396FD0D8C8ABF24"
+				"3501A77A05F8DE1E"
+				"729BFF16A9F9AE3D"
+				"1B5A492F12C4E307"
+				"6B024C797AA48C66"
+				"5DDE409166D91336"
+				"481898A565B75ADC"
+				"214F8A0ABF147B21"
+				"453673BD019B128F"
+				"25026ABDE311E470"
+				"5AC6BF6299F29530"
+				"6A9170AB977682F7"
+				"749142C7C91D9343"
+				"68FAB385DCCAB2CA"
+				"1C43798FD22587DA"
+				"18211538FA2BC469"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "04264DD922F830F6"
+			min_required_dependencies: 10
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "227ECD13F71A5D8C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/f1_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "77226DD83DB9F997"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "02B1911C6F811DC0"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["04264DD922F830F6"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "0F7136F4BB8DE09B"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/f1"
+				criterion: ""
+				id: "64F2B7808E0E715A"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 1.4d
+		}
+		{
+			dependencies: [
+				"6C9280513D79D7DC"
+				"219683203FD04495"
+				"14B401FE56CE2228"
+				"68E62A45E562270B"
+				"2D453FD3C013BA7F"
+				"1CF634D389FB76DE"
+				"5D7FB98FD5B3B03C"
+				"23EBEB932E3D77FF"
+				"182C25667E840D6A"
+				"4B9D4AB80861E80E"
+				"3F89779F3A3A2A80"
+				"4D1D32662DE16717"
+				"4E890C54C27BD630"
+				"6BB7103358C553B8"
+				"690BA442BD78758B"
+				"4C772785A20A55AC"
+				"20B64790489FA139"
+				"3258A621E6403C01"
+				"1C8999DADD94276B"
+				"1AA650802A0A4D66"
+				"4DC583F3B1165FDA"
+				"33D4216FB88F485E"
+				"5EB1123B6966989E"
+				"1268E83C946CFFFA"
+				"7CE9606A047891BA"
+				"1325BB4096E905E3"
+				"49CBEBA888976AED"
+				"4FFC4FEB0C1F8EC2"
+				"7564D869975A17BA"
+				"242E483997994458"
+				"538526869A503910"
+				"23D20BD8C67B2A62"
+				"73AB3AB587A0840E"
+				"1E7E4440557AFED2"
+				"3FE725405BCE19C2"
+				"5B8B581FF437C311"
+				"5D74E229CD293DB2"
+				"5183BC650848EAB3"
+				"3BE9B53FFFC2E089"
+				"426A0FF595001DAE"
+				"7B006BD8D3C91B04"
+				"5D3422315CD52A51"
+				"413ECF7AF5FDD68B"
+				"191091C41DB2E77B"
+				"671E16C5BCF171B7"
+				"35844B184A7B9BBB"
+				"6B9D6BF06C4C6923"
+				"3CDB017D50DABD44"
+				"306872DB7D94A35C"
+				"1DC8077EB0CE2702"
+				"377EFDB30038F317"
+				"174A9A3CCA2DF4F6"
+				"720CF72A4C0F83B6"
+				"6AD865AE5521E285"
+				"1CCAF7DBD3F0D1E3"
+				"7B76771B3A422410"
+				"304BC95A267768BD"
+				"307F28E02A7CC09A"
+				"1615F2FD3FAD36E0"
+				"35158599039FDE27"
+				"2D2C1905986855C9"
+				"16742AD8EA334150"
+				"33523B1D217565A2"
+				"6396FD0D8C8ABF24"
+				"3501A77A05F8DE1E"
+				"729BFF16A9F9AE3D"
+				"1B5A492F12C4E307"
+				"6B024C797AA48C66"
+				"5DDE409166D91336"
+				"481898A565B75ADC"
+				"214F8A0ABF147B21"
+				"453673BD019B128F"
+				"25026ABDE311E470"
+				"5AC6BF6299F29530"
+				"6A9170AB977682F7"
+				"749142C7C91D9343"
+				"68FAB385DCCAB2CA"
+				"1C43798FD22587DA"
+				"18211538FA2BC469"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "5173094034094DF3"
+			min_required_dependencies: 25
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "1BB63C814350D4B5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/f2_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "3091EC1FF1A96223"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "2328D33C138A34A9"
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5173094034094DF3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "5B703B3F96281388"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/f2"
+				criterion: ""
+				id: "5ACE883957165FC4"
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 1.4d
+		}
+		{
+			dependencies: [
+				"6C9280513D79D7DC"
+				"219683203FD04495"
+				"14B401FE56CE2228"
+				"68E62A45E562270B"
+				"2D453FD3C013BA7F"
+				"1CF634D389FB76DE"
+				"5D7FB98FD5B3B03C"
+				"23EBEB932E3D77FF"
+				"182C25667E840D6A"
+				"4B9D4AB80861E80E"
+				"3F89779F3A3A2A80"
+				"4D1D32662DE16717"
+				"4E890C54C27BD630"
+				"6BB7103358C553B8"
+				"690BA442BD78758B"
+				"4C772785A20A55AC"
+				"20B64790489FA139"
+				"3258A621E6403C01"
+				"1C8999DADD94276B"
+				"1AA650802A0A4D66"
+				"4DC583F3B1165FDA"
+				"33D4216FB88F485E"
+				"5EB1123B6966989E"
+				"1268E83C946CFFFA"
+				"7CE9606A047891BA"
+				"1325BB4096E905E3"
+				"49CBEBA888976AED"
+				"4FFC4FEB0C1F8EC2"
+				"7564D869975A17BA"
+				"242E483997994458"
+				"538526869A503910"
+				"23D20BD8C67B2A62"
+				"73AB3AB587A0840E"
+				"1E7E4440557AFED2"
+				"3FE725405BCE19C2"
+				"5B8B581FF437C311"
+				"5D74E229CD293DB2"
+				"5183BC650848EAB3"
+				"3BE9B53FFFC2E089"
+				"426A0FF595001DAE"
+				"7B006BD8D3C91B04"
+				"5D3422315CD52A51"
+				"413ECF7AF5FDD68B"
+				"191091C41DB2E77B"
+				"671E16C5BCF171B7"
+				"35844B184A7B9BBB"
+				"6B9D6BF06C4C6923"
+				"3CDB017D50DABD44"
+				"306872DB7D94A35C"
+				"1DC8077EB0CE2702"
+				"377EFDB30038F317"
+				"174A9A3CCA2DF4F6"
+				"720CF72A4C0F83B6"
+				"6AD865AE5521E285"
+				"1CCAF7DBD3F0D1E3"
+				"7B76771B3A422410"
+				"304BC95A267768BD"
+				"307F28E02A7CC09A"
+				"1615F2FD3FAD36E0"
+				"35158599039FDE27"
+				"2D2C1905986855C9"
+				"16742AD8EA334150"
+				"33523B1D217565A2"
+				"6396FD0D8C8ABF24"
+				"3501A77A05F8DE1E"
+				"729BFF16A9F9AE3D"
+				"1B5A492F12C4E307"
+				"6B024C797AA48C66"
+				"5DDE409166D91336"
+				"481898A565B75ADC"
+				"214F8A0ABF147B21"
+				"453673BD019B128F"
+				"25026ABDE311E470"
+				"5AC6BF6299F29530"
+				"6A9170AB977682F7"
+				"749142C7C91D9343"
+				"68FAB385DCCAB2CA"
+				"1C43798FD22587DA"
+				"18211538FA2BC469"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "322ED28B62BA8436"
+			min_required_dependencies: 50
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 15"
+					id: "167E9755DDE92E46"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/f3_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "7DF1CC8B7B814DE8"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "14FB07ECA5DC4DF7"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["322ED28B62BA8436"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "40D2C30418AC7DB8"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/f3"
+				criterion: ""
+				id: "3CB1F37D7D37E604"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 1.4d
+		}
+		{
+			dependencies: [
+				"6B024C797AA48C66"
+				"5DDE409166D91336"
+				"481898A565B75ADC"
+				"214F8A0ABF147B21"
+				"453673BD019B128F"
+				"25026ABDE311E470"
+				"5AC6BF6299F29530"
+				"6A9170AB977682F7"
+				"749142C7C91D9343"
+				"68FAB385DCCAB2CA"
+				"1C43798FD22587DA"
+				"18211538FA2BC469"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "37FCF16371D0F973"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 20"
+				id: "3203BA02E3ABBA97"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "5A0AF98180A9ADA3"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6C9280513D79D7DC"
+				"219683203FD04495"
+				"14B401FE56CE2228"
+				"68E62A45E562270B"
+				"2D453FD3C013BA7F"
+				"1CF634D389FB76DE"
+				"5D7FB98FD5B3B03C"
+				"23EBEB932E3D77FF"
+				"182C25667E840D6A"
+				"4B9D4AB80861E80E"
+				"3F89779F3A3A2A80"
+				"4D1D32662DE16717"
+				"4E890C54C27BD630"
+				"6BB7103358C553B8"
+				"690BA442BD78758B"
+				"4C772785A20A55AC"
+				"20B64790489FA139"
+				"3258A621E6403C01"
+				"1C8999DADD94276B"
+				"1AA650802A0A4D66"
+				"4DC583F3B1165FDA"
+				"33D4216FB88F485E"
+				"5EB1123B6966989E"
+				"1268E83C946CFFFA"
+				"7CE9606A047891BA"
+				"1325BB4096E905E3"
+				"49CBEBA888976AED"
+				"4FFC4FEB0C1F8EC2"
+				"7564D869975A17BA"
+				"242E483997994458"
+				"538526869A503910"
+				"23D20BD8C67B2A62"
+				"73AB3AB587A0840E"
+				"1E7E4440557AFED2"
+				"3FE725405BCE19C2"
+				"5B8B581FF437C311"
+				"5D74E229CD293DB2"
+				"5183BC650848EAB3"
+				"3BE9B53FFFC2E089"
+				"426A0FF595001DAE"
+				"7B006BD8D3C91B04"
+				"5D3422315CD52A51"
+				"413ECF7AF5FDD68B"
+				"191091C41DB2E77B"
+				"671E16C5BCF171B7"
+				"35844B184A7B9BBB"
+				"6B9D6BF06C4C6923"
+				"3CDB017D50DABD44"
+				"306872DB7D94A35C"
+				"1DC8077EB0CE2702"
+				"377EFDB30038F317"
+				"174A9A3CCA2DF4F6"
+				"720CF72A4C0F83B6"
+				"6AD865AE5521E285"
+				"1CCAF7DBD3F0D1E3"
+				"7B76771B3A422410"
+				"304BC95A267768BD"
+				"307F28E02A7CC09A"
+				"1615F2FD3FAD36E0"
+				"35158599039FDE27"
+				"2D2C1905986855C9"
+				"16742AD8EA334150"
+				"33523B1D217565A2"
+				"6396FD0D8C8ABF24"
+				"3501A77A05F8DE1E"
+				"729BFF16A9F9AE3D"
+				"1B5A492F12C4E307"
+				"6B024C797AA48C66"
+				"5DDE409166D91336"
+				"481898A565B75ADC"
+				"214F8A0ABF147B21"
+				"453673BD019B128F"
+				"25026ABDE311E470"
+				"5AC6BF6299F29530"
+				"6A9170AB977682F7"
+				"749142C7C91D9343"
+				"68FAB385DCCAB2CA"
+				"1C43798FD22587DA"
+				"18211538FA2BC469"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "4B33DA1B75AC5A7B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 40"
+					id: "68AE25EE21D230E0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/f5_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "7665A1B9189C9BF0"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "1818759ACD5A15F3"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B33DA1B75AC5A7B"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7E4C5B7BF46D224A"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/f5"
+				criterion: ""
+				id: "142658D5CA4C541B"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 1.4d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "4E72D57468A82E92"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "66429A3DD0947921"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/t1_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "16064F1763945E52"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:husbandry/tame_an_animal"
+				criterion: ""
+				id: "5AAE53F5AC3A5784"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["4E72D57468A82E92"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3D3DBC591D32DF45"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/t1"
+				criterion: ""
+				id: "418B46C99F6BE0B0"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 4.6d
+		}
+		{
+			dependencies: ["3D3DBC591D32DF45"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "5D1C31C0C49E3871"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "309E8FD6B601DDCA"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_capuchin"
+				criterion: ""
+				id: "51B581706120FB8B"
+				type: "advancement"
+			}]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3D3DBC591D32DF45"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "39DCDC3FA873B6F1"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "563181CF7FE7BF7B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_gorilla"
+				criterion: ""
+				id: "4C525A482A330568"
+				type: "advancement"
+			}]
+			x: -5.6d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3D3DBC591D32DF45"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "795FA143570B88DF"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "02B1893ABFA54F98"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_grizzly_bear"
+				criterion: ""
+				id: "46754F2F7CED4DD2"
+				type: "advancement"
+			}]
+			x: -4.7d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3D3DBC591D32DF45"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "105F3D4DD713C6A5"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "29F254DCA96A47C3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_elephant"
+				criterion: ""
+				id: "39B28E008BF97898"
+				type: "advancement"
+			}]
+			x: -3.8d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3D3DBC591D32DF45"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "494F45E342F45747"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "50F3378FE8EE9795"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_bald_eagle"
+				criterion: ""
+				id: "3450A9340E2B46E0"
+				type: "advancement"
+			}]
+			x: -2.9d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3D3DBC591D32DF45"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "5FE0BE79B03F4722"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "52CF0AC32CDF5212"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_tarantula_hawk"
+				criterion: ""
+				id: "5767520BDFA42410"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3D3DBC591D32DF45"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "0BBFE18C02669EE2"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "339B1A56B646D870"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_mantis_shrimp"
+				criterion: ""
+				id: "6281CA84B8DA265B"
+				type: "advancement"
+			}]
+			x: -1.1d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5D1C31C0C49E3871"
+				"39DCDC3FA873B6F1"
+				"795FA143570B88DF"
+				"105F3D4DD713C6A5"
+				"494F45E342F45747"
+				"5FE0BE79B03F4722"
+				"0BBFE18C02669EE2"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "69576F5A429A6980"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "61E426CD65DA9956"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/t2_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "6FF2FD07139D1669"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "00BB72D68615ACE2"
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 3.6d
+		}
+		{
+			dependencies: ["69576F5A429A6980"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "35D27E429B3AEA34"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/t2"
+				criterion: ""
+				id: "312952DB106D80CF"
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"5D1C31C0C49E3871"
+				"39DCDC3FA873B6F1"
+				"795FA143570B88DF"
+				"105F3D4DD713C6A5"
+				"494F45E342F45747"
+				"5FE0BE79B03F4722"
+				"0BBFE18C02669EE2"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "02D37F040AE205C6"
+			min_required_dependencies: 5
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 15"
+					id: "554E5CE9B9EE68B1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/t3_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "795BB8D955AEB1CD"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "37028BE39DDA2387"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 3.6d
+		}
+		{
+			dependencies: ["02D37F040AE205C6"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7BF5E31678F1C1E3"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/t3"
+				criterion: ""
+				id: "7B03D6CA91A3BA2F"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7BF5E31678F1C1E3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "364BFC25CB710FFA"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 10"
+				id: "20DB174A4617CD27"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_warped_toad"
+				criterion: ""
+				id: "64DCECBD5F80EDF3"
+				type: "advancement"
+			}]
+			x: 0.2d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7BF5E31678F1C1E3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "7F70407A73A293A1"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 10"
+				id: "7DA6B365778CA642"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_flutter"
+				criterion: ""
+				id: "51B9C18502DA8B67"
+				type: "advancement"
+			}]
+			x: 0.2d
+			y: 2.9d
+		}
+		{
+			dependencies: ["7BF5E31678F1C1E3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "5EB25F5457B9C298"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 10"
+				id: "57F7551AC479856D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_cosmaw"
+				criterion: ""
+				id: "76A4F7BC77CE02E6"
+				type: "advancement"
+			}]
+			x: 0.2d
+			y: 3.8d
+		}
+		{
+			dependencies: [
+				"364BFC25CB710FFA"
+				"7F70407A73A293A1"
+				"5EB25F5457B9C298"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:chorus_fruit"
+			}
+			id: "7A9DF8B986AAD82A"
+			min_required_dependencies: 1
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 15"
+				id: "1328EDC919D6DB0E"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "0A7B454AC2FACA57"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 3.6d
+		}
+		{
+			dependencies: ["7A9DF8B986AAD82A"]
+			disable_toast: true
+			icon: {
+				id: "alexsmobs:acacia_blossom"
+			}
+			id: "66B1875061D2EFD1"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 40"
+					id: "2B20FF29C9F3C847"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/t5_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "41FB3E63D4FD4C33"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tame_elephant_tusked"
+				criterion: ""
+				id: "071432F238F537D7"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 3.6d
+		}
+		{
+			dependencies: ["66B1875061D2EFD1"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "2B58682E4CC0E90C"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/t5"
+				criterion: ""
+				id: "294AD3C6A177677E"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "4904D038B99771E4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "3CBD940117F1ADA0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/s1_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "08ACC41344607E20"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:juniper/ride_mount"
+				criterion: ""
+				id: "1E43C15FF7D160CF"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 6.8d
+		}
+		{
+			dependencies: ["4904D038B99771E4"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "2122DC700FC75DBD"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/s1"
+				criterion: ""
+				id: "2928C9967C7B4721"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 8.2d
+		}
+		{
+			dependencies: ["2122DC700FC75DBD"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:white_carpet"
+			}
+			id: "437AEF3FDB05F97B"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 10"
+				id: "4EFC281DFA5455F7"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/elephant_swag"
+				criterion: ""
+				id: "7AEE6103451A60A3"
+				type: "advancement"
+			}]
+			x: -5.5d
+			y: 6.8d
+		}
+		{
+			dependencies: ["437AEF3FDB05F97B"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:leather"
+			}
+			id: "35592D368C541770"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "45430544B8D5606B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/falconry_glove"
+				criterion: ""
+				id: "75D8612AD993F3B0"
+				type: "advancement"
+			}]
+			x: -3.5d
+			y: 6.1d
+		}
+		{
+			dependencies: ["437AEF3FDB05F97B"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:leather_helmet"
+			}
+			id: "6759E0637702F8D3"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "1C6EA5A034E93D45"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/falconry_hood"
+				criterion: ""
+				id: "2452948663555A4E"
+				type: "advancement"
+			}]
+			x: -3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"35592D368C541770"
+				"6759E0637702F8D3"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "69F5517F85630F9E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "61334CE353E80BD3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/s3_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "05FF1E363BD6FDA2"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "4C00E9180DD0A852"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: 6.8d
+		}
+		{
+			dependencies: ["69F5517F85630F9E"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7E55A5201A72EE71"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/s3"
+				criterion: ""
+				id: "4B03D8240EA42F9B"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: 8.2d
+		}
+		{
+			dependencies: ["7E55A5201A72EE71"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:arrow"
+			}
+			id: "21FFC6F9DEFFBBF5"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 20"
+				id: "12A26D631759D82B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/bald_eagle_challenge"
+				criterion: ""
+				id: "1573E4C29BAB6894"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 6.8d
+		}
+		{
+			dependencies: ["21FFC6F9DEFFBBF5"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "7452206214EBB693"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 40"
+					id: "2DE028A9C80E6EE5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/s5_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "6848AC938C516FA3"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/straddle_saddle"
+				criterion: ""
+				id: "164B640B2CA0D594"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 6.8d
+		}
+		{
+			dependencies: ["7452206214EBB693"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6532E083FE515878"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/s5"
+				criterion: ""
+				id: "0779950B7BCAA2E4"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 8.2d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "470685ECA3377B07"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "268E73EFEEA774A9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/r1_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "4D9AEDF8ACF57215"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:husbandry/breed_an_animal"
+				criterion: ""
+				id: "7D3FDB65C1912052"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["470685ECA3377B07"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7CF0B5DE4FFA09A8"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/r1"
+				criterion: ""
+				id: "1B55D138B66E898A"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 11.4d
+		}
+		{
+			dependencies: ["7CF0B5DE4FFA09A8"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:egg"
+			}
+			id: "7D2A2D7B5FFE3A05"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "1995A2B4F4BA89D6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/breed_hummingbird"
+				criterion: ""
+				id: "7465EFAE328C850B"
+				type: "advancement"
+			}]
+			x: -6.5d
+			y: 8.8d
+		}
+		{
+			dependencies: ["7CF0B5DE4FFA09A8"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:egg"
+			}
+			id: "3586BC3F9F381B00"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "6B22DE3F726B1CB8"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/breed_anteater"
+				criterion: ""
+				id: "37499FA7EEE6B068"
+				type: "advancement"
+			}]
+			x: -5.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["7CF0B5DE4FFA09A8"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:egg"
+			}
+			id: "59D8152EBCBD8408"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "72CDA85F4F85EA6B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/breed_crocodile"
+				criterion: ""
+				id: "1B804F13D45D687E"
+				type: "advancement"
+			}]
+			x: -4.7d
+			y: 8.8d
+		}
+		{
+			dependencies: ["7CF0B5DE4FFA09A8"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:egg"
+			}
+			id: "1CB5CCC587AED8BC"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "766A2CE8F50015E6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/breed_froststalker"
+				criterion: ""
+				id: "2912E99A7787112A"
+				type: "advancement"
+			}]
+			x: -3.8d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"7D2A2D7B5FFE3A05"
+				"3586BC3F9F381B00"
+				"59D8152EBCBD8408"
+				"1CB5CCC587AED8BC"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:egg"
+			}
+			id: "19BEFE40C8DAE372"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "4575B0B70B48454C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/r2_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "75103EA89FD825BF"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "442E96229B091616"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 10.4d
+		}
+		{
+			dependencies: ["19BEFE40C8DAE372"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "1A436FC2E7349FD6"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/r2"
+				criterion: ""
+				id: "4165A5B2EF6F0591"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 11.8d
+		}
+		{
+			dependencies: ["1A436FC2E7349FD6"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:glass_bottle"
+			}
+			id: "03F30E48260308F3"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 10"
+				id: "0244936243E2B533"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/hummingbird_feeder"
+				criterion: ""
+				id: "356FB551A33FDAC8"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: 10.4d
+		}
+		{
+			dependencies: ["03F30E48260308F3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:apple"
+			}
+			id: "37429C43EB6006B9"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 10"
+				id: "74211B7392A88DF7"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/maned_wolf_apple"
+				criterion: ""
+				id: "322083EA6E9DDECB"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 10.4d
+		}
+		{
+			dependencies: ["37429C43EB6006B9"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "47BAF6D2A5358CF0"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 40"
+					id: "7F0ED261EFF7C96C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/r5_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "1937E046011CCD76"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/stradpole_feed"
+				criterion: ""
+				id: "42EF4AA03D6F988A"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 10.4d
+		}
+		{
+			dependencies: ["47BAF6D2A5358CF0"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3B2C8FD63A154513"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/r5"
+				criterion: ""
+				id: "1C06D9AF28462C4C"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 11.8d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "050C1C97D42995C1"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "2A3A20EEE27F72C2"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/sunbird_blessing"
+				criterion: ""
+				id: "598C3A612B9CE7BC"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 12.8d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "00E63EC41B4A3A29"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "70B588054C9AE954"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/tigers_blessing"
+				criterion: ""
+				id: "2F3C457FBC264964"
+				type: "advancement"
+			}]
+			x: -6.8d
+			y: 12.8d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "3D8A09677E7DD956"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "5A11BB7A9A4099D5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/orcas_might"
+				criterion: ""
+				id: "15F1D0B244ACB028"
+				type: "advancement"
+			}]
+			x: -5.6d
+			y: 12.8d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "2049C77E44B3050B"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "3C32DD1D9D960787"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/save_cachalot_whale"
+				criterion: ""
+				id: "6BDF8C2A3D7ACFAB"
+				type: "advancement"
+			}]
+			x: -4.4d
+			y: 12.8d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "32E428519BF9D4D3"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "6AD99E167E668566"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/seagull_steal"
+				criterion: ""
+				id: "742DD5EC750467BC"
+				type: "advancement"
+			}]
+			x: -3.2d
+			y: 12.8d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "3CD2DF7A7671AAB7"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "6B3C18708ED2D2FE"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/emu_dodge"
+				criterion: ""
+				id: "2670D54EE30F1067"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 12.8d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "18DAFD21A0D8DB38"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "4E0D065ABEB08EF3"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/skunk"
+				criterion: ""
+				id: "0086F7AA95F7275C"
+				type: "advancement"
+			}]
+			x: -0.8d
+			y: 12.8d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "37170AAF87129DCC"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "3B6C6FB344E7618A"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/bison_spyglass"
+				criterion: ""
+				id: "3A987D29DA3616FF"
+				type: "advancement"
+			}]
+			x: 0.4d
+			y: 12.8d
+		}
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "317767209B91EE9E"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "228E2A7070C80610"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				advancement: "alexsmobs:alexsmobs/laviathan_spyglass"
+				criterion: ""
+				id: "0F075207788A4FD8"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 12.8d
+		}
+		{
+			dependencies: [
+				"050C1C97D42995C1"
+				"00E63EC41B4A3A29"
+				"3D8A09677E7DD956"
+				"2049C77E44B3050B"
+				"32E428519BF9D4D3"
+				"3CD2DF7A7671AAB7"
+				"18DAFD21A0D8DB38"
+				"37170AAF87129DCC"
+				"317767209B91EE9E"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:honeycomb"
+			}
+			id: "7AC5FEB594E503A3"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "4DFB03F1EB5E23DF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/e4_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "4EB6327F0E621D22"
+					type: "advancement"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "25895BEBF883E937"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 14.4d
+		}
+		{
+			dependencies: ["7AC5FEB594E503A3"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "40E4C01C0681FB40"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/e4"
+				criterion: ""
+				id: "49318E8FA39B2F08"
+				type: "advancement"
+			}]
+			x: -4.0d
+			y: 15.8d
+		}
+		{
+			dependencies: [
+				"050C1C97D42995C1"
+				"00E63EC41B4A3A29"
+				"3D8A09677E7DD956"
+				"2049C77E44B3050B"
+				"32E428519BF9D4D3"
+				"3CD2DF7A7671AAB7"
+				"18DAFD21A0D8DB38"
+				"37170AAF87129DCC"
+				"317767209B91EE9E"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:nautilus_shell"
+			}
+			id: "62240320E259160F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 40"
+					id: "55E9536F8DC9B648"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:juniper/e9_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "66B4CD293719FF60"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobbledup:story/flag/animal_expert_met"
+				criterion: ""
+				id: "72D75DAC82A6E1EB"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 14.4d
+		}
+		{
+			dependencies: ["62240320E259160F"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "0A4059935D1C165A"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:juniper/e9"
+				criterion: ""
+				id: "2D3BEED4704CE146"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 15.8d
+		}
+	]
+}

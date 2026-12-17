@@ -1,0 +1,9 @@
+# verify 1.0.39
+name = "cobbledup_gearroll-1.0.0"
+filename = "cobbledup_gearroll-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/5dc1bb0cdfb8e2d9b6ef7027fbcea397fd1b4267"
+hash-format = "sha256"
+hash = "efae94a091bb2bb43fdb5e8f20f86a0260e596d1c52c3221102a4117055677aa"

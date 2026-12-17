@@ -44,7 +44,7 @@
 			y: -1.4d
 		}
 		{
-			dependencies: ["3DD3A5446C72E426"]
+			dependencies: ["566FC725103D905A"]
 			disable_toast: true
 			hide_dependency_lines: true
 			icon: {
@@ -70,8 +70,16 @@
 				}
 				{
 					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work slaying the Pharaoh and free the Temple from his curse!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work slaying the Pharaoh and free the Temple from his curse!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Keystones\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "4DBD639DCD6BDE16"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 25"
+					id: "4B91E8F915B456E1"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -86,10 +94,10 @@
 				type: "advancement"
 			}]
 			x: -2.4d
-			y: 1.8d
+			y: 3.0d
 		}
 		{
-			dependencies: ["3DD3A5446C72E426"]
+			dependencies: ["566FC725103D905A"]
 			disable_toast: true
 			hide_dependency_lines: true
 			icon: {
@@ -115,8 +123,16 @@
 				}
 				{
 					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating the Spider Queen!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating the Spider Queen!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Keystones\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "392D075A389DC362"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 25"
+					id: "1C25FDEC80B7C41D"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -131,10 +147,10 @@
 				type: "advancement"
 			}]
 			x: 0.0d
-			y: 1.8d
+			y: 3.0d
 		}
 		{
-			dependencies: ["3DD3A5446C72E426"]
+			dependencies: ["566FC725103D905A"]
 			disable_toast: true
 			hide_dependency_lines: true
 			icon: {
@@ -160,8 +176,16 @@
 				}
 				{
 					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Ancient Guardian!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Ancient Guardian!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"35 Keystones\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "551A915162602266"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 35"
+					id: "7069D4F27761DF5C"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -176,10 +200,10 @@
 				type: "advancement"
 			}]
 			x: 2.4d
-			y: 1.8d
+			y: 3.0d
 		}
 		{
-			dependencies: ["3DD3A5446C72E426"]
+			dependencies: ["566FC725103D905A"]
 			disable_toast: true
 			hide_dependency_lines: true
 			icon: {
@@ -205,8 +229,16 @@
 				}
 				{
 					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating the Freeze!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating the Freeze!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Keystones\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "79482C6C7B03D001"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 30"
+					id: "7E06C9C4FF7733E6"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -221,10 +253,10 @@
 				type: "advancement"
 			}]
 			x: -2.4d
-			y: 4.0d
+			y: 5.2d
 		}
 		{
-			dependencies: ["3DD3A5446C72E426"]
+			dependencies: ["566FC725103D905A"]
 			disable_toast: true
 			hide_dependency_lines: true
 			icon: {
@@ -250,8 +282,16 @@
 				}
 				{
 					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work slaying the End Castle's Haunting!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work slaying the End Castle's Haunting!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Keystones\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "40CB8CC269766444"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 40"
+					id: "561C14FFDC9DE460"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -266,10 +306,10 @@
 				type: "advancement"
 			}]
 			x: 0.0d
-			y: 4.0d
+			y: 5.2d
 		}
 		{
-			dependencies: ["3DD3A5446C72E426"]
+			dependencies: ["566FC725103D905A"]
 			disable_toast: true
 			hide_dependency_lines: true
 			icon: {
@@ -295,8 +335,16 @@
 				}
 				{
 					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work slaying the Warped Mosco!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work slaying the Warped Mosco!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Diamond\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Keystones\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2C525A44C69F094B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 40"
+					id: "635150F15E71AF33"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -311,10 +359,10 @@
 				type: "advancement"
 			}]
 			x: 2.4d
-			y: 4.0d
+			y: 5.2d
 		}
 		{
-			dependencies: ["3DD3A5446C72E426"]
+			dependencies: ["566FC725103D905A"]
 			disable_toast: true
 			hide_dependency_lines: true
 			icon: {
@@ -340,8 +388,16 @@
 				}
 				{
 					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, slaying each Dungeons and Taverns Miniboss once!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
+					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, slaying each Dungeons and Taverns Miniboss once!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the Bounty Hunter's Crossbow\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "6FE703140CD32DA9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "loot give @s loot cobbledup:wanted/bounty_crossbow"
+					id: "455B3BCB6311183D"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -356,7 +412,25 @@
 				type: "advancement"
 			}]
 			x: 0.0d
-			y: 6.4d
+			y: 7.6d
+		}
+		{
+			dependencies: ["3DD3A5446C72E426"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "566FC725103D905A"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:wanted/posters"
+				criterion: ""
+				id: "26C4489F891B681A"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.2d
 		}
 	]
 }

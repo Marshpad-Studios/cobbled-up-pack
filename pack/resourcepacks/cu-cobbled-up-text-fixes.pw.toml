@@ -1,8 +1,9 @@
+# verify 1.0.39
 name = "Cobbled Up - Text Fixes"
 filename = "Cobbled Up - Text Fixes.zip"
 side = "both"
 
 [download]
-url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/6a0d6c69bf51e68bc02439cc29914f434935022f"
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/e9a202ef93f9a460e90e2da5de55dc25913b7a55"
 hash-format = "sha256"
-hash = "9362fd9e723719b12baa21a11afcde052315743aa265438361887dea9552f32f"
+hash = "a51aaa6aae08f2c7f2e3c8f470dca31aebd164d8f615a6ac0d2ca0e3d3832ec1"

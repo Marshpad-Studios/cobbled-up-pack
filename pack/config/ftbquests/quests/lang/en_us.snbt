@@ -32,8 +32,6 @@
 	chapter.509A016D41238052.title: "&45. The Elder Guardian"
 	chapter.542D1EA11D7F02E5.chapter_subtitle: ["Find every berry"]
 	chapter.542D1EA11D7F02E5.title: "&cBerry Collection"
-	chapter.5747099D584BBA24.chapter_subtitle: ["Bosses guarding structures"]
-	chapter.5747099D584BBA24.title: "&4Hidden Bosses"
 	chapter.57F4BEF40C21384F.chapter_subtitle: ["Your Pokémon adventure, one step at a time"]
 	chapter.57F4BEF40C21384F.title: "&cTrainer's Journey"
 	chapter.5940CB3B599F2D88.title: "&41. The Void Blossom"
@@ -771,9 +769,11 @@
 		"&7Where: &fThe Nether."
 		"&7Why: &fA giant mosquito that drains the forest. Nobody likes mosquitoes."
 		"&7How: &fFight it from solid ground with a bow or crossbow. Fire Resistance helps if you fall."
+		"&7Bounty: &f40 Keystones"
 	]
-	quest.17E130A93C83E84C.quest_subtitle: "Slay the Warped Mosco, the swole defender of the Nether."
-	quest.17E130A93C83E84C.title: "Warped Mosco"
+	quest.17E130A93C83E84C.quest_subtitle: [
+		"The giant mosquito of the Nether"
+	]
 	quest.17E20E3E37045FDE.quest_desc: [
 		"Make some Cooked Mutton."
 		""
@@ -1447,9 +1447,11 @@
 		"&7Where: &fThe Desert Temple's deepest room (YUNG's Better Desert Temples)."
 		"&7Why: &fKilling the Pharaoh lifts the temple's curse."
 		"&7How: &fFight through the temple, then slay the Pharaoh in its tomb. Bring a shield and healing."
+		"&7Bounty: &f25 Keystones"
 	]
-	quest.1F24969B6DC40751.quest_subtitle: "Slay the Pharaoh and free the Temple from his curse"
-	quest.1F24969B6DC40751.title: "The Pharaoh"
+	quest.1F24969B6DC40751.quest_subtitle: [
+		"Lift the Desert Temple's curse"
+	]
 	quest.1F314BCDBD578039.quest_desc: [
 		"Elite Four member &eGlacia&r uses &eIce&r-type Pokémon."
 		""
@@ -1471,9 +1473,11 @@
 		"&7Where: &fFrozen structures in snowy biomes."
 		"&7Why: &fA Breeze boss that froze solid and kept fighting."
 		"&7How: &fBring warm armor, a shield and ranged attacks. Keep moving: its wind charges knock you back."
+		"&7Bounty: &f30 Keystones"
 	]
-	quest.1F4E8319DB691AB5.quest_subtitle: "Extinguish the Freeze"
-	quest.1F4E8319DB691AB5.title: "The Freeze"
+	quest.1F4E8319DB691AB5.quest_subtitle: [
+		"A Breeze boss frozen solid"
+	]
 	quest.1F68F65063544B7E.quest_desc: [
 		"Get any Mega Bracelet."
 		""
@@ -2147,9 +2151,11 @@
 		"&7Where: &fThe End Castle, floating in the End."
 		"&7Why: &fThe castle's ghost won't let anyone take its treasure."
 		"&7How: &fBring Slow Falling in case it knocks you off the castle, plus Ender Pearls and blocks to get back."
+		"&7Bounty: &f40 Keystones"
 	]
-	quest.2591E2242C2FF745.quest_subtitle: "Slay the End Castle's Haunting"
-	quest.2591E2242C2FF745.title: "The Haunting"
+	quest.2591E2242C2FF745.quest_subtitle: [
+		"The ghost of the End Castle"
+	]
 	quest.2599CD19B1EB602F.quest_desc: [
 		"Defeat 1,500 Cave Spiders more (2,500 in total)."
 		""
@@ -4097,11 +4103,15 @@
 	quest.3E65ABACE29F9991.quest_desc: [
 		"Slay each Dungeons and Taverns miniboss once."
 		""
+		"&6Signature item:&r Bounty Hunter's Crossbow"
+		""
 		"&7Where: &fThe Dungeons and Taverns structures out in the world."
 		"&7Why: &fA trophy for slaying every Dungeons and Taverns miniboss."
 		"&7How: &fFind each miniboss's structure and beat it once. The Advancements screen shows which ones are left."
 	]
-	quest.3E65ABACE29F9991.quest_subtitle: "Slay each Dungeons and Taverns Miniboss once"
+	quest.3E65ABACE29F9991.quest_subtitle: [
+		"Slay each Dungeons and Taverns miniboss once"
+	]
 	quest.3E65ABACE29F9991.title: "Dungeon Master"
 	quest.3E7A73D43FBA4669.quest_desc: [
 		"A hostile mob of the Otherside."
@@ -5996,9 +6006,11 @@
 		"&7Where: &fThe Trident Trial Monument, underwater in the ocean."
 		"&7Why: &fIt guards the monument's trident, the best underwater weapon."
 		"&7How: &fBring Water Breathing, Night Vision and Respiration. Fight it inside the monument and keep moving to dodge its beam."
+		"&7Bounty: &f35 Keystones"
 	]
-	quest.5E9780BB29A8A55C.quest_subtitle: "Defeat the Ancient Guardian"
-	quest.5E9780BB29A8A55C.title: "Ancient Guardian"
+	quest.5E9780BB29A8A55C.quest_subtitle: [
+		"The guardian of the Trident Trial Monument"
+	]
 	quest.5EA237175CD0D112.quest_desc: [
 		"Mine 256 Thallasium Ore."
 		""
@@ -6626,11 +6638,13 @@
 		"Defeat the &eSpider Queen&r in the &bToxic Lair&r."
 		""
 		"&7Where: &fThe Toxic Lair, in swamps."
-		"&7Why: &fThe Spider Queen is a Dungeons and Taverns miniboss."
+		"&7Why: &fHer spiders spread poison through the swamps around her lair."
 		"&7How: &fBring antidotes or milk for poison, fire, and a sword with Bane of Arthropods if you have one."
+		"&7Bounty: &f25 Keystones"
 	]
-	quest.69689AE6FAAE9D31.quest_subtitle: "Pest control the Spider Queen"
-	quest.69689AE6FAAE9D31.title: "Spider Queen"
+	quest.69689AE6FAAE9D31.quest_subtitle: [
+		"The queen of the Toxic Lair"
+	]
 	quest.696B83E0F4D86625.quest_desc: [
 		"Mine 1,024 Gold Ore."
 		""
@@ -12361,4 +12375,2775 @@
 		""
 		"&7Reward: 150 Keystones, the Trainer Card title &fZero Expedition&7 and a new Field Guide page."
 	]
+	chapter.01F5A0BBBCDC41B7.chapter_subtitle: [
+		"Every 5 bosses: a rank and a signature item"
+	]
+	chapter.01F5A0BBBCDC41B7.title: "&6Slayer Ranks"
+	chapter.1602C5AD2B3EBB48.chapter_subtitle: [
+		"Tame, ride, raise and study the wild animals"
+	]
+	chapter.1602C5AD2B3EBB48.title: "Juniper's Field Work"
+	chapter.5747099D584BBA24.chapter_subtitle: [
+		"Ronan's bounties on the hidden bosses"
+	]
+	chapter.5747099D584BBA24.title: "&4Wanted Posters"
+	quest.005DFCBFDC71A5C3.quest_desc: [
+		"The Solar Creeper is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Sunshot Bow"
+		"&6Supplies:&r 50 Keystones, 16 Golden Carrots, 2 Golden Apples, 4 Rare Candy"
+		"&6Pokémon item:&r Sun Stone and Heat Rock"
+		""
+		"&7Trophy plaque: &fSunscorched Fuse"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.005DFCBFDC71A5C3.quest_subtitle: "Bring Ronan the news"
+	quest.005DFCBFDC71A5C3.title: "The aftermath"
+	quest.007C27493D738EEA.quest_desc: [
+		"People talk about the Nether Gauntlet near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fBastion. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.007C27493D738EEA.quest_subtitle: "A page about the Nether Gauntlet"
+	quest.007C27493D738EEA.title: "Rumor: Bastion"
+	quest.00CF78A0D6EEBE65.quest_desc: [
+		"The Obsidilith is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Runebreaker Pick"
+		"&6Supplies:&r 65 Keystones, 16 Crying Obsidians, 16 Ender Pearls, 5 Rare Candy"
+		"&6Pokémon item:&r Float Stone and 3 Exp. Candy XL"
+		""
+		"&7Trophy plaque: &fObsidian Rune Fragment"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.00CF78A0D6EEBE65.quest_subtitle: "Bring Ronan the news"
+	quest.00CF78A0D6EEBE65.title: "The aftermath"
+	quest.00E63EC41B4A3A29.quest_desc: [
+		"Feed a tiger meat."
+		""
+		"&7Where: &fBamboo jungles and cherry groves."
+		"&7Why: &fA tiger's blessing makes you hard to see."
+		"&7How: &fFeed a tiger meat. Be careful: tigers attack."
+	]
+	quest.00E63EC41B4A3A29.title: "Get a Tiger's blessing"
+	quest.0100BCBEF738687B.quest_desc: [
+		"Wear a full set of iron armor or better."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.0100BCBEF738687B.quest_subtitle: "Bring the right thing for this fight"
+	quest.0100BCBEF738687B.title: "Prepare"
+	quest.02D37F040AE205C6.quest_desc: [
+		"Tame 5 different animals from the list above."
+		""
+		"&7Where: &fWherever those animals live: their Field Guide pages say where."
+		"&7Why: &fFive friends from five places. Juniper is impressed."
+		"&7How: &fTame any 5 of the animals in this line."
+	]
+	quest.02D37F040AE205C6.title: "Tame 5 different wild animals"
+	quest.03F30E48260308F3.quest_desc: [
+		"Keep hummingbirds close with a feeder."
+		""
+		"&7Where: &fYour crafting grid, then your garden."
+		"&7Why: &fA feeder keeps hummingbirds around your home."
+		"&7How: &fCraft a Hummingbird Feeder and place it near flowers."
+	]
+	quest.03F30E48260308F3.title: "Craft a Hummingbird Feeder"
+	quest.04264DD922F830F6.quest_desc: [
+		"Juniper's first field lesson: notice them. Spot 10 different animals (your Wild Animals chapter tracks them)."
+		""
+		"&7Where: &fAnywhere outdoors. Walk close to an animal and it counts as spotted."
+		"&7Why: &fJuniper's first lesson: you can't study what you never notice."
+		"&7How: &fExplore different biomes. The Wild Animals page in Quests shows which ones you still need."
+	]
+	quest.04264DD922F830F6.title: "Spot 10 animals"
+	quest.050C1C97D42995C1.quest_desc: [
+		"Sunbirds fly high over mountains."
+		""
+		"&7Where: &fHigh mountains."
+		"&7Why: &fA sunbird's blessing lets you glide down safely."
+		"&7How: &fFind a sunbird flying high over mountains and get close to it."
+	]
+	quest.050C1C97D42995C1.title: "Get a Sunbird's blessing"
+	quest.05DA2174D63FA0EA.quest_desc: [
+		"Clear your 25th boss, then talk to Ronan."
+		""
+		"&6Signature item:&r Crown of Vael"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.05DA2174D63FA0EA.quest_subtitle: "After boss 25"
+	quest.05DA2174D63FA0EA.title: "V. Slayer of Vael"
+	quest.05F668582D411538.quest_desc: [
+		"People talk about the Gravebound Warden near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fZombie Dungeon. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.05F668582D411538.quest_subtitle: "A page about the Gravebound Warden"
+	quest.05F668582D411538.title: "Rumor: Zombie Dungeon"
+	quest.060C1CB8750ABCC8.quest_desc: [
+		"A second lead on the Monarch of Chaos."
+		""
+		"&7Where: &fGhast Hive. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.060C1CB8750ABCC8.quest_subtitle: "A page about the Monarch of Chaos"
+	quest.060C1CB8750ABCC8.title: "Rumor: Ghast Hive"
+	quest.0737982601A47DAB.quest_desc: [
+		"People talk about the Lunar Monstrosity near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fWitch Villa. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.0737982601A47DAB.quest_subtitle: "A page about the Lunar Monstrosity"
+	quest.0737982601A47DAB.title: "Rumor: Witch Villa"
+	quest.0775BF6FF4D2DB15.quest_desc: [
+		"A second lead on the Void Blossom."
+		""
+		"&7Where: &fLush Caves. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.0775BF6FF4D2DB15.quest_subtitle: "A page about the Void Blossom"
+	quest.0775BF6FF4D2DB15.title: "Rumor: Lush Caves"
+	quest.07AA728FF1A1CEE9.quest_desc: [
+		"Clear your 10th boss, then talk to Ronan."
+		""
+		"&6Signature item:&r Lanternfang"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.07AA728FF1A1CEE9.quest_subtitle: "After boss 10"
+	quest.07AA728FF1A1CEE9.title: "II. Veteran"
+	quest.0A4059935D1C165A.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"&6Signature item:&r Juniper's Scaled Vest (Naturalist set)"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.0A4059935D1C165A.title: "Tell Juniper"
+	quest.0A51F67759920E99.quest_desc: [
+		"The Permafrost is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Everfrost Treads"
+		"&6Supplies:&r 30 Keystones, 16 Cooked Beefs, 2 Diamonds, 2 Rare Candy"
+		"&6Pokémon item:&r Icy Rock and Ice Stone"
+		""
+		"&7Trophy plaque: &fEverfrost Core"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.0A51F67759920E99.quest_subtitle: "Bring Ronan the news"
+	quest.0A51F67759920E99.title: "The aftermath"
+	quest.0A913BF6EDAA5EB0.quest_desc: [
+		"Have 2 Potions of Slow Falling on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.0A913BF6EDAA5EB0.quest_subtitle: "Bring the right thing for this fight"
+	quest.0A913BF6EDAA5EB0.title: "Prepare"
+	quest.0BBFE18C02669EE2.quest_desc: [
+		"Feed it many tropical fish. Its Field Guide page says where it lives."
+		""
+		"&7Where: &fWarm oceans and mangroves."
+		"&7Why: &fA tamed mantis shrimp punches hard and guards you underwater."
+		"&7How: &fFeed it lots of tropical fish until hearts appear."
+	]
+	quest.0BBFE18C02669EE2.title: "Tame a Mantis Shrimp"
+	quest.0E0FF008CE4807D0.quest_desc: [
+		"&6Page one (Desert Temple):&r"
+		"Hieroglyphs in the desert temple: a falling sun, and creepers bowing to it."
+		""
+		"&6Page two (Creeping Crypt):&r"
+		"A crypt wall covered in scorch marks shaped like a creeper, all facing the same way: up."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.0E0FF008CE4807D0.quest_subtitle: "What the rumors say"
+	quest.0E0FF008CE4807D0.title: "Bring the pages to Ronan"
+	quest.0F7136F4BB8DE09B.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"&6Reward:&r 2 Leads and a Name Tag"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.0F7136F4BB8DE09B.title: "Tell Juniper"
+	quest.0FD93A04DF7A441D.quest_desc: [
+		"People talk about the Wither near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fNether Pyramid. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.0FD93A04DF7A441D.quest_subtitle: "A page about the Wither"
+	quest.0FD93A04DF7A441D.title: "Rumor: Nether Pyramid"
+	quest.100971EBD9402A57.quest_desc: [
+		"People talk about the Warden near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fAncient City. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.100971EBD9402A57.quest_subtitle: "A page about the Warden"
+	quest.100971EBD9402A57.title: "Rumor: Ancient City"
+	quest.101B63ACAA870853.quest_desc: [
+		"&6Page one (Zombie Dungeon):&r"
+		"A zombie dungeon's ledger: 'Prisoners: all. Escaped: none.'"
+		""
+		"&6Page two (Skeleton Dungeon):&r"
+		"A skeleton dungeon key ring, every key bent, and a tag: 'Property of the Warden. Return on death.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.101B63ACAA870853.quest_subtitle: "What the rumors say"
+	quest.101B63ACAA870853.title: "Bring the pages to Ronan"
+	quest.105F3D4DD713C6A5.quest_desc: [
+		"Feed it acacia blossoms. Its Field Guide page says where it lives."
+		""
+		"&7Where: &fSavannas."
+		"&7Why: &fA tamed elephant can carry you and a chest of your things."
+		"&7How: &fFeed it acacia blossoms until hearts appear."
+	]
+	quest.105F3D4DD713C6A5.title: "Tame an Elephant"
+	quest.11F30DC9C5B2FC91.quest_desc: [
+		"People talk about the Returning Knight near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fIllager Manor. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.11F30DC9C5B2FC91.quest_subtitle: "A page about the Returning Knight"
+	quest.11F30DC9C5B2FC91.title: "Rumor: Illager Manor"
+	quest.11F7DDA52CC59295.quest_desc: [
+		"The Wither is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Witherbane"
+		"&6Supplies:&r 55 Keystones, 3 Netherite Scraps, 2 Milk Buckets, 5 Rare Candy"
+		"&6Pokémon item:&r Black Sludge and 2 Exp. Candy XL"
+		""
+		"&7Trophy plaque: &fCharred Wither Crown"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.11F7DDA52CC59295.quest_subtitle: "Bring Ronan the news"
+	quest.11F7DDA52CC59295.title: "The aftermath"
+	quest.132A141D2D38B65E.quest_desc: [
+		"A second lead on the Eclipse Twins."
+		""
+		"&7Where: &fRock Spire. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.132A141D2D38B65E.quest_subtitle: "A page about the Eclipse Twins"
+	quest.132A141D2D38B65E.title: "Rumor: Rock Spire"
+	quest.14005D129B1CA3C4.quest_desc: [
+		"Have 16 wool on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.14005D129B1CA3C4.quest_subtitle: "Bring the right thing for this fight"
+	quest.14005D129B1CA3C4.title: "Prepare"
+	quest.14A2D9D3999CE1FA.quest_desc: [
+		"Have 4 Soul Lanterns on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.14A2D9D3999CE1FA.quest_subtitle: "Bring the right thing for this fight"
+	quest.14A2D9D3999CE1FA.title: "Prepare"
+	quest.14CF416B7B5D1473.quest_desc: [
+		"The Forgotten Watcher is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Watcher's Visor"
+		"&6Supplies:&r 80 Keystones, 6 Diamonds, 32 Experience Bottles, 7 Rare Candy"
+		"&6Pokémon item:&r Wise Glasses and 3 Exp. Candy XL"
+		""
+		"&7Trophy plaque: &fWatcher's Lens"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.14CF416B7B5D1473.quest_subtitle: "Bring Ronan the news"
+	quest.14CF416B7B5D1473.title: "The aftermath"
+	quest.150EA8EB27A980FD.quest_desc: [
+		"Have a Turtle Shell, or 3 Potions of Water Breathing."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.150EA8EB27A980FD.quest_subtitle: "Bring the right thing for this fight"
+	quest.150EA8EB27A980FD.title: "Prepare"
+	quest.152279AB15A1033D.quest_desc: [
+		"A second lead on the Gatekeeper."
+		""
+		"&7Where: &fCombat Shrine. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.152279AB15A1033D.quest_subtitle: "A page about the Gatekeeper"
+	quest.152279AB15A1033D.title: "Rumor: Combat Shrine"
+	quest.153C87866B8A86E1.quest_desc: [
+		"People talk about the Void Worm near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fUnderground Village. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.153C87866B8A86E1.quest_subtitle: "A page about the Void Worm"
+	quest.153C87866B8A86E1.title: "Rumor: Underground Village"
+	quest.1758EF467642A2A1.quest_desc: [
+		"The Night Lich is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Lichfrost Bow"
+		"&6Supplies:&r 30 Keystones, 64 Arrows, 2 Rare Candy, 2 Golden Apples"
+		"&6Pokémon item:&r Never-Melt Ice and Ice Stone"
+		""
+		"&7Trophy plaque: &fCracked Phylactery"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.1758EF467642A2A1.quest_subtitle: "Bring Ronan the news"
+	quest.1758EF467642A2A1.title: "The aftermath"
+	quest.17E130A93C83E84C.title: "Wanted: Warped Mosco"
+	quest.185882A4DFBF3788.quest_desc: [
+		"Have 3 Golden Apples on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.185882A4DFBF3788.quest_subtitle: "Bring the right thing for this fight"
+	quest.185882A4DFBF3788.title: "Prepare"
+	quest.18DAFD21A0D8DB38.quest_desc: [
+		"Annoy a skunk. You will regret it."
+		""
+		"&7Where: &fForests."
+		"&7Why: &fA lesson about personal space."
+		"&7How: &fHit a skunk. You will regret it."
+	]
+	quest.18DAFD21A0D8DB38.title: "Get sprayed by a skunk"
+	quest.1927F440F12EA204.quest_desc: [
+		"People talk about the Ossukage near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fJungle Ruins. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.1927F440F12EA204.quest_subtitle: "A page about the Ossukage"
+	quest.1927F440F12EA204.title: "Rumor: Jungle Ruins"
+	quest.19BEFE40C8DAE372.quest_desc: [
+		"Breed 2 of the 4 wild animals above."
+		""
+		"&7Where: &fWherever those animals live: their Field Guide pages say where."
+		"&7Why: &fRaising wild babies shows you really know them."
+		"&7How: &fBreed 2 of the 4 wild animals in this line."
+	]
+	quest.19BEFE40C8DAE372.title: "Raise 2 kinds of wild babies"
+	quest.1A436FC2E7349FD6.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"She lets you pick one reward:"
+		"&6Gear:&r Gentle Shears"
+		"&6Supplies:&r 25 Keystones, 32 Wheat, 32 Carrots"
+		"&6Pokémon item:&r Destiny Knot"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.1A436FC2E7349FD6.title: "Tell Juniper"
+	quest.1C92E9417E2158FD.quest_desc: [
+		"A second lead on the Frenzied Shade."
+		""
+		"&7Where: &fSkeleton Towers. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.1C92E9417E2158FD.quest_subtitle: "A page about the Frenzied Shade"
+	quest.1C92E9417E2158FD.title: "Rumor: Skeleton Towers"
+	quest.1CB5CCC587AED8BC.quest_desc: [
+		"Feed them porkchops."
+		""
+		"&7Where: &fIce spikes and frozen peaks."
+		"&7Why: &fFroststalkers are dangerous, so breeding them takes nerve."
+		"&7How: &fFeed two froststalkers porkchops."
+	]
+	quest.1CB5CCC587AED8BC.title: "Breed Froststalkers"
+	quest.1DC431DF137F8206.quest_desc: [
+		"Have 2 Potions of Swiftness on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.1DC431DF137F8206.quest_subtitle: "Bring the right thing for this fight"
+	quest.1DC431DF137F8206.title: "Prepare"
+	quest.1ECE66998306CB87.quest_desc: [
+		"The Decaying King is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Rotcutter"
+		"&6Supplies:&r 70 Keystones, Enchanted Golden Apple, 2 Milk Buckets, 6 Rare Candy"
+		"&6Pokémon item:&r Leftovers and Dusk Stone"
+		""
+		"&7Trophy plaque: &fRotting Signet"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.1ECE66998306CB87.quest_subtitle: "Bring Ronan the news"
+	quest.1ECE66998306CB87.title: "The aftermath"
+	quest.1F24969B6DC40751.title: "Wanted: The Pharaoh"
+	quest.1F4E8319DB691AB5.title: "Wanted: The Freeze"
+	quest.1F638ABBD05DC3BA.quest_desc: [
+		"People talk about the Void Blossom near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fJungle Temple. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.1F638ABBD05DC3BA.quest_subtitle: "A page about the Void Blossom"
+	quest.1F638ABBD05DC3BA.title: "Rumor: Jungle Temple"
+	quest.1FD9B1E66288140C.quest_desc: [
+		"People talk about the Starlight Golem near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fTrial Chambers. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.1FD9B1E66288140C.quest_subtitle: "A page about the Starlight Golem"
+	quest.1FD9B1E66288140C.title: "Rumor: Trial Chambers"
+	quest.2049C77E44B3050B.quest_desc: [
+		"Push it back into the water."
+		""
+		"&7Where: &fCold and deep oceans, sometimes on a beach."
+		"&7Why: &fA beached whale can't get back on its own."
+		"&7How: &fFind a whale stuck on a beach and push it back into the water."
+	]
+	quest.2049C77E44B3050B.title: "Save a beached whale"
+	quest.2122DC700FC75DBD.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.2122DC700FC75DBD.title: "Tell Juniper"
+	quest.21FFC6F9DEFFBBF5.quest_desc: [
+		"Make a kill from 100 blocks away with a hooded eagle."
+		""
+		"&7Where: &fAnywhere open."
+		"&7Why: &fThe real test of a falconer."
+		"&7How: &fPut the hood on your tamed eagle, send it out and let it make a kill 100 blocks or more from you."
+	]
+	quest.21FFC6F9DEFFBBF5.title: "A hunt from afar"
+	quest.230EC5544DF26E3F.quest_desc: [
+		"&6Page one (Frozen River):&r"
+		"A fisher's log by the frozen river: 'The ice doesn't melt in summer anymore. It hums under your boots.'"
+		""
+		"&6Page two (Frozen Ocean):&r"
+		"A sailor's bottle note from the frozen sea: 'The ice followed the ship. Not drifted. Followed.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.230EC5544DF26E3F.quest_subtitle: "What the rumors say"
+	quest.230EC5544DF26E3F.title: "Bring the pages to Ronan"
+	quest.2359635858447DC2.quest_desc: [
+		"&6Page one (Witch Villa):&r"
+		"A witch's recipe book, one page dog-eared: 'Moon spores from the grove. Harvest at full moon. Never at new moon. It wakes.'"
+		""
+		"&6Page two (Spider Dungeon):&r"
+		"Wrapped in web in a spider den: a map of a moonlit grove with one word circled: 'mother'."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.2359635858447DC2.quest_subtitle: "What the rumors say"
+	quest.2359635858447DC2.title: "Bring the pages to Ronan"
+	quest.24E083D3D155DEA6.quest_desc: [
+		"The Lunar Monstrosity is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Moonfang"
+		"&6Supplies:&r 35 Keystones, 2 Golden Apples, 64 Torchs, 3 Rare Candy"
+		"&6Pokémon item:&r Moon Stone and 5 Moon Balls"
+		""
+		"&7Trophy plaque: &fMoonstained Fang"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.24E083D3D155DEA6.quest_subtitle: "Bring Ronan the news"
+	quest.24E083D3D155DEA6.title: "The aftermath"
+	quest.2591E2242C2FF745.title: "Wanted: The Haunting"
+	quest.2723F5B9B825CDA3.quest_desc: [
+		"A second lead on the Lunar Monstrosity."
+		""
+		"&7Where: &fSpider Dungeon. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.2723F5B9B825CDA3.quest_subtitle: "A page about the Lunar Monstrosity"
+	quest.2723F5B9B825CDA3.title: "Rumor: Spider Dungeon"
+	quest.279D8FDF84DB2BDC.quest_desc: [
+		"&6Page one (Ruined Town):&r"
+		"A broken stained-glass saint in the ruined town. Her halo is missing."
+		""
+		"&6Page two (Desert Ruins):&r"
+		"A prayer scroll in the desert ruins: 'Light of the cathedral, do not go out.' The last line is torn away."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.279D8FDF84DB2BDC.quest_subtitle: "What the rumors say"
+	quest.279D8FDF84DB2BDC.title: "Bring the pages to Ronan"
+	quest.2A32C337A7554C16.quest_desc: [
+		"Have a Totem of Undying on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.2A32C337A7554C16.quest_subtitle: "Bring the right thing for this fight"
+	quest.2A32C337A7554C16.title: "Prepare"
+	quest.2B197A5C82AF5FD9.quest_desc: [
+		"The Fallen Icon is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Fallen Grace"
+		"&6Supplies:&r 65 Keystones, 4 Netherite Scraps, 3 Golden Apples, 5 Rare Candy"
+		"&6Pokémon item:&r Dawn Stone and Fairy Feather"
+		""
+		"&7Trophy plaque: &fShattered Halo"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.2B197A5C82AF5FD9.quest_subtitle: "Bring Ronan the news"
+	quest.2B197A5C82AF5FD9.title: "The aftermath"
+	quest.2B3943B4081B167A.quest_desc: [
+		"Every fifth boss you bring down earns a rank with Ronan, and a signature item to go with it."
+		""
+		"Click the big checkmark to begin."
+	]
+	quest.2B3943B4081B167A.quest_subtitle: "Every 5 bosses, Ronan gives you a rank"
+	quest.2B3943B4081B167A.title: "&6Slayer Ranks"
+	quest.2B58682E4CC0E90C.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"&6Signature item:&r Juniper's Antler Crown (Naturalist set)"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.2B58682E4CC0E90C.title: "Tell Juniper"
+	quest.2BC81B36E12DC17C.quest_desc: [
+		"&6Page one (Jungle Temple):&r"
+		"Carved on a temple wall, half under vines: a star that fell into the jungle, and a flower that grew where it landed. The flower ate the temple's keepers first."
+		""
+		"&6Page two (Lush Caves):&r"
+		"A botanist's note, soaked through: 'Roots in the lush caves are dying from below. Something under them is drinking the whole cave.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.2BC81B36E12DC17C.quest_subtitle: "What the rumors say"
+	quest.2BC81B36E12DC17C.title: "Bring the pages to Ronan"
+	quest.2C1FF670A8B12F94.quest_desc: [
+		"&6Page one (Nether Pyramid):&r"
+		"A pyramid inscription: 'Three warlords, one body. They agreed on one thing: more.'"
+		""
+		"&6Page two (Blazing City):&r"
+		"A blazing city mural: three skulls on one spine, and the city burning under them."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.2C1FF670A8B12F94.quest_subtitle: "What the rumors say"
+	quest.2C1FF670A8B12F94.title: "Bring the pages to Ronan"
+	quest.2C8698C962CDF75C.quest_desc: [
+		"A second lead on the Fallen Icon."
+		""
+		"&7Where: &fDesert Ruins. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.2C8698C962CDF75C.quest_subtitle: "A page about the Fallen Icon"
+	quest.2C8698C962CDF75C.title: "Rumor: Desert Ruins"
+	quest.2C9FE842A11C4F20.quest_desc: [
+		"Clear your 15th boss, then talk to Ronan."
+		""
+		"&6Signature item:&r Chaosbreaker"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.2C9FE842A11C4F20.quest_subtitle: "After boss 15"
+	quest.2C9FE842A11C4F20.title: "III. Warlord"
+	quest.2D2F9CFFC49026BE.quest_desc: [
+		"The Monarch of Chaos is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Crown of Calm"
+		"&6Supplies:&r 60 Keystones, 8 Ender Pearls, 2 Golden Apples, 5 Rare Candy"
+		"&6Pokémon item:&r Life Orb and 2 Exp. Candy XL"
+		""
+		"&7Trophy plaque: &fShard of the Chaos Throne"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.2D2F9CFFC49026BE.quest_subtitle: "Bring Ronan the news"
+	quest.2D2F9CFFC49026BE.title: "The aftermath"
+	quest.305B7A7FA40A1C13.quest_desc: [
+		"People talk about the Fallen Icon near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fRuined Town. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.305B7A7FA40A1C13.quest_subtitle: "A page about the Fallen Icon"
+	quest.305B7A7FA40A1C13.title: "Rumor: Ruined Town"
+	quest.316E8A7A612F9079.quest_desc: [
+		"Have 2 Potions of Invisibility on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.316E8A7A612F9079.quest_subtitle: "Bring the right thing for this fight"
+	quest.316E8A7A612F9079.title: "Prepare"
+	quest.317767209B91EE9E.quest_desc: [
+		"Look at one through a spyglass, in the Nether lava seas."
+		""
+		"&7Where: &fLava seas in the Nether."
+		"&7Why: &fThe safest way to study a Laviathan is from far away."
+		"&7How: &fLook at a Laviathan through a spyglass."
+	]
+	quest.317767209B91EE9E.title: "Watch a Laviathan"
+	quest.31B4ED318A5065CB.quest_desc: [
+		"The Gravebound Warden is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Unshackled Treads"
+		"&6Supplies:&r 80 Keystones, 3 Golden Apples, 32 Experience Bottles, 7 Rare Candy"
+		"&6Pokémon item:&r Quick Claw and 3 Exp. Candy XL"
+		""
+		"&7Trophy plaque: &fGrave Warden's Shackle"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.31B4ED318A5065CB.quest_subtitle: "Bring Ronan the news"
+	quest.31B4ED318A5065CB.title: "The aftermath"
+	quest.322ED28B62BA8436.quest_desc: [
+		"Spot 50 different animals."
+		""
+		"&7Where: &fAll over the Overworld, plus the Nether and the End."
+		"&7Why: &fFifty kinds means you've really been looking."
+		"&7How: &fCheck the Wild Animals page in Quests for the habitats you still need, then go there."
+	]
+	quest.322ED28B62BA8436.title: "Spot 50 animals"
+	quest.325F7CAEFDDDC009.quest_desc: [
+		"The Warden is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Hushed Greaves"
+		"&6Supplies:&r 40 Keystones, 2 Echo Shards, 16 Golden Carrots, 3 Rare Candy"
+		"&6Pokémon item:&r Dusk Stone and 5 Dusk Balls"
+		""
+		"&7Trophy plaque: &fEchoing Horn"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.325F7CAEFDDDC009.quest_subtitle: "Bring Ronan the news"
+	quest.325F7CAEFDDDC009.title: "The aftermath"
+	quest.32E428519BF9D4D3.quest_desc: [
+		"Carry food near the beach."
+		""
+		"&7Where: &fBeaches and cliffs."
+		"&7Why: &fEveryone loses one sandwich to a seagull eventually."
+		"&7How: &fWalk along the beach with food in your hand and wait."
+	]
+	quest.32E428519BF9D4D3.title: "Lose your lunch to a seagull"
+	quest.33EF8B2717861F34.quest_desc: [
+		"&6Page one (Ancient City):&r"
+		"A clay tablet in the ancient city: 'We made a guard for our silence. It cannot see. It does not need to.'"
+		""
+		"&6Page two (Underground Hideout):&r"
+		"A miner's note in the hideout: 'Talk quietly down here. I heard it answer once.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.33EF8B2717861F34.quest_subtitle: "What the rumors say"
+	quest.33EF8B2717861F34.title: "Bring the pages to Ronan"
+	quest.3458AAAAD486BB6B.quest_desc: [
+		"&6Page one (Abandoned Settlement):&r"
+		"A settler's diary: 'The king kept his crown after the kingdom fell. Kept his army too. They still march.'"
+		""
+		"&6Page two (Jungle Fortress):&r"
+		"A jungle fortress throne room, empty, with a crown-shaped dent in the seat."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.3458AAAAD486BB6B.quest_subtitle: "What the rumors say"
+	quest.3458AAAAD486BB6B.title: "Bring the pages to Ronan"
+	quest.35592D368C541770.quest_desc: [
+		"Leather and Hair of Bear."
+		""
+		"&7Where: &fYour crafting grid."
+		"&7Why: &fThe glove lets a tamed eagle land on your arm."
+		"&7How: &fCraft it from leather and Hair of Bear (drops from grizzly bears)."
+	]
+	quest.35592D368C541770.title: "Craft a Falconry Glove"
+	quest.3586BC3F9F381B00.quest_desc: [
+		"Feed them leafcutter ant pupae."
+		""
+		"&7Where: &fJungles."
+		"&7Why: &fAnteaters only breed on their favorite snack."
+		"&7How: &fFeed two anteaters leafcutter ant pupae."
+	]
+	quest.3586BC3F9F381B00.title: "Breed Anteaters"
+	quest.35D27E429B3AEA34.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"She lets you pick one reward:"
+		"&6Gear:&r Beastfriend Lead"
+		"&6Supplies:&r 20 Keystones, 8 Bananas, 4 Fish Oil"
+		"&6Pokémon item:&r Everstone and 2 Exp. Candy L"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.35D27E429B3AEA34.title: "Tell Juniper"
+	quest.35F25CF3604B2E8F.quest_desc: [
+		"People talk about the Permafrost near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fFrozen River. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.35F25CF3604B2E8F.quest_subtitle: "A page about the Permafrost"
+	quest.35F25CF3604B2E8F.title: "Rumor: Frozen River"
+	quest.364BFC25CB710FFA.quest_desc: [
+		"Nether. Feed it mosquito larvae."
+		""
+		"&7Where: &fWarped forests in the Nether."
+		"&7Why: &fA friend from the Nether is a rare thing."
+		"&7How: &fFeed it mosquito larvae until hearts appear."
+	]
+	quest.364BFC25CB710FFA.title: "Tame a Warped Toad"
+	quest.37170AAF87129DCC.quest_desc: [
+		"Look at one through a spyglass."
+		""
+		"&7Where: &fPlains and meadows."
+		"&7Why: &fStudying animals from far away doesn't scare them."
+		"&7How: &fLook at a bison through a spyglass."
+	]
+	quest.37170AAF87129DCC.title: "Watch a Bison"
+	quest.37429C43EB6006B9.quest_desc: [
+		"Maned wolves love apples. Really."
+		""
+		"&7Where: &fSavannas."
+		"&7Why: &fManed wolves are shy and run away, so getting close is the hard part."
+		"&7How: &fSneak up to a maned wolf and give it an apple."
+	]
+	quest.37429C43EB6006B9.title: "Feed a Maned Wolf an apple"
+	quest.378DF47DB7FDC4F4.quest_desc: [
+		"&6Page one (Swamp Village):&r"
+		"A swamp village elder's record: 'The king refused to die before the heir was crowned. There was no heir.'"
+		""
+		"&6Page two (Toxic Lair):&r"
+		"A tax list in the toxic lair: every name crossed out, and the king's seal still wet with rot."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.378DF47DB7FDC4F4.quest_subtitle: "What the rumors say"
+	quest.378DF47DB7FDC4F4.title: "Bring the pages to Ronan"
+	quest.37B150FC13D07BD3.quest_desc: [
+		"A second lead on the Night Lich."
+		""
+		"&7Where: &fSnowy Slopes. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.37B150FC13D07BD3.quest_subtitle: "A page about the Night Lich"
+	quest.37B150FC13D07BD3.title: "Rumor: Snowy Slopes"
+	quest.37FCF16371D0F973.quest_desc: [
+		"Spot all 7 Nether animals and all 5 End animals."
+		""
+		"&7Where: &fThe Nether and the End."
+		"&7Why: &fFew people ever see the animals of the other dimensions."
+		"&7How: &fExplore every Nether biome and the outer End islands. The Wild Animals page shows which ones are left."
+	]
+	quest.37FCF16371D0F973.title: "Spot every Nether and End animal"
+	quest.385B5724922AC0AE.quest_desc: [
+		"Have a Map and a Compass on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.385B5724922AC0AE.quest_subtitle: "Bring the right thing for this fight"
+	quest.385B5724922AC0AE.title: "Prepare"
+	quest.39C18222E2385FE5.quest_desc: [
+		"Have a diamond sword (or better) on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.39C18222E2385FE5.quest_subtitle: "Bring the right thing for this fight"
+	quest.39C18222E2385FE5.title: "Prepare"
+	quest.39D932EB1398683B.quest_desc: [
+		"A second lead on the Solar Creeper."
+		""
+		"&7Where: &fCreeping Crypt. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.39D932EB1398683B.quest_subtitle: "A page about the Solar Creeper"
+	quest.39D932EB1398683B.title: "Rumor: Creeping Crypt"
+	quest.39DCDC3FA873B6F1.quest_desc: [
+		"Feed it bananas. Its Field Guide page says where it lives."
+		""
+		"&7Where: &fJungles."
+		"&7Why: &fA tamed gorilla is a strong friend that guards you."
+		"&7How: &fFeed it bananas until hearts appear."
+	]
+	quest.39DCDC3FA873B6F1.title: "Tame a Gorilla"
+	quest.3B2C8FD63A154513.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"&6Signature item:&r Juniper's Outback Leggings (Naturalist set)"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.3B2C8FD63A154513.title: "Tell Juniper"
+	quest.3C93481BAE5B2B24.quest_desc: [
+		"Have 3 Potions of Fire Resistance on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.3C93481BAE5B2B24.quest_subtitle: "Bring the right thing for this fight"
+	quest.3C93481BAE5B2B24.title: "Prepare"
+	quest.3CD2DF7A7671AAB7.quest_desc: [
+		"Shoot at an emu. It will dodge."
+		""
+		"&7Where: &fSavannas and badlands."
+		"&7Why: &fEmus are famous for dodging arrows."
+		"&7How: &fShoot an arrow at an emu and watch it dodge."
+	]
+	quest.3CD2DF7A7671AAB7.title: "See an emu dodge"
+	quest.3D096F6E80761CF8.quest_desc: [
+		"A second lead on the Old Champion."
+		""
+		"&7Where: &fLone Citadel. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.3D096F6E80761CF8.quest_subtitle: "A page about the Old Champion"
+	quest.3D096F6E80761CF8.title: "Rumor: Lone Citadel"
+	quest.3D3DBC591D32DF45.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"&6Reward:&r 8 Bananas and 4 Fish Oil"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.3D3DBC591D32DF45.title: "Tell Juniper"
+	quest.3D8A09677E7DD956.quest_desc: [
+		"Swim with orcas."
+		""
+		"&7Where: &fCold oceans."
+		"&7Why: &fAn orca's blessing makes you stronger in the water."
+		"&7How: &fSwim next to orcas while they hunt."
+	]
+	quest.3D8A09677E7DD956.title: "Get an Orca's blessing"
+	quest.3F4BC1B3F3E04D27.quest_desc: [
+		"Have a netherite weapon on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.3F4BC1B3F3E04D27.quest_subtitle: "Bring the right thing for this fight"
+	quest.3F4BC1B3F3E04D27.title: "Prepare"
+	quest.40D2C30418AC7DB8.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"She lets you pick one reward:"
+		"&6Gear:&r Naturalist's Bow"
+		"&6Supplies:&r 30 Keystones, 32 Golden Carrots, 2 Name Tags"
+		"&6Pokémon item:&r Leaf Stone and 3 Exp. Candy L"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.40D2C30418AC7DB8.title: "Tell Juniper"
+	quest.40E4C01C0681FB40.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"She lets you pick one reward:"
+		"&6Gear:&r Seagull-Proof Crossbow"
+		"&6Supplies:&r 25 Keystones, 16 Steak, 1 Milk Bucket"
+		"&6Pokémon item:&r Mystic Water and 2 Exp. Candy L"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.40E4C01C0681FB40.title: "Tell Juniper"
+	quest.40FD0AD69B00E6EE.quest_desc: [
+		"&6Page one (Trial Chambers):&r"
+		"A smith's ledger in the trial chambers: 'Golem core set with starlight. Task: hold up the sky. Task end: none written.'"
+		""
+		"&6Page two (Amethyst Canyon):&r"
+		"Etched in a geode in the canyon: 'The amethyst sings when it moves. We built it to listen.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.40FD0AD69B00E6EE.quest_subtitle: "What the rumors say"
+	quest.40FD0AD69B00E6EE.title: "Bring the pages to Ronan"
+	quest.41211F4799F9E0B3.quest_desc: [
+		"Have a Carved Pumpkin on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.41211F4799F9E0B3.quest_subtitle: "Bring the right thing for this fight"
+	quest.41211F4799F9E0B3.title: "Prepare"
+	quest.4153AF6C774E80BC.quest_desc: [
+		"Ronan's goals before he sends you in."
+	]
+	quest.4153AF6C774E80BC.quest_subtitle: "Prove you're ready for The Overgrown Hollow"
+	quest.4153AF6C774E80BC.title: "Ronan's contract"
+	quest.437AEF3FDB05F97B.quest_desc: [
+		"Put a colored carpet on a tamed elephant."
+		""
+		"&7Where: &fWherever your tamed elephant is."
+		"&7Why: &fA dressed-up elephant is the proudest animal in the world."
+		"&7How: &fUse any colored carpet on your tamed elephant."
+	]
+	quest.437AEF3FDB05F97B.title: "Dress up an elephant"
+	quest.43C862B6F4DE40D1.quest_desc: [
+		"The Hollow Sovereign is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Sovereign's Mantle"
+		"&6Supplies:&r 100 Keystones, Netherite Ingot, 2 Enchanted Golden Apples, 8 Rare Candy"
+		"&6Pokémon item:&r Ability Patch and 4 Exp. Candy XL"
+		""
+		"&7Trophy plaque: &fHollow Sovereign's Crown Shard"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.43C862B6F4DE40D1.quest_subtitle: "Bring Ronan the news"
+	quest.43C862B6F4DE40D1.title: "The aftermath"
+	quest.4444919632B95AEB.quest_desc: [
+		"People talk about the Decaying King near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fSwamp Village. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.4444919632B95AEB.quest_subtitle: "A page about the Decaying King"
+	quest.4444919632B95AEB.title: "Rumor: Swamp Village"
+	quest.44E4819710C8DB22.quest_desc: [
+		"The Ender Dragon is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Skyfall Boots"
+		"&6Supplies:&r 60 Keystones, 32 Firework Rockets, 3 Golden Apples, 5 Rare Candy"
+		"&6Pokémon item:&r Dragon Fang and Dragon Scale"
+		""
+		"&7Trophy plaque: &fDragon's Shed Scale"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.44E4819710C8DB22.quest_subtitle: "Bring Ronan the news"
+	quest.44E4819710C8DB22.title: "The aftermath"
+	quest.45D34DEDF5978B0C.quest_desc: [
+		"&6Page one (Shipwreck Cove):&r"
+		"A wreck's log at the cove: 'We sailed over the old temple. The water went dark and an eye opened under us.'"
+		""
+		"&6Page two (Trident Trial Monument):&r"
+		"A carving at the trident monument: 'The temple was sunk on purpose, to keep its guard under the sea forever.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.45D34DEDF5978B0C.quest_subtitle: "What the rumors say"
+	quest.45D34DEDF5978B0C.title: "Bring the pages to Ronan"
+	quest.46BEC4106FBB6891.quest_desc: [
+		"People talk about the Night Lich near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fFrozen Peaks. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.46BEC4106FBB6891.quest_subtitle: "A page about the Night Lich"
+	quest.46BEC4106FBB6891.title: "Rumor: Frozen Peaks"
+	quest.470685ECA3377B07.quest_desc: [
+		"Breed any two animals."
+		""
+		"&7Where: &fAnywhere."
+		"&7Why: &fBreeding keeps your farm and your friends growing."
+		"&7How: &fFeed two of the same animal their breeding food, like wheat for cows and seeds for chickens."
+	]
+	quest.470685ECA3377B07.title: "Breed any two animals"
+	quest.476E0BEA3399ED34.quest_desc: [
+		"Have 2 Milk Buckets on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.476E0BEA3399ED34.quest_subtitle: "Bring the right thing for this fight"
+	quest.476E0BEA3399ED34.title: "Prepare"
+	quest.478DE0819C869536.quest_desc: [
+		"People talk about the Eclipse Twins near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fSky City. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.478DE0819C869536.quest_subtitle: "A page about the Eclipse Twins"
+	quest.478DE0819C869536.title: "Rumor: Sky City"
+	quest.47BAF6D2A5358CF0.quest_desc: [
+		"Feed a Stradpole mosquito larvae until it grows into a Straddler."
+		""
+		"&7Where: &fBasalt deltas in the Nether."
+		"&7Why: &fRaising a Straddler from a Stradpole is the hardest job in Field Work."
+		"&7How: &fFeed a Stradpole mosquito larvae until it grows into a Straddler."
+	]
+	quest.47BAF6D2A5358CF0.title: "Raise a Straddler"
+	quest.47C4C07E5C3AB698.quest_desc: [
+		"Ronan wants a word before he opens &dThe Overgrown Hollow&r for you."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.47C4C07E5C3AB698.quest_subtitle: "Ronan's contract"
+	quest.47C4C07E5C3AB698.title: "Report to Ronan"
+	quest.4890316C25451216.quest_desc: [
+		"The Eclipse Twins is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Twinlight Circlet"
+		"&6Supplies:&r 70 Keystones, 2 Golden Apples, 32 Experience Bottles, 6 Rare Candy"
+		"&6Pokémon item:&r Sun Stone and Moon Stone and 2 Exp. Candy XL"
+		""
+		"&7Trophy plaque: &fEclipse Medallion"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.4890316C25451216.quest_subtitle: "Bring Ronan the news"
+	quest.4890316C25451216.title: "The aftermath"
+	quest.4904D038B99771E4.quest_desc: [
+		"Ride a horse, donkey, mule, camel or llama."
+		""
+		"&7Where: &fPlains, savannas, deserts and mountains."
+		"&7Why: &fRiding gets you around much faster than walking."
+		"&7How: &fTame the animal, put a saddle on it (llamas need none) and climb on."
+	]
+	quest.4904D038B99771E4.title: "Ride a horse, camel or llama"
+	quest.490B8C18AB27357A.quest_desc: [
+		"People talk about the Frenzied Shade near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fNether Fortress. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.490B8C18AB27357A.quest_subtitle: "A page about the Frenzied Shade"
+	quest.490B8C18AB27357A.title: "Rumor: Nether Fortress"
+	quest.4948C00C345D9A95.quest_desc: [
+		"A second lead on the Obsidilith."
+		""
+		"&7Where: &fEnd Castle. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.4948C00C345D9A95.quest_subtitle: "A page about the Obsidilith"
+	quest.4948C00C345D9A95.title: "Rumor: End Castle"
+	quest.494F45E342F45747.quest_desc: [
+		"Feed it fish oil. Its Field Guide page says where it lives."
+		""
+		"&7Where: &fHills, mountains and conifer forests."
+		"&7Why: &fA tamed bald eagle is the start of falconry."
+		"&7How: &fFeed it fish oil until hearts appear."
+	]
+	quest.494F45E342F45747.title: "Tame a Bald Eagle"
+	quest.49B24D9CEBA9A903.quest_desc: [
+		"The Old Champion is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Champion's Cuirass"
+		"&6Supplies:&r 45 Keystones, 2 Golden Apples, 16 Experience Bottles, 4 Rare Candy"
+		"&6Pokémon item:&r Expert Belt and 3 Exp. Candy L"
+		""
+		"&7Trophy plaque: &fChampion's Tarnished Crest"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.49B24D9CEBA9A903.quest_subtitle: "Bring Ronan the news"
+	quest.49B24D9CEBA9A903.title: "The aftermath"
+	quest.49F55790EB0DDE28.quest_desc: [
+		"Clear your 20th boss, then talk to Ronan."
+		""
+		"&6Signature item:&r Eclipse Longbow"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.49F55790EB0DDE28.quest_subtitle: "After boss 20"
+	quest.49F55790EB0DDE28.title: "IV. Champion"
+	quest.4B33DA1B75AC5A7B.quest_desc: [
+		"Spot all 79 animals in the pack."
+		""
+		"&7Where: &fEvery biome in the Overworld, the Nether and the End."
+		"&7Why: &fThe full field record: every animal in the pack."
+		"&7How: &fUse the Wild Animals page in Quests to see what is missing, then open each animal's Field Guide page for where it lives."
+	]
+	quest.4B33DA1B75AC5A7B.title: "Spot every animal"
+	quest.4B5760543CC0CFE6.quest_desc: [
+		"Have a diamond pickaxe (or better) on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.4B5760543CC0CFE6.quest_subtitle: "Bring the right thing for this fight"
+	quest.4B5760543CC0CFE6.title: "Prepare"
+	quest.4BD48B5491D02D09.quest_desc: [
+		"Have 8 Ender Pearls on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.4BD48B5491D02D09.quest_subtitle: "Bring the right thing for this fight"
+	quest.4BD48B5491D02D09.title: "Prepare"
+	quest.4C5E7591FFA6AC68.quest_desc: [
+		"Wear a full set of netherite armor."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.4C5E7591FFA6AC68.quest_subtitle: "Bring the right thing for this fight"
+	quest.4C5E7591FFA6AC68.title: "Prepare"
+	quest.4C76708FD9DD53E4.quest_desc: [
+		"The Void Worm is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Deepdelver Pick"
+		"&6Supplies:&r 75 Keystones, 4 Netherite Scraps, 32 Golden Carrots, 6 Rare Candy"
+		"&6Pokémon item:&r Deep Sea Tooth and Deep Sea Scale"
+		""
+		"&7Trophy plaque: &fVoid Worm Tooth"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.4C76708FD9DD53E4.quest_subtitle: "Bring Ronan the news"
+	quest.4C76708FD9DD53E4.title: "The aftermath"
+	quest.4E2C93B87CE0986D.quest_desc: [
+		"A second lead on the Returning Knight."
+		""
+		"&7Where: &fWoodland Mansion. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.4E2C93B87CE0986D.quest_subtitle: "A page about the Returning Knight"
+	quest.4E2C93B87CE0986D.title: "Rumor: Woodland Mansion"
+	quest.4E32871D7F6103BB.quest_desc: [
+		"&6Page one (Illager Hideout):&r"
+		"An illager tally sheet: 'Lost four at the old gate. The guard there doesn't sleep, doesn't eat, doesn't move. Don't send more.'"
+		""
+		"&6Page two (Combat Shrine):&r"
+		"A shrine plaque: 'Here trained the gate's sworn guard. He vowed no one would pass while he stood. He is still standing.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.4E32871D7F6103BB.quest_subtitle: "What the rumors say"
+	quest.4E32871D7F6103BB.title: "Bring the pages to Ronan"
+	quest.4E45726D9F4FC2E1.quest_desc: [
+		"A second lead on the Warden."
+		""
+		"&7Where: &fUnderground Hideout. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.4E45726D9F4FC2E1.quest_subtitle: "A page about the Warden"
+	quest.4E45726D9F4FC2E1.title: "Rumor: Underground Hideout"
+	quest.4E72D57468A82E92.quest_desc: [
+		"Tame any animal: a wolf, a cat, a parrot, a horse or any other."
+		""
+		"&7Where: &fAnywhere."
+		"&7Why: &fA tamed animal stays by your side: it follows you, fights with you or carries you."
+		"&7How: &fFeed it its favorite food until hearts appear. Wolves like bones, cats like raw fish, parrots like seeds."
+	]
+	quest.4E72D57468A82E92.title: "Tame any animal"
+	quest.4EA06254E7F30812.quest_desc: [
+		"A second lead on the Decaying King."
+		""
+		"&7Where: &fToxic Lair. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.4EA06254E7F30812.quest_subtitle: "A page about the Decaying King"
+	quest.4EA06254E7F30812.title: "Rumor: Toxic Lair"
+	quest.4EB395F319A889AE.quest_desc: [
+		"Have a Water Bucket and 64 torches on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.4EB395F319A889AE.quest_subtitle: "Bring the right thing for this fight"
+	quest.4EB395F319A889AE.title: "Prepare"
+	quest.4ECF292864C8949C.quest_desc: [
+		"A second lead on the Wither."
+		""
+		"&7Where: &fBlazing City. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.4ECF292864C8949C.quest_subtitle: "A page about the Wither"
+	quest.4ECF292864C8949C.title: "Rumor: Blazing City"
+	quest.4F5271A81E963068.quest_desc: [
+		"People talk about the Forgotten Watcher near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fFossil Site. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.4F5271A81E963068.quest_subtitle: "A page about the Forgotten Watcher"
+	quest.4F5271A81E963068.title: "Rumor: Fossil Site"
+	quest.4F663E73F46496B4.quest_desc: [
+		"&6Page one (Bastion):&r"
+		"A piglin smith's mark on a bastion anvil, crossed out, and a fist drawn next to it."
+		""
+		"&6Page two (Nether Keep):&r"
+		"A keep's armory list: 'One fist, molten, to work the forge. Fist refused to stop working.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.4F663E73F46496B4.quest_subtitle: "What the rumors say"
+	quest.4F663E73F46496B4.title: "Bring the pages to Ronan"
+	quest.4F827A38B044173F.quest_desc: [
+		"A second lead on the Hollow Sovereign."
+		""
+		"&7Where: &fJungle Fortress. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.4F827A38B044173F.quest_subtitle: "A page about the Hollow Sovereign"
+	quest.4F827A38B044173F.title: "Rumor: Jungle Fortress"
+	quest.501A2EBFDF9CC3FA.quest_desc: [
+		"Have a Spyglass on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.501A2EBFDF9CC3FA.quest_subtitle: "Bring the right thing for this fight"
+	quest.501A2EBFDF9CC3FA.title: "Prepare"
+	quest.50EF21D03CB845A0.quest_desc: [
+		"&6Page one (Undead Crypt):&r"
+		"An epitaph in the crypt: 'Here lies no one. The champion's grave stands empty. He would not lie down.'"
+		""
+		"&6Page two (Lone Citadel):&r"
+		"A citadel banner, torn: 'Undefeated, save once.' Someone scratched under it: 'He never forgave that once.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.50EF21D03CB845A0.quest_subtitle: "What the rumors say"
+	quest.50EF21D03CB845A0.title: "Bring the pages to Ronan"
+	quest.5106EE8FAAB83EAE.quest_desc: [
+		"People talk about the Gatekeeper near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fIllager Hideout. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.5106EE8FAAB83EAE.quest_subtitle: "A page about the Gatekeeper"
+	quest.5106EE8FAAB83EAE.title: "Rumor: Illager Hideout"
+	quest.5173094034094DF3.quest_desc: [
+		"Spot 25 different animals."
+		""
+		"&7Where: &fAnywhere outdoors, in many different biomes."
+		"&7Why: &fJuniper wants you to see how many kinds share the world with your Pokémon."
+		"&7How: &fTravel to new biomes: jungles, savannas, oceans and mountains each have their own animals."
+	]
+	quest.5173094034094DF3.title: "Spot 25 animals"
+	quest.53642B52A58753EC.quest_desc: [
+		"The Elder Guardian is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Tidecaller"
+		"&6Supplies:&r 35 Keystones, 16 Cooked Cods, 3 Rare Candy"
+		"&6Pokémon item:&r Mystic Water and Water Stone"
+		""
+		"&7Trophy plaque: &fElder's Clouded Eye"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.53642B52A58753EC.quest_subtitle: "Bring Ronan the news"
+	quest.53642B52A58753EC.title: "The aftermath"
+	quest.544E58BC5E744DC2.quest_desc: [
+		"People talk about the Monarch of Chaos near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fNether City. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.544E58BC5E744DC2.quest_subtitle: "A page about the Monarch of Chaos"
+	quest.544E58BC5E744DC2.title: "Rumor: Nether City"
+	quest.5589A9CBF6FC57EE.quest_desc: [
+		"People talk about the Solar Creeper near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fDesert Temple. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.5589A9CBF6FC57EE.quest_subtitle: "A page about the Solar Creeper"
+	quest.5589A9CBF6FC57EE.title: "Rumor: Desert Temple"
+	quest.566FC725103D905A.quest_desc: [
+		"After your third boss, Ronan pins up wanted posters for the bosses that hide inside other structures."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.566FC725103D905A.quest_subtitle: "Bounties on the hidden bosses"
+	quest.566FC725103D905A.title: "Ronan's wanted posters"
+	quest.582030E6715427E8.quest_desc: [
+		"Have a hot bowl on you: Vegetable Soup or Beef Stew."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.582030E6715427E8.quest_subtitle: "Bring the right thing for this fight"
+	quest.582030E6715427E8.title: "Prepare"
+	quest.588D7A4133FFFFFF.quest_desc: [
+		"&6Page one (Frozen Peaks):&r"
+		"A frozen journal on the peak: 'The court mage climbed up here to bargain with the cold. He came down changed. He doesn't come down anymore.'"
+		""
+		"&6Page two (Snowy Slopes):&r"
+		"Scratched into a pine on the slopes: 'Lights in the tower every night. Something up there counts the dead like coins.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.588D7A4133FFFFFF.quest_subtitle: "What the rumors say"
+	quest.588D7A4133FFFFFF.title: "Bring the pages to Ronan"
+	quest.58B261EC0CF89ED9.quest_desc: [
+		"People talk about the Elder Guardian near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fShipwreck Cove. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.58B261EC0CF89ED9.quest_subtitle: "A page about the Elder Guardian"
+	quest.58B261EC0CF89ED9.title: "Rumor: Shipwreck Cove"
+	quest.59D8152EBCBD8408.quest_desc: [
+		"Feed them rotten flesh (mind the eggs)."
+		""
+		"&7Where: &fSwamps, rivers and warm beaches."
+		"&7Why: &fA brave lesson: crocodiles guard their eggs."
+		"&7How: &fFeed two crocodiles rotten flesh, then stay away from the eggs."
+	]
+	quest.59D8152EBCBD8408.title: "Breed Crocodiles"
+	quest.5A4E4008710B8A20.quest_desc: [
+		"People talk about the Obsidilith near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fEnd City. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.5A4E4008710B8A20.quest_subtitle: "A page about the Obsidilith"
+	quest.5A4E4008710B8A20.title: "Rumor: End City"
+	quest.5B298B64271A1B31.quest_desc: [
+		"A second lead on the Starlight Golem."
+		""
+		"&7Where: &fAmethyst Canyon. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.5B298B64271A1B31.quest_subtitle: "A page about the Starlight Golem"
+	quest.5B298B64271A1B31.title: "Rumor: Amethyst Canyon"
+	quest.5B64DCE9DB0CD481.quest_desc: [
+		"A second lead on the Nether Gauntlet."
+		""
+		"&7Where: &fNether Keep. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.5B64DCE9DB0CD481.quest_subtitle: "A page about the Nether Gauntlet"
+	quest.5B64DCE9DB0CD481.title: "Rumor: Nether Keep"
+	quest.5B703B3F96281388.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"She lets you pick one reward:"
+		"&6Gear:&r Juniper's Field Cap"
+		"&6Supplies:&r 15 Keystones, 16 Golden Carrots, 2 Leads"
+		"&6Pokémon item:&r Miracle Seed and 4 Exp. Candy M"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.5B703B3F96281388.title: "Tell Juniper"
+	quest.5D1C31C0C49E3871.quest_desc: [
+		"Feed it bananas. Its Field Guide page says where it lives."
+		""
+		"&7Where: &fJungles."
+		"&7Why: &fA tamed capuchin rides on your shoulder and helps you in fights."
+		"&7How: &fFeed it bananas until hearts appear."
+	]
+	quest.5D1C31C0C49E3871.title: "Tame a Capuchin Monkey"
+	quest.5D623847EA9A46AF.quest_desc: [
+		"&6Page one (Nether Fortress):&r"
+		"A fortress guard's report: 'A shadow ran through with a lantern. It didn't stop for blades or lava. It was crying.'"
+		""
+		"&6Page two (Skeleton Towers):&r"
+		"Bones at a skeleton tower clutch a page: 'The squire fled when the barrow sealed. His lantern still burns somewhere.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.5D623847EA9A46AF.quest_subtitle: "What the rumors say"
+	quest.5D623847EA9A46AF.title: "Bring the pages to Ronan"
+	quest.5E9780BB29A8A55C.title: "Wanted: Ancient Guardian"
+	quest.5EB25F5457B9C298.quest_desc: [
+		"End. Feed it Cosmic Cod."
+		""
+		"&7Where: &fThe outer End islands."
+		"&7Why: &fA tamed cosmaw can carry you over the void."
+		"&7How: &fFeed it Cosmic Cod until hearts appear."
+	]
+	quest.5EB25F5457B9C298.title: "Tame a Cosmaw"
+	quest.5F0BFB4B21932EAE.quest_desc: [
+		"&6Page one (Stronghold):&r"
+		"A note in the stronghold library: 'The eyes were never meant to open the portal. We opened it anyway.'"
+		""
+		"&6Page two (Ruined Portal):&r"
+		"Scorched stone at a ruined portal: something huge came through here once, and then the portal broke."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.5F0BFB4B21932EAE.quest_subtitle: "What the rumors say"
+	quest.5F0BFB4B21932EAE.title: "Bring the pages to Ronan"
+	quest.5FE0BE79B03F4722.quest_desc: [
+		"Feed it spider eyes. Its Field Guide page says where it lives."
+		""
+		"&7Where: &fDeserts."
+		"&7Why: &fA tamed tarantula hawk fights spiders for you and can be ridden."
+		"&7How: &fFeed it spider eyes until hearts appear."
+	]
+	quest.5FE0BE79B03F4722.title: "Tame a Tarantula Hawk"
+	quest.62240320E259160F.quest_desc: [
+		"Do all 9 encounters."
+		""
+		"&7Where: &fWherever those animals live."
+		"&7Why: &fJuniper has never heard of anyone doing all of them."
+		"&7How: &fDo all 9 encounters in this line."
+	]
+	quest.62240320E259160F.title: "Every strange encounter"
+	quest.62F79B4F748E224A.quest_desc: [
+		"&6Page one (Fossil Site):&r"
+		"Star charts pressed between fossil bones: an observatory's records of Vael, page after page."
+		""
+		"&6Page two (Lost Pyramid):&r"
+		"A pyramid wall: an eye carved over a map of the whole kingdom, still watching it."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.62F79B4F748E224A.quest_subtitle: "What the rumors say"
+	quest.62F79B4F748E224A.title: "Bring the pages to Ronan"
+	quest.63CD598A210E36D1.quest_desc: [
+		"&6Page one (Jungle Ruins):&r"
+		"A jungle ruin shrine tablet: 'The guardian swore to wait until Vael returned.'"
+		""
+		"&6Page two (Bamboo Jungle):&r"
+		"Bone charms tied to bamboo stalks: someone keeps leaving offerings for a guard who never comes out."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.63CD598A210E36D1.quest_subtitle: "What the rumors say"
+	quest.63CD598A210E36D1.title: "Bring the pages to Ronan"
+	quest.641687BCBE6E7D27.quest_desc: [
+		"A second lead on the Elder Guardian."
+		""
+		"&7Where: &fTrident Trial Monument. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.641687BCBE6E7D27.quest_subtitle: "A page about the Elder Guardian"
+	quest.641687BCBE6E7D27.title: "Rumor: Trident Trial Monument"
+	quest.647E465A33887888.quest_desc: [
+		"Wear a full set of diamond armor or better."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.647E465A33887888.quest_subtitle: "Bring the right thing for this fight"
+	quest.647E465A33887888.title: "Prepare"
+	quest.64EBAA964BAA535C.quest_desc: [
+		"Have a Clock on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.64EBAA964BAA535C.quest_subtitle: "Bring the right thing for this fight"
+	quest.64EBAA964BAA535C.title: "Prepare"
+	quest.64F6DE3E2409082B.quest_desc: [
+		"The Returning Knight is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Homecoming Crossbow"
+		"&6Supplies:&r 55 Keystones, Diamond Horse Armor, Saddle, 4 Rare Candy"
+		"&6Pokémon item:&r King's Rock and 3 Exp. Candy L"
+		""
+		"&7Trophy plaque: &fKnight's Rusted Spur"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.64F6DE3E2409082B.quest_subtitle: "Bring Ronan the news"
+	quest.64F6DE3E2409082B.title: "The aftermath"
+	quest.6532E083FE515878.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"&6Signature item:&r Juniper's Trail Boots (Naturalist set)"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.6532E083FE515878.title: "Tell Juniper"
+	quest.66B1875061D2EFD1.quest_desc: [
+		"Tame a tusked elephant while it is still a baby."
+		""
+		"&7Where: &fSavannas."
+		"&7Why: &fOnly a few elephants grow tusks, and they only trust you if you raise them from small."
+		"&7How: &fFind a baby elephant with tusks and tame it before it grows up."
+	]
+	quest.66B1875061D2EFD1.title: "Tame a tusked elephant"
+	quest.6759E0637702F8D3.quest_desc: [
+		"Leather and a Roadrunner Feather."
+		""
+		"&7Where: &fYour crafting grid."
+		"&7Why: &fThe hood lets you send your eagle out to hunt."
+		"&7How: &fCraft it from leather and a Roadrunner Feather (roadrunners live in deserts and badlands)."
+	]
+	quest.6759E0637702F8D3.title: "Craft a Falconry Hood"
+	quest.681125364A9A4DB1.quest_desc: [
+		"People talk about the Ender Dragon near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fStronghold. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.681125364A9A4DB1.quest_subtitle: "A page about the Ender Dragon"
+	quest.681125364A9A4DB1.title: "Rumor: Stronghold"
+	quest.6860A46C84E33639.quest_desc: [
+		"A second lead on the Void Worm."
+		""
+		"&7Where: &fSunken Ancient City. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.6860A46C84E33639.quest_subtitle: "A page about the Void Worm"
+	quest.6860A46C84E33639.title: "Rumor: Sunken Ancient City"
+	quest.68728D45FB55CFB0.quest_desc: [
+		"A second lead on the Ender Dragon."
+		""
+		"&7Where: &fRuined Portal. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.68728D45FB55CFB0.quest_subtitle: "A page about the Ender Dragon"
+	quest.68728D45FB55CFB0.title: "Rumor: Ruined Portal"
+	quest.690415A8CABDBF9C.quest_desc: [
+		"The Gatekeeper is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Gatekeeper's Bulwark"
+		"&6Supplies:&r 25 Keystones, 3 Diamonds, 16 Golden Carrots"
+		"&6Pokémon item:&r Black Belt and 4 Exp. Candy M"
+		""
+		"&7Trophy plaque: &fGatekeeper's Broken Seal"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.690415A8CABDBF9C.quest_subtitle: "Bring Ronan the news"
+	quest.690415A8CABDBF9C.title: "The aftermath"
+	quest.69576F5A429A6980.quest_desc: [
+		"Tame 2 different animals from the list above."
+		""
+		"&7Where: &fWherever those animals live: their Field Guide pages say where."
+		"&7Why: &fTwo different friends prove you know more than one animal."
+		"&7How: &fTame any 2 of the animals in this line."
+	]
+	quest.69576F5A429A6980.title: "Tame 2 different wild animals"
+	quest.69689AE6FAAE9D31.title: "Wanted: Spider Queen"
+	quest.69F5517F85630F9E.quest_desc: [
+		"Have both the glove and the hood."
+		""
+		"&7Where: &fYour inventory."
+		"&7Why: &fWith both, you're ready to fly your eagle."
+		"&7How: &fCarry the Falconry Glove and the Falconry Hood."
+	]
+	quest.69F5517F85630F9E.title: "Ready for falconry"
+	quest.6C00D0E67AA799D6.quest_desc: [
+		"A second lead on the Forgotten Watcher."
+		""
+		"&7Where: &fLost Pyramid. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.6C00D0E67AA799D6.quest_subtitle: "A page about the Forgotten Watcher"
+	quest.6C00D0E67AA799D6.title: "Rumor: Lost Pyramid"
+	quest.6D95EB9DEC51FFED.quest_desc: [
+		"A second lead on the Ossukage."
+		""
+		"&7Where: &fBamboo Jungle. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.6D95EB9DEC51FFED.quest_subtitle: "A page about the Ossukage"
+	quest.6D95EB9DEC51FFED.title: "Rumor: Bamboo Jungle"
+	quest.70E1C551FF46A062.quest_desc: [
+		"The Void Blossom is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Thornbreaker"
+		"&6Supplies:&r 20 Keystones, 12 Golden Carrots, 8 Iron Ingots"
+		"&6Pokémon item:&r Miracle Seed and 3 Exp. Candy M"
+		""
+		"&7Trophy plaque: &fWithered Void Petal"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.70E1C551FF46A062.quest_subtitle: "Bring Ronan the news"
+	quest.70E1C551FF46A062.title: "The aftermath"
+	quest.712DFBE3CEC07467.quest_desc: [
+		"&6Page one (Sky City):&r"
+		"A sky city star chart: a sun and a moon drawn in the same circle, labeled 'the twins'."
+		""
+		"&6Page two (Rock Spire):&r"
+		"Carved at the top of a rock spire: 'Born in one breath. One at noon, one at midnight. Never apart.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.712DFBE3CEC07467.quest_subtitle: "What the rumors say"
+	quest.712DFBE3CEC07467.title: "Bring the pages to Ronan"
+	quest.723864A818DC6F66.quest_desc: [
+		"People talk about the Old Champion near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fUndead Crypt. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.723864A818DC6F66.quest_subtitle: "A page about the Old Champion"
+	quest.723864A818DC6F66.title: "Rumor: Undead Crypt"
+	quest.72FB5EE7DA45DF5B.quest_desc: [
+		"The Starlight Golem is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Starforged Pick"
+		"&6Supplies:&r 40 Keystones, 4 Diamonds, 16 Amethyst Shards, 3 Rare Candy"
+		"&6Pokémon item:&r Metal Coat and Shiny Stone"
+		""
+		"&7Trophy plaque: &fStarlit Core Shard"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.72FB5EE7DA45DF5B.quest_subtitle: "Bring Ronan the news"
+	quest.72FB5EE7DA45DF5B.title: "The aftermath"
+	quest.73D7F674171BADF0.quest_desc: [
+		"The Frenzied Shade is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Lantern-Lit Blade"
+		"&6Supplies:&r 45 Keystones, 2 Golden Apples, 16 Glowstones, 4 Rare Candy"
+		"&6Pokémon item:&r Spell Tag and Dusk Stone"
+		""
+		"&7Trophy plaque: &fShade-Bound Lantern"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.73D7F674171BADF0.quest_subtitle: "Bring Ronan the news"
+	quest.73D7F674171BADF0.title: "The aftermath"
+	quest.7452206214EBB693.quest_desc: [
+		"Craft a Straddlite Saddle in the Nether."
+		""
+		"&7Where: &fBasalt deltas in the Nether."
+		"&7Why: &fA Straddlite Saddle lets you ride a Straddler across lava."
+		"&7How: &fCraft it from Straddlite, which Straddlers drop."
+	]
+	quest.7452206214EBB693.title: "Craft a Straddlite Saddle"
+	quest.754F3C36CB0103D5.quest_desc: [
+		"A second lead on the Gravebound Warden."
+		""
+		"&7Where: &fSkeleton Dungeon. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.754F3C36CB0103D5.quest_subtitle: "A page about the Gravebound Warden"
+	quest.754F3C36CB0103D5.title: "Rumor: Skeleton Dungeon"
+	quest.7694C161FFB87BBE.quest_desc: [
+		"&6Page one (Nether City):&r"
+		"A Nether city decree: 'Long live the Monarch, crowned in the storm.' The date is scratched out."
+		""
+		"&6Page two (Ghast Hive):&r"
+		"A ghast hive wall is covered in claw marks that blink in and out of place when you look away."
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.7694C161FFB87BBE.quest_subtitle: "What the rumors say"
+	quest.7694C161FFB87BBE.title: "Bring the pages to Ronan"
+	quest.77D9EDED1A9E49AF.quest_desc: [
+		"Clear your 5th boss, then talk to Ronan."
+		""
+		"&6Signature item:&r Ronan's Iron Oath"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.77D9EDED1A9E49AF.quest_subtitle: "After boss 5"
+	quest.77D9EDED1A9E49AF.title: "I. Hunter"
+	quest.78988FD4559506F9.quest_desc: [
+		"Have a crossbow and a shield on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.78988FD4559506F9.quest_subtitle: "Bring the right thing for this fight"
+	quest.78988FD4559506F9.title: "Prepare"
+	quest.795FA143570B88DF.quest_desc: [
+		"Feed it honey and salmon. Its Field Guide page says where it lives."
+		""
+		"&7Where: &fForests and taigas."
+		"&7Why: &fA tamed grizzly bear is a big, tough friend that can be ridden."
+		"&7How: &fFeed it honey and salmon until hearts appear. Keep your distance until it's tamed."
+	]
+	quest.795FA143570B88DF.title: "Tame a Grizzly Bear"
+	quest.79BDAC3363BEA77D.quest_desc: [
+		"The Ossukage is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Shadowstep Blade"
+		"&6Supplies:&r 75 Keystones, 16 Ender Pearls, 3 Golden Apples, 6 Rare Candy"
+		"&6Pokémon item:&r Razor Claw and Dusk Stone"
+		""
+		"&7Trophy plaque: &fOssukage's Bone Charm"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.79BDAC3363BEA77D.quest_subtitle: "Bring Ronan the news"
+	quest.79BDAC3363BEA77D.title: "The aftermath"
+	quest.79E71EEA080CFC00.quest_desc: [
+		"People talk about the Hollow Sovereign near here. Reach the place and you find a page about it."
+		""
+		"&7Where: &fAbandoned Settlement. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.79E71EEA080CFC00.quest_subtitle: "A page about the Hollow Sovereign"
+	quest.79E71EEA080CFC00.title: "Rumor: Abandoned Settlement"
+	quest.7A9DF8B986AAD82A.quest_desc: [
+		"Tame a Warped Toad, a Flutter or a Cosmaw."
+		""
+		"&7Where: &fThe Nether, lush caves or the End."
+		"&7Why: &fAn animal from a far-off place is the best friend of all."
+		"&7How: &fTame a Warped Toad, a Flutter or a Cosmaw."
+	]
+	quest.7A9DF8B986AAD82A.title: "A friend from far away"
+	quest.7AC5FEB594E503A3.quest_desc: [
+		"Do any 4 of the encounters above."
+		""
+		"&7Where: &fWherever those animals live."
+		"&7Why: &fStrange stories make the best field notes."
+		"&7How: &fDo any 4 of the encounters in this line."
+	]
+	quest.7AC5FEB594E503A3.title: "4 strange encounters"
+	quest.7B58BE702D52A95F.quest_desc: [
+		"A second lead on the Permafrost."
+		""
+		"&7Where: &fFrozen Ocean. The &eExplorer's Compass&r or &eNature's Compass&r can find it."
+		"&7Pays: &f5 Keystones"
+	]
+	quest.7B58BE702D52A95F.quest_subtitle: "A page about the Permafrost"
+	quest.7B58BE702D52A95F.title: "Rumor: Frozen Ocean"
+	quest.7B61409127CF39A7.quest_desc: [
+		"The Nether Gauntlet is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
+		""
+		"&6Gear:&r Molten Cleaver"
+		"&6Supplies:&r 50 Keystones, 2 Netherite Scraps, 8 Magma Creams, 4 Rare Candy"
+		"&6Pokémon item:&r Charcoal Stick and Fire Stone"
+		""
+		"&7Trophy plaque: &fGauntlet's Molten Knuckle"
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.7B61409127CF39A7.quest_subtitle: "Bring Ronan the news"
+	quest.7B61409127CF39A7.title: "The aftermath"
+	quest.7B6CB6D2DB2979B6.quest_desc: [
+		"Have 2 Potions of Healing on you."
+		""
+		"It only has to be on you (or worn) when you tell Ronan you're ready."
+	]
+	quest.7B6CB6D2DB2979B6.quest_subtitle: "Bring the right thing for this fight"
+	quest.7B6CB6D2DB2979B6.title: "Prepare"
+	quest.7BF5E31678F1C1E3.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"She lets you pick one reward:"
+		"&6Gear:&r Juniper's Barding"
+		"&6Supplies:&r 30 Keystones, 8 Acacia Blossoms, 4 Honey Bottles, 8 Cooked Salmon"
+		"&6Pokémon item:&r Lucky Egg"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.7BF5E31678F1C1E3.title: "Tell Juniper"
+	quest.7CF0B5DE4FFA09A8.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"&6Reward:&r 16 Wheat and 16 Carrots"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.7CF0B5DE4FFA09A8.title: "Tell Juniper"
+	quest.7D2A2D7B5FFE3A05.quest_desc: [
+		"Feed them flowers."
+		""
+		"&7Where: &fFlower forests, meadows and jungles."
+		"&7Why: &fHummingbirds are tiny and fast, so this takes patience."
+		"&7How: &fFeed two hummingbirds flowers."
+	]
+	quest.7D2A2D7B5FFE3A05.title: "Breed Hummingbirds"
+	quest.7E4C5B7BF46D224A.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"&6Signature item:&r Juniper's Wings (Naturalist set)"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.7E4C5B7BF46D224A.title: "Tell Juniper"
+	quest.7E55A5201A72EE71.quest_desc: [
+		"Juniper wants to hear about it."
+		""
+		"She lets you pick one reward:"
+		"&6Gear:&r Juniper's Saddle"
+		"&6Supplies:&r 25 Keystones, 4 Fish Oil, 16 Leather"
+		"&6Pokémon item:&r Quick Claw and 2 Exp. Candy L"
+		""
+		"&7Where: &fJuniper, the Animal Expert, in Dawnleaf Town."
+	]
+	quest.7E55A5201A72EE71.title: "Tell Juniper"
+	quest.7ED334FD850110A7.quest_desc: [
+		"&6Page one (End City):&r"
+		"A purpur tablet in the End City: 'The pillar holds the End shut. Do not wake the pillar.'"
+		""
+		"&6Page two (End Castle):&r"
+		"A guard's note in the End castle: 'The pillar moved today. Only a little. It's tired.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.7ED334FD850110A7.quest_subtitle: "What the rumors say"
+	quest.7ED334FD850110A7.title: "Bring the pages to Ronan"
+	quest.7F4BBDB1957756BC.quest_desc: [
+		"&6Page one (Underground Village):&r"
+		"A note in the underground village well: 'The bottom of the world is gone. Something ate it.'"
+		""
+		"&6Page two (Sunken Ancient City):&r"
+		"A drowned explorer's journal in the sunken city: 'Below the city, below the bedrock, something is still chewing.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.7F4BBDB1957756BC.quest_subtitle: "What the rumors say"
+	quest.7F4BBDB1957756BC.title: "Bring the pages to Ronan"
+	quest.7F70407A73A293A1.quest_desc: [
+		"Caves. It wants many kinds of flowers."
+		""
+		"&7Where: &fLush caves."
+		"&7Why: &fFlutters are shy cave flowers that follow a patient friend."
+		"&7How: &fGive it many different kinds of flowers until hearts appear."
+	]
+	quest.7F70407A73A293A1.title: "Tame a Flutter"
+	quest.7F840F89A85C2335.quest_desc: [
+		"&6Page one (Illager Manor):&r"
+		"A manor ledger: 'Took the knight's keep in one night. Burned his banner. He wasn't home.'"
+		""
+		"&6Page two (Woodland Mansion):&r"
+		"A mansion portrait, slashed. The brass plate reads: 'The knight who rides home.'"
+		""
+		"&7Where: &fRonan Kross in his lair in Keystone City."
+	]
+	quest.7F840F89A85C2335.quest_subtitle: "What the rumors say"
+	quest.7F840F89A85C2335.title: "Bring the pages to Ronan"
+	task.0037E2C9D7E16D04.title: "Talk to Ronan"
+	task.0086F7AA95F7275C.title: "Get sprayed by a skunk"
+	task.00B892B7F097E81D.title: "Reach: Sunken Ancient City"
+	task.00D3B488A33F6BC7.title: "Talk to Ronan"
+	task.01050EB83EB2B5DF.title: "Talk to Ronan"
+	task.010A1506CB2385E8.title: "Talk to Ronan"
+	task.01F5D0A10C75B538.title: "Have a Water Bucket and 64 torches on you"
+	task.032A27A7214ED37D.title: "Have a diamond sword (or better) on you"
+	task.049F460C0FB25511.title: "Talk to Ronan"
+	task.0713327869D6D7DE.title: "Talk to Ronan"
+	task.071432F238F537D7.title: "Tame a tusked elephant as a baby"
+	task.0779950B7BCAA2E4.title: "Talk to Juniper"
+	task.0858EDEC0A6668A9.title: "Reach: Blazing City"
+	task.087C5901CFEC628F.title: "Have 8 Ender Pearls on you"
+	task.09294EB796D7B96A.title: "Reach: Swamp Village"
+	task.0B234761419F9617.title: "Have 2 Milk Buckets on you"
+	task.0B94D52A9331FD7C.title: "Talk to Ronan"
+	task.0CA3A60F47FAD789.title: "Reach: Skeleton Dungeon"
+	task.0E12ACC44FECDAA1.title: "Reach: Jungle Ruins"
+	task.0F075207788A4FD8.title: "Watch a Laviathan"
+	task.0F1B2466BD478401.title: "Have a hot bowl on you: Vegetable Soup or Beef Stew"
+	task.1127A9970BFC3D61.title: "Reach: Stronghold"
+	task.127974A093BDFC7A.title: "Reach: Amethyst Canyon"
+	task.12D637E595175A46.title: "Talk to Ronan"
+	task.1409A89BFE45DC26.title: "Reach: Snowy Slopes"
+	task.142658D5CA4C541B.title: "Talk to Juniper"
+	task.1573E4C29BAB6894.title: "A hunt from afar"
+	task.15F1D0B244ACB028.title: "Get an Orca's blessing"
+	task.1621B275FEED0454.title: "Talk to Ronan"
+	task.164B640B2CA0D594.title: "Craft a Straddlite Saddle"
+	task.16E9239280D1A973.title: "Reach: Ancient City"
+	task.175BC589F14E796A.title: "Wear a full set of diamond armor or better"
+	task.17E242137E5DE96C.title: "Reach: Lost Pyramid"
+	task.19EC45811C122786.title: "Have 16 wool on you"
+	task.1B55D138B66E898A.title: "Talk to Juniper"
+	task.1B804F13D45D687E.title: "Breed Crocodiles"
+	task.1C06D9AF28462C4C.title: "Talk to Juniper"
+	task.1C30A3FAF1E64557.title: "Talk to Ronan"
+	task.1E43C15FF7D160CF.title: "Ride a horse, donkey, mule, camel or llama"
+	task.1F2E7E8657726115.title: "Talk to Ronan"
+	task.2057958109886993.title: "Reach: Creeping Crypt"
+	task.213EE724D939785F.title: "Reach: Nether City"
+	task.223DB8A670602C74.title: "Talk to Ronan"
+	task.22411673209DDADF.title: "Talk to Ronan"
+	task.22624100D18BAF43.title: "Talk to Ronan"
+	task.2452948663555A4E.title: "Craft a Falconry Hood"
+	task.248699CEF0CA0452.title: "Talk to Ronan"
+	task.24B50009FFFB940D.title: "Talk to Ronan"
+	task.252DDB1DA8A0E83A.title: "Have a crossbow and a shield on you"
+	task.2670D54EE30F1067.title: "See an emu dodge"
+	task.2685083E3FE1972F.title: "Reach: End City"
+	task.268CA1636EDC589E.title: "Have 2 Potions of Slow Falling on you"
+	task.26C4489F891B681A.title: "Talk to Ronan"
+	task.26CC5AB6199A103F.title: "Talk to Ronan"
+	task.2738DAD129E48317.title: "Reach: Nether Fortress"
+	task.289578F2F0F86885.title: "Talk to Ronan"
+	task.2912E99A7787112A.title: "Breed Froststalkers"
+	task.2928C9967C7B4721.title: "Talk to Juniper"
+	task.294AD3C6A177677E.title: "Talk to Juniper"
+	task.29F60DDCACC74945.title: "Have 2 Potions of Healing on you"
+	task.2A1E0884C1D68EC1.title: "Talk to Ronan"
+	task.2A77D241717D7792.title: "Reach: Frozen Ocean"
+	task.2CE4111D5A6060EC.title: "Talk to Ronan"
+	task.2D31A8F66A8404E8.title: "Have a Carved Pumpkin on you"
+	task.2D395AC71A063379.title: "Reach: Illager Hideout"
+	task.2D3BEED4704CE146.title: "Talk to Juniper"
+	task.2D58F80C0C1C54AA.title: "Talk to Ronan"
+	task.2DF3A8FF8EE58F8D.title: "Talk to Ronan"
+	task.2EC3E0E570169495.title: "Talk to Ronan"
+	task.2EEF97E79620F35F.title: "Talk to Ronan"
+	task.2F3C457FBC264964.title: "Get a Tiger's blessing"
+	task.2FFB9173EA185CD5.title: "Talk to Ronan"
+	task.30C183B09C2B7420.title: "Reach: Illager Manor"
+	task.312952DB106D80CF.title: "Talk to Juniper"
+	task.322083EA6E9DDECB.title: "Feed a Maned Wolf an apple"
+	task.33AACA5FD569D703.title: "Talk to Ronan"
+	task.3450A9340E2B46E0.title: "Tame a Bald Eagle"
+	task.34C6773755306988.title: "Reach: Skeleton Towers"
+	task.34F074C3EFAEE1BC.title: "Talk to Ronan"
+	task.356FB551A33FDAC8.title: "Craft a Hummingbird Feeder"
+	task.35CF1EE0DC7C6904.title: "Have 4 Soul Lanterns on you"
+	task.370CA0DA44374046.title: "Talk to Ronan"
+	task.37499FA7EEE6B068.title: "Breed Anteaters"
+	task.374F35C397E6554C.title: "Talk to Ronan"
+	task.3810B3180B5EFFC3.title: "Wear a full set of iron armor or better"
+	task.390C69F26976933A.title: "Reach: Trident Trial Monument"
+	task.398A82FB242281D1.title: "Talk to Ronan"
+	task.39B28E008BF97898.title: "Tame an Elephant"
+	task.3A0F818D36E71970.title: "Talk to Ronan"
+	task.3A3E6F84A6B480C6.title: "Reach: Underground Village"
+	task.3A987D29DA3616FF.title: "Watch a Bison"
+	task.3B72ED3AE87F9DED.title: "Reach: Ghast Hive"
+	task.3CB1F37D7D37E604.title: "Talk to Juniper"
+	task.3ECDFB5EC0B37282.title: "Reach: Bamboo Jungle"
+	task.3F69204C5C8A6ED6.title: "Have a Map and a Compass on you"
+	task.3F73AC2FB45BE0DE.title: "Talk to Ronan"
+	task.3FA0B7BDE0C002F6.title: "Reach: Nether Keep"
+	task.3FC7FBF76044F9CF.title: "Talk to Ronan"
+	task.3FDDD348F3E8736E.title: "Talk to Ronan"
+	task.4150E598B9E6CF14.title: "Reach: Underground Hideout"
+	task.4165A5B2EF6F0591.title: "Talk to Juniper"
+	task.418B46C99F6BE0B0.title: "Talk to Juniper"
+	task.42ED15AFEE1FD645.title: "Reach: Spider Dungeon"
+	task.42EF4AA03D6F988A.title: "Feed a Stradpole"
+	task.43590B8B311725A4.title: "Talk to Ronan"
+	task.436BA83C98974CE6.title: "Reach: Ruined Town"
+	task.438D98C369C2C083.title: "Reach: Witch Villa"
+	task.4456CC51C3755169.title: "Talk to Ronan"
+	task.452A47D1AEC83C66.title: "Have 3 Golden Apples on you"
+	task.456626EF304FD8C8.title: "Reach: Frozen River"
+	task.4668595225A20F1D.title: "Have a Turtle Shell, or 3 Potions of Water Breathing"
+	task.46754F2F7CED4DD2.title: "Tame a Grizzly Bear"
+	task.467C3EFA0CB0D32E.title: "Talk to Ronan"
+	task.48C778DCCB619B9F.title: "Talk to Ronan"
+	task.48CE5C5EE31ACA05.title: "Reach: Undead Crypt"
+	task.49318E8FA39B2F08.title: "Talk to Juniper"
+	task.495219A381689BC4.title: "Talk to Ronan"
+	task.49547354DD98CC15.title: "Reach: Shipwreck Cove"
+	task.4A575B1C955DABFC.title: "Talk to Ronan"
+	task.4B005ED9974F8077.title: "Have 3 Potions of Fire Resistance on you"
+	task.4B03D8240EA42F9B.title: "Talk to Juniper"
+	task.4C525A482A330568.title: "Tame a Gorilla"
+	task.4EC967791B3D1875.title: "Have a Spyglass on you"
+	task.4EE0283A2A78B29F.title: "Reach: Rock Spire"
+	task.51B581706120FB8B.title: "Tame a Capuchin Monkey"
+	task.51B9C18502DA8B67.title: "Tame a Flutter"
+	task.55A5222CD64E493F.title: "Reach: Combat Shrine"
+	task.564A1740398916F5.title: "Talk to Ronan"
+	task.56789128401FC3E7.title: "Talk to Ronan"
+	task.5767520BDFA42410.title: "Tame a Tarantula Hawk"
+	task.594738C00210C52A.title: "Reach: Ruined Portal"
+	task.598C3A612B9CE7BC.title: "Get a Sunbird's blessing"
+	task.5A147ECABBF89AFC.title: "Reach: Nether Pyramid"
+	task.5AAE53F5AC3A5784.title: "Tame any animal"
+	task.5ACE883957165FC4.title: "Talk to Juniper"
+	task.5BCF08BBBA3017F1.title: "Reach: Frozen Peaks"
+	task.5CA892E52D2D3C53.title: "Reach: Zombie Dungeon"
+	task.5CBF4EC58DF0FFAE.title: "Reach: Toxic Lair"
+	task.5D0D2F60BEFED0E4.title: "Talk to Ronan"
+	task.5DE42176EC141788.title: "Talk to Ronan"
+	task.5FE11EF280157257.title: "Talk to Ronan"
+	task.60005EC6D036DEC7.title: "Talk to Ronan"
+	task.60B58D2FA901B765.title: "Talk to Ronan"
+	task.6265CF42D95B7932.title: "Reach: Fossil Site"
+	task.6269D04B22E0FB7B.title: "Talk to Ronan"
+	task.6281CA84B8DA265B.title: "Tame a Mantis Shrimp"
+	task.64DCECBD5F80EDF3.title: "Tame a Warped Toad"
+	task.64F2B7808E0E715A.title: "Talk to Juniper"
+	task.655997B089886360.title: "Talk to Ronan"
+	task.664BA02E3C5452FA.title: "Reach: Abandoned Settlement"
+	task.69364C197D88E1D1.title: "Reach: Woodland Mansion"
+	task.69B47F22F1F01F7D.title: "Talk to Ronan"
+	task.69C586C46A0FFFF0.title: "Talk to Ronan"
+	task.6ABC466931F8270D.title: "Reach: Lush Caves"
+	task.6B74494C9C35B947.title: "Have 2 Potions of Swiftness on you"
+	task.6BAEBDB37964B54D.title: "Have a Totem of Undying on you"
+	task.6BDF8C2A3D7ACFAB.title: "Save a beached whale"
+	task.6C38C583C18CF2AE.title: "Have a diamond pickaxe (or better) on you"
+	task.6CAAAC94C9F65257.title: "Reach: Trial Chambers"
+	task.6D5F2F9F54B51B4F.title: "Reach: Jungle Fortress"
+	task.6D632CBA566DD507.title: "Reach: Desert Temple"
+	task.6F0C75E08A5589FF.title: "Wear a full set of netherite armor"
+	task.6FA50F5CA623964F.title: "Talk to Ronan"
+	task.6FEC91856D1265E6.title: "Reach: Sky City"
+	task.742DD5EC750467BC.title: "Lose your lunch to a seagull"
+	task.7465EFAE328C850B.title: "Breed Hummingbirds"
+	task.74873F29534CF090.title: "Reach: End Castle"
+	task.75D8612AD993F3B0.title: "Craft a Falconry Glove"
+	task.76A4F7BC77CE02E6.title: "Tame a Cosmaw"
+	task.770B13A903E46412.title: "Reach Warfare level 20"
+	task.774E963612277203.title: "Talk to Ronan"
+	task.77535701A1D3165E.title: "Have a Clock on you"
+	task.7A75AFF278A74290.title: "Reach: Lone Citadel"
+	task.7A9CBD867369A927.title: "Talk to Ronan"
+	task.7AEE6103451A60A3.title: "Dress up an elephant"
+	task.7B03D6CA91A3BA2F.title: "Talk to Juniper"
+	task.7B1645BD30AD4CAC.title: "Have a netherite weapon on you"
+	task.7B486607ACE3071F.title: "Reach: Desert Ruins"
+	task.7BC93668B6EC9B67.title: "Talk to Ronan"
+	task.7D3FDB65C1912052.title: "Breed any two animals"
+	task.7DF93DD09FBD1090.title: "Have 2 Potions of Invisibility on you"
+	task.7E7CD66AF567E8B6.title: "Reach: Bastion"
+	task.7EC761C34F0D001B.title: "Reach: Jungle Temple"
+	task.7F5DAF39BAE4A3C0.title: "Talk to Ronan"
+	quest.3B3A9EDD39302D3A.title: "&eDeathless"
+	quest.3B3A9EDD39302D3A.quest_subtitle: "Optional challenge"
+	quest.3B3A9EDD39302D3A.quest_desc: [
+		"Clear &dThe Overgrown Hollow&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Overgrown Hollow, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f15 Keystones"
+	]
+	task.443C67F6B077727B.title: "Deathless: The Overgrown Hollow"
+	quest.54865C9459EEA8A7.title: "&eSwift"
+	quest.54865C9459EEA8A7.quest_subtitle: "Optional challenge"
+	quest.54865C9459EEA8A7.quest_desc: [
+		"Clear &dThe Overgrown Hollow&r in under &e10 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Overgrown Hollow, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f15 Keystones"
+	]
+	task.3527424EA931EA45.title: "Swift: The Overgrown Hollow"
+	quest.579F44BDE79A9ABF.title: "&eLone Wolf"
+	quest.579F44BDE79A9ABF.quest_subtitle: "Optional challenge"
+	quest.579F44BDE79A9ABF.quest_desc: [
+		"Clear &dThe Overgrown Hollow&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Overgrown Hollow, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f15 Keystones"
+	]
+	task.6705BB78A6E1B2F8.title: "Lone Wolf: The Overgrown Hollow"
+	quest.5A125FB05ADD8F94.title: "&eDeathless"
+	quest.5A125FB05ADD8F94.quest_subtitle: "Optional challenge"
+	quest.5A125FB05ADD8F94.quest_desc: [
+		"Clear &dThe Frozen Spire&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Frozen Spire, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f20 Keystones"
+	]
+	task.66012B21B7DB03B1.title: "Deathless: The Frozen Spire"
+	quest.6F7A6E682BDEA5C4.title: "&eSwift"
+	quest.6F7A6E682BDEA5C4.quest_subtitle: "Optional challenge"
+	quest.6F7A6E682BDEA5C4.quest_desc: [
+		"Clear &dThe Frozen Spire&r in under &e11 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Frozen Spire, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f20 Keystones"
+	]
+	task.15B6F60DAB7E0A72.title: "Swift: The Frozen Spire"
+	quest.0922ECA8597AE19D.title: "&eLone Wolf"
+	quest.0922ECA8597AE19D.quest_subtitle: "Optional challenge"
+	quest.0922ECA8597AE19D.quest_desc: [
+		"Clear &dThe Frozen Spire&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Frozen Spire, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f20 Keystones"
+	]
+	task.00B878BD3CF05082.title: "Lone Wolf: The Frozen Spire"
+	quest.5177252AD7EFC883.title: "&eDeathless"
+	quest.5177252AD7EFC883.quest_subtitle: "Optional challenge"
+	quest.5177252AD7EFC883.quest_desc: [
+		"Clear &dThe Sunken Temple&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Sunken Temple, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f25 Keystones"
+	]
+	task.533BAEEB0D0DD8D6.title: "Deathless: The Sunken Temple"
+	quest.6FAA01F1EC447C0E.title: "&eSwift"
+	quest.6FAA01F1EC447C0E.quest_subtitle: "Optional challenge"
+	quest.6FAA01F1EC447C0E.quest_desc: [
+		"Clear &dThe Sunken Temple&r in under &e12 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Sunken Temple, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f25 Keystones"
+	]
+	task.75E8DB4C4F29D0E3.title: "Swift: The Sunken Temple"
+	quest.41D55D7118D19124.title: "&eLone Wolf"
+	quest.41D55D7118D19124.quest_subtitle: "Optional challenge"
+	quest.41D55D7118D19124.quest_desc: [
+		"Clear &dThe Sunken Temple&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Sunken Temple, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f25 Keystones"
+	]
+	task.39F96A6CFB184304.title: "Lone Wolf: The Sunken Temple"
+	quest.5E9D6BCCB8316998.title: "&eDeathless"
+	quest.5E9D6BCCB8316998.quest_subtitle: "Optional challenge"
+	quest.5E9D6BCCB8316998.quest_desc: [
+		"Clear &dThe Deep Dark&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Deep Dark, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f30 Keystones"
+	]
+	task.7C8442919425967A.title: "Deathless: The Deep Dark"
+	quest.71289DA5B31D763E.title: "&eSwift"
+	quest.71289DA5B31D763E.quest_subtitle: "Optional challenge"
+	quest.71289DA5B31D763E.quest_desc: [
+		"Clear &dThe Deep Dark&r in under &e13 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Deep Dark, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f30 Keystones"
+	]
+	task.54FA345F0A483AC1.title: "Swift: The Deep Dark"
+	quest.72A5159897573CA5.title: "&eLone Wolf"
+	quest.72A5159897573CA5.quest_subtitle: "Optional challenge"
+	quest.72A5159897573CA5.quest_desc: [
+		"Clear &dThe Deep Dark&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Deep Dark, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f30 Keystones"
+	]
+	task.7B1FAEBC2FBE827F.title: "Lone Wolf: The Deep Dark"
+	quest.61C80CA82311BEB9.title: "&eDeathless"
+	quest.61C80CA82311BEB9.quest_subtitle: "Optional challenge"
+	quest.61C80CA82311BEB9.quest_desc: [
+		"Clear &dThe Nether Forge&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Nether Forge, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f35 Keystones"
+	]
+	task.7565B63D57E3D1FC.title: "Deathless: The Nether Forge"
+	quest.15CA83F604F9DC1C.title: "&eSwift"
+	quest.15CA83F604F9DC1C.quest_subtitle: "Optional challenge"
+	quest.15CA83F604F9DC1C.quest_desc: [
+		"Clear &dThe Nether Forge&r in under &e14 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Nether Forge, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f35 Keystones"
+	]
+	task.2D582AABE22E60CD.title: "Swift: The Nether Forge"
+	quest.07DABEDE743A1B06.title: "&eLone Wolf"
+	quest.07DABEDE743A1B06.quest_subtitle: "Optional challenge"
+	quest.07DABEDE743A1B06.quest_desc: [
+		"Clear &dThe Nether Forge&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Nether Forge, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f35 Keystones"
+	]
+	task.34FE5470C51F7C0E.title: "Lone Wolf: The Nether Forge"
+	quest.4A108572F84DB89A.title: "&eDeathless"
+	quest.4A108572F84DB89A.quest_subtitle: "Optional challenge"
+	quest.4A108572F84DB89A.quest_desc: [
+		"Clear &dThe Soul Citadel&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Soul Citadel, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f40 Keystones"
+	]
+	task.30C539F99C17454D.title: "Deathless: The Soul Citadel"
+	quest.45AEAAEFD0C17B87.title: "&eSwift"
+	quest.45AEAAEFD0C17B87.quest_subtitle: "Optional challenge"
+	quest.45AEAAEFD0C17B87.quest_desc: [
+		"Clear &dThe Soul Citadel&r in under &e15 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Soul Citadel, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f40 Keystones"
+	]
+	task.48AB96703579AFE6.title: "Swift: The Soul Citadel"
+	quest.57A08BC10B6F7493.title: "&eLone Wolf"
+	quest.57A08BC10B6F7493.quest_subtitle: "Optional challenge"
+	quest.57A08BC10B6F7493.quest_desc: [
+		"Clear &dThe Soul Citadel&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Soul Citadel, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f40 Keystones"
+	]
+	task.40913978EBEC42F8.title: "Lone Wolf: The Soul Citadel"
+	quest.0B884EE85971D9FE.title: "&eDeathless"
+	quest.0B884EE85971D9FE.quest_subtitle: "Optional challenge"
+	quest.0B884EE85971D9FE.quest_desc: [
+		"Clear &dThe Rift of the End&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Rift of the End, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f45 Keystones"
+	]
+	task.3D2F7FB386FAFA92.title: "Deathless: The Rift of the End"
+	quest.15D4D8C09873188F.title: "&eSwift"
+	quest.15D4D8C09873188F.quest_subtitle: "Optional challenge"
+	quest.15D4D8C09873188F.quest_desc: [
+		"Clear &dThe Rift of the End&r in under &e16 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Rift of the End, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f45 Keystones"
+	]
+	task.76E0F1C4FA89BBDB.title: "Swift: The Rift of the End"
+	quest.230AB9833B502496.title: "&eLone Wolf"
+	quest.230AB9833B502496.quest_subtitle: "Optional challenge"
+	quest.230AB9833B502496.quest_desc: [
+		"Clear &dThe Rift of the End&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Rift of the End, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f45 Keystones"
+	]
+	task.756BAB19C67D7641.title: "Lone Wolf: The Rift of the End"
+	quest.27E86F2FB0CCD8A0.title: "&eDeathless"
+	quest.27E86F2FB0CCD8A0.quest_subtitle: "Optional challenge"
+	quest.27E86F2FB0CCD8A0.quest_desc: [
+		"Clear &dThe Obsidian Vault&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Obsidian Vault, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f50 Keystones"
+	]
+	task.5EB871EEE0865FEC.title: "Deathless: The Obsidian Vault"
+	quest.746C8DCD60B83606.title: "&eSwift"
+	quest.746C8DCD60B83606.quest_subtitle: "Optional challenge"
+	quest.746C8DCD60B83606.quest_desc: [
+		"Clear &dThe Obsidian Vault&r in under &e17 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Obsidian Vault, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f50 Keystones"
+	]
+	task.457027D8AF14E5CF.title: "Swift: The Obsidian Vault"
+	quest.36788917840F2712.title: "&eLone Wolf"
+	quest.36788917840F2712.quest_subtitle: "Optional challenge"
+	quest.36788917840F2712.quest_desc: [
+		"Clear &dThe Obsidian Vault&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Obsidian Vault, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f50 Keystones"
+	]
+	task.5C33215B036E0842.title: "Lone Wolf: The Obsidian Vault"
+	quest.05064126F521E0C2.title: "&eDeathless"
+	quest.05064126F521E0C2.quest_subtitle: "Optional challenge"
+	quest.05064126F521E0C2.quest_desc: [
+		"Clear &dThe Abyssal Rift&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Abyssal Rift, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f55 Keystones"
+	]
+	task.2F725A49EEEB66C5.title: "Deathless: The Abyssal Rift"
+	quest.6F4603CAFCB37F28.title: "&eSwift"
+	quest.6F4603CAFCB37F28.quest_subtitle: "Optional challenge"
+	quest.6F4603CAFCB37F28.quest_desc: [
+		"Clear &dThe Abyssal Rift&r in under &e18 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Abyssal Rift, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f55 Keystones"
+	]
+	task.304AC8D79F9BC3EA.title: "Swift: The Abyssal Rift"
+	quest.68EAE0CC1D5EBBF4.title: "&eLone Wolf"
+	quest.68EAE0CC1D5EBBF4.quest_subtitle: "Optional challenge"
+	quest.68EAE0CC1D5EBBF4.quest_desc: [
+		"Clear &dThe Abyssal Rift&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Abyssal Rift, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f55 Keystones"
+	]
+	task.2D109948680D9831.title: "Lone Wolf: The Abyssal Rift"
+	quest.5F8B214120A5C957.title: "&eDeathless"
+	quest.5F8B214120A5C957.quest_subtitle: "Optional challenge"
+	quest.5F8B214120A5C957.quest_desc: [
+		"Clear &dThe Gatekeeper's Hall&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Gatekeeper's Hall, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f20 Keystones"
+	]
+	task.5021EEDC820AFA96.title: "Deathless: The Gatekeeper's Hall"
+	quest.307AD1FBA85068CF.title: "&eSwift"
+	quest.307AD1FBA85068CF.quest_subtitle: "Optional challenge"
+	quest.307AD1FBA85068CF.quest_desc: [
+		"Clear &dThe Gatekeeper's Hall&r in under &e11 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Gatekeeper's Hall, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f20 Keystones"
+	]
+	task.39DF7C57B76EA1CD.title: "Swift: The Gatekeeper's Hall"
+	quest.628987A9FBD376D2.title: "&eLone Wolf"
+	quest.628987A9FBD376D2.quest_subtitle: "Optional challenge"
+	quest.628987A9FBD376D2.quest_desc: [
+		"Clear &dThe Gatekeeper's Hall&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Gatekeeper's Hall, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f20 Keystones"
+	]
+	task.7C7B8E094E669504.title: "Lone Wolf: The Gatekeeper's Hall"
+	quest.6CA28FA8AD211368.title: "&eDeathless"
+	quest.6CA28FA8AD211368.quest_subtitle: "Optional challenge"
+	quest.6CA28FA8AD211368.quest_desc: [
+		"Clear &dThe Rime Cavern&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Rime Cavern, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f25 Keystones"
+	]
+	task.1F2393F508293CEF.title: "Deathless: The Rime Cavern"
+	quest.6E11243F37CFF53A.title: "&eSwift"
+	quest.6E11243F37CFF53A.quest_subtitle: "Optional challenge"
+	quest.6E11243F37CFF53A.quest_desc: [
+		"Clear &dThe Rime Cavern&r in under &e12 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Rime Cavern, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f25 Keystones"
+	]
+	task.4F0284344050AA68.title: "Swift: The Rime Cavern"
+	quest.3702B5C28DEBB513.title: "&eLone Wolf"
+	quest.3702B5C28DEBB513.quest_subtitle: "Optional challenge"
+	quest.3702B5C28DEBB513.quest_desc: [
+		"Clear &dThe Rime Cavern&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Rime Cavern, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f25 Keystones"
+	]
+	task.2327A764321B004D.title: "Lone Wolf: The Rime Cavern"
+	quest.5E2A319583849786.title: "&eDeathless"
+	quest.5E2A319583849786.quest_subtitle: "Optional challenge"
+	quest.5E2A319583849786.quest_desc: [
+		"Clear &dThe Wailing Crypt&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Wailing Crypt, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f35 Keystones"
+	]
+	task.35014D0B83B74775.title: "Deathless: The Wailing Crypt"
+	quest.1652F0A1BA2D0509.title: "&eSwift"
+	quest.1652F0A1BA2D0509.quest_subtitle: "Optional challenge"
+	quest.1652F0A1BA2D0509.quest_desc: [
+		"Clear &dThe Wailing Crypt&r in under &e14 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Wailing Crypt, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f35 Keystones"
+	]
+	task.2F389FF5088D63E9.title: "Swift: The Wailing Crypt"
+	quest.32399740C5ADB658.title: "&eLone Wolf"
+	quest.32399740C5ADB658.quest_subtitle: "Optional challenge"
+	quest.32399740C5ADB658.quest_desc: [
+		"Clear &dThe Wailing Crypt&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Wailing Crypt, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f35 Keystones"
+	]
+	task.4703B3A30AEFEF1E.title: "Lone Wolf: The Wailing Crypt"
+	quest.6994FDD3D559DBDA.title: "&eDeathless"
+	quest.6994FDD3D559DBDA.quest_subtitle: "Optional challenge"
+	quest.6994FDD3D559DBDA.quest_desc: [
+		"Clear &dThe Lunar Grove&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Lunar Grove, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f30 Keystones"
+	]
+	task.5595A8671E66C955.title: "Deathless: The Lunar Grove"
+	quest.0024025064E9CF95.title: "&eSwift"
+	quest.0024025064E9CF95.quest_subtitle: "Optional challenge"
+	quest.0024025064E9CF95.quest_desc: [
+		"Clear &dThe Lunar Grove&r in under &e13 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Lunar Grove, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f30 Keystones"
+	]
+	task.4F54DB51A54C810C.title: "Swift: The Lunar Grove"
+	quest.0187A69BAB0977E9.title: "&eLone Wolf"
+	quest.0187A69BAB0977E9.quest_subtitle: "Optional challenge"
+	quest.0187A69BAB0977E9.quest_desc: [
+		"Clear &dThe Lunar Grove&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Lunar Grove, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f30 Keystones"
+	]
+	task.7AA94A90CAC9E65B.title: "Lone Wolf: The Lunar Grove"
+	quest.4AFD8B9C80FFAC6D.title: "&eDeathless"
+	quest.4AFD8B9C80FFAC6D.quest_subtitle: "Optional challenge"
+	quest.4AFD8B9C80FFAC6D.quest_desc: [
+		"Clear &dThe Golem Forge&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Golem Forge, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f35 Keystones"
+	]
+	task.3342FAD9618B29D7.title: "Deathless: The Golem Forge"
+	quest.056B7A2A6DC24755.title: "&eSwift"
+	quest.056B7A2A6DC24755.quest_subtitle: "Optional challenge"
+	quest.056B7A2A6DC24755.quest_desc: [
+		"Clear &dThe Golem Forge&r in under &e14 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Golem Forge, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f35 Keystones"
+	]
+	task.354F75BD37C7BED1.title: "Swift: The Golem Forge"
+	quest.2BD02B50432C4571.title: "&eLone Wolf"
+	quest.2BD02B50432C4571.quest_subtitle: "Optional challenge"
+	quest.2BD02B50432C4571.quest_desc: [
+		"Clear &dThe Golem Forge&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Golem Forge, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f35 Keystones"
+	]
+	task.50653E9729E1FEF0.title: "Lone Wolf: The Golem Forge"
+	quest.14645A62201BEBE2.title: "&eDeathless"
+	quest.14645A62201BEBE2.quest_subtitle: "Optional challenge"
+	quest.14645A62201BEBE2.quest_desc: [
+		"Clear &dThe Champion's Barrow&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Champion's Barrow, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f35 Keystones"
+	]
+	task.50F7354FBB8D2BD5.title: "Deathless: The Champion's Barrow"
+	quest.5D1252C7136C2A78.title: "&eSwift"
+	quest.5D1252C7136C2A78.quest_subtitle: "Optional challenge"
+	quest.5D1252C7136C2A78.quest_desc: [
+		"Clear &dThe Champion's Barrow&r in under &e14 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Champion's Barrow, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f35 Keystones"
+	]
+	task.048DFCFA99792541.title: "Swift: The Champion's Barrow"
+	quest.4066070F4FA7344E.title: "&eLone Wolf"
+	quest.4066070F4FA7344E.quest_subtitle: "Optional challenge"
+	quest.4066070F4FA7344E.quest_desc: [
+		"Clear &dThe Champion's Barrow&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Champion's Barrow, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f35 Keystones"
+	]
+	task.6EB2422A291F4265.title: "Lone Wolf: The Champion's Barrow"
+	quest.169FFF1921CF25AC.title: "&eDeathless"
+	quest.169FFF1921CF25AC.quest_subtitle: "Optional challenge"
+	quest.169FFF1921CF25AC.quest_desc: [
+		"Clear &dThe Sunfall Crater&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Sunfall Crater, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f40 Keystones"
+	]
+	task.757820A890DB2C02.title: "Deathless: The Sunfall Crater"
+	quest.7829884F7B54BEB8.title: "&eSwift"
+	quest.7829884F7B54BEB8.quest_subtitle: "Optional challenge"
+	quest.7829884F7B54BEB8.quest_desc: [
+		"Clear &dThe Sunfall Crater&r in under &e15 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Sunfall Crater, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f40 Keystones"
+	]
+	task.67E4155BF75FBCDF.title: "Swift: The Sunfall Crater"
+	quest.100A0C9AED9F199F.title: "&eLone Wolf"
+	quest.100A0C9AED9F199F.quest_subtitle: "Optional challenge"
+	quest.100A0C9AED9F199F.quest_desc: [
+		"Clear &dThe Sunfall Crater&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Sunfall Crater, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f40 Keystones"
+	]
+	task.102BFD5625ADCAD3.title: "Lone Wolf: The Sunfall Crater"
+	quest.69AD914657865240.title: "&eDeathless"
+	quest.69AD914657865240.quest_subtitle: "Optional challenge"
+	quest.69AD914657865240.quest_desc: [
+		"Clear &dThe Forsaken Keep&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Forsaken Keep, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f40 Keystones"
+	]
+	task.1B8DBC19D88E97C3.title: "Deathless: The Forsaken Keep"
+	quest.5DC9443808C88EE6.title: "&eSwift"
+	quest.5DC9443808C88EE6.quest_subtitle: "Optional challenge"
+	quest.5DC9443808C88EE6.quest_desc: [
+		"Clear &dThe Forsaken Keep&r in under &e15 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Forsaken Keep, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f40 Keystones"
+	]
+	task.6D6AFAFAF8FA999C.title: "Swift: The Forsaken Keep"
+	quest.5CD9B60C5D3167B2.title: "&eLone Wolf"
+	quest.5CD9B60C5D3167B2.quest_subtitle: "Optional challenge"
+	quest.5CD9B60C5D3167B2.quest_desc: [
+		"Clear &dThe Forsaken Keep&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Forsaken Keep, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f40 Keystones"
+	]
+	task.3E7745D4F3E94040.title: "Lone Wolf: The Forsaken Keep"
+	quest.63942FA6B24CCF0D.title: "&eDeathless"
+	quest.63942FA6B24CCF0D.quest_subtitle: "Optional challenge"
+	quest.63942FA6B24CCF0D.quest_desc: [
+		"Clear &dThe Throne of Chaos&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Throne of Chaos, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f45 Keystones"
+	]
+	task.6CA542C78E7330B3.title: "Deathless: The Throne of Chaos"
+	quest.4607D714BB6A6765.title: "&eSwift"
+	quest.4607D714BB6A6765.quest_subtitle: "Optional challenge"
+	quest.4607D714BB6A6765.quest_desc: [
+		"Clear &dThe Throne of Chaos&r in under &e16 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Throne of Chaos, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f45 Keystones"
+	]
+	task.3D5D2B7DDEAACC24.title: "Swift: The Throne of Chaos"
+	quest.0AEAB796DCC49197.title: "&eLone Wolf"
+	quest.0AEAB796DCC49197.quest_subtitle: "Optional challenge"
+	quest.0AEAB796DCC49197.quest_desc: [
+		"Clear &dThe Throne of Chaos&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Throne of Chaos, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f45 Keystones"
+	]
+	task.418DF8803B48DCDB.title: "Lone Wolf: The Throne of Chaos"
+	quest.28C74493D31C3B24.title: "&eDeathless"
+	quest.28C74493D31C3B24.quest_subtitle: "Optional challenge"
+	quest.28C74493D31C3B24.quest_desc: [
+		"Clear &dThe Moonlit Cathedral&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Moonlit Cathedral, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f50 Keystones"
+	]
+	task.027B4127B7E3C989.title: "Deathless: The Moonlit Cathedral"
+	quest.59252BD800D0F78D.title: "&eSwift"
+	quest.59252BD800D0F78D.quest_subtitle: "Optional challenge"
+	quest.59252BD800D0F78D.quest_desc: [
+		"Clear &dThe Moonlit Cathedral&r in under &e17 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Moonlit Cathedral, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f50 Keystones"
+	]
+	task.7948408BA900940C.title: "Swift: The Moonlit Cathedral"
+	quest.680E552EB11FAF9B.title: "&eLone Wolf"
+	quest.680E552EB11FAF9B.quest_subtitle: "Optional challenge"
+	quest.680E552EB11FAF9B.quest_desc: [
+		"Clear &dThe Moonlit Cathedral&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Moonlit Cathedral, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f50 Keystones"
+	]
+	task.195D5530F0368530.title: "Lone Wolf: The Moonlit Cathedral"
+	quest.7EF88452A1501097.title: "&eDeathless"
+	quest.7EF88452A1501097.quest_subtitle: "Optional challenge"
+	quest.7EF88452A1501097.quest_desc: [
+		"Clear &dThe Rotting Court&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Rotting Court, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f50 Keystones"
+	]
+	task.389F9768D51CE0C6.title: "Deathless: The Rotting Court"
+	quest.2E08DA6405A7A152.title: "&eSwift"
+	quest.2E08DA6405A7A152.quest_subtitle: "Optional challenge"
+	quest.2E08DA6405A7A152.quest_desc: [
+		"Clear &dThe Rotting Court&r in under &e17 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Rotting Court, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f50 Keystones"
+	]
+	task.4791FBB0C0FCBED1.title: "Swift: The Rotting Court"
+	quest.6D33E0712492A795.title: "&eLone Wolf"
+	quest.6D33E0712492A795.quest_subtitle: "Optional challenge"
+	quest.6D33E0712492A795.quest_desc: [
+		"Clear &dThe Rotting Court&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Rotting Court, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f50 Keystones"
+	]
+	task.3C753A6A44EBB0AC.title: "Lone Wolf: The Rotting Court"
+	quest.06F559CB8181DC62.title: "&eDeathless"
+	quest.06F559CB8181DC62.quest_subtitle: "Optional challenge"
+	quest.06F559CB8181DC62.quest_desc: [
+		"Clear &dThe Eclipse Sanctum&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Eclipse Sanctum, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f55 Keystones"
+	]
+	task.6F271DEAA99C7730.title: "Deathless: The Eclipse Sanctum"
+	quest.394726AA6EB43914.title: "&eSwift"
+	quest.394726AA6EB43914.quest_subtitle: "Optional challenge"
+	quest.394726AA6EB43914.quest_desc: [
+		"Clear &dThe Eclipse Sanctum&r in under &e18 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Eclipse Sanctum, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f55 Keystones"
+	]
+	task.19F635CA8F10C355.title: "Swift: The Eclipse Sanctum"
+	quest.064AF35AFEB93EB3.title: "&eLone Wolf"
+	quest.064AF35AFEB93EB3.quest_subtitle: "Optional challenge"
+	quest.064AF35AFEB93EB3.quest_desc: [
+		"Clear &dThe Eclipse Sanctum&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Eclipse Sanctum, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f55 Keystones"
+	]
+	task.74FE44666E1E425A.title: "Lone Wolf: The Eclipse Sanctum"
+	quest.3AFDCB32CE2B65B1.title: "&eDeathless"
+	quest.3AFDCB32CE2B65B1.quest_subtitle: "Optional challenge"
+	quest.3AFDCB32CE2B65B1.quest_desc: [
+		"Clear &dThe Bone Shrine&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Bone Shrine, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f55 Keystones"
+	]
+	task.6CD944750E4C95A9.title: "Deathless: The Bone Shrine"
+	quest.659635BE4DC4BC5F.title: "&eSwift"
+	quest.659635BE4DC4BC5F.quest_subtitle: "Optional challenge"
+	quest.659635BE4DC4BC5F.quest_desc: [
+		"Clear &dThe Bone Shrine&r in under &e18 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Bone Shrine, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f55 Keystones"
+	]
+	task.76C8C8B9D7A11BF5.title: "Swift: The Bone Shrine"
+	quest.7E8BCF10DF6B352F.title: "&eLone Wolf"
+	quest.7E8BCF10DF6B352F.quest_subtitle: "Optional challenge"
+	quest.7E8BCF10DF6B352F.quest_desc: [
+		"Clear &dThe Bone Shrine&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Bone Shrine, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f55 Keystones"
+	]
+	task.510AEF0078BBD12E.title: "Lone Wolf: The Bone Shrine"
+	quest.4D74C3D87F10D820.title: "&eDeathless"
+	quest.4D74C3D87F10D820.quest_subtitle: "Optional challenge"
+	quest.4D74C3D87F10D820.quest_desc: [
+		"Clear &dThe Gravebound Catacombs&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Gravebound Catacombs, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f55 Keystones"
+	]
+	task.24738BE39D784C7B.title: "Deathless: The Gravebound Catacombs"
+	quest.0B36F526EABF5E9A.title: "&eSwift"
+	quest.0B36F526EABF5E9A.quest_subtitle: "Optional challenge"
+	quest.0B36F526EABF5E9A.quest_desc: [
+		"Clear &dThe Gravebound Catacombs&r in under &e18 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Gravebound Catacombs, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f55 Keystones"
+	]
+	task.08E9A696EBE5A362.title: "Swift: The Gravebound Catacombs"
+	quest.58758F969F2C0A1F.title: "&eLone Wolf"
+	quest.58758F969F2C0A1F.quest_subtitle: "Optional challenge"
+	quest.58758F969F2C0A1F.quest_desc: [
+		"Clear &dThe Gravebound Catacombs&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Gravebound Catacombs, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f55 Keystones"
+	]
+	task.3269EB06C757CF02.title: "Lone Wolf: The Gravebound Catacombs"
+	quest.76045F74682FF9F5.title: "&eDeathless"
+	quest.76045F74682FF9F5.quest_subtitle: "Optional challenge"
+	quest.76045F74682FF9F5.quest_desc: [
+		"Clear &dThe Forgotten Observatory&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Forgotten Observatory, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f55 Keystones"
+	]
+	task.7504E1F325AACD04.title: "Deathless: The Forgotten Observatory"
+	quest.3A90FD7AC31FABAA.title: "&eSwift"
+	quest.3A90FD7AC31FABAA.quest_subtitle: "Optional challenge"
+	quest.3A90FD7AC31FABAA.quest_desc: [
+		"Clear &dThe Forgotten Observatory&r in under &e18 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Forgotten Observatory, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f55 Keystones"
+	]
+	task.559E826AD13CFBE2.title: "Swift: The Forgotten Observatory"
+	quest.601ED351D58BB848.title: "&eLone Wolf"
+	quest.601ED351D58BB848.quest_subtitle: "Optional challenge"
+	quest.601ED351D58BB848.quest_desc: [
+		"Clear &dThe Forgotten Observatory&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Forgotten Observatory, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f55 Keystones"
+	]
+	task.5DD20218BEC855DC.title: "Lone Wolf: The Forgotten Observatory"
+	quest.0972263FA0029DFE.title: "&eDeathless"
+	quest.0972263FA0029DFE.quest_subtitle: "Optional challenge"
+	quest.0972263FA0029DFE.quest_desc: [
+		"Clear &dThe Hollow Citadel&r without anyone in your party falling. A rematch counts too."
+		""
+		"&7Where: &fThe Hollow Citadel, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fRonan keeps a list of clean runs. He'd like your name on it."
+		"&7How: &fHeal early, keep your distance from the boss's big attacks, and bring a Totem of Undying."
+		"&7Pays: &f55 Keystones"
+	]
+	task.182CF2D0B43D1577.title: "Deathless: The Hollow Citadel"
+	quest.0DA3E94A2F6C8778.title: "&eSwift"
+	quest.0DA3E94A2F6C8778.quest_subtitle: "Optional challenge"
+	quest.0DA3E94A2F6C8778.quest_desc: [
+		"Clear &dThe Hollow Citadel&r in under &e18 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
+		""
+		"&7Where: &fThe Hollow Citadel, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fSpeed shows you know the place by heart."
+		"&7How: &fLearn the rooms on an earlier run, bring Speed and Strength potions, and keep moving between rooms."
+		"&7Pays: &f55 Keystones"
+	]
+	task.2B681CF823061DE2.title: "Swift: The Hollow Citadel"
+	quest.6ED8199F026783F7.title: "&eLone Wolf"
+	quest.6ED8199F026783F7.quest_subtitle: "Optional challenge"
+	quest.6ED8199F026783F7.quest_desc: [
+		"Clear &dThe Hollow Citadel&r on your own, with no party. A rematch counts too."
+		""
+		"&7Where: &fThe Hollow Citadel, through the Boss Gate in Ronan Kross's lair in Keystone City."
+		"&7Why: &fAnyone can win with friends. Ronan wants to see you do it alone."
+		"&7How: &fStart the run at the Boss Gate without anyone joining your party."
+		"&7Pays: &f55 Keystones"
+	]
+	task.33AFEBEB7E199CE6.title: "Lone Wolf: The Hollow Citadel"
 }

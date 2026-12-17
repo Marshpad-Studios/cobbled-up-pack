@@ -1,0 +1,9 @@
+# verify 1.0.39
+name = "cobbledup_lootrgilded-1.0.0"
+filename = "cobbledup_lootrgilded-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/ae9ba0d655e58a05befe364d390234878e2840f9"
+hash-format = "sha256"
+hash = "06bed5a01a4753497be31054fb8461a2c63dab89485fbf830283f1016c65ac1e"

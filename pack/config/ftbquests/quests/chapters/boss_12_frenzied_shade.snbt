@@ -9,7 +9,7 @@
 	}
 	id: "2B6B9C0C7FCA7796"
 	images: [ ]
-	order_index: 11
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
@@ -33,7 +33,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: -1.4d
+			y: -2.0d
 		}
 		{
 			disable_toast: true
@@ -68,11 +68,11 @@
 				id: "1E698FED2444700A"
 				type: "advancement"
 			}]
-			x: -4.8d
-			y: 0.4d
+			x: -10.0d
+			y: 0.8d
 		}
 		{
-			dependencies: ["3CACDD66AF143E0D"]
+			dependencies: ["5D623847EA9A46AF"]
 			disable_toast: true
 			icon: {
 				id: "minecraft:map"
@@ -98,11 +98,11 @@
 					type: "custom"
 				}
 			]
-			x: -4.8d
-			y: 2.2d
+			x: -4.0d
+			y: 0.8d
 		}
 		{
-			dependencies: ["5DE4FF0CEE8F2717"]
+			dependencies: ["14A2D9D3999CE1FA"]
 			disable_toast: true
 			icon: {
 				id: "minecraft:trial_key"
@@ -132,8 +132,8 @@
 				id: "19FB62E119295F1C"
 				type: "advancement"
 			}]
-			x: -1.6d
-			y: 2.2d
+			x: 0.0d
+			y: 0.8d
 		}
 		{
 			dependencies: ["558B17B6F33FA44A"]
@@ -186,8 +186,186 @@
 				id: "1F4710A7AA1D41C7"
 				type: "advancement"
 			}]
-			x: 1.6d
-			y: 2.2d
+			x: 2.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["3CACDD66AF143E0D"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "490B8C18AB27357A"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "4074D0D0318E6B46"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "2738DAD129E48317"
+				type: "custom"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3CACDD66AF143E0D"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "1C92E9417E2158FD"
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "4AF254BEADB48707"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "34C6773755306988"
+				type: "custom"
+			}]
+			x: -8.0d
+			y: 1.6d
+		}
+		{
+			dependencies: [
+				"490B8C18AB27357A"
+				"1C92E9417E2158FD"
+			]
+			disable_toast: true
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "5D623847EA9A46AF"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/frenzied_shade/pages"
+				criterion: ""
+				id: "374F35C397E6554C"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["5DE4FF0CEE8F2717"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "14A2D9D3999CE1FA"
+			size: 1.0d
+			tasks: [{
+				id: "35CF1EE0DC7C6904"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["004F6896BCB3B830"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "73D7F674171BADF0"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobbledup:contract/frenzied_shade/after"
+				criterion: ""
+				id: "7A9CBD867369A927"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.8d
+		}
+		{
+			dependencies: ["004F6896BCB3B830"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "5E2A319583849786"
+			optional: true
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 35"
+				id: "60AE9C3E9237F4BD"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/frenzied_shade/deathless"
+				criterion: ""
+				id: "35014D0B83B74775"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: -0.8d
+		}
+		{
+			dependencies: ["004F6896BCB3B830"]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "1652F0A1BA2D0509"
+			optional: true
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 35"
+				id: "1DEE8615F96E1506"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/frenzied_shade/swift"
+				criterion: ""
+				id: "2F389FF5088D63E9"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: 0.8d
+		}
+		{
+			dependencies: ["004F6896BCB3B830"]
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "32399740C5ADB658"
+			optional: true
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 35"
+				id: "70CEF93681D15DF4"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:contract/frenzied_shade/lone_wolf"
+				criterion: ""
+				id: "4703B3A30AEFEF1E"
+				type: "advancement"
+			}]
+			x: 6.5d
+			y: 2.4d
 		}
 	]
 }

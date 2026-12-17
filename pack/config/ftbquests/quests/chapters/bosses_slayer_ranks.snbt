@@ -1,0 +1,116 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bosses_slayer_ranks"
+	group: "4EC6052336A88AD1"
+	icon: {
+		id: "minecraft:iron_sword"
+	}
+	id: "01F5A0BBBCDC41B7"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			disable_toast: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "2B3943B4081B167A"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "795117B2E57A226C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["2B3943B4081B167A"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "77D9EDED1A9E49AF"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobbledup:slayer/rank1"
+				criterion: ""
+				id: "0713327869D6D7DE"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["77D9EDED1A9E49AF"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "07AA728FF1A1CEE9"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobbledup:slayer/rank2"
+				criterion: ""
+				id: "2EEF97E79620F35F"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["07AA728FF1A1CEE9"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:netherite_axe"
+			}
+			id: "2C9FE842A11C4F20"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobbledup:slayer/rank3"
+				criterion: ""
+				id: "564A1740398916F5"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2C9FE842A11C4F20"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:bow"
+			}
+			id: "49F55790EB0DDE28"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobbledup:slayer/rank4"
+				criterion: ""
+				id: "398A82FB242281D1"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["49F55790EB0DDE28"]
+			disable_toast: true
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
+			id: "05DA2174D63FA0EA"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				advancement: "cobbledup:slayer/rank5"
+				criterion: ""
+				id: "655997B089886360"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+	]
+}
