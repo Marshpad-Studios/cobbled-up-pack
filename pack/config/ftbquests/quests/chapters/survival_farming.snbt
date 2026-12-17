@@ -8,53 +8,15 @@
 		id: "minecraft:wheat"
 	}
 	id: "1826091171E4F887"
-	images: [
-		{
-			height: 2.0d
-			id: "6D15049B51A084EB"
-			image: "cobbledup:textures/quests/title_farming_and_food.png"
-			rotation: 0.0d
-			width: 18.1818d
-			x: 0.0d
-			y: -4.0d
-		}
-		{
-			height: 0.7d
-			id: "4EB64A9E1ECDDCBE"
-			image: "cobbledup:textures/quests/crops.png"
-			rotation: 0.0d
-			width: 1.93844d
-			x: -5.0d
-			y: 0.45d
-		}
-		{
-			height: 0.7d
-			id: "09766EE65E516D5F"
-			image: "cobbledup:textures/quests/animals.png"
-			rotation: 0.0d
-			width: 2.5846099999999996d
-			x: 5.0d
-			y: 0.45d
-		}
-		{
-			height: 0.7d
-			id: "1D470D468390018C"
-			image: "cobbledup:textures/quests/cooking.png"
-			rotation: 0.0d
-			width: 2.5846099999999996d
-			x: -5.0d
-			y: 6.25d
-		}
-		{
-			height: 0.7d
-			id: "7E3537BC2D2D0BAF"
-			image: "cobbledup:textures/quests/fancy_food_label_gold.png"
-			rotation: 0.0d
-			width: 3.55383d
-			x: 5.0d
-			y: 6.25d
-		}
-	]
+	images: [{
+		height: 2.0d
+		id: "6D15049B51A084EB"
+		image: "cobbledup:textures/quests/title_farming_and_food.png"
+		rotation: 0.0d
+		width: 18.1818d
+		x: 0.0d
+		y: -4.0d
+	}]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -80,14 +42,6 @@
 					id: "44D0FC2D6D91BDB7"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Wheat!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "5801F67C69545A4E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -95,8 +49,8 @@
 				item: { count: 1, id: "minecraft:wheat" }
 				type: "item"
 			}]
-			x: -8.25d
-			y: 1.6d
+			x: -5.2d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -120,14 +74,6 @@
 					id: "386C4B7795CF1267"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Carrot!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7CEF06EDF4B73BB2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -135,8 +81,8 @@
 				item: { count: 1, id: "minecraft:carrot" }
 				type: "item"
 			}]
-			x: -6.95d
-			y: 1.6d
+			x: -5.2d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -160,14 +106,6 @@
 					id: "1A2B5F8A3C9D5D7F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Potato!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "4348CECDC31C2672"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -175,8 +113,8 @@
 				item: { count: 1, id: "minecraft:potato" }
 				type: "item"
 			}]
-			x: -5.65d
-			y: 1.6d
+			x: -3.9d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -200,14 +138,6 @@
 					id: "146995FC3895198A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Beetroot!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "6D53B21575B5DF6E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -215,8 +145,8 @@
 				item: { count: 1, id: "minecraft:beetroot" }
 				type: "item"
 			}]
-			x: -4.35d
-			y: 1.6d
+			x: -3.9d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -240,14 +170,6 @@
 					id: "7D28E4DB7D9AF971"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Melon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "6CD065242C7CDAFC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -255,8 +177,8 @@
 				item: { count: 1, id: "minecraft:melon_slice" }
 				type: "item"
 			}]
-			x: -3.05d
-			y: 1.6d
+			x: -2.6d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -280,14 +202,6 @@
 					id: "17CCA075EBEF084C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Pumpkin!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "6F3BAA2AC2451ABD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -295,8 +209,8 @@
 				item: { count: 1, id: "minecraft:pumpkin" }
 				type: "item"
 			}]
-			x: -1.75d
-			y: 1.6d
+			x: -1.3d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -320,14 +234,6 @@
 					id: "7EB2D9ACB88B45F2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Sugar Cane!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "2FDDB7E29E556E5D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -335,8 +241,8 @@
 				item: { count: 1, id: "minecraft:sugar_cane" }
 				type: "item"
 			}]
-			x: -8.25d
-			y: 2.9000000000000004d
+			x: 0.0d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -360,14 +266,6 @@
 					id: "2388012DA507F880"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Cocoa Beans!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "7A705B7E560A526F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -375,8 +273,8 @@
 				item: { count: 1, id: "minecraft:cocoa_beans" }
 				type: "item"
 			}]
-			x: -6.95d
-			y: 2.9000000000000004d
+			x: -2.6d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -400,14 +298,6 @@
 					id: "33F9507B3A03C82A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Sweet Berries!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "68A58F50E9BD4810"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -415,8 +305,8 @@
 				item: { count: 1, id: "minecraft:sweet_berries" }
 				type: "item"
 			}]
-			x: -5.65d
-			y: 2.9000000000000004d
+			x: -5.2d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -440,14 +330,6 @@
 					id: "3470AC4889E5A4AF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Glow Berries!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "23D7F4B96D195D7F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -455,8 +337,8 @@
 				item: { count: 1, id: "minecraft:glow_berries" }
 				type: "item"
 			}]
-			x: -4.35d
-			y: 2.9000000000000004d
+			x: -3.9d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -480,14 +362,6 @@
 					id: "5DB33E65EFD0A490"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Bamboo!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1F380FFAEDDC7857"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -495,8 +369,8 @@
 				item: { count: 1, id: "minecraft:bamboo" }
 				type: "item"
 			}]
-			x: -3.05d
-			y: 2.9000000000000004d
+			x: 1.3d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -520,14 +394,6 @@
 					id: "6C7AFA5D3D8E00A2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Cactus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3B7E941278AC9585"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -535,8 +401,8 @@
 				item: { count: 1, id: "minecraft:cactus" }
 				type: "item"
 			}]
-			x: -1.75d
-			y: 2.9000000000000004d
+			x: 2.6d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -560,14 +426,6 @@
 					id: "773EA5BD7A6E94F6"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Kelp!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "37A88F20955C615D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -575,8 +433,8 @@
 				item: { count: 1, id: "minecraft:kelp" }
 				type: "item"
 			}]
-			x: -7.6d
-			y: 4.2d
+			x: -2.6d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -600,14 +458,6 @@
 					id: "1DDF6ADB92218558"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Nether Wart!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "4775E1386D857ACB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -615,8 +465,8 @@
 				item: { count: 1, id: "minecraft:nether_wart" }
 				type: "item"
 			}]
-			x: -6.3d
-			y: 4.2d
+			x: 3.9d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -640,14 +490,6 @@
 					id: "614C792391FB9F7E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Chorus Fruit!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "5B06547710CCB5B0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -655,8 +497,8 @@
 				item: { count: 1, id: "minecraft:chorus_fruit" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 4.2d
+			x: 5.2d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -680,14 +522,6 @@
 					id: "70722FA415037EB5"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Torchflower!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3351EE81EBE32253"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -695,8 +529,8 @@
 				item: { count: 1, id: "minecraft:torchflower" }
 				type: "item"
 			}]
-			x: -3.7d
-			y: 4.2d
+			x: -5.2d
+			y: 14.0d
 		}
 		{
 			disable_toast: true
@@ -720,14 +554,6 @@
 					id: "47A2C82FA9C95900"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Pitcher Plant!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "29FAAC120A5E4B94"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -735,8 +561,8 @@
 				item: { count: 1, id: "minecraft:pitcher_plant" }
 				type: "item"
 			}]
-			x: -2.4d
-			y: 4.2d
+			x: -3.9d
+			y: 14.0d
 		}
 		{
 			disable_toast: true
@@ -760,14 +586,6 @@
 					id: "3BB3190C9B166116"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Egg!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "38703794F85AFED1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -775,8 +593,8 @@
 				item: { count: 1, id: "minecraft:egg" }
 				type: "item"
 			}]
-			x: 3.05d
-			y: 1.6d
+			x: -5.2d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -800,14 +618,6 @@
 					id: "4E18FF6580638763"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Milk!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "6FFD516B33182C9E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -815,8 +625,8 @@
 				item: { count: 1, id: "minecraft:milk_bucket" }
 				type: "item"
 			}]
-			x: 4.35d
-			y: 1.6d
+			x: -3.9d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -840,14 +650,6 @@
 					id: "1C2CD86DFD052142"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Leather!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "1630251724903895"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -855,8 +657,8 @@
 				item: { count: 1, id: "minecraft:leather" }
 				type: "item"
 			}]
-			x: 5.65d
-			y: 1.6d
+			x: -2.6d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -880,14 +682,6 @@
 					id: "4F0A3BE9AFAD8E8F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Wool!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "6F4B707E5D566E22"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -895,8 +689,8 @@
 				item: { count: 1, id: "minecraft:white_wool" }
 				type: "item"
 			}]
-			x: 6.95d
-			y: 1.6d
+			x: -1.3d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -920,14 +714,6 @@
 					id: "1E22E788F02DD4BE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Feather!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "273E03BDD8BB59B0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -935,8 +721,8 @@
 				item: { count: 1, id: "minecraft:feather" }
 				type: "item"
 			}]
-			x: 3.05d
-			y: 2.9000000000000004d
+			x: 0.0d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -960,14 +746,6 @@
 					id: "57A9D9831EA47BB8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Honey Bottle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "157CDF135AE20438"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -975,8 +753,8 @@
 				item: { count: 1, id: "minecraft:honey_bottle" }
 				type: "item"
 			}]
-			x: 4.35d
-			y: 2.9000000000000004d
+			x: 1.3d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -1000,14 +778,6 @@
 					id: "560552AEC77ED33A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Honeycomb!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "2E5141A152A109D5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1015,8 +785,8 @@
 				item: { count: 1, id: "minecraft:honeycomb" }
 				type: "item"
 			}]
-			x: 5.65d
-			y: 2.9000000000000004d
+			x: 2.6d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -1040,14 +810,6 @@
 					id: "5C6F37C7FADF566B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Armadillo Scute!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "4DB17C8AA4AD59AA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1055,8 +817,8 @@
 				item: { count: 1, id: "minecraft:armadillo_scute" }
 				type: "item"
 			}]
-			x: 6.95d
-			y: 2.9000000000000004d
+			x: 1.3d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -1080,14 +842,6 @@
 					id: "6C731E637D714AD6"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Bread!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5F6B6703C30A79CB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1095,8 +849,8 @@
 				item: { count: 1, id: "minecraft:bread" }
 				type: "item"
 			}]
-			x: -8.25d
-			y: 7.4d
+			x: -2.6d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -1120,14 +874,6 @@
 					id: "1960DD00EB33B78F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Baked Potato!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "4D5EEBF90D21D5BC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1135,8 +881,8 @@
 				item: { count: 1, id: "minecraft:baked_potato" }
 				type: "item"
 			}]
-			x: -6.95d
-			y: 7.4d
+			x: 0.0d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -1160,14 +906,6 @@
 					id: "347F6849BF8C7E4C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Steak!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "52E29E54EAF4948B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1175,8 +913,8 @@
 				item: { count: 1, id: "minecraft:cooked_beef" }
 				type: "item"
 			}]
-			x: -5.65d
-			y: 7.4d
+			x: 2.6d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -1200,14 +938,6 @@
 					id: "77ECC5A006A9BF5A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Cooked Porkchop!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "289236041E37F38F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1215,8 +945,8 @@
 				item: { count: 1, id: "minecraft:cooked_porkchop" }
 				type: "item"
 			}]
-			x: -4.35d
-			y: 7.4d
+			x: 3.9d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -1240,14 +970,6 @@
 					id: "12F34409164A88FF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Cooked Chicken!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7346DC4FFB03C55E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1255,8 +977,8 @@
 				item: { count: 1, id: "minecraft:cooked_chicken" }
 				type: "item"
 			}]
-			x: -3.05d
-			y: 7.4d
+			x: 5.2d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -1280,14 +1002,6 @@
 					id: "7C92BBAEF50C760C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Cooked Mutton!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "25DA7D9D9766E382"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1295,8 +1009,8 @@
 				item: { count: 1, id: "minecraft:cooked_mutton" }
 				type: "item"
 			}]
-			x: -1.75d
-			y: 7.4d
+			x: -5.2d
+			y: 10.5d
 		}
 		{
 			disable_toast: true
@@ -1320,14 +1034,6 @@
 					id: "4001342225DA1796"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Cooked Rabbit!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "2FAFF5C5CBF42CD9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1335,8 +1041,8 @@
 				item: { count: 1, id: "minecraft:cooked_rabbit" }
 				type: "item"
 			}]
-			x: -8.25d
-			y: 8.700000000000001d
+			x: -3.9d
+			y: 10.5d
 		}
 		{
 			disable_toast: true
@@ -1360,14 +1066,6 @@
 					id: "783F71854548062C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Cooked Cod!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "2653B819932AE329"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1375,8 +1073,8 @@
 				item: { count: 1, id: "minecraft:cooked_cod" }
 				type: "item"
 			}]
-			x: -6.95d
-			y: 8.700000000000001d
+			x: -5.2d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -1400,14 +1098,6 @@
 					id: "689C31ADB8C35C17"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Cooked Salmon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "1D913F715B1BFBC9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1415,8 +1105,8 @@
 				item: { count: 1, id: "minecraft:cooked_salmon" }
 				type: "item"
 			}]
-			x: -5.65d
-			y: 8.700000000000001d
+			x: -3.9d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -1440,14 +1130,6 @@
 					id: "54A1D85F786DA9D0"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Dried Kelp!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "74CA6BCE0566EB11"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1455,8 +1137,8 @@
 				item: { count: 1, id: "minecraft:dried_kelp" }
 				type: "item"
 			}]
-			x: -4.35d
-			y: 8.700000000000001d
+			x: -1.3d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -1480,14 +1162,6 @@
 					id: "283B8D1D3E122366"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Mushroom Stew!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "61A239651C0E1706"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1495,8 +1169,8 @@
 				item: { count: 1, id: "minecraft:mushroom_stew" }
 				type: "item"
 			}]
-			x: -3.05d
-			y: 8.700000000000001d
+			x: -2.6d
+			y: 14.0d
 		}
 		{
 			disable_toast: true
@@ -1520,14 +1194,6 @@
 					id: "11E15063E55676A7"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Beetroot Soup!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "70275F8EB3A957AA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1535,8 +1201,8 @@
 				item: { count: 1, id: "minecraft:beetroot_soup" }
 				type: "item"
 			}]
-			x: -1.75d
-			y: 8.700000000000001d
+			x: -1.3d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -1560,14 +1226,6 @@
 					id: "5192E0BD26670B72"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Rabbit Stew!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "32C21111292A9BEF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1575,8 +1233,8 @@
 				item: { count: 1, id: "minecraft:rabbit_stew" }
 				type: "item"
 			}]
-			x: -6.95d
-			y: 10.0d
+			x: -2.6d
+			y: 10.5d
 		}
 		{
 			disable_toast: true
@@ -1600,14 +1258,6 @@
 					id: "565A775110569522"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Cookie!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "1AE94B2CBD6F2E1E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1615,8 +1265,8 @@
 				item: { count: 1, id: "minecraft:cookie" }
 				type: "item"
 			}]
-			x: -5.65d
-			y: 10.0d
+			x: -1.3d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -1640,14 +1290,6 @@
 					id: "1ADC65840B5D8934"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Pumpkin Pie!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "1ACC734A27DD5B51"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1655,8 +1297,8 @@
 				item: { count: 1, id: "minecraft:pumpkin_pie" }
 				type: "item"
 			}]
-			x: -4.35d
-			y: 10.0d
+			x: 1.3d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -1680,14 +1322,6 @@
 					id: "7EF57D14F9010F52"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Cake!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5E970D7F6D5F5C53"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1695,8 +1329,8 @@
 				item: { count: 1, id: "minecraft:cake" }
 				type: "item"
 			}]
-			x: -3.05d
-			y: 10.0d
+			x: 0.0d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -1720,14 +1354,6 @@
 					id: "70D6CAD41CCE0D57"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Golden Carrot!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"55 Gathering XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "72E447AF8788FBB8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1735,8 +1361,8 @@
 				item: { count: 1, id: "minecraft:golden_carrot" }
 				type: "item"
 			}]
-			x: 3.7d
-			y: 7.4d
+			x: 2.6d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -1760,14 +1386,6 @@
 					id: "3B4BFA839A24CA2F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Glistering Melon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"55 Gathering XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "4AFB9744BCB26B79"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1775,8 +1393,8 @@
 				item: { count: 1, id: "minecraft:glistering_melon_slice" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 7.4d
+			x: 3.9d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -1800,14 +1418,6 @@
 					id: "63933D79514B7695"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Golden Apple!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"55 Gathering XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "53B0A6C074F2AC63"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1815,8 +1425,8 @@
 				item: { count: 1, id: "minecraft:golden_apple" }
 				type: "item"
 			}]
-			x: 6.3d
-			y: 7.4d
+			x: 5.2d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -1840,14 +1450,6 @@
 					id: "1FFCD54F3930FBFF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Suspicious Stew!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"55 Gathering XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "448CE9477E1AE399"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1855,8 +1457,8 @@
 				item: { count: 1, id: "minecraft:suspicious_stew" }
 				type: "item"
 			}]
-			x: 3.7d
-			y: 8.700000000000001d
+			x: -1.3d
+			y: 14.0d
 		}
 		{
 			disable_toast: true
@@ -1880,14 +1482,6 @@
 					id: "71D0CCD5ECF4F825"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Honey Block!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"55 Gathering XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "35A95A169D0EF984"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1895,8 +1489,8 @@
 				item: { count: 1, id: "minecraft:honey_block" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 8.700000000000001d
+			x: 3.9d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -1920,14 +1514,6 @@
 					id: "5FAA593C2E93FFAA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Enchanted Golden Apple!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"55 Gathering XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "79515DD560DCF560"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1935,8 +1521,912 @@
 				item: { count: 1, id: "minecraft:enchanted_golden_apple" }
 				type: "item"
 			}]
-			x: 6.3d
-			y: 8.700000000000001d
+			x: -5.2d
+			y: 7.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:hay_block"
+			}
+			id: "43EBE3B4E00BF8D3"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 15"
+					id: "2B9B9B167BE9F93C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "44B250E69FE6824C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 64L
+				id: "67A518F5C2D9BCBC"
+				item: { count: 1, id: "minecraft:wheat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:poke_snack"
+			}
+			id: "39ECD94EA6DE81E6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 15"
+					id: "3518E5E2C9AFE34D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "10E2E7A9CC82C7B2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/cook_poke_snack"
+				criterion: ""
+				id: "4E13FBB76520DE04"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"193BC57E6C312E92"
+				"786FDCFB6E0C1B25"
+				"2751AA575C5B3A99"
+				"782F80807EB0F875"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "480C4760D3ECD516"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "34A041D07576E009"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:hazel/ft_grain_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "0C0A364F7DF9ED94"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "4C3DA9D35C9187B8"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "61996E9357A4E605"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:hazel/ft_grain"
+				criterion: ""
+				id: "47F6D03A21F05D4F"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:carrot"
+			}
+			id: "61652E5ECBACA3BB"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 15"
+					id: "77858D8A2D134A37"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "2152B7EB53807673"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 64L
+				id: "1F435FAA50FE9FDF"
+				item: { count: 1, id: "minecraft:carrot" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"703AE517782901DB"
+				"6B568B27891F47A7"
+				"2DED1340D6180D6F"
+				"2C5E52F466306A67"
+				"66BC2D92EF514F47"
+				"5469D6C5E6ECC4A1"
+				"6C98C8608D8D4B37"
+				"2A15CED69F0F96D1"
+				"202CBB1F71E39431"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:carrot"
+			}
+			id: "5AADE7F629EC105E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "33C9FA6BB332713C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:hazel/ft_veg_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "3D191606A760AD51"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "7D4BAC53B56F3089"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 3.5d
+		}
+		{
+			dependencies: ["33F62140771B196A"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "79585F8CC05396C6"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:hazel/ft_veg"
+				criterion: ""
+				id: "09813915E8502077"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 3.5d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:red_apricorn"
+			}
+			id: "1AC0330E52A09DDD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 15"
+					id: "36B2077A81EEF3C8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "032466C8C475A129"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/harvest_apricorn"
+				criterion: ""
+				id: "7F45458098D2173E"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"415C151C74CDDEB0"
+				"7841EF6A3832A068"
+				"5BB2EEBB710F3D07"
+				"603F6F580C8FE6B8"
+				"5DD5D47B2A9590BC"
+				"21978C181122C5A2"
+				"327BADE7D0977C80"
+				"1A51BC4348E12AC7"
+				"7DF92DC3642CD9EC"
+				"102B7C4114C2FF83"
+				"6E85B5E781B68F8A"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:cake"
+			}
+			id: "72E24C6A374DAAA1"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "3C183C262A5D0E59"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:hazel/ft_sweet_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "274D207BE5834E11"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "2B8255927FB9AACE"
+				type: "advancement"
+			}]
+			x: -2.6d
+			y: 7.0d
+		}
+		{
+			dependencies: ["37CD75DC5F4B3E5F"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "646BD20336B38043"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:hazel/ft_sweet"
+				criterion: ""
+				id: "309B89732CAB26CA"
+				type: "advancement"
+			}]
+			x: -1.3d
+			y: 7.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "64C04F18AEB4B0B4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 15"
+					id: "7738925F196E2830"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "15CA3703ADFF442D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 32L
+				id: "16355041159DF151"
+				item: { count: 1, id: "minecraft:cooked_beef" }
+				type: "item"
+			}]
+			x: -1.3d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"79D89BC4947E85F4"
+				"75345E6E6A28F2A2"
+				"60FC5ABCD38CCC4E"
+				"2E1439D3B6B46790"
+				"13D66A45EB121ACF"
+				"4ACAED21791E25FE"
+				"7CA33D79F36E7EC0"
+				"7DBBB8803ECB76F0"
+				"18AD718B1A4F6452"
+				"17E20E3E37045FDE"
+				"42429CA354492BCF"
+				"6246553D585ACA87"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:egg"
+			}
+			id: "58ACA29EE9B5AD20"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "3C007B84B7D3AF0C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:hazel/ft_barn_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "6F05EED3E3000D23"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "1CC6AED3F2FDAE64"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4D207AC4155AAC90"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:hazel/ft_barn"
+				criterion: ""
+				id: "18B0887B53006E66"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"15E26A7E6A222EAB"
+				"661C73BD4C4B9A51"
+				"2D78FFA9C34BB0DB"
+				"512093F62D3F2EDD"
+				"134339C3986963D1"
+				"162389AE42A9E098"
+				"6A475D38E4471869"
+				"2713C2DDF844090A"
+				"58E4FAC1452CA540"
+				"3C479E3B4EB5FD2E"
+				"351AABCDEC826D68"
+				"1394B4AA821C7E1C"
+				"4587E3915C906264"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:kelp"
+			}
+			id: "567D787CC44A28D3"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "424202CF77CBE97B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:hazel/ft_water_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "221D0F8AFDB81F0C"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "31928B5C50BB1C51"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["4DBE3180F34C0AAC"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7670B8EA34B79B1E"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:hazel/ft_water"
+				criterion: ""
+				id: "796753D44312449C"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 14.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:oran_berry"
+			}
+			id: "01B083FA5D6261C8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 15"
+					id: "412F274FAFE0801E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "4BE1372DE94092EC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/obtain_berry"
+				criterion: ""
+				id: "636B9B536C4BA459"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 16.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:pecha_berry"
+			}
+			id: "15CFB1D0DF1A9EB3"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 15"
+					id: "5947E432D1A84762"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "5BB60C3638C5958C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/obtain_mutated_berry"
+				criterion: ""
+				id: "21872C18C8BD15FC"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 16.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:campfire_pot_red"
+			}
+			id: "0E2AD92A19F66A47"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 15"
+					id: "7DC8C281D58EE939"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "74F1D978150F775A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/place_campfire_pot"
+				criterion: ""
+				id: "7FE5E409357A87D2"
+				type: "advancement"
+			}]
+			x: -2.6d
+			y: 16.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:adamant_mint"
+			}
+			id: "79096DC91F9B056B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 15"
+					id: "6F2DCE05D575CEF2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "5314D549EBAC3BC2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_mint"
+				criterion: ""
+				id: "285837B11CEEEB19"
+				type: "advancement"
+			}]
+			x: -1.3d
+			y: 16.2d
+		}
+		{
+			dependencies: [
+				"6695702CC11AD1C8"
+				"26799BD0703B9E07"
+				"1FCC67895DA62607"
+				"1F5E1A2130548687"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:oran_berry"
+			}
+			id: "584EC99B3DD74BC8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "5031F607DBD30A2D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:hazel/ft_berry_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "1BB81EA566F84C03"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "1DC6C757095315A8"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 16.2d
+		}
+		{
+			dependencies: ["1FE3E6AE29848C5A"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "72F4B424F11E1029"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:hazel/ft_berry"
+				criterion: ""
+				id: "08EFB89317CA60D9"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 16.2d
+		}
+		{
+			dependencies: [
+				"1CE6C76BB52E47DF"
+				"4169B9A9D5CD0741"
+				"5A6AF5C2A589AF67"
+				"1AE6606737BA3632"
+				"28F3F464B711C4FB"
+				"12F5E822A87AEC0A"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:golden_hoe"
+			}
+			id: "0C9B21AE489848BD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 50"
+					id: "5421E0FF661CEFA6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:hazel/farm_mastery_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "000E8BDD13A7E0B6"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "6A2352586332224D"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 18.7d
+		}
+		{
+			dependencies: ["5636E5DADAA75685"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "105292DAEB906B6A"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:hazel/farm_mastery"
+				criterion: ""
+				id: "6B082BEAABB556C9"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 18.7d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:hay_block"
+			}
+			id: "2509CAC008A8FE5D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 15"
+					id: "10B7465251FF51F0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 10"
+					id: "29293FA1B2EDA0CE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "2AD37D04A2F3B790"
+				item: { count: 1, id: "minecraft:wheat" }
+				type: "item"
+			}]
+			x: -5.2d
+			y: 20.7d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:baked_potato"
+			}
+			id: "307D16FFDD61A5DF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 15"
+					id: "7A9C6BB685B61726"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 10"
+					id: "1A940AB9B0E7C9E1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "7FC05FE26B860895"
+				item: { count: 1, id: "minecraft:baked_potato" }
+				type: "item"
+			}]
+			x: -3.9d
+			y: 20.7d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:red_apricorn"
+			}
+			id: "4C615BB3034607BD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 20"
+					id: "4B0077DF3B91DB62"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:gathering 10"
+					id: "5B14211BC632D009"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "3989CBAAC4978624"
+				item: { count: 1, id: "cobblemon:red_apricorn" }
+				type: "item"
+			}]
+			x: -2.6d
+			y: 20.7d
 		}
 	]
 }

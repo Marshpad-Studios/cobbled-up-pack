@@ -8,44 +8,15 @@
 		id: "minecraft:zombie_head"
 	}
 	id: "187D4BFDD8C92F64"
-	images: [
-		{
-			height: 2.0d
-			id: "06461380E4FBE078"
-			image: "cobbledup:textures/quests/title_monster_hunting.png"
-			rotation: 0.0d
-			width: 17.091d
-			x: 0.0d
-			y: -4.0d
-		}
-		{
-			height: 0.7d
-			id: "7D0ECB311E79360A"
-			image: "cobbledup:textures/quests/mastery_label_gold.png"
-			rotation: 0.0d
-			width: 2.5846099999999996d
-			x: -9.6d
-			y: 0.6d
-		}
-		{
-			height: 0.7d
-			id: "53F9BAFBA08C985D"
-			image: "cobbledup:textures/quests/overworld.png"
-			rotation: 0.0d
-			width: 3.2307799999999998d
-			x: 0.0d
-			y: 0.5d
-		}
-		{
-			height: 0.7d
-			id: "3A444D500D7C80CD"
-			image: "cobbledup:textures/quests/nether_and_end.png"
-			rotation: 0.0d
-			width: 4.84617d
-			x: 0.0d
-			y: 14.499999999999998d
-		}
-	]
+	images: [{
+		height: 2.0d
+		id: "06461380E4FBE078"
+		image: "cobbledup:textures/quests/title_monster_hunting.png"
+		rotation: 0.0d
+		width: 17.091d
+		x: 0.0d
+		y: -4.0d
+	}]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -91,14 +62,6 @@
 					id: "6E13FC211DAC3F4D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, reaching Combat Mastery I!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Combat Mastery I feat plus 2 Combat skill points\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "1BC94955C02004C0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.1d
@@ -106,8 +69,8 @@
 				id: "1B38ED72C6F28AAD"
 				type: "checkmark"
 			}]
-			x: -9.6d
-			y: 6.4d
+			x: -5.2d
+			y: 36.2d
 		}
 		{
 			dependencies: [
@@ -152,14 +115,6 @@
 					id: "4ECE6B26AB79AC26"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work reaching Combat Mastery II!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Combat Mastery II feat plus 2 Combat skill points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "77DA44DA2147FD07"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.1d
@@ -167,8 +122,8 @@
 				id: "1737BE7C68719934"
 				type: "checkmark"
 			}]
-			x: -9.6d
-			y: 5.2d
+			x: -3.9d
+			y: 36.2d
 		}
 		{
 			dependencies: [
@@ -213,14 +168,6 @@
 					id: "6465CCD68A59FFDA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work reaching Combat Mastery III!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Combat Mastery III feat plus 2 Combat skill points\", \"color\": \"aqua\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "558CF8C0AEC51C56"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.1d
@@ -228,8 +175,8 @@
 				id: "1351B7FD50F34215"
 				type: "checkmark"
 			}]
-			x: -9.6d
-			y: 4.0d
+			x: -2.6d
+			y: 36.2d
 		}
 		{
 			dependencies: [
@@ -274,14 +221,6 @@
 					id: "1C26A6C362BD524F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done reaching Combat Mastery IV!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Combat Mastery IV feat plus 2 Combat skill points\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "241C1CDC3A9E0A9D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.1d
@@ -289,8 +228,8 @@
 				id: "2D2FDA35C848C67A"
 				type: "checkmark"
 			}]
-			x: -9.6d
-			y: 2.8000000000000007d
+			x: -1.3d
+			y: 36.2d
 		}
 		{
 			dependencies: [
@@ -335,14 +274,6 @@
 					id: "7C434AFAA8F6C4F1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work reaching Combat Mastery V!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Combat Mastery V feat plus 2 Combat skill points\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "29D7A1C75DD3F100"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.1d
@@ -350,8 +281,8 @@
 				id: "50E7BFB205129703"
 				type: "checkmark"
 			}]
-			x: -9.6d
-			y: 1.6000000000000005d
+			x: 0.0d
+			y: 36.2d
 		}
 		{
 			disable_toast: true
@@ -376,14 +307,6 @@
 					id: "40D82477BE426293"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 50 more Zombies!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "4F13DDF902D2EEE2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -392,8 +315,8 @@
 				type: "kill"
 				value: 50L
 			}]
-			x: -7.25d
-			y: 6.4d
+			x: -5.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["26CB0323A69F3900"]
@@ -420,14 +343,6 @@
 					id: "2239B5B8E4352BDB"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 200 more Zombies!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "77353F40A2246859"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -436,8 +351,8 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: -7.25d
-			y: 5.25d
+			x: -3.9d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1D35BA9D061F2C29"]
@@ -464,14 +379,6 @@
 					id: "3D61D00528AC2419"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 750 more Zombies!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "2F23B8609576F4E6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -480,8 +387,8 @@
 				type: "kill"
 				value: 750L
 			}]
-			x: -7.25d
-			y: 4.1000000000000005d
+			x: -2.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["14ED5088089D8D3E"]
@@ -508,14 +415,6 @@
 					id: "34A067A0A94C0937"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 1,500 more Zombies!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "17D30B1E76CBDEBD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -524,8 +423,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: -7.25d
-			y: 2.9500000000000006d
+			x: -1.3d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5355818227F1687D"]
@@ -552,14 +451,6 @@
 					id: "3F41AF912FCEA166"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 2,500 more Zombies!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "411310A1A24A4D65"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -569,8 +460,8 @@
 				type: "kill"
 				value: 2500L
 			}]
-			x: -7.25d
-			y: 1.8000000000000007d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -595,14 +486,6 @@
 					id: "7821759C9346128B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 20 more Husks!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "22609F0849B075E6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -611,8 +494,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -5.8d
-			y: 6.4d
+			x: 1.3d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4365179668F244E1"]
@@ -639,14 +522,6 @@
 					id: "796EDF8EF93C9EFE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 80 more Husks!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "11F13F2EC549E153"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -655,8 +530,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: -5.8d
-			y: 5.25d
+			x: 2.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["20114EE7AA9DE8C4"]
@@ -683,14 +558,6 @@
 					id: "2BE352D4073A94FA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 300 more Husks!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1CBFD0921E21C05E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -699,8 +566,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: -5.8d
-			y: 4.1000000000000005d
+			x: 3.9d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5A3EE1DF6EA84469"]
@@ -727,14 +594,6 @@
 					id: "7D0031B5C24B1EED"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 600 more Husks!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "448A5DA938F704A4"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -743,8 +602,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -5.8d
-			y: 2.9500000000000006d
+			x: 5.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4A92BF8C275B677D"]
@@ -771,14 +630,6 @@
 					id: "1C077EC8C7B5755B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 1,500 more Husks!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "5AB53692DBF185AF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -788,8 +639,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: -5.8d
-			y: 1.8000000000000007d
+			x: -5.2d
+			y: 1.3d
 		}
 		{
 			disable_toast: true
@@ -814,14 +665,6 @@
 					id: "7C9E64E0606AD3B8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 20 more Drowned!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "356C1EEBD27B3FC5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -830,8 +673,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -4.35d
-			y: 6.4d
+			x: -3.9d
+			y: 1.3d
 		}
 		{
 			dependencies: ["3007BAB835CEC149"]
@@ -858,14 +701,6 @@
 					id: "1A86C41283554885"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 80 more Drowned!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1C1B5A8564688160"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -874,8 +709,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: -4.35d
-			y: 5.25d
+			x: -2.6d
+			y: 1.3d
 		}
 		{
 			dependencies: ["253FCD447B98518E"]
@@ -902,14 +737,6 @@
 					id: "29F58182F8CA29BF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 300 more Drowned!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "138950F4ECB76CFA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -918,8 +745,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: -4.35d
-			y: 4.1000000000000005d
+			x: -1.3d
+			y: 1.3d
 		}
 		{
 			dependencies: ["2BB83CA5EB59C62D"]
@@ -946,14 +773,6 @@
 					id: "536830FF634D5B5B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 600 more Drowned!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "1D2B72BB6AE087D3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -962,8 +781,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -4.35d
-			y: 2.9500000000000006d
+			x: 0.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["4DBF044B52852BB8"]
@@ -990,14 +809,6 @@
 					id: "6AEBF71A86238420"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 1,500 more Drowned!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "29AD1E38AB11D7AB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -1007,8 +818,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: -4.35d
-			y: 1.8000000000000007d
+			x: 1.3d
+			y: 1.3d
 		}
 		{
 			disable_toast: true
@@ -1033,14 +844,6 @@
 					id: "658D23ECCC89B65D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 20 more Zombie Villagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "4E14A419CE178AB2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1049,8 +852,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -2.9d
-			y: 6.4d
+			x: 2.6d
+			y: 1.3d
 		}
 		{
 			dependencies: ["707810DFDC1CD5C9"]
@@ -1077,14 +880,6 @@
 					id: "373F307264FD6236"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 80 more Zombie Villagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7B4EF3DC81615687"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1093,8 +888,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: -2.9d
-			y: 5.25d
+			x: 3.9d
+			y: 1.3d
 		}
 		{
 			dependencies: ["6BB64F7922E088C1"]
@@ -1121,14 +916,6 @@
 					id: "6079845C93932433"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 300 more Zombie Villagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "671DF6BCB381A0E6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1137,8 +924,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: -2.9d
-			y: 4.1000000000000005d
+			x: 5.2d
+			y: 1.3d
 		}
 		{
 			dependencies: ["51359F2AD09F199C"]
@@ -1165,14 +952,6 @@
 					id: "79C544F112595244"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 600 more Zombie Villagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "112DBFFE89562B02"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1181,8 +960,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -2.9d
-			y: 2.9500000000000006d
+			x: -5.2d
+			y: 2.6d
 		}
 		{
 			dependencies: ["1268785CE5FC51BF"]
@@ -1209,14 +988,6 @@
 					id: "4E238C6EE24093EE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 1,500 more Zombie Villagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "22F9A4403494A60A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -1226,8 +997,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: -2.9d
-			y: 1.8000000000000007d
+			x: -3.9d
+			y: 2.6d
 		}
 		{
 			disable_toast: true
@@ -1252,14 +1023,6 @@
 					id: "270A99DCF0A56B8F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 50 more Skeletons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "66FA69F5883DCFBD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1268,8 +1031,8 @@
 				type: "kill"
 				value: 50L
 			}]
-			x: -1.45d
-			y: 6.4d
+			x: -2.6d
+			y: 2.6d
 		}
 		{
 			dependencies: ["60FB214A38AD0F65"]
@@ -1296,14 +1059,6 @@
 					id: "623E0EE4CBA7901B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 200 more Skeletons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "1095F5A315B27EA5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1312,8 +1067,8 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: -1.45d
-			y: 5.25d
+			x: -1.3d
+			y: 2.6d
 		}
 		{
 			dependencies: ["5E63A80BA323C99F"]
@@ -1340,14 +1095,6 @@
 					id: "74DD6000A93BFA13"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 750 more Skeletons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "27AAF87D45262144"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1356,8 +1103,8 @@
 				type: "kill"
 				value: 750L
 			}]
-			x: -1.45d
-			y: 4.1000000000000005d
+			x: 0.0d
+			y: 2.6d
 		}
 		{
 			dependencies: ["2CE163C7E18A6B87"]
@@ -1384,14 +1131,6 @@
 					id: "142FD6640DE1F4C2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 1,500 more Skeletons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "109906BA5B388E61"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1400,8 +1139,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: -1.45d
-			y: 2.9500000000000006d
+			x: 1.3d
+			y: 2.6d
 		}
 		{
 			dependencies: ["1061BB332DD71D57"]
@@ -1428,14 +1167,6 @@
 					id: "7585FDC3B7001A39"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 2,500 more Skeletons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1CD67943F1ADF6F8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -1445,8 +1176,8 @@
 				type: "kill"
 				value: 2500L
 			}]
-			x: -1.45d
-			y: 1.8000000000000007d
+			x: 2.6d
+			y: 2.6d
 		}
 		{
 			disable_toast: true
@@ -1471,14 +1202,6 @@
 					id: "30322E449F36B021"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 20 more Strays!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "72205952CA2A18A3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1487,8 +1210,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: 0.0d
-			y: 6.4d
+			x: 3.9d
+			y: 2.6d
 		}
 		{
 			dependencies: ["28C1D432EBA60539"]
@@ -1515,14 +1238,6 @@
 					id: "39F872A0256C14E8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 80 more Strays!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "5626AEBBC5BE8E74"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1531,8 +1246,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: 0.0d
-			y: 5.25d
+			x: 5.2d
+			y: 2.6d
 		}
 		{
 			dependencies: ["49737F3D1B19A878"]
@@ -1559,14 +1274,6 @@
 					id: "33C656F6606F0621"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 300 more Strays!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "5B7815C836F21D1A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1575,8 +1282,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: 0.0d
-			y: 4.1000000000000005d
+			x: -5.2d
+			y: 3.9d
 		}
 		{
 			dependencies: ["19EE24A220B74A34"]
@@ -1603,14 +1310,6 @@
 					id: "10E69B32F880FAC6"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 600 more Strays!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "2A6D749C196C3AA8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1619,8 +1318,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 0.0d
-			y: 2.9500000000000006d
+			x: -3.9d
+			y: 3.9d
 		}
 		{
 			dependencies: ["7627F37340083B86"]
@@ -1647,14 +1346,6 @@
 					id: "6AF1EB5EE2D700E8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 1,500 more Strays!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "33D3D0A4619A6FEA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -1664,8 +1355,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: 0.0d
-			y: 1.8000000000000007d
+			x: -2.6d
+			y: 3.9d
 		}
 		{
 			disable_toast: true
@@ -1690,14 +1381,6 @@
 					id: "2B1A5C8984B822D9"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 10 more Bogged!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "77BEF2E36D6B5B7F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1706,8 +1389,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 1.45d
-			y: 6.4d
+			x: -1.3d
+			y: 3.9d
 		}
 		{
 			dependencies: ["2DFAB75A18A312B3"]
@@ -1734,14 +1417,6 @@
 					id: "5C30C5614BCCA245"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 40 more Bogged!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1C925A549EA95578"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1750,8 +1425,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: 1.45d
-			y: 5.25d
+			x: 0.0d
+			y: 3.9d
 		}
 		{
 			dependencies: ["5416004805074344"]
@@ -1778,14 +1453,6 @@
 					id: "2BD7588C2B047931"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 100 more Bogged!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "43E9D93C49811E0D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1794,8 +1461,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 1.45d
-			y: 4.1000000000000005d
+			x: 1.3d
+			y: 3.9d
 		}
 		{
 			dependencies: ["5754F5D344D56F4B"]
@@ -1822,14 +1489,6 @@
 					id: "7E4111A2661C8FE9"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 250 more Bogged!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "114F37849F9D6E55"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1838,8 +1497,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: 1.45d
-			y: 2.9500000000000006d
+			x: 2.6d
+			y: 3.9d
 		}
 		{
 			dependencies: ["24A73AC991928AFC"]
@@ -1866,14 +1525,6 @@
 					id: "7F1E5A946F790E23"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 600 more Bogged!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "5484F179085F4C48"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -1883,8 +1534,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 1.45d
-			y: 1.8000000000000007d
+			x: 3.9d
+			y: 3.9d
 		}
 		{
 			disable_toast: true
@@ -1909,14 +1560,6 @@
 					id: "5A89784A62E48833"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 50 more Creepers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "4A1F7C25991FB8A6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1925,8 +1568,8 @@
 				type: "kill"
 				value: 50L
 			}]
-			x: 2.9d
-			y: 6.4d
+			x: -5.2d
+			y: 7.4d
 		}
 		{
 			dependencies: ["7F68F349762DF6F4"]
@@ -1953,14 +1596,6 @@
 					id: "591E9F35A783F630"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 200 more Creepers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "393F24E5CAA4E82B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1969,8 +1604,8 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: 2.9d
-			y: 5.25d
+			x: -3.9d
+			y: 7.4d
 		}
 		{
 			dependencies: ["22774C89787F42B0"]
@@ -1997,14 +1632,6 @@
 					id: "4BD0D2073CEA54F7"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 750 more Creepers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "6A8960E2C9398D77"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2013,8 +1640,8 @@
 				type: "kill"
 				value: 750L
 			}]
-			x: 2.9d
-			y: 4.1000000000000005d
+			x: -2.6d
+			y: 7.4d
 		}
 		{
 			dependencies: ["229C29EB1C29E928"]
@@ -2041,14 +1668,6 @@
 					id: "55431E707D365A38"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 1,500 more Creepers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "6C24393FE0E0EBC6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2057,8 +1676,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: 2.9d
-			y: 2.9500000000000006d
+			x: -1.3d
+			y: 7.4d
 		}
 		{
 			dependencies: ["4D60458C2F03BC9B"]
@@ -2085,14 +1704,6 @@
 					id: "15FF679AA45B18E3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 2,500 more Creepers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "3EEA361F406CC021"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -2102,8 +1713,8 @@
 				type: "kill"
 				value: 2500L
 			}]
-			x: 2.9d
-			y: 1.8000000000000007d
+			x: 0.0d
+			y: 7.4d
 		}
 		{
 			disable_toast: true
@@ -2128,14 +1739,6 @@
 					id: "2D3FF08C41F51AFF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 50 more Spiders!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "104013961D6E3CEF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2144,8 +1747,8 @@
 				type: "kill"
 				value: 50L
 			}]
-			x: 4.35d
-			y: 6.4d
+			x: 1.3d
+			y: 7.4d
 		}
 		{
 			dependencies: ["6C01B036E1059F95"]
@@ -2172,14 +1775,6 @@
 					id: "64896DF9A50CE22E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 200 more Spiders!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "4DD5512B8883BF84"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2188,8 +1783,8 @@
 				type: "kill"
 				value: 200L
 			}]
-			x: 4.35d
-			y: 5.25d
+			x: 2.6d
+			y: 7.4d
 		}
 		{
 			dependencies: ["1B39B6B6E78B0892"]
@@ -2216,14 +1811,6 @@
 					id: "70F9B3DB7DFB39C6"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 750 more Spiders!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "48EE1BEB232ED28C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2232,8 +1819,8 @@
 				type: "kill"
 				value: 750L
 			}]
-			x: 4.35d
-			y: 4.1000000000000005d
+			x: 3.9d
+			y: 7.4d
 		}
 		{
 			dependencies: ["1C3C661992A292BB"]
@@ -2260,14 +1847,6 @@
 					id: "22463B6116CCB2A2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 1,500 more Spiders!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "3E1DF49A59CA4332"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2276,8 +1855,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: 4.35d
-			y: 2.9500000000000006d
+			x: 5.2d
+			y: 7.4d
 		}
 		{
 			dependencies: ["594D6403CB98A102"]
@@ -2304,14 +1883,6 @@
 					id: "6136F386174D739E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 2,500 more Spiders!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "754F81BA31DD2365"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -2321,8 +1892,8 @@
 				type: "kill"
 				value: 2500L
 			}]
-			x: 4.35d
-			y: 1.8000000000000007d
+			x: -5.2d
+			y: 8.7d
 		}
 		{
 			disable_toast: true
@@ -2347,14 +1918,6 @@
 					id: "1067774450E1F1FE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 20 more Cave Spiders!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "20C86B83574B91C8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2363,8 +1926,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: 5.8d
-			y: 6.4d
+			x: -3.9d
+			y: 8.7d
 		}
 		{
 			dependencies: ["1A3186F27A8B3A35"]
@@ -2391,14 +1954,6 @@
 					id: "6D0C2B8130079CD2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 80 more Cave Spiders!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "5F5CC1077342397C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2407,8 +1962,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: 5.8d
-			y: 5.25d
+			x: -2.6d
+			y: 8.7d
 		}
 		{
 			dependencies: ["26F6A3F28B281E9E"]
@@ -2435,14 +1990,6 @@
 					id: "4E1B9BBD0BBB30ED"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 300 more Cave Spiders!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "171ED23B1AB44503"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2451,8 +1998,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: 5.8d
-			y: 4.1000000000000005d
+			x: -1.3d
+			y: 8.7d
 		}
 		{
 			dependencies: ["4D6B93C225DFDC6A"]
@@ -2479,14 +2026,6 @@
 					id: "215387F02B6F099E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 600 more Cave Spiders!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "395E61604F45248D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2495,8 +2034,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 5.8d
-			y: 2.9500000000000006d
+			x: 0.0d
+			y: 8.7d
 		}
 		{
 			dependencies: ["3AD53A384ED8C773"]
@@ -2523,14 +2062,6 @@
 					id: "16FBD654A203CCBA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 1,500 more Cave Spiders!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "16D06EC8D2ABC0BB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -2540,8 +2071,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: 5.8d
-			y: 1.8000000000000007d
+			x: 1.3d
+			y: 8.7d
 		}
 		{
 			disable_toast: true
@@ -2566,14 +2097,6 @@
 					id: "3FD24294C58BC127"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 20 more Endermen!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "677258728C0AAF30"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2582,8 +2105,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: 7.25d
-			y: 6.4d
+			x: -5.2d
+			y: 12.2d
 		}
 		{
 			dependencies: ["682C4E6584FD2DF3"]
@@ -2610,14 +2133,6 @@
 					id: "556DA380065AFFFA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 80 more Endermen!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "7E063A04663163E1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2626,8 +2141,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: 7.25d
-			y: 5.25d
+			x: -3.9d
+			y: 12.2d
 		}
 		{
 			dependencies: ["6437B90EE3FC5D7D"]
@@ -2654,14 +2169,6 @@
 					id: "5EFD985AE631C536"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 300 more Endermen!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "1A72F0C9C9755E64"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2670,8 +2177,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: 7.25d
-			y: 4.1000000000000005d
+			x: -2.6d
+			y: 12.2d
 		}
 		{
 			dependencies: ["2C82801BFA150987"]
@@ -2698,14 +2205,6 @@
 					id: "2A05D1BE448E5F70"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 600 more Endermen!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "4D85526D71F6236A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2714,8 +2213,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 7.25d
-			y: 2.9500000000000006d
+			x: -1.3d
+			y: 12.2d
 		}
 		{
 			dependencies: ["6C10E8C60561C749"]
@@ -2742,14 +2241,6 @@
 					id: "6FEF4FAF7B23EF80"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 1,500 more Endermen!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "645399D71B70096B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -2759,8 +2250,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: 7.25d
-			y: 1.8000000000000007d
+			x: 0.0d
+			y: 12.2d
 		}
 		{
 			disable_toast: true
@@ -2785,14 +2276,6 @@
 					id: "40720BC43889371D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 10 more Witches!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "54459E7A4A9189E9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2801,8 +2284,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: -7.25d
-			y: 13.4d
+			x: 1.3d
+			y: 12.2d
 		}
 		{
 			dependencies: ["2D03EB68AE53EE39"]
@@ -2829,14 +2312,6 @@
 					id: "198C8257C9755969"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 40 more Witches!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7607E9B849DBE01B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2845,8 +2320,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: -7.25d
-			y: 12.25d
+			x: 2.6d
+			y: 12.2d
 		}
 		{
 			dependencies: ["3FDE0D52D6E98881"]
@@ -2873,14 +2348,6 @@
 					id: "72C9789222F63DC2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 100 more Witches!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "685120E979E9EEE4"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2889,8 +2356,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: -7.25d
-			y: 11.100000000000001d
+			x: 3.9d
+			y: 12.2d
 		}
 		{
 			dependencies: ["16882735DE4D57BB"]
@@ -2917,14 +2384,6 @@
 					id: "73B0FC028556AEF3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 250 more Witches!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "318CF7DC6C8C3330"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2933,8 +2392,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: -7.25d
-			y: 9.950000000000001d
+			x: 5.2d
+			y: 12.2d
 		}
 		{
 			dependencies: ["3F04D37CAFFDCBE7"]
@@ -2961,14 +2420,6 @@
 					id: "7ADA1BC8E097A9B8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 600 more Witches!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "57E3891B680107E0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -2978,8 +2429,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -7.25d
-			y: 8.8d
+			x: -5.2d
+			y: 13.5d
 		}
 		{
 			disable_toast: true
@@ -3004,14 +2455,6 @@
 					id: "57F5318F072F0880"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 20 more Slimes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "4FC06D6C23256175"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3020,8 +2463,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -5.8d
-			y: 13.4d
+			x: -2.6d
+			y: 10.0d
 		}
 		{
 			dependencies: ["3FCFD4661FA63202"]
@@ -3048,14 +2491,6 @@
 					id: "5543674884F6771E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 80 more Slimes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "437B2C0CE159E09E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3064,8 +2499,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: -5.8d
-			y: 12.25d
+			x: -1.3d
+			y: 10.0d
 		}
 		{
 			dependencies: ["4BB977AA43B02591"]
@@ -3092,14 +2527,6 @@
 					id: "20A8B7C94ABEC5CE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 300 more Slimes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "7DB90C3676F8D849"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3108,8 +2535,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: -5.8d
-			y: 11.100000000000001d
+			x: 0.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["467ABC9E77B36F7D"]
@@ -3136,14 +2563,6 @@
 					id: "49FE5716F6E8F32E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 600 more Slimes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "40595121A7748EC7"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3152,8 +2571,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -5.8d
-			y: 9.950000000000001d
+			x: 1.3d
+			y: 10.0d
 		}
 		{
 			dependencies: ["421F36285808E55F"]
@@ -3180,14 +2599,6 @@
 					id: "16DEE4995AC8719F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 1,500 more Slimes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "13A2AF0D064C5D2C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -3197,8 +2608,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: -5.8d
-			y: 8.8d
+			x: 2.6d
+			y: 10.0d
 		}
 		{
 			disable_toast: true
@@ -3223,14 +2634,6 @@
 					id: "43600B115A6337F8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 20 more Phantoms!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "3213187DF3BBF5CD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3239,8 +2642,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -4.35d
-			y: 13.4d
+			x: -3.9d
+			y: 13.5d
 		}
 		{
 			dependencies: ["162E84DD7DE26970"]
@@ -3267,14 +2670,6 @@
 					id: "6134260A3AF3506B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 80 more Phantoms!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3946E2166733E8FC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3283,8 +2678,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: -4.35d
-			y: 12.25d
+			x: -2.6d
+			y: 13.5d
 		}
 		{
 			dependencies: ["71B4DE4CC8C1E2EC"]
@@ -3311,14 +2706,6 @@
 					id: "697715181274FF4A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 300 more Phantoms!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "6ACFC76B1DA4E706"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3327,8 +2714,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: -4.35d
-			y: 11.100000000000001d
+			x: -1.3d
+			y: 13.5d
 		}
 		{
 			dependencies: ["200AC42C7025B75C"]
@@ -3355,14 +2742,6 @@
 					id: "1B9D3E455CAC2ADF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 600 more Phantoms!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "4CD297ADD72AE36D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3371,8 +2750,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -4.35d
-			y: 9.950000000000001d
+			x: 0.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["74C72103A029049C"]
@@ -3399,14 +2778,6 @@
 					id: "7E5A89A9654549CC"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 1,500 more Phantoms!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "5EDC6B66180E5936"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -3416,8 +2787,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: -4.35d
-			y: 8.8d
+			x: 1.3d
+			y: 13.5d
 		}
 		{
 			disable_toast: true
@@ -3442,14 +2813,6 @@
 					id: "5B288B396AD92AD5"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 10 more Silverfish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "170F8520A1317D32"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3458,8 +2821,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: -2.9d
-			y: 13.4d
+			x: 2.6d
+			y: 8.7d
 		}
 		{
 			dependencies: ["3ED190EE0F63455D"]
@@ -3486,14 +2849,6 @@
 					id: "5442A4888472AE87"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 40 more Silverfish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "4EC6343CBC233765"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3502,8 +2857,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: -2.9d
-			y: 12.25d
+			x: 3.9d
+			y: 8.7d
 		}
 		{
 			dependencies: ["51D56490B7ABE869"]
@@ -3530,14 +2885,6 @@
 					id: "45DEDFC5A6BACEDD"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 100 more Silverfish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7C4F23DCB78F00E8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3546,8 +2893,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: -2.9d
-			y: 11.100000000000001d
+			x: 5.2d
+			y: 8.7d
 		}
 		{
 			dependencies: ["110C7026E34F0BE4"]
@@ -3574,14 +2921,6 @@
 					id: "6A7C7A9E1EF7CF1C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 250 more Silverfish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "330D0F69394C2B33"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3590,8 +2929,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: -2.9d
-			y: 9.950000000000001d
+			x: -5.2d
+			y: 10.0d
 		}
 		{
 			dependencies: ["70DBE99F79C96A1E"]
@@ -3618,14 +2957,6 @@
 					id: "1B05BCC16DD8EEAB"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 600 more Silverfish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "1E09C1902ED8A176"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -3635,8 +2966,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -2.9d
-			y: 8.8d
+			x: -3.9d
+			y: 10.0d
 		}
 		{
 			disable_toast: true
@@ -3661,14 +2992,6 @@
 					id: "430C14F80F53D83F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 10 more Pillagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "2705556738931E51"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3677,8 +3000,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: -1.45d
-			y: 13.4d
+			x: -5.2d
+			y: 15.7d
 		}
 		{
 			dependencies: ["368D7B292F99E3F2"]
@@ -3705,14 +3028,6 @@
 					id: "75E25CF114663822"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 40 more Pillagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "22BE1DAAF6AFED5D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3721,8 +3036,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: -1.45d
-			y: 12.25d
+			x: -3.9d
+			y: 15.7d
 		}
 		{
 			dependencies: ["49492EEF08EC794D"]
@@ -3749,14 +3064,6 @@
 					id: "5DF56E68807839BE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 100 more Pillagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "391A6CC22C048F5E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3765,8 +3072,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: -1.45d
-			y: 11.100000000000001d
+			x: -2.6d
+			y: 15.7d
 		}
 		{
 			dependencies: ["5D3D45063B44B028"]
@@ -3793,14 +3100,6 @@
 					id: "1A1C0CA2DDEFAE57"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 250 more Pillagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "642C6FB2F024A2E3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3809,8 +3108,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: -1.45d
-			y: 9.950000000000001d
+			x: -1.3d
+			y: 15.7d
 		}
 		{
 			dependencies: ["73EFC29A98EBA98D"]
@@ -3837,14 +3136,6 @@
 					id: "6FDE98304422118F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 600 more Pillagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "620AF19FB735885E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -3854,8 +3145,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -1.45d
-			y: 8.8d
+			x: 0.0d
+			y: 15.7d
 		}
 		{
 			disable_toast: true
@@ -3880,14 +3171,6 @@
 					id: "59874B8BD86DC1FD"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 10 more Vindicators!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "15D3DFB21778E7AD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3896,8 +3179,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 0.0d
-			y: 13.4d
+			x: 1.3d
+			y: 15.7d
 		}
 		{
 			dependencies: ["21E4E934EA03B5BC"]
@@ -3924,14 +3207,6 @@
 					id: "19BF6BEB9EDCD14F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 40 more Vindicators!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "591270318B07AC01"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3940,8 +3215,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: 0.0d
-			y: 12.25d
+			x: 2.6d
+			y: 15.7d
 		}
 		{
 			dependencies: ["5C8E37465545D235"]
@@ -3968,14 +3243,6 @@
 					id: "66BBD9B0DD3D5A95"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 100 more Vindicators!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "4345EC09B0F9792F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3984,8 +3251,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 0.0d
-			y: 11.100000000000001d
+			x: 3.9d
+			y: 15.7d
 		}
 		{
 			dependencies: ["578C137ABDD1FACE"]
@@ -4012,14 +3279,6 @@
 					id: "631C2D1CF3236948"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 250 more Vindicators!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "4738CDFBDA65EB91"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4028,8 +3287,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: 0.0d
-			y: 9.950000000000001d
+			x: 5.2d
+			y: 15.7d
 		}
 		{
 			dependencies: ["5EDCDB446EEDDB5A"]
@@ -4056,14 +3315,6 @@
 					id: "18A601647B3E32CA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 600 more Vindicators!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "138D0F97B9442668"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -4073,8 +3324,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 0.0d
-			y: 8.8d
+			x: -5.2d
+			y: 17.0d
 		}
 		{
 			disable_toast: true
@@ -4099,14 +3350,6 @@
 					id: "46C38B5DBFCA3B35"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 3 more Evokers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "46BDD06352C602ED"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4115,8 +3358,8 @@
 				type: "kill"
 				value: 3L
 			}]
-			x: 1.45d
-			y: 13.4d
+			x: -3.9d
+			y: 17.0d
 		}
 		{
 			dependencies: ["58D5FC91DC71527D"]
@@ -4143,14 +3386,6 @@
 					id: "16F670CF8DDA5813"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 7 more Evokers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "262E254B1A33EF14"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4159,8 +3394,8 @@
 				type: "kill"
 				value: 7L
 			}]
-			x: 1.45d
-			y: 12.25d
+			x: -2.6d
+			y: 17.0d
 		}
 		{
 			dependencies: ["5C0C0F71916DCAB9"]
@@ -4187,14 +3422,6 @@
 					id: "6EF8274DC6482643"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 20 more Evokers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "4408199DCABD4410"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4203,8 +3430,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: 1.45d
-			y: 11.100000000000001d
+			x: -1.3d
+			y: 17.0d
 		}
 		{
 			dependencies: ["22E975246F63DFBA"]
@@ -4231,14 +3458,6 @@
 					id: "2482AFC6993135B2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 45 more Evokers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "2F26F5B505890B52"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4247,8 +3466,8 @@
 				type: "kill"
 				value: 45L
 			}]
-			x: 1.45d
-			y: 9.950000000000001d
+			x: 0.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["7A5E3B801E37DB30"]
@@ -4275,14 +3494,6 @@
 					id: "1369C2CB76E83270"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 75 more Evokers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "154168357A08E803"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -4292,8 +3503,8 @@
 				type: "kill"
 				value: 75L
 			}]
-			x: 1.45d
-			y: 8.8d
+			x: 1.3d
+			y: 17.0d
 		}
 		{
 			disable_toast: true
@@ -4318,14 +3529,6 @@
 					id: "2CA1A2278C314E42"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 10 more Vexes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "55877EAB79566376"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4334,8 +3537,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 2.9d
-			y: 13.4d
+			x: 2.6d
+			y: 17.0d
 		}
 		{
 			dependencies: ["15E190A1F493326E"]
@@ -4362,14 +3565,6 @@
 					id: "2F6C71DD48E8673A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 40 more Vexes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "23FC67EF5459CA5B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4378,8 +3573,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: 2.9d
-			y: 12.25d
+			x: 3.9d
+			y: 17.0d
 		}
 		{
 			dependencies: ["2127F067496BCCEA"]
@@ -4406,14 +3601,6 @@
 					id: "77E619FCBDF17DE9"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 100 more Vexes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "2AE122833629C60E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4422,8 +3609,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 2.9d
-			y: 11.100000000000001d
+			x: 5.2d
+			y: 17.0d
 		}
 		{
 			dependencies: ["2B7F0DFB68F34168"]
@@ -4450,14 +3637,6 @@
 					id: "23E6A8D83CCB2581"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 250 more Vexes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "39ACF56767FC9023"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4466,8 +3645,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: 2.9d
-			y: 9.950000000000001d
+			x: -5.2d
+			y: 18.3d
 		}
 		{
 			dependencies: ["53A02AE77C188973"]
@@ -4494,14 +3673,6 @@
 					id: "2023DBA378FA9C3B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 600 more Vexes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "5C13B5C4B074DEB5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -4511,8 +3682,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 2.9d
-			y: 8.8d
+			x: -3.9d
+			y: 18.3d
 		}
 		{
 			disable_toast: true
@@ -4537,14 +3708,6 @@
 					id: "28196722481721E8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 3 more Ravagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "625692D83F4555CB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4553,8 +3716,8 @@
 				type: "kill"
 				value: 3L
 			}]
-			x: 4.35d
-			y: 13.4d
+			x: -2.6d
+			y: 18.3d
 		}
 		{
 			dependencies: ["7A474A7738F03F01"]
@@ -4581,14 +3744,6 @@
 					id: "547C3E8DD573313F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 7 more Ravagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "10157B39FBFF8285"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4597,8 +3752,8 @@
 				type: "kill"
 				value: 7L
 			}]
-			x: 4.35d
-			y: 12.25d
+			x: -1.3d
+			y: 18.3d
 		}
 		{
 			dependencies: ["3E283D0EDB9BBFCE"]
@@ -4625,14 +3780,6 @@
 					id: "2382CAE08C237750"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 20 more Ravagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "6602F8781B3DD99D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4641,8 +3788,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: 4.35d
-			y: 11.100000000000001d
+			x: 0.0d
+			y: 18.3d
 		}
 		{
 			dependencies: ["29AD81BBDDC0536A"]
@@ -4669,14 +3816,6 @@
 					id: "584B0FD87BCF7843"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 45 more Ravagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "68F127B5E6B298A0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4685,8 +3824,8 @@
 				type: "kill"
 				value: 45L
 			}]
-			x: 4.35d
-			y: 9.950000000000001d
+			x: 1.3d
+			y: 18.3d
 		}
 		{
 			dependencies: ["1E54A6EE2C37B406"]
@@ -4713,14 +3852,6 @@
 					id: "2A18FDBDAD388048"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 75 more Ravagers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "4C5CA011018A6E7C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -4730,8 +3861,8 @@
 				type: "kill"
 				value: 75L
 			}]
-			x: 4.35d
-			y: 8.8d
+			x: 2.6d
+			y: 18.3d
 		}
 		{
 			disable_toast: true
@@ -4756,14 +3887,6 @@
 					id: "3BB6ABFD51652807"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 10 more Guardians!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1030ECD7622E632D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4772,8 +3895,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 5.8d
-			y: 13.4d
+			x: -5.2d
+			y: 20.5d
 		}
 		{
 			dependencies: ["7133EEF08486EBDE"]
@@ -4800,14 +3923,6 @@
 					id: "6CA4BF77F6EC7A44"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 40 more Guardians!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1254E3AD6E6A3B02"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4816,8 +3931,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: 5.8d
-			y: 12.25d
+			x: -3.9d
+			y: 20.5d
 		}
 		{
 			dependencies: ["53695CABBE7162EC"]
@@ -4844,14 +3959,6 @@
 					id: "1D2353222D7C6AAA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 100 more Guardians!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "10111EE1576B62AD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4860,8 +3967,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 5.8d
-			y: 11.100000000000001d
+			x: -2.6d
+			y: 20.5d
 		}
 		{
 			dependencies: ["2F26CE9ECBFDE2CC"]
@@ -4888,14 +3995,6 @@
 					id: "49C51306FDB88A69"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 250 more Guardians!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "4BC01A001D3D2764"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4904,8 +4003,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: 5.8d
-			y: 9.950000000000001d
+			x: -1.3d
+			y: 20.5d
 		}
 		{
 			dependencies: ["3F817A5CA7630594"]
@@ -4932,14 +4031,6 @@
 					id: "23E2D49F906986B7"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 600 more Guardians!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "636F200408DC7DC0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -4949,8 +4040,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 5.8d
-			y: 8.8d
+			x: 0.0d
+			y: 20.5d
 		}
 		{
 			disable_toast: true
@@ -4975,14 +4066,6 @@
 					id: "1AB3E1EAC9F1B9EF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 3 more Breezes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "15DEBB14C2286A38"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4991,8 +4074,8 @@
 				type: "kill"
 				value: 3L
 			}]
-			x: 7.25d
-			y: 13.4d
+			x: 1.3d
+			y: 20.5d
 		}
 		{
 			dependencies: ["18A5404AFB755C50"]
@@ -5019,14 +4102,6 @@
 					id: "1FF98E9AE2BA6FA0"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 7 more Breezes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "21E074568060D1AD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5035,8 +4110,8 @@
 				type: "kill"
 				value: 7L
 			}]
-			x: 7.25d
-			y: 12.25d
+			x: 2.6d
+			y: 20.5d
 		}
 		{
 			dependencies: ["4AEDA2893DF08864"]
@@ -5063,14 +4138,6 @@
 					id: "5BE2BA7BF93AFB69"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 20 more Breezes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "2C4D31E4AC9358BE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5079,8 +4146,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: 7.25d
-			y: 11.100000000000001d
+			x: 3.9d
+			y: 20.5d
 		}
 		{
 			dependencies: ["6ADCE45C9B0DEB81"]
@@ -5107,14 +4174,6 @@
 					id: "666C62DC54BF311B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 45 more Breezes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "23D58719ED29314B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5123,8 +4182,8 @@
 				type: "kill"
 				value: 45L
 			}]
-			x: 7.25d
-			y: 9.950000000000001d
+			x: 5.2d
+			y: 20.5d
 		}
 		{
 			dependencies: ["159C4EB353C9F680"]
@@ -5151,14 +4210,6 @@
 					id: "3690B22CFED045E0"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 75 more Breezes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "25AD8C17ADB272A9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -5168,8 +4219,8 @@
 				type: "kill"
 				value: 75L
 			}]
-			x: 7.25d
-			y: 8.8d
+			x: -5.2d
+			y: 21.8d
 		}
 		{
 			disable_toast: true
@@ -5194,14 +4245,6 @@
 					id: "2ADBA33A9A7DF35C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 20 more Zombified Piglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "12EBA1E6F70992BB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5210,8 +4253,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -7.25d
-			y: 20.4d
+			x: -5.2d
+			y: 24.0d
 		}
 		{
 			dependencies: ["47205EB303D907DE"]
@@ -5238,14 +4281,6 @@
 					id: "10FEABC1A14F61B9"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 80 more Zombified Piglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "3C11A9B090BAA089"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5254,8 +4289,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: -7.25d
-			y: 19.25d
+			x: -3.9d
+			y: 24.0d
 		}
 		{
 			dependencies: ["20D63AF0A3B0AEA6"]
@@ -5282,14 +4317,6 @@
 					id: "191C9774A94B1108"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 300 more Zombified Piglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "779EE876363F66C5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5298,8 +4325,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: -7.25d
-			y: 18.099999999999998d
+			x: -2.6d
+			y: 24.0d
 		}
 		{
 			dependencies: ["4112F3708DCF2830"]
@@ -5326,14 +4353,6 @@
 					id: "11B3B34D0523AB7C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 600 more Zombified Piglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "3C8D4B21F15957DB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5342,8 +4361,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -7.25d
-			y: 16.95d
+			x: -1.3d
+			y: 24.0d
 		}
 		{
 			dependencies: ["7B82EFF30BF344BC"]
@@ -5370,14 +4389,6 @@
 					id: "6DC02D2BA5BAF823"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 1,500 more Zombified Piglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3B9454A56FF4092D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -5387,8 +4398,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: -7.25d
-			y: 15.799999999999999d
+			x: 0.0d
+			y: 24.0d
 		}
 		{
 			disable_toast: true
@@ -5413,14 +4424,6 @@
 					id: "22317FECBB3CEB18"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 20 more Piglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "4F29B40339F17C07"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5429,8 +4432,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -5.8d
-			y: 20.4d
+			x: 1.3d
+			y: 24.0d
 		}
 		{
 			dependencies: ["3ACB868BDAAAA03B"]
@@ -5457,14 +4460,6 @@
 					id: "773CCB751D81D759"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 80 more Piglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "27EE1C0BA57EF388"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5473,8 +4468,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: -5.8d
-			y: 19.25d
+			x: 2.6d
+			y: 24.0d
 		}
 		{
 			dependencies: ["531E18754640F789"]
@@ -5501,14 +4496,6 @@
 					id: "1B85357C76586477"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 300 more Piglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "29B27DD9A5476C22"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5517,8 +4504,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: -5.8d
-			y: 18.099999999999998d
+			x: 3.9d
+			y: 24.0d
 		}
 		{
 			dependencies: ["1AD16262334378D5"]
@@ -5545,14 +4532,6 @@
 					id: "176EDCA87207DD60"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 600 more Piglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "1501A1CEC8625CAF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5561,8 +4540,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -5.8d
-			y: 16.95d
+			x: 5.2d
+			y: 24.0d
 		}
 		{
 			dependencies: ["4BCFA0AD0910CB3F"]
@@ -5589,14 +4568,6 @@
 					id: "158DE22055FB9BB2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 1,500 more Piglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "5CBC10C1F8B864B6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -5606,8 +4577,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: -5.8d
-			y: 15.799999999999999d
+			x: -5.2d
+			y: 25.3d
 		}
 		{
 			disable_toast: true
@@ -5632,14 +4603,6 @@
 					id: "4716E66A77363B51"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 3 more Piglin Brutes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7BB16C6DA812F05C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5648,8 +4611,8 @@
 				type: "kill"
 				value: 3L
 			}]
-			x: -4.35d
-			y: 20.4d
+			x: -3.9d
+			y: 25.3d
 		}
 		{
 			dependencies: ["24867DF71005039B"]
@@ -5676,14 +4639,6 @@
 					id: "23D4BD79C09AC246"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 7 more Piglin Brutes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "52BC70ADA704E73E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5692,8 +4647,8 @@
 				type: "kill"
 				value: 7L
 			}]
-			x: -4.35d
-			y: 19.25d
+			x: -2.6d
+			y: 25.3d
 		}
 		{
 			dependencies: ["7E0E5087FB941719"]
@@ -5720,14 +4675,6 @@
 					id: "114B57E41BCD0385"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 20 more Piglin Brutes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "588C865853AA6CF8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5736,8 +4683,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -4.35d
-			y: 18.099999999999998d
+			x: -1.3d
+			y: 25.3d
 		}
 		{
 			dependencies: ["4A7EB8FFF68C556A"]
@@ -5764,14 +4711,6 @@
 					id: "26E755340AA71183"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 45 more Piglin Brutes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "41E36EA7E7CD6A0A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5780,8 +4719,8 @@
 				type: "kill"
 				value: 45L
 			}]
-			x: -4.35d
-			y: 16.95d
+			x: 0.0d
+			y: 25.3d
 		}
 		{
 			dependencies: ["42B69A5E5BE76F6A"]
@@ -5808,14 +4747,6 @@
 					id: "143289D34AAA8A9C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 75 more Piglin Brutes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5B23EDC681D94FBF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -5825,8 +4756,8 @@
 				type: "kill"
 				value: 75L
 			}]
-			x: -4.35d
-			y: 15.799999999999999d
+			x: 1.3d
+			y: 25.3d
 		}
 		{
 			disable_toast: true
@@ -5851,14 +4782,6 @@
 					id: "5E6EB36D06F7BE73"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 10 more Hoglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "6821F917F60A7CCD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5867,8 +4790,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: -2.9d
-			y: 20.4d
+			x: 2.6d
+			y: 25.3d
 		}
 		{
 			dependencies: ["1C0B87AE37CFE297"]
@@ -5895,14 +4818,6 @@
 					id: "1C16D6BEF35E4370"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 40 more Hoglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "5CACA5A0B1C0550E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5911,8 +4826,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: -2.9d
-			y: 19.25d
+			x: 3.9d
+			y: 25.3d
 		}
 		{
 			dependencies: ["3477C6A0479990B0"]
@@ -5939,14 +4854,6 @@
 					id: "4D2FEBDFE0311CBD"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 100 more Hoglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "2F6DEEEB2FA094BC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5955,8 +4862,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: -2.9d
-			y: 18.099999999999998d
+			x: 5.2d
+			y: 25.3d
 		}
 		{
 			dependencies: ["6533328760790F68"]
@@ -5983,14 +4890,6 @@
 					id: "4B9BE73EA8F88DE1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 250 more Hoglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "3C92A37F22A1C420"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -5999,8 +4898,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: -2.9d
-			y: 16.95d
+			x: -5.2d
+			y: 26.6d
 		}
 		{
 			dependencies: ["1FC5EDED2F577638"]
@@ -6027,14 +4926,6 @@
 					id: "2047A07B5D6A4033"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 600 more Hoglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "254AF2FE79194810"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -6044,8 +4935,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: -2.9d
-			y: 15.799999999999999d
+			x: -3.9d
+			y: 26.6d
 		}
 		{
 			disable_toast: true
@@ -6070,14 +4961,6 @@
 					id: "211C7BEF275D580D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 3 more Zoglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "74B4DFC9294DB771"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6086,8 +4969,8 @@
 				type: "kill"
 				value: 3L
 			}]
-			x: -1.45d
-			y: 20.4d
+			x: -2.6d
+			y: 26.6d
 		}
 		{
 			dependencies: ["5BD0621419C23740"]
@@ -6114,14 +4997,6 @@
 					id: "5F57C6FC440B960F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 7 more Zoglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "4E143902C88D0059"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6130,8 +5005,8 @@
 				type: "kill"
 				value: 7L
 			}]
-			x: -1.45d
-			y: 19.25d
+			x: -1.3d
+			y: 26.6d
 		}
 		{
 			dependencies: ["191D566C94F5D9FA"]
@@ -6158,14 +5033,6 @@
 					id: "458B99483DA43E83"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 20 more Zoglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "3E13DEE48E788228"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6174,8 +5041,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: -1.45d
-			y: 18.099999999999998d
+			x: 0.0d
+			y: 26.6d
 		}
 		{
 			dependencies: ["5590781C3608A1BD"]
@@ -6202,14 +5069,6 @@
 					id: "65791E296CCF0390"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 45 more Zoglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "128F74F1EA9CA9CA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6218,8 +5077,8 @@
 				type: "kill"
 				value: 45L
 			}]
-			x: -1.45d
-			y: 16.95d
+			x: 1.3d
+			y: 26.6d
 		}
 		{
 			dependencies: ["651D78D5BE30FBE4"]
@@ -6246,14 +5105,6 @@
 					id: "4D5BD04CAACFE49A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 75 more Zoglins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "4C13078FA06B8CB1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -6263,8 +5114,8 @@
 				type: "kill"
 				value: 75L
 			}]
-			x: -1.45d
-			y: 15.799999999999999d
+			x: 2.6d
+			y: 26.6d
 		}
 		{
 			disable_toast: true
@@ -6289,14 +5140,6 @@
 					id: "693BAE8C4B840114"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 10 more Ghasts!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "6B61486E8BA335C0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6305,8 +5148,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 0.0d
-			y: 20.4d
+			x: 3.9d
+			y: 26.6d
 		}
 		{
 			dependencies: ["37D954E76D714513"]
@@ -6333,14 +5176,6 @@
 					id: "16E26D23D3E5F533"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 40 more Ghasts!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5DF1B963FF90DB8A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6349,8 +5184,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: 0.0d
-			y: 19.25d
+			x: 5.2d
+			y: 26.6d
 		}
 		{
 			dependencies: ["3276C07306BAE6FC"]
@@ -6377,14 +5212,6 @@
 					id: "3FD67E57B69494FC"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 100 more Ghasts!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "669370A65121D720"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6393,8 +5220,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 0.0d
-			y: 18.099999999999998d
+			x: -5.2d
+			y: 27.9d
 		}
 		{
 			dependencies: ["663DC5E0818620E6"]
@@ -6421,14 +5248,6 @@
 					id: "751EFAD466208C58"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 250 more Ghasts!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7046CB22416B52C5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6437,8 +5256,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: 0.0d
-			y: 16.95d
+			x: -3.9d
+			y: 27.9d
 		}
 		{
 			dependencies: ["331FCF5797881B42"]
@@ -6465,14 +5284,6 @@
 					id: "244A132B407DBCE5"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 600 more Ghasts!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5D3C32D6D6472705"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -6482,8 +5293,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 0.0d
-			y: 15.799999999999999d
+			x: -2.6d
+			y: 27.9d
 		}
 		{
 			disable_toast: true
@@ -6508,14 +5319,6 @@
 					id: "545B61426F14CED3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 10 more Blazes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1F56C04F5F38C55C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6524,8 +5327,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 1.45d
-			y: 20.4d
+			x: -1.3d
+			y: 27.9d
 		}
 		{
 			dependencies: ["7B3D48AEC00D1F9C"]
@@ -6552,14 +5355,6 @@
 					id: "4834D3677762852D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 40 more Blazes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "4937A89D985A7F3E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6568,8 +5363,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: 1.45d
-			y: 19.25d
+			x: 0.0d
+			y: 27.9d
 		}
 		{
 			dependencies: ["61158089E0797A2C"]
@@ -6596,14 +5391,6 @@
 					id: "2CF4F53F08ABEDDD"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 100 more Blazes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "3FD16FFF0E277001"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6612,8 +5399,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 1.45d
-			y: 18.099999999999998d
+			x: 1.3d
+			y: 27.9d
 		}
 		{
 			dependencies: ["457315F7EA50B0F8"]
@@ -6640,14 +5427,6 @@
 					id: "5506F0C30C96A420"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 250 more Blazes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "5359768649C616CA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6656,8 +5435,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: 1.45d
-			y: 16.95d
+			x: 2.6d
+			y: 27.9d
 		}
 		{
 			dependencies: ["699681596F1E29B3"]
@@ -6684,14 +5463,6 @@
 					id: "2F77206C987113A0"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 600 more Blazes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "5692F9277A911F91"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -6701,8 +5472,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 1.45d
-			y: 15.799999999999999d
+			x: 3.9d
+			y: 27.9d
 		}
 		{
 			disable_toast: true
@@ -6727,14 +5498,6 @@
 					id: "3700E066A97C161F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 10 more Wither Skeletons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "52158608347F7591"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6743,8 +5506,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 2.9d
-			y: 20.4d
+			x: 5.2d
+			y: 27.9d
 		}
 		{
 			dependencies: ["405BD0230BF6980F"]
@@ -6771,14 +5534,6 @@
 					id: "49F38A6901A5439E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 40 more Wither Skeletons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "244DE8ECA262A7CF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6787,8 +5542,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: 2.9d
-			y: 19.25d
+			x: -5.2d
+			y: 29.2d
 		}
 		{
 			dependencies: ["1076BBBE04A3D874"]
@@ -6815,14 +5570,6 @@
 					id: "18F2CC62527C7928"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 100 more Wither Skeletons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "460E2990C7DB4270"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6831,8 +5578,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 2.9d
-			y: 18.099999999999998d
+			x: -3.9d
+			y: 29.2d
 		}
 		{
 			dependencies: ["2E2E8AABFD3D7520"]
@@ -6859,14 +5606,6 @@
 					id: "5EBD4D057CD3C066"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 250 more Wither Skeletons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "3C234FBF42D742FE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6875,8 +5614,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: 2.9d
-			y: 16.95d
+			x: -2.6d
+			y: 29.2d
 		}
 		{
 			dependencies: ["76DB52E7E642D157"]
@@ -6903,14 +5642,6 @@
 					id: "76BE09BABEC560C9"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 600 more Wither Skeletons!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "3841AAFE4C9AFED0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -6920,8 +5651,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 2.9d
-			y: 15.799999999999999d
+			x: -1.3d
+			y: 29.2d
 		}
 		{
 			disable_toast: true
@@ -6946,14 +5677,6 @@
 					id: "1C558B754657D7F8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 20 more Magma Cubes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "74A25E3CE80DEFF9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -6962,8 +5685,8 @@
 				type: "kill"
 				value: 20L
 			}]
-			x: 4.35d
-			y: 20.4d
+			x: 0.0d
+			y: 29.2d
 		}
 		{
 			dependencies: ["24179F8C4402ACE7"]
@@ -6990,14 +5713,6 @@
 					id: "493BD770BB87CBC3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 80 more Magma Cubes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5814AA11D3EF8F0F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7006,8 +5721,8 @@
 				type: "kill"
 				value: 80L
 			}]
-			x: 4.35d
-			y: 19.25d
+			x: 1.3d
+			y: 29.2d
 		}
 		{
 			dependencies: ["70FB82900F85A281"]
@@ -7034,14 +5749,6 @@
 					id: "43BF45EA3CAED336"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 300 more Magma Cubes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "46236970898DAA68"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7050,8 +5757,8 @@
 				type: "kill"
 				value: 300L
 			}]
-			x: 4.35d
-			y: 18.099999999999998d
+			x: 2.6d
+			y: 29.2d
 		}
 		{
 			dependencies: ["66D0799A8272CC53"]
@@ -7078,14 +5785,6 @@
 					id: "12929053214E6A78"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 600 more Magma Cubes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "13B07632A2AB118A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7094,8 +5793,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 4.35d
-			y: 16.95d
+			x: 3.9d
+			y: 29.2d
 		}
 		{
 			dependencies: ["1C7DE878F5E2A521"]
@@ -7122,14 +5821,6 @@
 					id: "4DC18619EABD9AF3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 1,500 more Magma Cubes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "3EAF1120C10BD37D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -7139,8 +5830,8 @@
 				type: "kill"
 				value: 1500L
 			}]
-			x: 4.35d
-			y: 15.799999999999999d
+			x: 5.2d
+			y: 29.2d
 		}
 		{
 			disable_toast: true
@@ -7165,14 +5856,6 @@
 					id: "5609FA7E488FF85D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating 10 more Endermites!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "4E72C37E0B63B1DB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7181,8 +5864,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 5.8d
-			y: 20.4d
+			x: -5.2d
+			y: 32.7d
 		}
 		{
 			dependencies: ["1948E259DDD03582"]
@@ -7209,14 +5892,6 @@
 					id: "5BCF30918D7F6E4F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, defeating 40 more Endermites!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "566430D200E789E0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7225,8 +5900,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: 5.8d
-			y: 19.25d
+			x: -3.9d
+			y: 32.7d
 		}
 		{
 			dependencies: ["458644707AFDD02F"]
@@ -7253,14 +5928,6 @@
 					id: "25029764DEFFFE5D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating 100 more Endermites!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "14CDCDB1810297E0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7269,8 +5936,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 5.8d
-			y: 18.099999999999998d
+			x: -2.6d
+			y: 32.7d
 		}
 		{
 			dependencies: ["651DE317DF2E6EF8"]
@@ -7297,14 +5964,6 @@
 					id: "25BC6B6C4F20DBB6"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done defeating 250 more Endermites!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "342116D3A8F781C9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7313,8 +5972,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: 5.8d
-			y: 16.95d
+			x: -1.3d
+			y: 32.7d
 		}
 		{
 			dependencies: ["1BB2347C2ED09431"]
@@ -7341,14 +6000,6 @@
 					id: "341E61987426A10D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 600 more Endermites!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "2C5A6A3FB7CC5D5C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -7358,8 +6009,8 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 5.8d
-			y: 15.799999999999999d
+			x: 0.0d
+			y: 32.7d
 		}
 		{
 			disable_toast: true
@@ -7384,14 +6035,6 @@
 					id: "6FD4C9A18AB39D23"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 10 more Shulkers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "21F7182BEA688876"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7400,8 +6043,8 @@
 				type: "kill"
 				value: 10L
 			}]
-			x: 7.25d
-			y: 20.4d
+			x: 1.3d
+			y: 32.7d
 		}
 		{
 			dependencies: ["53E9967C30CEA063"]
@@ -7428,14 +6071,6 @@
 					id: "28128AD389311577"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work defeating 40 more Shulkers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "73A8E06E932A107B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7444,8 +6079,8 @@
 				type: "kill"
 				value: 40L
 			}]
-			x: 7.25d
-			y: 19.25d
+			x: 2.6d
+			y: 32.7d
 		}
 		{
 			dependencies: ["398C4F1BCB1AE616"]
@@ -7472,14 +6107,6 @@
 					id: "18C2A485F60C2B6A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 100 more Shulkers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1EC11B892BF84FD3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7488,8 +6115,8 @@
 				type: "kill"
 				value: 100L
 			}]
-			x: 7.25d
-			y: 18.099999999999998d
+			x: 3.9d
+			y: 32.7d
 		}
 		{
 			dependencies: ["542C3120D7B93D90"]
@@ -7516,14 +6143,6 @@
 					id: "39B8995BA2490E99"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating 250 more Shulkers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "219E8ADBD11798BE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -7532,8 +6151,8 @@
 				type: "kill"
 				value: 250L
 			}]
-			x: 7.25d
-			y: 16.95d
+			x: 5.2d
+			y: 32.7d
 		}
 		{
 			dependencies: ["30B5CB181981046A"]
@@ -7560,14 +6179,6 @@
 					id: "790BCC0670CAC522"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go defeating 600 more Shulkers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"75 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "2F9D3695170584D0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -7577,8 +6188,583 @@
 				type: "kill"
 				value: 600L
 			}]
-			x: 7.25d
-			y: 15.799999999999999d
+			x: -5.2d
+			y: 34.0d
+		}
+		{
+			dependencies: [
+				"24D0E03D9F4557EE"
+				"639697075BE42EBB"
+				"1E8B409F8037BCA9"
+				"119024C5EF948F39"
+				"2892B7A7CF8BC4EA"
+				"51443C6DC15F0A05"
+				"24859BE41B18A785"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:zombie_head"
+			}
+			id: "200CC0107155951A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "320BA754F5A4F349"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/hunt_undead_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "6487B4FD4DF82D4F"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "7ADC6DCA4695F62E"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 3.9d
+		}
+		{
+			dependencies: ["4EFE754C16ADCF1F"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3444D237B585001B"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/hunt_undead"
+				criterion: ""
+				id: "7FDB8B0EA1B1FF2D"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 5.2d
+		}
+		{
+			dependencies: [
+				"6F8273D0B1A39A0D"
+				"745AC285B3CD6472"
+				"2599CD19B1EB602F"
+				"210FB50252892FDE"
+				"69A54834C907DD00"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:spider_eye"
+			}
+			id: "385D2547E7524611"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "6A665D10F862745C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/hunt_crawlers_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "379E7E8E62D88883"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "10913ABC7FDD330A"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 10.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7EA805EBD72ABED8"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/hunt_crawlers"
+				criterion: ""
+				id: "742C02F61618020D"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"48BB4D4852DBED45"
+				"6E6AFA023EABEE75"
+				"5C74443BAB62461D"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "36068F765E825B54"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "607617D92F5838F2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/hunt_night_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "0DCA8A426D7C0704"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "12D585D7F752CAFB"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6222D96A4BD06C69"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "49A0EA2E10FBB599"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/hunt_night"
+				criterion: ""
+				id: "1502F9B2876D6C78"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"5F37E950EA7ABFF9"
+				"10176B644503D590"
+				"3FAFF36BF7FF29A5"
+				"586767BD401031B1"
+				"38B80B683AD2B40A"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "7E98BE4F76FE1ADE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "7668BAD1D5CFEAF4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/hunt_illagers_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "7FDD3012C398924A"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "7ADD4225E5090390"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 18.3d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "1403AF334C29FE34"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/hunt_illagers"
+				criterion: ""
+				id: "25BA13E3CF2AAEDE"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 18.3d
+		}
+		{
+			dependencies: [
+				"4D1DAFCE5A8D9C7A"
+				"14C676FEC955F184"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:prismarine_shard"
+			}
+			id: "3BDE725283A932B9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "4B9F9FF15E740AF1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/hunt_depths_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "6769BAF60743213C"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "34D29EF5078E9D2D"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 21.8d
+		}
+		{
+			dependencies: ["2B73AAB75CF1974B"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "1F17C844B7B61F5F"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/hunt_depths"
+				criterion: ""
+				id: "7E5A1F307324DCA2"
+				type: "advancement"
+			}]
+			x: -2.6d
+			y: 21.8d
+		}
+		{
+			dependencies: [
+				"1618D2B70F4B7256"
+				"5C2B8DD22E1931E1"
+				"12D36B94A9DCEF66"
+				"7D01EF45B6368DC1"
+				"3AC209AB1F83BE21"
+				"18761FD7A301787D"
+				"122E740D647CD0CD"
+				"2AB68DB3775178B1"
+				"77182CEF6E78FE7C"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:piglin_head"
+			}
+			id: "7D1221038799A210"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "5733EBB762CB4BC7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/hunt_nether_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "52E07FE56D8EDB5F"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "0A4415377B280FB0"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 30.5d
+		}
+		{
+			dependencies: ["2FF9C7CB2505A849"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "0D5F365C86D34311"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/hunt_nether"
+				criterion: ""
+				id: "19046DDB7015676A"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"5E41B48CD2A6A5E5"
+				"7034FFEA711BEE20"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:shulker_shell"
+			}
+			id: "39EBEBDB30127F16"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "51532D645FD5A2FE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/hunt_end_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "6190B30BA14C58BB"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "2739007D8D466EA6"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 34.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "77604AC6B7C05D71"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/hunt_end"
+				criterion: ""
+				id: "1B9B3454B396910C"
+				type: "advancement"
+			}]
+			x: -2.6d
+			y: 34.0d
+		}
+		{
+			dependencies: [
+				"4C1E1E61292BBBC7"
+				"6032BDFE59A0C739"
+				"72E18F768B3BF034"
+				"519929C40901A7E6"
+				"2C6B3ABE9D2951ED"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "270469C4CF77CD44"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 50"
+					id: "474EDBB503B317FA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/bestiary_mastery_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "30478CF2BB9D8446"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "2CED490F4F0016B5"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 38.699999999999996d
+		}
+		{
+			dependencies: ["111A6203A83EDE97"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "31C65D3A4419ED05"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/bestiary_mastery"
+				criterion: ""
+				id: "17FEDC1C3A9B9C30"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 38.699999999999996d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "1F8768A6619B937B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "171954D809BEB57E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 10"
+					id: "1441FDF96F9F06B4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "286F9BD2C9004CFE"
+				item: { count: 1, id: "minecraft:rotten_flesh" }
+				type: "item"
+			}]
+			x: -5.2d
+			y: 40.7d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "17DF75787FE3148D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 25"
+					id: "5F27BD7AE69E4AA4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:combat 10"
+					id: "590AF1F18DED7B91"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "6C52E2BE0C6C0E57"
+				item: { count: 1, id: "minecraft:ender_pearl" }
+				type: "item"
+			}]
+			x: -3.9d
+			y: 40.7d
 		}
 	]
 }

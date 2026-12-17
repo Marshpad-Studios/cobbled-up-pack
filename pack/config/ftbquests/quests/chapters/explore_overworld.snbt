@@ -8,62 +8,15 @@
 		id: "minecraft:filled_map"
 	}
 	id: "4DD424E22B345CB4"
-	images: [
-		{
-			height: 2.0d
-			id: "7E873F3366DEE5A6"
-			image: "cobbledup:textures/quests/title_the_overworld.png"
-			rotation: 0.0d
-			width: 14.909d
-			x: 0.0d
-			y: -4.0d
-		}
-		{
-			height: 0.7d
-			id: "4A9FA19E553365DA"
-			image: "cobbledup:textures/quests/villages.png"
-			rotation: 0.0d
-			width: 2.90766d
-			x: -4.4d
-			y: 0.4500000000000002d
-		}
-		{
-			height: 0.7d
-			id: "5AE9BFF60984B340"
-			image: "cobbledup:textures/quests/temples_and_ruins.png"
-			rotation: 0.0d
-			width: 5.81539d
-			x: 4.4d
-			y: 0.4500000000000002d
-		}
-		{
-			height: 0.7d
-			id: "1A888A6CF7ACC4C0"
-			image: "cobbledup:textures/quests/dangerous_places.png"
-			rotation: 0.0d
-			width: 5.4923399999999996d
-			x: -4.4d
-			y: 6.449999999999999d
-		}
-		{
-			height: 0.7d
-			id: "1919FCCF449F4842"
-			image: "cobbledup:textures/quests/rare_finds.png"
-			rotation: 0.0d
-			width: 3.55383d
-			x: 4.4d
-			y: 6.449999999999999d
-		}
-		{
-			height: 0.7d
-			id: "1FDC25C885451F22"
-			image: "cobbledup:textures/quests/treasure_hunter_label_gold.png"
-			rotation: 0.0d
-			width: 5.169219999999999d
-			x: 0.0d
-			y: 12.049999999999999d
-		}
-	]
+	images: [{
+		height: 2.0d
+		id: "7E873F3366DEE5A6"
+		image: "cobbledup:textures/quests/title_the_overworld.png"
+		rotation: 0.0d
+		width: 14.909d
+		x: 0.0d
+		y: -4.0d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -89,14 +42,6 @@
 					id: "6B04E709D0DE7800"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding a Village!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "2BAD9CBA5357356A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -104,8 +49,8 @@
 				structure: "#minecraft:village"
 				type: "structure"
 			}]
-			x: -6.65d
-			y: 1.6d
+			x: -5.2d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -130,14 +75,6 @@
 					id: "2C33F1B6CDEF46CA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go finding a Pokémon Village!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Poké Balls\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "7E1756285C72DAE4"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -145,8 +82,8 @@
 				structure: "#bca:villages"
 				type: "structure"
 			}]
-			x: -5.15d
-			y: 1.6d
+			x: -2.6d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -154,24 +91,14 @@
 				id: "minecraft:smoker"
 			}
 			id: "39CF4A4E75CA3D9D"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 10"
-					id: "22839AF97EF4F74F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding a Tavern!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "36AD6CC8017EE225"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 10"
+				id: "22839AF97EF4F74F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/find_tavern"
@@ -179,8 +106,8 @@
 				id: "52A5CCE34F4EE176"
 				type: "advancement"
 			}]
-			x: -3.6500000000000004d
-			y: 1.6d
+			x: 2.6d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -188,24 +115,14 @@
 				id: "minecraft:glass_bottle"
 			}
 			id: "1C05A9A023E947EE"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 10"
-					id: "2960BD43E534BB31"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting an Swamp Village!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "2398CFAD558727D1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 10"
+				id: "2960BD43E534BB31"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/find_swamp_village"
@@ -213,8 +130,8 @@
 				id: "3F77E1CDAE8B5EA1"
 				type: "advancement"
 			}]
-			x: -2.1500000000000004d
-			y: 1.6d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -238,14 +155,6 @@
 					id: "1FA6076E05C9DEAF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go finding a Fortified Village!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "258F9A435C12E6D6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -253,8 +162,8 @@
 				structure: "#terralith:fortified_villages"
 				type: "structure"
 			}]
-			x: -6.65d
-			y: 3.1d
+			x: 1.3d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -278,14 +187,6 @@
 					id: "2486B28D8834163F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, finding a Ribbit Village!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "742C9600D3FB249A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -293,8 +194,8 @@
 				structure: "ribbits:ribbit_village"
 				type: "structure"
 			}]
-			x: -5.15d
-			y: 3.1d
+			x: -1.3d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -318,14 +219,6 @@
 					id: "296E37371794A03E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job finding an Underground Village!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "54FAE77AB8308988"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -333,8 +226,8 @@
 				structure: "underground_villages:underground_village"
 				type: "structure"
 			}]
-			x: -3.6500000000000004d
-			y: 3.1d
+			x: -3.9d
+			y: 10.5d
 		}
 		{
 			disable_toast: true
@@ -358,14 +251,6 @@
 					id: "31E3CD0D4A6A523A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, finding an Abandoned Settlement!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "1BC3081274A5CF19"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -373,8 +258,8 @@
 				structure: "#nova_structures:remnants"
 				type: "structure"
 			}]
-			x: -2.1500000000000004d
-			y: 3.1d
+			x: -5.2d
+			y: 10.5d
 		}
 		{
 			disable_toast: true
@@ -382,24 +267,14 @@
 				id: "minecraft:golden_sword"
 			}
 			id: "2987FB0F89B244EF"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "62345A35A9FDA78B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go discovering a Better Desert Temple!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "14F501CA927D79C8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "62345A35A9FDA78B"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "betterdeserttemples:temple_entry"
@@ -407,8 +282,8 @@
 				id: "6FF523405F42A6B2"
 				type: "advancement"
 			}]
-			x: 2.1500000000000004d
-			y: 1.6d
+			x: -5.2d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -432,14 +307,6 @@
 					id: "6F60EC3FAEB40545"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going finding a Jungle Temple!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "31CC42DBB0175499"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -447,8 +314,8 @@
 				structure: "betterjungletemples:jungle_temple"
 				type: "structure"
 			}]
-			x: 3.6500000000000004d
-			y: 1.6d
+			x: -3.9d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -472,14 +339,6 @@
 					id: "3CF0493958E7C2E3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job finding a Witch Hut!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "34C49DEFB2DD86BA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -487,8 +346,8 @@
 				structure: "betterwitchhuts:witch_hut"
 				type: "structure"
 			}]
-			x: 5.15d
-			y: 1.6d
+			x: -5.2d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -512,14 +371,6 @@
 					id: "52B4146D7B0BA74A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going finding a Mage Tower!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3A805638F6FCB76F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -527,8 +378,8 @@
 				structure: "#terralith:mage_towers"
 				type: "structure"
 			}]
-			x: 2.1500000000000004d
-			y: 3.1d
+			x: -3.9d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -536,24 +387,14 @@
 				id: "minecraft:cauldron"
 			}
 			id: "3159ACE234586580"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 10"
-					id: "3A2C1A2151A53FE2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, finding a Witch Villa!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "20026D881EFB4E14"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 10"
+				id: "3A2C1A2151A53FE2"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/find_witch_villa"
@@ -561,8 +402,8 @@
 				id: "1C34FEC7EA9002D2"
 				type: "advancement"
 			}]
-			x: 3.6500000000000004d
-			y: 3.1d
+			x: -2.6d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -586,14 +427,6 @@
 					id: "4175BDF832213901"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding a Ruined Town!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "1539A948EEA1283F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -601,8 +434,8 @@
 				structure: "nova_structures:ruin_town"
 				type: "structure"
 			}]
-			x: 5.15d
-			y: 3.1d
+			x: 2.6d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -626,14 +459,6 @@
 					id: "415C353AAECB5FA5"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, finding a Pokémon Ruins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "51EEDD392F3806E9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -641,8 +466,8 @@
 				structure: "#cobblemon:ruin"
 				type: "structure"
 			}]
-			x: 6.65d
-			y: 3.1d
+			x: 1.3d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -666,14 +491,6 @@
 					id: "4F4C01621FD822E5"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work finding a Gimmighoul Tower!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "1A4FFE49145EE777"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -681,8 +498,8 @@
 				structure: "#cobblemon:gimmi_tower"
 				type: "structure"
 			}]
-			x: 2.1500000000000004d
-			y: 4.6d
+			x: 5.2d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -706,14 +523,6 @@
 					id: "4BDAD9EEE7E31E05"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job finding a Desert Ruins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "5AAE8A6DD947C1E3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -721,8 +530,8 @@
 				structure: "nova_structures:desert_ruins"
 				type: "structure"
 			}]
-			x: 3.6500000000000004d
-			y: 4.6d
+			x: -1.3d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -746,14 +555,6 @@
 					id: "3EA20BF7C4261DC0"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going finding a Jungle Ruins!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "179FC8374629B037"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -761,8 +562,8 @@
 				structure: "nova_structures:jungle_ruins"
 				type: "structure"
 			}]
-			x: 5.15d
-			y: 4.6d
+			x: 0.0d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -786,14 +587,6 @@
 					id: "1F444915E1F4EFEC"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, finding a Lost Pyramid!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "253A8E489F3D9071"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -801,8 +594,8 @@
 				structure: "#repurposed_structures:collections/pyramids"
 				type: "structure"
 			}]
-			x: 6.65d
-			y: 4.6d
+			x: 3.9d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -810,24 +603,14 @@
 				id: "minecraft:crossbow"
 			}
 			id: "1A19626AF0AF64B1"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 10"
-					id: "328857E6A4A2ACA0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, finding a Pillager Outpost!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "600EF25C6F5F9B25"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 10"
+				id: "328857E6A4A2ACA0"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/find_pillager_outpost"
@@ -835,8 +618,8 @@
 				id: "6DDCED92504F42D7"
 				type: "advancement"
 			}]
-			x: -6.65d
-			y: 7.6d
+			x: -5.2d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -844,24 +627,14 @@
 				id: "minecraft:iron_axe"
 			}
 			id: "7141FCD0D7551ACA"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "57EFD7B024D7C1CA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work finding an Illager Manor!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "6A9A4C05DE4F2C5A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "57EFD7B024D7C1CA"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/find_illager_manor"
@@ -869,8 +642,8 @@
 				id: "1478F4B12BB8DB27"
 				type: "advancement"
 			}]
-			x: -5.15d
-			y: 7.6d
+			x: -1.3d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -878,24 +651,14 @@
 				id: "minecraft:dark_oak_door"
 			}
 			id: "76DBE417E8C8EE55"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 30"
-					id: "2CF41C0AC39482FC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job entering an Woodland Mansion!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "4058EC88AB8769CA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 30"
+				id: "2CF41C0AC39482FC"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/find_illager_mansion"
@@ -903,8 +666,8 @@
 				id: "1700AE4F7F93F147"
 				type: "advancement"
 			}]
-			x: -3.6500000000000004d
-			y: 7.6d
+			x: 0.0d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -912,24 +675,14 @@
 				id: "minecraft:polished_deepslate"
 			}
 			id: "2E5FC96966565774"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "240A1FA37DF4D08F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go entering a shrine!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "37AD23BB1A9F058C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "240A1FA37DF4D08F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/find_shrine"
@@ -937,8 +690,8 @@
 				id: "4CBFA204E93694A7"
 				type: "advancement"
 			}]
-			x: -2.1500000000000004d
-			y: 7.6d
+			x: -2.6d
+			y: 10.5d
 		}
 		{
 			disable_toast: true
@@ -946,24 +699,14 @@
 				id: "minecraft:slime_block"
 			}
 			id: "7DFCB33F46D09EDA"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "66FFE4557EBA4C07"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding the Toxic Lair!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "44D892C880CBA599"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "66FFE4557EBA4C07"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/find_toxic_lair"
@@ -971,8 +714,8 @@
 				id: "63E67F156DB55BBD"
 				type: "advancement"
 			}]
-			x: -6.65d
-			y: 9.1d
+			x: 5.2d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -980,24 +723,14 @@
 				id: "minecraft:packed_ice"
 			}
 			id: "6B348BDE977A70E7"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "4802027DAF376C60"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going finding the Lone Citadel!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "22034142AC3323E0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "4802027DAF376C60"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/find_lone_citadel"
@@ -1005,8 +738,8 @@
 				id: "1E60E06C7F0B2A3B"
 				type: "advancement"
 			}]
-			x: -5.15d
-			y: 9.1d
+			x: -5.2d
+			y: 7.0d
 		}
 		{
 			disable_toast: true
@@ -1014,24 +747,14 @@
 				id: "minecraft:trident"
 			}
 			id: "23B8971980184A32"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "03044639780B5481"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, taking a deep breath and entering the Trident Trial Monument!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "5E5A1ECC1180106A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "03044639780B5481"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/find_trident_trial_monument"
@@ -1039,8 +762,8 @@
 				id: "13834EDB069A3EBA"
 				type: "advancement"
 			}]
-			x: -3.6500000000000004d
-			y: 9.1d
+			x: -1.3d
+			y: 10.5d
 		}
 		{
 			disable_toast: true
@@ -1064,14 +787,6 @@
 					id: "1776FBCACC4898EE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding a Stray Fort!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "759B65E61E658EFD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1079,8 +794,8 @@
 				structure: "nova_structures:stray_fort"
 				type: "structure"
 			}]
-			x: -2.1500000000000004d
-			y: 9.1d
+			x: 1.3d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -1104,14 +819,6 @@
 					id: "245F23BA983AA799"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, finding a Creeping Crypt!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "18D7CAF329F7629E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1119,8 +826,8 @@
 				structure: "nova_structures:creeping_crypt"
 				type: "structure"
 			}]
-			x: -6.65d
-			y: 10.6d
+			x: 2.6d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -1144,14 +851,6 @@
 					id: "20437C7F64DA7751"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, finding an Undead Crypt!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7C024C2680E319D5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1159,8 +858,8 @@
 				structure: "nova_structures:undead_crypt"
 				type: "structure"
 			}]
-			x: -5.15d
-			y: 10.6d
+			x: 3.9d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -1168,24 +867,14 @@
 				id: "minecraft:deepslate_emerald_ore"
 			}
 			id: "7125C0797233FD89"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "4C1BB0DCD222180C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work looting an Illager Hideout!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "2AE4BF5BD9DED77D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "4C1BB0DCD222180C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/loot_illager_hideout"
@@ -1193,8 +882,8 @@
 				id: "16C54795840D3578"
 				type: "advancement"
 			}]
-			x: -3.6500000000000004d
-			y: 10.6d
+			x: -2.6d
+			y: 5.7d
 		}
 		{
 			disable_toast: true
@@ -1202,24 +891,14 @@
 				id: "minecraft:iron_pickaxe"
 			}
 			id: "1D98BAB06F98F021"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "17ABB696728DCB84"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work conquering a Miner Outpost!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "4BE180A6A81675AC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "17ABB696728DCB84"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:adventure/conquer_miner_outpost"
@@ -1227,8 +906,8 @@
 				id: "17DCE28F903D74C8"
 				type: "advancement"
 			}]
-			x: -2.1500000000000004d
-			y: 10.6d
+			x: 5.2d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -1252,14 +931,6 @@
 					id: "60FF2019145884F9"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work finding a Sky City!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "4519A1ED6C1005D9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1267,8 +938,8 @@
 				structure: "repurposed_structures:city_overworld"
 				type: "structure"
 			}]
-			x: 2.1500000000000004d
-			y: 7.6d
+			x: -1.3d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -1292,14 +963,6 @@
 					id: "1302928137DE187B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work finding a Jungle Fortress!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "29C4C58A9F67D01B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1307,8 +970,8 @@
 				structure: "repurposed_structures:fortress_jungle"
 				type: "structure"
 			}]
-			x: 3.6500000000000004d
-			y: 7.6d
+			x: 0.0d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -1332,14 +995,6 @@
 					id: "4BC386AECCDD373C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job finding a Rock Spire!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "1FA7AF8CE254B3A4"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1347,8 +1002,8 @@
 				structure: "terralith:spire"
 				type: "structure"
 			}]
-			x: 5.15d
-			y: 7.6d
+			x: 1.3d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -1372,14 +1027,6 @@
 					id: "3B565BF3B6352941"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job finding a Fishing Boat!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "791125CF32688608"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1387,8 +1034,8 @@
 				structure: "#cobblemon:fishing_boat"
 				type: "structure"
 			}]
-			x: 6.65d
-			y: 7.6d
+			x: -5.2d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -1412,14 +1059,6 @@
 					id: "1535F5A95DC3E4FC"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going finding a Shipwreck Cove!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "64B6B35AF0B68948"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1427,8 +1066,8 @@
 				structure: "#cobblemon:shipwreck_cove"
 				type: "structure"
 			}]
-			x: 2.1500000000000004d
-			y: 9.1d
+			x: -3.9d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -1452,23 +1091,15 @@
 					id: "448259FA906BB1D1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go finding a Fossil Site!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "2107FF82EFBFD032"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
 				id: "7BAF8C6E41B09889"
-				structure: "#cobblemon:fossil"
+				structure: "#cobblemon:ruin"
 				type: "structure"
 			}]
-			x: 3.6500000000000004d
-			y: 9.1d
+			x: -2.6d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -1492,14 +1123,6 @@
 					id: "36309D70A9FE2D97"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding a Firewatch Tower!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "619338B9E0B217CC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1507,8 +1130,8 @@
 				structure: "#nova_structures:firewatch_tower"
 				type: "structure"
 			}]
-			x: 5.15d
-			y: 9.1d
+			x: 2.6d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -1532,14 +1155,6 @@
 					id: "50D74A1CBE24AA26"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go finding an Igloo!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7F6A8BBE8FB22423"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1547,8 +1162,8 @@
 				structure: "#repurposed_structures:collections/igloos"
 				type: "structure"
 			}]
-			x: 6.65d
-			y: 9.1d
+			x: 3.9d
+			y: 9.2d
 		}
 		{
 			disable_toast: true
@@ -1557,24 +1172,14 @@
 				id: "lootr:lootr_chest"
 			}
 			id: "2125704296428968"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 5"
-					id: "61589E705E69A45C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work opening your first Lootr chest!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "7950329F164669E3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 5"
+				id: "61589E705E69A45C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "lootr:1chest"
@@ -1582,8 +1187,8 @@
 				id: "153CEC2E7EEF1AB4"
 				type: "advancement"
 			}]
-			x: -3.5d
-			y: 13.2d
+			x: -1.3d
+			y: 12.7d
 		}
 		{
 			dependencies: ["2125704296428968"]
@@ -1618,14 +1223,6 @@
 					silent: true
 					type: "command"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, opening 10 Lootr containers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Pathfinder I feat plus 2 Exploration skill points\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "63C740F4B708AADF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1634,8 +1231,8 @@
 				id: "5A011D610363C465"
 				type: "advancement"
 			}]
-			x: -1.75d
-			y: 13.2d
+			x: 0.0d
+			y: 12.7d
 		}
 		{
 			dependencies: ["5C544A521C8E12E4"]
@@ -1645,24 +1242,14 @@
 				id: "minecraft:emerald_block"
 			}
 			id: "3ECE237A7A7F1A7A"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "74BC97E12127F00F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job opening 25 Lootr containers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "758AFEE835E15E30"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "74BC97E12127F00F"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "lootr:25loot"
@@ -1670,8 +1257,8 @@
 				id: "5F5B019F741D3F33"
 				type: "advancement"
 			}]
-			x: 0.0d
-			y: 13.2d
+			x: 1.3d
+			y: 12.7d
 		}
 		{
 			dependencies: ["3ECE237A7A7F1A7A"]
@@ -1706,14 +1293,6 @@
 					silent: true
 					type: "command"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job opening 50 Lootr containers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Exploration XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Pathfinder II feat plus 2 Exploration skill points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7904457DA6B93A3D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1722,8 +1301,8 @@
 				id: "1A2E1D8C59125AAB"
 				type: "advancement"
 			}]
-			x: 1.75d
-			y: 13.2d
+			x: 2.6d
+			y: 12.7d
 		}
 		{
 			dependencies: ["2D162688A3DDE4F7"]
@@ -1759,14 +1338,6 @@
 					silent: true
 					type: "command"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done opening 100 Lootr containers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Pathfinder III feat plus 2 Exploration skill points\", \"color\": \"aqua\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "18FC900A90F39DEB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1775,8 +1346,8 @@
 				id: "5B47073E86ADDA1E"
 				type: "advancement"
 			}]
-			x: 3.5d
-			y: 13.2d
+			x: 3.9d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -1784,24 +1355,14 @@
 				id: "lootr:lootr_barrel"
 			}
 			id: "76B73AE7995664F0"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 5"
-					id: "23358A07CCCBA7E6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work opening your first Lootr barrel!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "2AF4527A70CA231D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 5"
+				id: "23358A07CCCBA7E6"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "lootr:1barrel"
@@ -1809,8 +1370,8 @@
 				id: "6859E16022B96ABD"
 				type: "advancement"
 			}]
-			x: -3.5d
-			y: 14.799999999999999d
+			x: 5.2d
+			y: 12.7d
 		}
 		{
 			disable_toast: true
@@ -1818,24 +1379,14 @@
 				id: "minecraft:chest_minecart"
 			}
 			id: "5DA4E89E77EDDD17"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 5"
-					id: "3935C49BE13508F2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, opening your first Lootr minecart!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "25DC1CAAE478FE1A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 5"
+				id: "3935C49BE13508F2"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "lootr:1cart"
@@ -1843,8 +1394,8 @@
 				id: "7AEDFEDD2FF89332"
 				type: "advancement"
 			}]
-			x: -1.75d
-			y: 14.799999999999999d
+			x: -5.2d
+			y: 14.0d
 		}
 		{
 			disable_toast: true
@@ -1852,24 +1403,14 @@
 				id: "lootr:lootr_shulker"
 			}
 			id: "619434226AC0AE41"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 5"
-					id: "021B278F23ABC5FB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going opening your first Lootr shulker box!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "13A68FC6088D14AF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 5"
+				id: "021B278F23ABC5FB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "lootr:1shulker"
@@ -1877,8 +1418,8 @@
 				id: "11459D335A13007C"
 				type: "advancement"
 			}]
-			x: 0.0d
-			y: 14.799999999999999d
+			x: -3.9d
+			y: 14.0d
 		}
 		{
 			disable_toast: true
@@ -1902,14 +1443,6 @@
 					id: "46E621999E58A8C3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, opening your first Lootr trapped chest!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "22FA86BF204A7347"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1918,8 +1451,8 @@
 				id: "59F415654B810FCC"
 				type: "advancement"
 			}]
-			x: 1.75d
-			y: 14.799999999999999d
+			x: -2.6d
+			y: 14.0d
 		}
 		{
 			disable_toast: true
@@ -1927,24 +1460,14 @@
 				id: "lootr:decorated_pot"
 			}
 			id: "70ED479C48162F8B"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 5"
-					id: "158F4391FF62B408"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work looting your first Lootr decorated pot!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "6A8CB958117E72A5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 5"
+				id: "158F4391FF62B408"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "lootr:pot_opened"
@@ -1952,8 +1475,552 @@
 				id: "30506D514718E7ED"
 				type: "advancement"
 			}]
-			x: 3.5d
-			y: 14.799999999999999d
+			x: -1.3d
+			y: 14.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "49741274D1407A39"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "47A8C42C7DB5B3B4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "563B36689623D948"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:adventure/trade"
+				criterion: ""
+				id: "6D4C76B9D941C34D"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3722C3D3E57CF3B6"
+				"49741274D1407A39"
+				"2651C655DEAFDAE1"
+				"6A5F0968A79F3B49"
+				"1C05A9A023E947EE"
+				"1AFCD963ECC15084"
+				"39CF4A4E75CA3D9D"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "19AAE4FF3EAF0AC8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "603202FB4C6D94ED"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ow_settle_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "31601F16695F371E"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "2381A41CDF5CBB92"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19AAE4FF3EAF0AC8"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4FA1F886CB93BB76"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ow_settle"
+				criterion: ""
+				id: "756A5B3082EBE68A"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "7FCB3F8A129C5C97"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "26CA2F97267F20C1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "39909C69A7070E0C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:adventure/salvage_sherd"
+				criterion: ""
+				id: "2C4386059EAEDCD8"
+				type: "advancement"
+			}]
+			x: -2.6d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"2987FB0F89B244EF"
+				"1F0967F102F9568A"
+				"7FCB3F8A129C5C97"
+				"2335A882EDCDCEB4"
+				"7EE200B138F613C8"
+				"12B313F735D76E54"
+				"1CF878DC1980FC5D"
+				"3814C105CAA9C568"
+				"2A0D227263E6A1C5"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "5F877D3227EC64B4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "199DDBCBD14B96B9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ow_temples_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "48A265A8267E6E5C"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "31477788342EF70D"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5F877D3227EC64B4"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "2BE47BCC00096322"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ow_temples"
+				criterion: ""
+				id: "410D4FA38D51B13A"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 3.5d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "740CFC81FC546347"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "122D9AB7FBC89340"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "67AF9B2993B73144"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:adventure/voluntary_exile"
+				criterion: ""
+				id: "3E79DC97FBD87F1A"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 5.7d
+		}
+		{
+			dependencies: [
+				"1C09473D390D1074"
+				"1BBAFD78F1EF611C"
+				"264D16AB85951594"
+				"7DFCB33F46D09EDA"
+				"6B348BDE977A70E7"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "780350D21A8CB6C4"
+			min_required_dependencies: 3
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "2CCCAF2B5BBCD115"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "44027111D93DE2EB"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"1A19626AF0AF64B1"
+				"740CFC81FC546347"
+				"7125C0797233FD89"
+				"7141FCD0D7551ACA"
+				"76DBE417E8C8EE55"
+				"780350D21A8CB6C4"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "558FDB50A49BA1B8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "259D49A226CB4A84"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ow_danger_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "3751EDB793712BF5"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "6ADD8E7F633A027A"
+				type: "advancement"
+			}]
+			x: -2.6d
+			y: 7.0d
+		}
+		{
+			dependencies: ["558FDB50A49BA1B8"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "642C60377CD6364D"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ow_danger"
+				criterion: ""
+				id: "62FD3BD719E88944"
+				type: "advancement"
+			}]
+			x: -1.3d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"3CE4365095D763E5"
+				"2A65CEFCFAFA99A4"
+				"3159ACE234586580"
+				"16213EA18D4DE21D"
+				"5F27EE3564E74EF0"
+				"4D301B6740635077"
+				"28B1B048E4EE482A"
+				"7F9CDDA5D2047FD5"
+				"1D98BAB06F98F021"
+				"2C9DBEF76ABB4147"
+				"29E52B6F13440342"
+				"2E5FC96966565774"
+				"23B8971980184A32"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "6564369A58DA8C8C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "757E6A8EE01C506E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ow_odd_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "1C8DF2E13E0C0C4B"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "3260E27D21C99802"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["6564369A58DA8C8C"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "704F7E718BB5866B"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ow_odd"
+				criterion: ""
+				id: "66BBB997CDE8949A"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"701BBE9BBD86089C"
+				"547409609D34F416"
+				"4E998B7911A67AB4"
+				"2125704296428968"
+				"5C544A521C8E12E4"
+				"3ECE237A7A7F1A7A"
+				"2D162688A3DDE4F7"
+				"3F060F66EE59745F"
+				"76B73AE7995664F0"
+				"5DA4E89E77EDDD17"
+				"619434226AC0AE41"
+				"3FA9A01F3FA957F6"
+				"70ED479C48162F8B"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "744A2485E31620A8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "71AAD85ADFECD00F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ow_coast_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "5C379A1A6DC859F7"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "2F17D619E2EB08CD"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["744A2485E31620A8"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "5A6678109DBFFD85"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ow_coast"
+				criterion: ""
+				id: "724552D230AC1B79"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"4FA1F886CB93BB76"
+				"2BE47BCC00096322"
+				"642C60377CD6364D"
+				"704F7E718BB5866B"
+				"5A6678109DBFFD85"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "18EE8CF49C6F28E7"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 25"
+					id: "7BC5B23250C05CF8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ow_mastery_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "2B9530665539B9D6"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "329668A5E383D640"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["18EE8CF49C6F28E7"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "5263BB8992DD09B9"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ow_mastery"
+				criterion: ""
+				id: "36D4D6E5A09D7F4B"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 16.5d
 		}
 	]
 }

@@ -8,35 +8,15 @@
 		id: "minecraft:spyglass"
 	}
 	id: "20D9CAE2241A96D9"
-	images: [
-		{
-			height: 2.0d
-			id: "076172460379A1A2"
-			image: "cobbledup:textures/quests/title_wonders_of_the_world.png"
-			rotation: 0.0d
-			width: 22.5454d
-			x: 0.0d
-			y: -4.0d
-		}
-		{
-			height: 0.7d
-			id: "7214C03DA0CAE1A1"
-			image: "cobbledup:textures/quests/surface.png"
-			rotation: 0.0d
-			width: 2.5846099999999996d
-			x: 0.0d
-			y: 0.45d
-		}
-		{
-			height: 0.7d
-			id: "74FBEA85A6ABE9C8"
-			image: "cobbledup:textures/quests/underground.png"
-			rotation: 0.0d
-			width: 3.87695d
-			x: 0.0d
-			y: 5.950000000000001d
-		}
-	]
+	images: [{
+		height: 2.0d
+		id: "076172460379A1A2"
+		image: "cobbledup:textures/quests/title_wonders_of_the_world.png"
+		rotation: 0.0d
+		width: 22.5454d
+		x: 0.0d
+		y: -4.0d
+	}]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -62,14 +42,6 @@
 					id: "5C3F34B03A42334C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work visiting Ancient Sands!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "10F5D13513176A15"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -77,8 +49,8 @@
 				id: "2FBF5AB16D6C8BCE"
 				type: "biome"
 			}]
-			x: -4.8999999999999995d
-			y: 1.6d
+			x: -5.2d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -102,14 +74,6 @@
 					id: "6BDEC143053FAC8E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Mirage Isles!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "61AD56EBBC540F9A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -117,8 +81,8 @@
 				id: "2818F07149FF0803"
 				type: "biome"
 			}]
-			x: -3.5d
-			y: 1.6d
+			x: 0.0d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -142,14 +106,6 @@
 					id: "535D6931B4912B11"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting Lavender Forest!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5EF92CC135EB4F95"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -157,8 +113,8 @@
 				id: "6F18C28836419E1E"
 				type: "biome"
 			}]
-			x: -2.0999999999999996d
-			y: 1.6d
+			x: -2.6d
+			y: 6.6d
 		}
 		{
 			disable_toast: true
@@ -182,14 +138,6 @@
 					id: "7E3B7B36114A4968"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work visiting Volcanic Crater!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "68E9EBF5DFC4EFF6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -197,8 +145,8 @@
 				id: "2690167BFE9CE39B"
 				type: "biome"
 			}]
-			x: -0.7d
-			y: 1.6d
+			x: -5.2d
+			y: 4.4d
 		}
 		{
 			disable_toast: true
@@ -222,14 +170,6 @@
 					id: "777D2E4D9A826CD1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Moonlight Grove!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "358E4344559C003A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -237,8 +177,8 @@
 				id: "28D28DBB7510B475"
 				type: "biome"
 			}]
-			x: 0.7d
-			y: 1.6d
+			x: -2.6d
+			y: 11.0d
 		}
 		{
 			disable_toast: true
@@ -262,14 +202,6 @@
 					id: "3D52CC7304CED5AC"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go visiting Sakura Grove!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "44CE6FF92A4A5DFE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -277,8 +209,8 @@
 				id: "24F1845B8B869212"
 				type: "biome"
 			}]
-			x: 2.0999999999999996d
-			y: 1.6d
+			x: -5.2d
+			y: 6.6d
 		}
 		{
 			disable_toast: true
@@ -302,14 +234,6 @@
 					id: "6CF45B945BFD8B12"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Glacial Chasm!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "71171E9A1E75BC02"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -317,8 +241,8 @@
 				id: "66E15D5E9ED1F870"
 				type: "biome"
 			}]
-			x: 3.5d
-			y: 1.6d
+			x: -5.2d
+			y: 8.8d
 		}
 		{
 			disable_toast: true
@@ -342,14 +266,6 @@
 					id: "50DAE590CC7F7BB0"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting Amethyst Canyon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "516846A822C21AC7"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -357,8 +273,8 @@
 				id: "7F148D0488996153"
 				type: "biome"
 			}]
-			x: 4.8999999999999995d
-			y: 1.6d
+			x: -5.2d
+			y: 13.2d
 		}
 		{
 			disable_toast: true
@@ -382,14 +298,6 @@
 					id: "4000C2E48BF8C338"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going visiting Bryce Canyon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "74AC60719615CDFC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -397,8 +305,8 @@
 				id: "796295F6D0E61705"
 				type: "biome"
 			}]
-			x: -4.8999999999999995d
-			y: 3.0d
+			x: -1.3d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -422,14 +330,6 @@
 					id: "38DB94A916EE3A1F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go visiting Alpine Highlands!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5705E58648C3B32A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -437,8 +337,8 @@
 				id: "2210D8B43A8DAA9D"
 				type: "biome"
 			}]
-			x: -3.5d
-			y: 3.0d
+			x: -5.2d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -462,14 +362,6 @@
 					id: "2BD49A9DEC28BB5D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting White Cliffs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "61F9ED33B970658E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -477,8 +369,8 @@
 				id: "6ECF7211537E99EC"
 				type: "biome"
 			}]
-			x: -2.0999999999999996d
-			y: 3.0d
+			x: -2.6d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -502,14 +394,6 @@
 					id: "31DE8ACE7B27BD77"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, visiting Lavender Valley!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "705854C896091A66"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -517,8 +401,8 @@
 				id: "4700AEC031F5208B"
 				type: "biome"
 			}]
-			x: -0.7d
-			y: 3.0d
+			x: -1.3d
+			y: 6.6d
 		}
 		{
 			disable_toast: true
@@ -542,14 +426,6 @@
 					id: "56197872BE526441"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting Desert Oasis!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7BAE4831133D15B6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -557,8 +433,8 @@
 				id: "7BAE902653D796B8"
 				type: "biome"
 			}]
-			x: 0.7d
-			y: 3.0d
+			x: -3.9d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -582,14 +458,6 @@
 					id: "6867E1FCF23F4A4B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work visiting Rocky Mountains!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "2E913B18BBD985AB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -597,8 +465,8 @@
 				id: "75D47F5826E004A2"
 				type: "biome"
 			}]
-			x: 2.0999999999999996d
-			y: 3.0d
+			x: -3.9d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -622,14 +490,6 @@
 					id: "446F38BE29B991B4"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Desert Canyon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "2F4816F249CB1CCD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -637,8 +497,8 @@
 				id: "360EF5F69322BBCB"
 				type: "biome"
 			}]
-			x: 3.5d
-			y: 3.0d
+			x: -2.6d
+			y: 2.2d
 		}
 		{
 			disable_toast: true
@@ -662,14 +522,6 @@
 					id: "3A378C160ACDF7A8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Cloud Forest!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "2E3AF3D027258744"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -677,8 +529,8 @@
 				id: "21C515A47E4C9B93"
 				type: "biome"
 			}]
-			x: 4.8999999999999995d
-			y: 3.0d
+			x: -5.2d
+			y: 11.0d
 		}
 		{
 			disable_toast: true
@@ -702,14 +554,6 @@
 					id: "7AC5A78078A76E43"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work visiting Orchid Swamp!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "35EF96B9B95890D0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -717,8 +561,8 @@
 				id: "1D7D161B7A06331B"
 				type: "biome"
 			}]
-			x: -4.8999999999999995d
-			y: 4.4d
+			x: -3.9d
+			y: 11.0d
 		}
 		{
 			disable_toast: true
@@ -742,14 +586,6 @@
 					id: "5FE2F80E2FB8257B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Yosemite Cliffs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "722FDDF958F05BB0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -757,8 +593,8 @@
 				id: "44CD3C381BA2F6B8"
 				type: "biome"
 			}]
-			x: -3.5d
-			y: 4.4d
+			x: -1.3d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -782,14 +618,6 @@
 					id: "2E3B9B9A7DDC9092"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, visiting Blooming Plateau!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "2ABCF70D0B93F25E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -797,8 +625,8 @@
 				id: "6565C790580146A7"
 				type: "biome"
 			}]
-			x: -2.0999999999999996d
-			y: 4.4d
+			x: 0.0d
+			y: 6.6d
 		}
 		{
 			disable_toast: true
@@ -822,14 +650,6 @@
 					id: "59A6530744986A1E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Caldera!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "2A7F16ECA9C0DCA7"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -837,7 +657,7 @@
 				id: "2E2F140483D9356B"
 				type: "biome"
 			}]
-			x: -0.7d
+			x: -3.9d
 			y: 4.4d
 		}
 		{
@@ -862,14 +682,6 @@
 					id: "74734271326A1AC0"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Mushroom Fields!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "60B12D4DFB80B63E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -877,8 +689,8 @@
 				id: "5962ACEDDF6E37AB"
 				type: "biome"
 			}]
-			x: 0.7d
-			y: 4.4d
+			x: 0.0d
+			y: 11.0d
 		}
 		{
 			disable_toast: true
@@ -902,14 +714,6 @@
 					id: "6D7501F081E9A134"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, visiting Ice Spikes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "224DAEB7737C2BE6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -917,8 +721,8 @@
 				id: "11BF1965ADAF8A92"
 				type: "biome"
 			}]
-			x: 2.0999999999999996d
-			y: 4.4d
+			x: -3.9d
+			y: 8.8d
 		}
 		{
 			disable_toast: true
@@ -942,14 +746,6 @@
 					id: "3F6C3CFA57D8DB07"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go visiting Pale Garden!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "56D0DB7686B0F2CE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -957,8 +753,8 @@
 				id: "7D221BA9205AFFD9"
 				type: "biome"
 			}]
-			x: 3.5d
-			y: 4.4d
+			x: -1.3d
+			y: 11.0d
 		}
 		{
 			disable_toast: true
@@ -982,14 +778,6 @@
 					id: "429C327085B26734"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Cherry Grove!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "5BA23031C8299CBC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -997,8 +785,8 @@
 				id: "1A2B3E50E3554B6D"
 				type: "biome"
 			}]
-			x: 4.8999999999999995d
-			y: 4.4d
+			x: -3.9d
+			y: 6.6d
 		}
 		{
 			disable_toast: true
@@ -1022,14 +810,6 @@
 					id: "11CE405FE7E71C4D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work visiting Lush Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "2FD70DC60C36690B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1037,8 +817,8 @@
 				id: "1465C8D5C1B1DA34"
 				type: "biome"
 			}]
-			x: -3.5d
-			y: 7.1000000000000005d
+			x: -3.9d
+			y: 13.2d
 		}
 		{
 			disable_toast: true
@@ -1062,14 +842,6 @@
 					id: "1F581E0FC126001A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Dripstone Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "20F9239C515430AA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1077,8 +849,8 @@
 				id: "4B23AB6F54B43BB4"
 				type: "biome"
 			}]
-			x: -2.0999999999999996d
-			y: 7.1000000000000005d
+			x: -2.6d
+			y: 13.2d
 		}
 		{
 			disable_toast: true
@@ -1102,14 +874,6 @@
 					id: "30E57574121788D1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting Underground Jungle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "3D6D95280A9BE15A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1117,8 +881,8 @@
 				id: "5B56A56EECBCCD12"
 				type: "biome"
 			}]
-			x: -0.7d
-			y: 7.1000000000000005d
+			x: -1.3d
+			y: 13.2d
 		}
 		{
 			disable_toast: true
@@ -1142,14 +906,6 @@
 					id: "1AD25E3A6D8BC720"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Frostfire Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "29BC7A1EE8DE09A0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1157,8 +913,8 @@
 				id: "1F19CF2B2A20EB32"
 				type: "biome"
 			}]
-			x: 0.7d
-			y: 7.1000000000000005d
+			x: -1.3d
+			y: 8.8d
 		}
 		{
 			disable_toast: true
@@ -1182,14 +938,6 @@
 					id: "3D70855E884FAF3A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Sulfur Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "70F71FC7A61312A1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1197,8 +945,8 @@
 				id: "44EE5925842383B3"
 				type: "biome"
 			}]
-			x: 2.0999999999999996d
-			y: 7.1000000000000005d
+			x: -2.6d
+			y: 4.4d
 		}
 		{
 			disable_toast: true
@@ -1222,14 +970,6 @@
 					id: "19AFE204049149AE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Andesite Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3D01D906A0EFDBFA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1237,8 +977,8 @@
 				id: "7EDDB9B38F34BA82"
 				type: "biome"
 			}]
-			x: 3.5d
-			y: 7.1000000000000005d
+			x: -2.6d
+			y: 16.7d
 		}
 		{
 			disable_toast: true
@@ -1262,14 +1002,6 @@
 					id: "3641D790375CBB98"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work visiting Granite Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "2FA17A14D4200DAB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1277,8 +1009,8 @@
 				id: "48B9912C3218C2AD"
 				type: "biome"
 			}]
-			x: -3.5d
-			y: 8.5d
+			x: -3.9d
+			y: 16.7d
 		}
 		{
 			disable_toast: true
@@ -1302,14 +1034,6 @@
 					id: "7FE4A2DF982FEE29"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Fungal Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1ECB918CD3F47201"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1317,8 +1041,8 @@
 				id: "5B90A4BA6F8BFF5E"
 				type: "biome"
 			}]
-			x: -2.0999999999999996d
-			y: 8.5d
+			x: 0.0d
+			y: 13.2d
 		}
 		{
 			disable_toast: true
@@ -1342,14 +1066,6 @@
 					id: "34FE8166799C15C6"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Deep Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "4BF35A37E8C1E158"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1357,8 +1073,8 @@
 				id: "5D1417299716DD41"
 				type: "biome"
 			}]
-			x: -0.7d
-			y: 8.5d
+			x: -5.2d
+			y: 16.7d
 		}
 		{
 			disable_toast: true
@@ -1382,14 +1098,6 @@
 					id: "6EADA4266FD02B55"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Deep Dark!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "53606EA0DFCB66DD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1397,8 +1105,8 @@
 				id: "690EAAAD990775AD"
 				type: "biome"
 			}]
-			x: 0.7d
-			y: 8.5d
+			x: 0.0d
+			y: 16.7d
 		}
 		{
 			disable_toast: true
@@ -1406,24 +1114,14 @@
 				id: "yungscavebiomes:icicle"
 			}
 			id: "28C1CC4EDD8B747B"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 15"
-					id: "514E57BC180A2498"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done discovering the Frosted Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "611B9F533E317420"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 15"
+				id: "514E57BC180A2498"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "yungscavebiomes:frosted_caves"
@@ -1431,8 +1129,8 @@
 				id: "582B059D84D5DA53"
 				type: "advancement"
 			}]
-			x: 2.0999999999999996d
-			y: 8.5d
+			x: -2.6d
+			y: 8.8d
 		}
 		{
 			disable_toast: true
@@ -1440,24 +1138,14 @@
 				id: "yungscavebiomes:chiseled_ancient_sandstone"
 			}
 			id: "73EF626DE7507B5C"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 15"
-					id: "63AC9ECCD14C57F7"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going visiting the Lost Caves!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "3D57DD5A86AD1E62"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 15"
+				id: "63AC9ECCD14C57F7"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "yungscavebiomes:lost_caves"
@@ -1465,8 +1153,1211 @@
 				id: "6F0D40204D46AEFE"
 				type: "advancement"
 			}]
-			x: 3.5d
-			y: 8.5d
+			x: -1.3d
+			y: 16.7d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "518CF9F7AD03094D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "25F0F74BCD679345"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "61E9960EDA42FB6A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:wren/photo_ex_peaks"
+				criterion: ""
+				id: "4A7DDC491109C662"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "28DE579525D54DFD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "2D60C6FF14B6AFED"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "25325042850B4795"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "39C3692563DD7780"
+				item: { count: 1, id: "minecraft:goat_horn" }
+				type: "item"
+			}]
+			x: 1.3d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14D2A1BF69156E94"
+				"19864E91A16626B4"
+				"2F8E4EE783B32D18"
+				"3B0FFBD7CB91641E"
+				"518CF9F7AD03094D"
+				"28DE579525D54DFD"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "5063D4BADD433288"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "643C2EB405A9CD3F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ex_peaks_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "72ADFAA9CBD08095"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "236E5DF6B8E69C22"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5063D4BADD433288"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3015DC57CAAA27FA"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ex_peaks"
+				criterion: ""
+				id: "38D0C7C1600DA24C"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "219D004C5C92F4D6"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "6E8708548045F91D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "6D26CD315A8EF125"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:wren/photo_ex_sands"
+				criterion: ""
+				id: "7A54FD91D5FAB13C"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 2.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:red_sand"
+			}
+			id: "308D39AF963D9732"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "256BD3C229910861"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "4774A35A9C3C39E2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "590C476CB7FC3C33"
+				item: { count: 1, id: "minecraft:red_sand" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"6186F0D62985DD12"
+				"749F04004774CF4F"
+				"4D6E90321FDD974B"
+				"45A3DA6A13311ADE"
+				"2B980DF1AD389201"
+				"219D004C5C92F4D6"
+				"308D39AF963D9732"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:red_sand"
+			}
+			id: "7617915327DE32B2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "2F6E75FFCFB689D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ex_sands_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "300BFCBF6F14D50B"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "2829AEFE371BF24A"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 2.2d
+		}
+		{
+			dependencies: ["7617915327DE32B2"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3EBD5C69DFC85F21"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ex_sands"
+				criterion: ""
+				id: "145737AEF3C6AF86"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 2.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "5A500B6515EE7657"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "58203824F15F7988"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "4013AC966AD85089"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:wren/photo_ex_fire"
+				criterion: ""
+				id: "2572C4CB155E25B5"
+				type: "advancement"
+			}]
+			x: -1.3d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "230E87CDAA46BC67"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "7D795CE34A3D5B2D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "78DCBF7244DA75CC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "5AD04FE4332EF5CA"
+				item: { count: 1, id: "minecraft:magma_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.4d
+		}
+		{
+			dependencies: [
+				"65D9FBAFA574B020"
+				"21F75B4734EAD4DA"
+				"5CEB9BC9C07ECF0D"
+				"5A500B6515EE7657"
+				"230E87CDAA46BC67"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "63B7149502F9CCFF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "2BC8D2A13C3622A7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ex_fire_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "1A68911AE23CCCD7"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "5A7B9C1C539FF731"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 4.4d
+		}
+		{
+			dependencies: ["63B7149502F9CCFF"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "41CD80A32E9B1EBA"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ex_fire"
+				criterion: ""
+				id: "60616B9EE4CBD024"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "79984C3B8001FF47"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "4E9BAEC88A744A53"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "76B2E0F65CBFE434"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:wren/photo_ex_blossom"
+				criterion: ""
+				id: "2E4FFA14374C874E"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 6.6d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:pink_petals"
+			}
+			id: "5E5C20D234F70C35"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "62E2DF1D00892479"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "34908AF8F972AAEB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "715A7458B50DE9C5"
+				item: { count: 1, id: "minecraft:pink_petals" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"42459555DDF2B99D"
+				"2C5DD24ADD9043A1"
+				"7E405CE98CBFCC42"
+				"173A996F824038BF"
+				"52EE1026C657EB8D"
+				"79984C3B8001FF47"
+				"5E5C20D234F70C35"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:pink_petals"
+			}
+			id: "599955CE8BDCA874"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "696F729C238AB8CE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ex_blossom_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "6FAE114F4D43721C"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "7F5BBBD3110072F3"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 6.6d
+		}
+		{
+			dependencies: ["599955CE8BDCA874"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "21CBE229697127AB"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ex_blossom"
+				criterion: ""
+				id: "61FE44424C8A2EF2"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 6.6d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "7CEC4913150C9EDD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "4D39B704B470724E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "1478E9B9AE90399A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:wren/photo_ex_frozen"
+				criterion: ""
+				id: "6D94CDF77263A148"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 8.8d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "57588672A45CB4F4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "400283E62F5517F9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "6F5E8A869225A51B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "767DE7A454C9EB2B"
+				item: { count: 1, id: "minecraft:packed_ice" }
+				type: "item"
+			}]
+			x: 1.3d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"758A5B274DCD8489"
+				"24142ABD6F7A28A0"
+				"28C1CC4EDD8B747B"
+				"210F9FA341702603"
+				"7CEC4913150C9EDD"
+				"57588672A45CB4F4"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "1A76390626091130"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "2DD8EDB27DCB1C7A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ex_frozen_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "456DB33B5F3278D2"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "7E36E14CD84451D0"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["1A76390626091130"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "73EEC0D70423D110"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ex_frozen"
+				criterion: ""
+				id: "2250D3F045878489"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 8.8d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "5409F1830E64296B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "34228AC5C9352246"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "5D7F5A7648F4E23F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:wren/photo_ex_green"
+				criterion: ""
+				id: "658965B6FF865592"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 11.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:red_mushroom"
+			}
+			id: "6D7E6E22E8A11584"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "77D3EE4E54A85839"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "75A8C968C03B69FF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "293042A9B34696CA"
+				item: { count: 1, id: "minecraft:red_mushroom" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"52B5D1A9E5747EC3"
+				"24C0F5F44AEF7EEE"
+				"6733818599EA7CB8"
+				"16C1416BBA7B12F5"
+				"5EAEF7D1890A8401"
+				"5409F1830E64296B"
+				"6D7E6E22E8A11584"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:red_mushroom"
+			}
+			id: "1F916AF909DD734E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "386A5E023624AD37"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ex_green_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "7B32A595BBBF1187"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "23DD49B87352C6AC"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1F916AF909DD734E"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "2F1CBE2178CDF457"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ex_green"
+				criterion: ""
+				id: "7CCDD5F0B7C930CC"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 11.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "4174DCF50849641F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "16EB7C9AD1D089D3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "3AFB1687EF1B57C7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:wren/photo_ex_glitter"
+				criterion: ""
+				id: "37F9D59145602A62"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 13.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "167E10CA62B1C81B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "406C2AC949048096"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "2D43D43C1EEEFCDA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "4CD77FF6E784AE85"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 13.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:glow_berries"
+			}
+			id: "3D1C933236F2DEDE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "61289AAF08150B6E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "2075CF17D8D6686B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "23BEE639B92D8405"
+				item: { count: 1, id: "minecraft:glow_berries" }
+				type: "item"
+			}]
+			x: 3.9d
+			y: 13.2d
+		}
+		{
+			dependencies: [
+				"20ACD746E543D7FC"
+				"2378E989F9BDC347"
+				"541F68C2FB448A7D"
+				"29E023C4D4CC71E4"
+				"28CEE52D0E8D88EA"
+				"4174DCF50849641F"
+				"167E10CA62B1C81B"
+				"3D1C933236F2DEDE"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "671EB52D8186CA8E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "2809F9F8044F7BDC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ex_glitter_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "65C90829466EF5C7"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "15F6FD5860719D30"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 13.2d
+		}
+		{
+			dependencies: ["671EB52D8186CA8E"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6899586753A98FE6"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ex_glitter"
+				criterion: ""
+				id: "32BCD4770001ABC0"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 14.5d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "33C2D5CEFAAE1188"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 20"
+					id: "600E19190976DB2D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "2273FB0616D27CE4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:wren/photo_ex_stone"
+				criterion: ""
+				id: "125C687BFE8A4DF2"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 16.7d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:pointed_dripstone"
+			}
+			id: "73C0A99D5BF8DD66"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "719B95B3D8AB8DA4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "5BA2A7996937DD87"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "354BBE145DF35CAA"
+				item: { count: 1, id: "minecraft:pointed_dripstone" }
+				type: "item"
+			}]
+			x: 2.6d
+			y: 16.7d
+		}
+		{
+			dependencies: [
+				"60F80F0115FF348B"
+				"74B53C9504983856"
+				"22635D800ABC9485"
+				"73EF626DE7507B5C"
+				"4EBFB2E8EC321DCB"
+				"33C2D5CEFAAE1188"
+				"73C0A99D5BF8DD66"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:pointed_dripstone"
+			}
+			id: "57057FD54F7A0A25"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "60C2E3A9A2C3DC77"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ex_stone_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "499F5E26CDF1A332"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "65428BB0FB6C2299"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 16.7d
+		}
+		{
+			dependencies: ["57057FD54F7A0A25"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "546653F3CCACA1A3"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ex_stone"
+				criterion: ""
+				id: "4EF29A2A8776C6CB"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 16.7d
+		}
+		{
+			dependencies: [
+				"3015DC57CAAA27FA"
+				"3EBD5C69DFC85F21"
+				"41CD80A32E9B1EBA"
+				"21CBE229697127AB"
+				"73EEC0D70423D110"
+				"2F1CBE2178CDF457"
+				"6899586753A98FE6"
+				"546653F3CCACA1A3"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:bundle"
+			}
+			id: "26EA3EBD85AE88BD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 25"
+					id: "3C9235A1C6BA7B46"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/bi_mastery_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "3E61E8FED4097D59"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "19FEF52ADFCFD840"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 19.2d
+		}
+		{
+			dependencies: ["26EA3EBD85AE88BD"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "5015C4FB1C39E5E6"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/bi_mastery"
+				criterion: ""
+				id: "3191AF1CB1ED26B9"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 19.2d
 		}
 	]
 }

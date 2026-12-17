@@ -8,26 +8,15 @@
 		id: "minecraft:end_stone"
 	}
 	id: "2B065E488E0EB749"
-	images: [
-		{
-			height: 2.0d
-			id: "3344300C85640CDD"
-			image: "cobbledup:textures/quests/title_the_end.png"
-			rotation: 0.0d
-			width: 8.3636d
-			x: 0.0d
-			y: -4.0d
-		}
-		{
-			height: 0.7d
-			id: "03F26DA22B459DAA"
-			image: "cobbledup:textures/quests/end_biomes.png"
-			rotation: 0.0d
-			width: 3.55383d
-			x: 0.0d
-			y: 8.049999999999999d
-		}
-	]
+	images: [{
+		height: 2.0d
+		id: "3344300C85640CDD"
+		image: "cobbledup:textures/quests/title_the_end.png"
+		rotation: 0.0d
+		width: 8.3636d
+		x: 0.0d
+		y: -4.0d
+	}]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -38,24 +27,14 @@
 				id: "betterend:cave_moss"
 			}
 			id: "6BC5F02330FFE5E6"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "0586B665D131EF8C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work discovering the BetterEnd!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "47A362CFE54DC8A5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "0586B665D131EF8C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -64,8 +43,8 @@
 				id: "5626FBD4A759A13D"
 				type: "advancement"
 			}]
-			x: 0.0d
-			y: 4.6d
+			x: -3.9d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -90,14 +69,6 @@
 					id: "453E1E1AAE8071C6"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work finding an End City!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "18D6DB9F88203872"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -105,8 +76,8 @@
 				structure: "minecraft:end_city"
 				type: "structure"
 			}]
-			x: 1.7757378587636622E-16d
-			y: 1.6999999999999997d
+			x: -3.9d
+			y: 2.2d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -115,24 +86,14 @@
 				id: "betterend:tenanea_door"
 			}
 			id: "657C471A62890EA8"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "6695437FD2859379"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work entering a village in the End!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "1B1E89F7CCF6A5DB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "6695437FD2859379"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "betterend:village"
@@ -140,8 +101,8 @@
 				id: "675BF6EE0C274A9F"
 				type: "advancement"
 			}]
-			x: 2.0506096654409878d
-			y: 2.549390334559012d
+			x: -5.2d
+			y: 4.4d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -150,24 +111,14 @@
 				id: "betterend:eternal_pedestal"
 			}
 			id: "24D1D6F5430BFD0A"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "42171487FD1419D1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, discovering a portal lost for eternity!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "71072A37A85FBE1F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "42171487FD1419D1"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "betterend:portal"
@@ -175,8 +126,8 @@
 				id: "2DA95B63AEF2CF36"
 				type: "advancement"
 			}]
-			x: 2.9d
-			y: 4.6d
+			x: 1.3d
+			y: 4.4d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -185,24 +136,14 @@
 				id: "minecraft:end_portal_frame"
 			}
 			id: "365C8AECBCFDBE2B"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "38EB1A8D8F3CF412"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work finding the End Castle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "3BA468F492DEA3E8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "38EB1A8D8F3CF412"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:end/find_end_castle"
@@ -210,8 +151,8 @@
 				id: "7FB860C00402A277"
 				type: "advancement"
 			}]
-			x: 2.0506096654409878d
-			y: 6.650609665440987d
+			x: -2.6d
+			y: 4.4d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -220,24 +161,14 @@
 				id: "minecraft:end_rod"
 			}
 			id: "2DA0CC15AD8983B0"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 15"
-					id: "2FF3DE1DA29FF96D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding the End Lighthouse!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "245EE77CCC0C7F67"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 15"
+				id: "2FF3DE1DA29FF96D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:end/find_end_lighthouse"
@@ -245,8 +176,8 @@
 				id: "49AC0CE8DAB3C2BD"
 				type: "advancement"
 			}]
-			x: 1.7757378587636622E-16d
-			y: 7.5d
+			x: -3.9d
+			y: 4.4d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -255,24 +186,14 @@
 				id: "minecraft:shulker_box"
 			}
 			id: "204DE63D2AA85FDA"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 15"
-					id: "0477CEDC7D21F9E5"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go finding a Lone End Ship!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "62F2A978AFA07F03"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 15"
+				id: "0477CEDC7D21F9E5"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:end/find_end_ship"
@@ -280,8 +201,8 @@
 				id: "1AC4CC1B7D4D0A6F"
 				type: "advancement"
 			}]
-			x: -2.0506096654409878d
-			y: 6.650609665440987d
+			x: -2.6d
+			y: 2.2d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -306,14 +227,6 @@
 					id: "57F67BC779D8483D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going finding an End Stronghold!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "59107B7FE00AA84B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -321,8 +234,8 @@
 				structure: "repurposed_structures:stronghold_end"
 				type: "structure"
 			}]
-			x: -2.9d
-			y: 4.6d
+			x: -1.3d
+			y: 4.4d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -347,14 +260,6 @@
 					id: "1988C07B8063FB64"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go finding an End Ancient City!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "53047BA60E1C5ACA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -362,8 +267,8 @@
 				structure: "repurposed_structures:ancient_city_end"
 				type: "structure"
 			}]
-			x: -2.050609665440988d
-			y: 2.549390334559012d
+			x: 0.0d
+			y: 4.4d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -388,14 +293,6 @@
 					id: "2B5E4A8EF7787D60"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going visiting Amber Land!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "72AC35C3778FAA54"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -403,8 +300,8 @@
 				id: "6813470F4BD1FE39"
 				type: "biome"
 			}]
-			x: -4.8999999999999995d
-			y: 9.2d
+			x: -5.2d
+			y: 6.6d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -429,14 +326,6 @@
 					id: "445E53FA8FD3C827"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Blossoming Spires!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1F51D5579388597C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -444,8 +333,8 @@
 				id: "2AC3BDD9E6054AB5"
 				type: "biome"
 			}]
-			x: -3.5d
-			y: 9.2d
+			x: -3.9d
+			y: 6.6d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -470,14 +359,6 @@
 					id: "6C13022D9E5E78BA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, visiting Chorus Forest!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "121C0085A2CBFF37"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -485,8 +366,8 @@
 				id: "50C8FD4B046E26CE"
 				type: "biome"
 			}]
-			x: -2.0999999999999996d
-			y: 9.2d
+			x: -2.6d
+			y: 6.6d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -511,14 +392,6 @@
 					id: "5D91B53E9A1BD572"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting Crystal Mountains!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "462CB8742DA6EBD8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -526,8 +399,8 @@
 				id: "7462632CD3ED3A43"
 				type: "biome"
 			}]
-			x: -0.7d
-			y: 9.2d
+			x: -1.3d
+			y: 6.6d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -552,14 +425,6 @@
 					id: "7C77EDD90EF6C369"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting Dragon Graveyards!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "74691CFDCB959AF3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -567,8 +432,8 @@
 				id: "649445967D09B6D0"
 				type: "biome"
 			}]
-			x: 0.7d
-			y: 9.2d
+			x: 0.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -593,14 +458,6 @@
 					id: "18D14126A1B91B58"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work visiting Dust Wastelands!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "4BDBDA99603BB6AD"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -608,8 +465,8 @@
 				id: "6E15FFB149C073E2"
 				type: "biome"
 			}]
-			x: 2.0999999999999996d
-			y: 9.2d
+			x: 1.3d
+			y: 6.6d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -634,14 +491,6 @@
 					id: "2B15C86456B230D3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, visiting Foggy Mushroomland!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1A3DD1C48779D946"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -649,8 +498,8 @@
 				id: "1F703B9B99F48E14"
 				type: "biome"
 			}]
-			x: 3.5d
-			y: 9.2d
+			x: 2.6d
+			y: 6.6d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -675,14 +524,6 @@
 					id: "16C2D811B0E71505"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going visiting Glowing Grasslands!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "3E393313BD58D454"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -690,8 +531,8 @@
 				id: "54558FD064FFFFB5"
 				type: "biome"
 			}]
-			x: 4.8999999999999995d
-			y: 9.2d
+			x: 3.9d
+			y: 6.6d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -716,14 +557,6 @@
 					id: "1E94A62CD2F3D444"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work visiting Lantern Woods!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "7C190E661AD2B958"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -731,8 +564,8 @@
 				id: "39839340435B322C"
 				type: "biome"
 			}]
-			x: -4.8999999999999995d
-			y: 10.6d
+			x: 5.2d
+			y: 6.6d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -757,14 +590,6 @@
 					id: "4DAA02DF524EB06D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go visiting Megalake!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "440B4804CA35044B"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -772,8 +597,8 @@
 				id: "25678F32DD3AA0F8"
 				type: "biome"
 			}]
-			x: -3.5d
-			y: 10.6d
+			x: -5.2d
+			y: 7.9d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -798,14 +623,6 @@
 					id: "3188B1FA5AE87F01"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work visiting Neon Oasis!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "7108770175FB7B69"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -813,8 +630,8 @@
 				id: "2E88BAFD57C560F6"
 				type: "biome"
 			}]
-			x: -2.0999999999999996d
-			y: 10.6d
+			x: -3.9d
+			y: 7.9d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -839,14 +656,6 @@
 					id: "3AD738C17E1B3C3C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done visiting Painted Mountains!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "1E3673F2E8C8CE42"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -854,8 +663,8 @@
 				id: "24F49B89786CEC4A"
 				type: "biome"
 			}]
-			x: -0.7d
-			y: 10.6d
+			x: -2.6d
+			y: 7.9d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -880,14 +689,6 @@
 					id: "7F0A636489A59C09"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work visiting Shadow Forest!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "766C57A40244AE9C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -895,8 +696,8 @@
 				id: "62BE5E20F8721704"
 				type: "biome"
 			}]
-			x: 0.7d
-			y: 10.6d
+			x: -1.3d
+			y: 7.9d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -921,14 +722,6 @@
 					id: "1732B5F83E9F7EC3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work visiting Sulfur Springs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "4467BF5AB38BFE8E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -936,8 +729,8 @@
 				id: "4EE3EC316847737F"
 				type: "biome"
 			}]
-			x: 2.0999999999999996d
-			y: 10.6d
+			x: 0.0d
+			y: 7.9d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -962,14 +755,6 @@
 					id: "1846EEF8CF6A1CE6"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go visiting Umbra Valley!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "1E29FC9B151C5801"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -977,8 +762,8 @@
 				id: "5F03A74B59706170"
 				type: "biome"
 			}]
-			x: 3.5d
-			y: 10.6d
+			x: 1.3d
+			y: 7.9d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -1003,14 +788,6 @@
 					id: "1E1F06BB0C4613A1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work visiting Umbrella Jungle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "1BA1FF3AA563E539"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1018,8 +795,8 @@
 				id: "214CD2482F9808F0"
 				type: "biome"
 			}]
-			x: 4.8999999999999995d
-			y: 10.6d
+			x: 2.6d
+			y: 7.9d
 		}
 		{
 			dependencies: ["6BC5F02330FFE5E6"]
@@ -1054,14 +831,6 @@
 					silent: true
 					type: "command"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work visiting all BetterEnd Biomes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Pathfinder V feat plus 2 Exploration skill points\", \"color\": \"aqua\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "18B6052D2F55385A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -1071,8 +840,439 @@
 				id: "3A24CCE8B27AC1C4"
 				type: "advancement"
 			}]
+			x: 3.9d
+			y: 7.9d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "3B8DCFE02D8D3F07"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "58D28C29941305D2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "2F6646F9B14A4F7C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:story/follow_ender_eye"
+				criterion: ""
+				id: "1FC1721F8A118F85"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3B8DCFE02D8D3F07"
+				"6BC5F02330FFE5E6"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "4713B77152A7003E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "16D7040C359AE4B2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/en_eye_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "7E4693F420BA8D65"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "2102D7050E3210EE"
+				type: "advancement"
+			}]
+			x: -2.6d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4713B77152A7003E"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "46AFE01F6DA8FA87"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/en_eye"
+				criterion: ""
+				id: "26F63BA74A92AB70"
+				type: "advancement"
+			}]
+			x: -1.3d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "441A50359016DEF4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "44426D7B53641BF5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "1CBB657F58566438"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:end/enter_end_gateway"
+				criterion: ""
+				id: "19D256587736FCD2"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 2.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:shulker_shell"
+			}
+			id: "3A8CC6042F1F7E16"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "1DFC272FDB020649"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "300D5E4A121DEFC4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "36C137A50ACA1F80"
+				item: { count: 1, id: "minecraft:shulker_shell" }
+				type: "item"
+			}]
+			x: -1.3d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"441A50359016DEF4"
+				"2D19820C1972CC83"
+				"204DE63D2AA85FDA"
+				"3A8CC6042F1F7E16"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "2C1AD7105F35BE2D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "1AD7FC1FF641EC05"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/en_gate_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "5AA11E53547BC667"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "69E18B5BE882D9CB"
+				type: "advancement"
+			}]
 			x: 0.0d
-			y: 12.5d
+			y: 2.2d
+		}
+		{
+			dependencies: ["2C1AD7105F35BE2D"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "382750E50A11D51C"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/en_gate"
+				criterion: ""
+				id: "30376D1B33911574"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"657C471A62890EA8"
+				"2DA0CC15AD8983B0"
+				"365C8AECBCFDBE2B"
+				"6872C7FA94424208"
+				"42CE8D089E98E4A9"
+				"24D1D6F5430BFD0A"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:purpur_block"
+			}
+			id: "48DEEEA51D01C1BB"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "37FF852609E1EDAF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/en_outer_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "24630A48B434724E"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "240F808A498FA805"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 4.4d
+		}
+		{
+			dependencies: ["48DEEEA51D01C1BB"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4C544B14F6F1372B"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/en_outer"
+				criterion: ""
+				id: "725AF84F745FA0C1"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 4.4d
+		}
+		{
+			dependencies: [
+				"62FD2B0D6ADE7621"
+				"2D0DA1DF6280C980"
+				"2A2FE963D9020A64"
+				"70ED8CE980D4D31E"
+				"1126C60027722D02"
+				"79865C1283A101FB"
+				"1866FA2AD735B05A"
+				"633D125969ADF494"
+				"1E3A88DE8F66B4B1"
+				"266BF16A810D29D3"
+				"30A9650D322E91F0"
+				"5382628E8D84CC42"
+				"4AE8538813452F07"
+				"6015ED8B2F4594D1"
+				"2A341854A768C263"
+				"491C297E23F27CBA"
+				"4D4B1327FD8E0F1E"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:chorus_fruit"
+			}
+			id: "15C0EED66014F3FE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "3893D5219340E5F4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/en_far_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "3DE7989AB9AC3D2B"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "7033B8AC0309A25D"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 7.9d
+		}
+		{
+			dependencies: ["15C0EED66014F3FE"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "2564D75A87170669"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/en_far"
+				criterion: ""
+				id: "26F0AE43EA5FB354"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 9.2d
+		}
+		{
+			dependencies: [
+				"46AFE01F6DA8FA87"
+				"382750E50A11D51C"
+				"4C544B14F6F1372B"
+				"2564D75A87170669"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:diamond_boots"
+			}
+			id: "5B65A96E76F05084"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 25"
+					id: "4D0F1343C69CEFFD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/en_mastery_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "78B90A02C17C8509"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "47576CBBA01CB908"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 11.700000000000001d
+		}
+		{
+			dependencies: ["5B65A96E76F05084"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6F3F017BBCA69523"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/en_mastery"
+				criterion: ""
+				id: "712F73BF472F9CEB"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 11.700000000000001d
 		}
 	]
 }

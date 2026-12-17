@@ -8,71 +8,15 @@
 		id: "minecraft:iron_pickaxe"
 	}
 	id: "1571CFA3F6E16F69"
-	images: [
-		{
-			height: 2.0d
-			id: "168125880BA54D3C"
-			image: "cobbledup:textures/quests/title_mining.png"
-			rotation: 0.0d
-			width: 7.2728d
-			x: 0.0d
-			y: -4.0d
-		}
-		{
-			height: 0.7d
-			id: "3364048E399F908D"
-			image: "cobbledup:textures/quests/overworld.png"
-			rotation: 0.0d
-			width: 3.2307799999999998d
-			x: 0.0d
-			y: 0.6d
-		}
-		{
-			height: 0.7d
-			id: "54C747C00F099AA7"
-			image: "cobbledup:textures/quests/mastery_label_gold.png"
-			rotation: 0.0d
-			width: 2.5846099999999996d
-			x: -8.0d
-			y: 0.6d
-		}
-		{
-			height: 0.7d
-			id: "3B388914C3FD9338"
-			image: "cobbledup:textures/quests/nether.png"
-			rotation: 0.0d
-			width: 2.26156d
-			x: -4.0d
-			y: 8.4d
-		}
-		{
-			height: 0.7d
-			id: "3C4BDDF1FBB5C3DC"
-			image: "cobbledup:textures/quests/the_end.png"
-			rotation: 0.0d
-			width: 2.5846099999999996d
-			x: 5.6d
-			y: 8.4d
-		}
-		{
-			height: 0.7d
-			id: "608D798484A9BB0F"
-			image: "cobbledup:textures/quests/woodcutting.png"
-			rotation: 0.0d
-			width: 3.87695d
-			x: 0.0d
-			y: 16.2d
-		}
-		{
-			height: 0.7d
-			id: "4A68026C91EE964E"
-			image: "cobbledup:textures/quests/tools_and_armor.png"
-			rotation: 0.0d
-			width: 5.169219999999999d
-			x: 0.0d
-			y: 19.25d
-		}
-	]
+	images: [{
+		height: 2.0d
+		id: "168125880BA54D3C"
+		image: "cobbledup:textures/quests/title_mining.png"
+		rotation: 0.0d
+		width: 7.2728d
+		x: 0.0d
+		y: -4.0d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -99,14 +43,6 @@
 					id: "28582B936EB59357"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 128 Coal Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "30CE7E201E6902B8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -115,8 +51,8 @@
 				id: "1DAF12AD9798BE18"
 				type: "advancement"
 			}]
-			x: -5.6000000000000005d
-			y: 6.8d
+			x: -5.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["76DF64488CF41369"]
@@ -143,14 +79,6 @@
 					id: "493C92F6D665DB72"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 512 Coal Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "2A23D40280978C76"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -159,8 +87,8 @@
 				id: "5F68951A81F4EAD8"
 				type: "advancement"
 			}]
-			x: -5.6000000000000005d
-			y: 5.6d
+			x: -3.9d
+			y: 0.0d
 		}
 		{
 			dependencies: ["36953D4D25C9ACCF"]
@@ -187,14 +115,6 @@
 					id: "4B6EACF084BFDF70"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 2,048 Coal Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "534F0F1A8BA9079F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -203,8 +123,8 @@
 				id: "194963273E8FF7CD"
 				type: "advancement"
 			}]
-			x: -5.6000000000000005d
-			y: 4.4d
+			x: -2.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["56C3448F42DA0C6F"]
@@ -231,14 +151,6 @@
 					id: "3D5CFE07DC843E7C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 4,096 Coal Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "68CD052EFE85A463"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -247,8 +159,8 @@
 				id: "50D255C9C87BD681"
 				type: "advancement"
 			}]
-			x: -5.6000000000000005d
-			y: 3.2d
+			x: -1.3d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3848742144732469"]
@@ -275,14 +187,6 @@
 					id: "63653CAF3ACB4D0A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, mining 8,192 Coal Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "238277DC22138BBF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -292,8 +196,8 @@
 				id: "696E7AE931F4B3C2"
 				type: "advancement"
 			}]
-			x: -5.6000000000000005d
-			y: 2.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			disable_toast: true
@@ -318,14 +222,6 @@
 					id: "6BFC53F858E36897"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job mining 128 Copper Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "14B5793D5C5F7177"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -334,8 +230,8 @@
 				id: "1BFA3C732B2FB8E0"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: 6.8d
+			x: 1.3d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3D93ABF2DF0F56C1"]
@@ -362,14 +258,6 @@
 					id: "3BC8F8E79346BF8A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done mining 512 Copper Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "5A00811FD57FEEDB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -378,8 +266,8 @@
 				id: "3803C3CF8F1FBA0F"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: 5.6d
+			x: 2.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3AE03550F47D9348"]
@@ -406,14 +294,6 @@
 					id: "748B6CDB6E067ED4"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 1,024 Copper Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "6542B59093EADEC2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -422,8 +302,8 @@
 				id: "2AC012F958436023"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: 4.4d
+			x: 3.9d
+			y: 0.0d
 		}
 		{
 			dependencies: ["751410D3E4DCCCF2"]
@@ -450,14 +330,6 @@
 					id: "6C1C2385BF0215C5"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job mining 2,048 Copper Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "49CCACC2BA967891"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -466,8 +338,8 @@
 				id: "13D17D53BE93830D"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: 3.2d
+			x: 5.2d
+			y: 0.0d
 		}
 		{
 			dependencies: ["35D5D3EDDE56DF68"]
@@ -494,14 +366,6 @@
 					id: "57378DC7F17B5AAE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 4,096 Copper Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "148689EC79A5F7B2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -511,8 +375,8 @@
 				id: "1127382DE62375E3"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: 2.0d
+			x: -5.2d
+			y: 1.3d
 		}
 		{
 			disable_toast: true
@@ -537,14 +401,6 @@
 					id: "38C80336BFDA1BE6"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done mining 64 Iron Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3E1A32458753264F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -553,8 +409,8 @@
 				id: "5684D26220AA60C9"
 				type: "advancement"
 			}]
-			x: -2.4000000000000004d
-			y: 6.8d
+			x: -3.9d
+			y: 1.3d
 		}
 		{
 			dependencies: ["297EBE751839F6FF"]
@@ -581,14 +437,6 @@
 					id: "2821ED3ECAD070E9"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job mining 256 Iron Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5A7B642E8816821D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -597,8 +445,8 @@
 				id: "575B92D82A008CE4"
 				type: "advancement"
 			}]
-			x: -2.4000000000000004d
-			y: 5.6d
+			x: -2.6d
+			y: 1.3d
 		}
 		{
 			dependencies: ["61BC09CECD0B7383"]
@@ -625,14 +473,6 @@
 					id: "4C56C996CB947BD8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 512 Iron Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "17F6A6A07C2AF8A7"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -641,8 +481,8 @@
 				id: "207708174431EC4C"
 				type: "advancement"
 			}]
-			x: -2.4000000000000004d
-			y: 4.4d
+			x: -1.3d
+			y: 1.3d
 		}
 		{
 			dependencies: ["1CDD00F9CBBCA03F"]
@@ -669,14 +509,6 @@
 					id: "51E5AF563F00295B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, mining 1,024 Iron Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "52073A07C3EC0E53"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -685,8 +517,8 @@
 				id: "32C6FA3C54B43C29"
 				type: "advancement"
 			}]
-			x: -2.4000000000000004d
-			y: 3.2d
+			x: 0.0d
+			y: 1.3d
 		}
 		{
 			dependencies: ["202BADB0C75FAFE3"]
@@ -713,14 +545,6 @@
 					id: "797C38426E97AB29"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 2,048 Iron Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "519CA323C0D96186"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -730,8 +554,8 @@
 				id: "5AE751A09F1B3088"
 				type: "advancement"
 			}]
-			x: -2.4000000000000004d
-			y: 2.0d
+			x: 1.3d
+			y: 1.3d
 		}
 		{
 			disable_toast: true
@@ -756,14 +580,6 @@
 					id: "3B88A50DB0FCCB4D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work mining 32 Gold Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "6B3B37FA48931DE1"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -772,8 +588,8 @@
 				id: "201291743D015412"
 				type: "advancement"
 			}]
-			x: -0.8d
-			y: 6.8d
+			x: 2.6d
+			y: 1.3d
 		}
 		{
 			dependencies: ["1678E048F8F10B54"]
@@ -800,14 +616,6 @@
 					id: "47E64BD99CC950D4"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done mining 128 Gold Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3B3D468317EF0661"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -816,8 +624,8 @@
 				id: "13B50826DF647CB6"
 				type: "advancement"
 			}]
-			x: -0.8d
-			y: 5.6d
+			x: 3.9d
+			y: 1.3d
 		}
 		{
 			dependencies: ["60CEF17362FBCCA6"]
@@ -844,14 +652,6 @@
 					id: "3B85A84FCE6F1655"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done mining 256 Gold Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "759F72C5C35BF619"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -860,8 +660,8 @@
 				id: "11F5C2B82E05D7C4"
 				type: "advancement"
 			}]
-			x: -0.8d
-			y: 4.4d
+			x: 5.2d
+			y: 1.3d
 		}
 		{
 			dependencies: ["50EF18FC7EAF2A61"]
@@ -888,14 +688,6 @@
 					id: "17B6596A7EF8E2EF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 512 Gold Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "40BD2579806A428C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -904,8 +696,8 @@
 				id: "11DB3FD1242E6301"
 				type: "advancement"
 			}]
-			x: -0.8d
-			y: 3.2d
+			x: -5.2d
+			y: 2.6d
 		}
 		{
 			dependencies: ["3ECA924D9A8FBBE2"]
@@ -932,14 +724,6 @@
 					id: "745A7AEB1B781C3C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 1,024 Gold Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3BEA7E80D4D27810"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -949,8 +733,8 @@
 				id: "43E9065A000DA927"
 				type: "advancement"
 			}]
-			x: -0.8d
-			y: 2.0d
+			x: -3.9d
+			y: 2.6d
 		}
 		{
 			disable_toast: true
@@ -975,14 +759,6 @@
 					id: "19811D408307513A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 64 Redstone Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "36B01E2B9EC52F83"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -991,8 +767,8 @@
 				id: "6339C339A22402B6"
 				type: "advancement"
 			}]
-			x: 0.8d
-			y: 6.8d
+			x: -2.6d
+			y: 2.6d
 		}
 		{
 			dependencies: ["34CDCB8257E608DC"]
@@ -1019,14 +795,6 @@
 					id: "6C96200A84F15BA3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job mining 256 Redstone Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "74688331435D1D59"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1035,8 +803,8 @@
 				id: "56508C66035A4666"
 				type: "advancement"
 			}]
-			x: 0.8d
-			y: 5.6d
+			x: -1.3d
+			y: 2.6d
 		}
 		{
 			dependencies: ["36F68F2B0F8C5293"]
@@ -1063,14 +831,6 @@
 					id: "19A9F6C769785ED1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work mining 512 Redstone Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "37089CF5EB932E56"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1079,8 +839,8 @@
 				id: "31F285C123C6742A"
 				type: "advancement"
 			}]
-			x: 0.8d
-			y: 4.4d
+			x: 0.0d
+			y: 2.6d
 		}
 		{
 			dependencies: ["5A26B5DFB9EE1C1D"]
@@ -1107,14 +867,6 @@
 					id: "5A2C00ACDDF789C1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 1,024 Redstone Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "44EE8FD1C570A58C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1123,8 +875,8 @@
 				id: "6728885FBB62112E"
 				type: "advancement"
 			}]
-			x: 0.8d
-			y: 3.2d
+			x: 1.3d
+			y: 2.6d
 		}
 		{
 			dependencies: ["6FF838EDDCF56015"]
@@ -1151,14 +903,6 @@
 					id: "4EA701C8AD099E84"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work mining 2,048 Redstone Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3B6B2488E18683A2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -1168,8 +912,8 @@
 				id: "2ADCF57F10DFC446"
 				type: "advancement"
 			}]
-			x: 0.8d
-			y: 2.0d
+			x: 2.6d
+			y: 2.6d
 		}
 		{
 			disable_toast: true
@@ -1194,14 +938,6 @@
 					id: "3E7F2AF009B6A235"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 32 Lapis Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "178E3E5473FCCE19"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1210,8 +946,8 @@
 				id: "775734E618B1CA46"
 				type: "advancement"
 			}]
-			x: 2.4000000000000004d
-			y: 6.8d
+			x: 3.9d
+			y: 2.6d
 		}
 		{
 			dependencies: ["6FD86CEC903CB7A3"]
@@ -1238,14 +974,6 @@
 					id: "2C3AD4D18701598D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 128 Lapis Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "3DAC49F5B916ED89"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1254,8 +982,8 @@
 				id: "7395ED948883643B"
 				type: "advancement"
 			}]
-			x: 2.4000000000000004d
-			y: 5.6d
+			x: 5.2d
+			y: 2.6d
 		}
 		{
 			dependencies: ["1641066F1269109C"]
@@ -1282,14 +1010,6 @@
 					id: "615DAAD302CB0EB0"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 256 Lapis Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "1461C049F117DCE7"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1298,8 +1018,8 @@
 				id: "7CDD03293F9CEEC6"
 				type: "advancement"
 			}]
-			x: 2.4000000000000004d
-			y: 4.4d
+			x: -5.2d
+			y: 3.9d
 		}
 		{
 			dependencies: ["41BCF7A05F8754D5"]
@@ -1326,14 +1046,6 @@
 					id: "342E4CB88C34314C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 512 Lapis Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "37AE0769B58206C3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1342,8 +1054,8 @@
 				id: "42325FBE3EBC21AF"
 				type: "advancement"
 			}]
-			x: 2.4000000000000004d
-			y: 3.2d
+			x: -3.9d
+			y: 3.9d
 		}
 		{
 			dependencies: ["21094692E075113A"]
@@ -1370,14 +1082,6 @@
 					id: "695EC1D86A61B4F1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work mining 1,024 Lapis Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "7A8B98E1AD1859DA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -1387,8 +1091,8 @@
 				id: "28918E04C6311541"
 				type: "advancement"
 			}]
-			x: 2.4000000000000004d
-			y: 2.0d
+			x: -2.6d
+			y: 3.9d
 		}
 		{
 			disable_toast: true
@@ -1413,14 +1117,6 @@
 					id: "28D0E76362FCC7E1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 16 Diamond Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "19C8D1B70CE7AEE3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1429,8 +1125,8 @@
 				id: "1454C264484B7895"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: 6.8d
+			x: -1.3d
+			y: 3.9d
 		}
 		{
 			dependencies: ["2DF4A6930EC92257"]
@@ -1457,14 +1153,6 @@
 					id: "6B8F7443503088CE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done mining 64 Diamond Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "142C167B92A87075"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1473,8 +1161,8 @@
 				id: "4F88473AE305E237"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: 5.6d
+			x: 0.0d
+			y: 3.9d
 		}
 		{
 			dependencies: ["4DD2DF3C04A84E05"]
@@ -1501,14 +1189,6 @@
 					id: "79E743B851272630"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 128 Diamond Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "614498BDA8ED52AF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1517,8 +1197,8 @@
 				id: "1CF7150C1D01459D"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: 4.4d
+			x: 1.3d
+			y: 3.9d
 		}
 		{
 			dependencies: ["7AADA6BFE610884B"]
@@ -1545,14 +1225,6 @@
 					id: "13F26AC9A186A63D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 256 Diamond Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "2E71DB6A79930C2A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1561,8 +1233,8 @@
 				id: "3257B19BB37A7FF6"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: 3.2d
+			x: 2.6d
+			y: 3.9d
 		}
 		{
 			dependencies: ["5DAD3BE055797D8B"]
@@ -1589,14 +1261,6 @@
 					id: "38263094D5D7FA97"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work mining 512 Diamond Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7613E3666B5D441C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -1606,8 +1270,8 @@
 				id: "348EE7CD91247631"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: 2.0d
+			x: 3.9d
+			y: 3.9d
 		}
 		{
 			disable_toast: true
@@ -1632,14 +1296,6 @@
 					id: "31B81FED93F1A3B2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 4 Emerald Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "7AEDA72A1D5B1256"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1648,8 +1304,8 @@
 				id: "6A37A5E385E1C70B"
 				type: "advancement"
 			}]
-			x: 5.6000000000000005d
-			y: 6.8d
+			x: 5.2d
+			y: 3.9d
 		}
 		{
 			dependencies: ["6D9C70C932FFB4CE"]
@@ -1676,14 +1332,6 @@
 					id: "16123B84C045B087"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, mining 16 Emerald Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "3C97095A4C97AED3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1692,8 +1340,8 @@
 				id: "1EB27EA620A8CA37"
 				type: "advancement"
 			}]
-			x: 5.6000000000000005d
-			y: 5.6d
+			x: -5.2d
+			y: 5.2d
 		}
 		{
 			dependencies: ["48F042D0064CCAB6"]
@@ -1720,14 +1368,6 @@
 					id: "75B1C816BE15CDD1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work mining 32 Emerald Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "149A1DED37E763A6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1736,8 +1376,8 @@
 				id: "454B81EF68E4465A"
 				type: "advancement"
 			}]
-			x: 5.6000000000000005d
-			y: 4.4d
+			x: -3.9d
+			y: 5.2d
 		}
 		{
 			dependencies: ["392C00F894FFB0E0"]
@@ -1764,14 +1404,6 @@
 					id: "55727812AD8D9A09"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work mining 64 Emerald Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "15FFFA35034D4C9D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -1780,8 +1412,8 @@
 				id: "545F17CF26CCC038"
 				type: "advancement"
 			}]
-			x: 5.6000000000000005d
-			y: 3.2d
+			x: -2.6d
+			y: 5.2d
 		}
 		{
 			dependencies: ["54A87842ABBE8416"]
@@ -1808,14 +1440,6 @@
 					id: "51268996AF852E50"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job mining 128 Emerald Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "5C7CD92D3AE3852C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -1825,8 +1449,8 @@
 				id: "4636F36F115BA91B"
 				type: "advancement"
 			}]
-			x: 5.6000000000000005d
-			y: 2.0d
+			x: -1.3d
+			y: 5.2d
 		}
 		{
 			dependencies: [
@@ -1869,14 +1493,6 @@
 					id: "2F7D0A91944C2FD7"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go reaching Mining Mastery I!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Mining Mastery I feat plus 2 Mining skill points\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "3AD209CBD8646BBB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.1d
@@ -1884,8 +1500,8 @@
 				id: "2A24550EDBF61259"
 				type: "checkmark"
 			}]
-			x: -8.0d
-			y: 6.8d
+			x: -5.2d
+			y: 21.4d
 		}
 		{
 			dependencies: [
@@ -1929,14 +1545,6 @@
 					id: "5F8BB5BBAC2E5EE5"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work reaching Mining Mastery II!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Mining Mastery II feat plus 2 Mining skill points\", \"color\": \"aqua\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "75451E7F16BD1518"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.1d
@@ -1944,8 +1552,8 @@
 				id: "55A6D25824BB33CB"
 				type: "checkmark"
 			}]
-			x: -8.0d
-			y: 5.6d
+			x: -3.9d
+			y: 21.4d
 		}
 		{
 			dependencies: [
@@ -1989,14 +1597,6 @@
 					id: "2C69267625B76711"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job reaching Mining Mastery III!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Mining Mastery III feat plus 2 Mining skill points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "26F6AB29D8D743DA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.1d
@@ -2004,8 +1604,8 @@
 				id: "260DC0B02EBD87AE"
 				type: "checkmark"
 			}]
-			x: -8.0d
-			y: 4.4d
+			x: -2.6d
+			y: 21.4d
 		}
 		{
 			dependencies: [
@@ -2049,14 +1649,6 @@
 					id: "2BC689CBF545C7EB"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, reaching Mining Mastery IV!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Mining Mastery IV feat plus 2 Mining skill points\", \"color\": \"aqua\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "7845EBA9511365C6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.1d
@@ -2064,8 +1656,8 @@
 				id: "5F24CBD352C53BEE"
 				type: "checkmark"
 			}]
-			x: -8.0d
-			y: 3.2d
+			x: -1.3d
+			y: 21.4d
 		}
 		{
 			dependencies: [
@@ -2109,14 +1701,6 @@
 					id: "2BAF91794A5BC170"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go reaching Mining Mastery V!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Mining Mastery V feat plus 2 Mining skill points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1817D68BE565B122"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "diamond"
 			size: 1.1d
@@ -2124,8 +1708,8 @@
 				id: "2A2C1101D4C2D812"
 				type: "checkmark"
 			}]
-			x: -8.0d
-			y: 2.0d
+			x: 0.0d
+			y: 21.4d
 		}
 		{
 			disable_toast: true
@@ -2150,14 +1734,6 @@
 					id: "5B55427DFFEE6FEA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 128 Nether Quartz Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "5CADB829B8913A34"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2166,8 +1742,8 @@
 				id: "709C175C3D3975AB"
 				type: "advancement"
 			}]
-			x: -7.2d
-			y: 14.6d
+			x: -5.2d
+			y: 7.4d
 		}
 		{
 			dependencies: ["141EA5BE8C746C49"]
@@ -2194,14 +1770,6 @@
 					id: "2884BDBAA8663B2A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, mining 512 Nether Quartz Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "357CAA69B17B07ED"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2210,8 +1778,8 @@
 				id: "466B98C4666B9825"
 				type: "advancement"
 			}]
-			x: -7.2d
-			y: 13.4d
+			x: -3.9d
+			y: 7.4d
 		}
 		{
 			dependencies: ["1CC1E7A9A55B0DFD"]
@@ -2238,14 +1806,6 @@
 					id: "216CF1AEE70AFAD5"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, mining 1,024 Nether Quartz Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "70E83BD3F9C66147"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2254,8 +1814,8 @@
 				id: "67B2C836392D2B8C"
 				type: "advancement"
 			}]
-			x: -7.2d
-			y: 12.2d
+			x: -2.6d
+			y: 7.4d
 		}
 		{
 			dependencies: ["4231A357E11A47B8"]
@@ -2282,14 +1842,6 @@
 					id: "431B9F992F84AAF2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 2,048 Nether Quartz Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "257E3ED7E3DCC279"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2298,8 +1850,8 @@
 				id: "62117416B2338389"
 				type: "advancement"
 			}]
-			x: -7.2d
-			y: 11.0d
+			x: -1.3d
+			y: 7.4d
 		}
 		{
 			dependencies: ["4B7FABD222F89750"]
@@ -2326,14 +1878,6 @@
 					id: "173AEF0226EF28F5"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work mining 4,096 Nether Quartz Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "1C747968470C6021"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -2343,8 +1887,8 @@
 				id: "56C1D156218860DC"
 				type: "advancement"
 			}]
-			x: -7.2d
-			y: 9.8d
+			x: 0.0d
+			y: 7.4d
 		}
 		{
 			disable_toast: true
@@ -2369,14 +1913,6 @@
 					id: "263D3FA6B5B304ED"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 64 Nether Gold Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "195F2EF5B268802F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2385,8 +1921,8 @@
 				id: "145DB10428ACB3D4"
 				type: "advancement"
 			}]
-			x: -5.6d
-			y: 14.6d
+			x: 1.3d
+			y: 7.4d
 		}
 		{
 			dependencies: ["2A843BA4FB3BAEBB"]
@@ -2413,14 +1949,6 @@
 					id: "29F1A51B5FC8AF2E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work mining 256 Nether Gold Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "68C280FAE6C5D3FF"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2429,8 +1957,8 @@
 				id: "5B9079A2107A9491"
 				type: "advancement"
 			}]
-			x: -5.6d
-			y: 13.4d
+			x: 2.6d
+			y: 7.4d
 		}
 		{
 			dependencies: ["2B1722A0B7855DCD"]
@@ -2457,14 +1985,6 @@
 					id: "3AC30BD3092F9042"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 512 Nether Gold Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7973CFCE225D741C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2473,8 +1993,8 @@
 				id: "39EA5989A2169F4C"
 				type: "advancement"
 			}]
-			x: -5.6d
-			y: 12.2d
+			x: 3.9d
+			y: 7.4d
 		}
 		{
 			dependencies: ["5909EEA1A24CE262"]
@@ -2501,14 +2021,6 @@
 					id: "739D70065E34AB1E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 1,024 Nether Gold Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "524FA8187CD14BF3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2517,8 +2029,8 @@
 				id: "43B31E5202E6775D"
 				type: "advancement"
 			}]
-			x: -5.6d
-			y: 11.0d
+			x: 5.2d
+			y: 7.4d
 		}
 		{
 			dependencies: ["170001B825B10EF7"]
@@ -2545,14 +2057,6 @@
 					id: "19ECBA262D5DFAD3"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 2,048 Nether Gold Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "6956B939FDC55296"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -2562,8 +2066,8 @@
 				id: "396630C354EFAF64"
 				type: "advancement"
 			}]
-			x: -5.6d
-			y: 9.8d
+			x: -5.2d
+			y: 8.7d
 		}
 		{
 			disable_toast: true
@@ -2588,14 +2092,6 @@
 					id: "22A6EC62D3949F11"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 4 Ancient Debris!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "2E013221D07A288A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2604,8 +2100,8 @@
 				id: "2F6C35519F1000E2"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: 14.6d
+			x: -3.9d
+			y: 8.7d
 		}
 		{
 			dependencies: ["1AF2FC7BEDC3D5B1"]
@@ -2632,14 +2128,6 @@
 					id: "391D0F6EE8D21A65"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, mining 16 Ancient Debris!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "6F4EE3896B466AB6"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2648,8 +2136,8 @@
 				id: "7B8180AD8634266F"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: 13.4d
+			x: -2.6d
+			y: 8.7d
 		}
 		{
 			dependencies: ["206F58E465DC96DE"]
@@ -2676,14 +2164,6 @@
 					id: "1B0B304D9372E2C2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 32 Ancient Debris!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "6073A5A8E05D795C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2692,8 +2172,8 @@
 				id: "220DF0EA48F823C9"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: 12.2d
+			x: -1.3d
+			y: 8.7d
 		}
 		{
 			dependencies: ["41AD62255AEF1814"]
@@ -2720,14 +2200,6 @@
 					id: "21E96AB388AEA3E5"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 64 Ancient Debris!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "735E504BA5FC9672"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2736,8 +2208,8 @@
 				id: "53E18F4C1490B510"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: 11.0d
+			x: 0.0d
+			y: 8.7d
 		}
 		{
 			dependencies: ["67636FB6CD198176"]
@@ -2764,14 +2236,6 @@
 					id: "1E7BD6768B9B3981"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job mining 128 Ancient Debris!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "4A86DC697A3B4DE4"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -2781,8 +2245,8 @@
 				id: "454C1344FE2B4C32"
 				type: "advancement"
 			}]
-			x: -4.0d
-			y: 9.8d
+			x: 1.3d
+			y: 8.7d
 		}
 		{
 			disable_toast: true
@@ -2807,14 +2271,6 @@
 					id: "64872ED52CC41C1C"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 32 Cincinnasite Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5366074988EBE538"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2823,8 +2279,8 @@
 				id: "486392BD4CDD74A0"
 				type: "advancement"
 			}]
-			x: -2.4d
-			y: 14.6d
+			x: 2.6d
+			y: 8.7d
 		}
 		{
 			dependencies: ["4C15667ED86F6A25"]
@@ -2851,14 +2307,6 @@
 					id: "12C9490AE031307A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, mining 128 Cincinnasite Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "2A04DFCB52100850"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2867,8 +2315,8 @@
 				id: "57ECCCA3F12A483B"
 				type: "advancement"
 			}]
-			x: -2.4d
-			y: 13.4d
+			x: 3.9d
+			y: 8.7d
 		}
 		{
 			dependencies: ["44A91F016CA0F347"]
@@ -2895,14 +2343,6 @@
 					id: "3AD85BED41E43EF7"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job mining 256 Cincinnasite Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "1EDE667139361BBC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2911,8 +2351,8 @@
 				id: "225C5DF85C37BA7D"
 				type: "advancement"
 			}]
-			x: -2.4d
-			y: 12.2d
+			x: 5.2d
+			y: 8.7d
 		}
 		{
 			dependencies: ["3B787DD90C417909"]
@@ -2939,14 +2379,6 @@
 					id: "2F31D34F20D4B0EF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 512 Cincinnasite Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "49EF40EA558CD274"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -2955,8 +2387,8 @@
 				id: "3E6ED65D9F9FC2BB"
 				type: "advancement"
 			}]
-			x: -2.4d
-			y: 11.0d
+			x: -5.2d
+			y: 10.0d
 		}
 		{
 			dependencies: ["14ED5A974559FE72"]
@@ -2983,14 +2415,6 @@
 					id: "1774303F48FE6701"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 1,024 Cincinnasite Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "354E4EAC6CD33B57"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -3000,8 +2424,8 @@
 				id: "6E0E01F2311109B5"
 				type: "advancement"
 			}]
-			x: -2.4d
-			y: 9.8d
+			x: -3.9d
+			y: 10.0d
 		}
 		{
 			disable_toast: true
@@ -3026,14 +2450,6 @@
 					id: "7F2535640CF10622"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work mining 16 Nether Ruby Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "10D4EE9F6793EC10"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3042,8 +2458,8 @@
 				id: "73ACFE8AE777DFD5"
 				type: "advancement"
 			}]
-			x: -0.7999999999999998d
-			y: 14.6d
+			x: -2.6d
+			y: 10.0d
 		}
 		{
 			dependencies: ["305B4CFD270CD843"]
@@ -3070,14 +2486,6 @@
 					id: "6BB272754D214027"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, mining 64 Nether Ruby Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "1D0C10B33E43AECA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3086,8 +2494,8 @@
 				id: "121AA64336FF2178"
 				type: "advancement"
 			}]
-			x: -0.7999999999999998d
-			y: 13.4d
+			x: -1.3d
+			y: 10.0d
 		}
 		{
 			dependencies: ["2018514659162927"]
@@ -3114,14 +2522,6 @@
 					id: "62F5C9B1B0D51CE2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done mining 128 Nether Ruby Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1B040C37B25D2118"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3130,8 +2530,8 @@
 				id: "1EF86BCA7EA03EB0"
 				type: "advancement"
 			}]
-			x: -0.7999999999999998d
-			y: 12.2d
+			x: 0.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["101D802B4082B73F"]
@@ -3158,14 +2558,6 @@
 					id: "4F4BB344A439B587"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 256 Nether Ruby Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "283D0246801C5A87"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3174,8 +2566,8 @@
 				id: "2682BE62588BB5C8"
 				type: "advancement"
 			}]
-			x: -0.7999999999999998d
-			y: 11.0d
+			x: 1.3d
+			y: 10.0d
 		}
 		{
 			dependencies: ["2C590351B2FF36FB"]
@@ -3202,14 +2594,6 @@
 					id: "7FF7542ABAAE3BE1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work mining 512 Nether Ruby Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "6F9B2650F2851A4C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -3219,8 +2603,8 @@
 				id: "21DB687E26AD25C9"
 				type: "advancement"
 			}]
-			x: -0.7999999999999998d
-			y: 9.8d
+			x: 2.6d
+			y: 10.0d
 		}
 		{
 			disable_toast: true
@@ -3245,14 +2629,6 @@
 					id: "2DE69EEF079ADF85"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, mining 32 Thallasium Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "571716EBFBDC823A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3261,8 +2637,8 @@
 				id: "76B8E06BBC41408B"
 				type: "advancement"
 			}]
-			x: 3.9999999999999996d
-			y: 14.6d
+			x: -5.2d
+			y: 12.2d
 		}
 		{
 			dependencies: ["2F75485341BFAF94"]
@@ -3289,14 +2665,6 @@
 					id: "6F23DF4915A331C2"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work mining 128 Thallasium Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "4003421BCC90E86C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3305,8 +2673,8 @@
 				id: "2EA7AAFBBADCD137"
 				type: "advancement"
 			}]
-			x: 3.9999999999999996d
-			y: 13.4d
+			x: -3.9d
+			y: 12.2d
 		}
 		{
 			dependencies: ["15AE64671534D830"]
@@ -3333,14 +2701,6 @@
 					id: "3DBB06BAC5F9F3F1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work mining 256 Thallasium Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "40451837F2E97809"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3349,7 +2709,7 @@
 				id: "3B72FCA40F1F4449"
 				type: "advancement"
 			}]
-			x: 3.9999999999999996d
+			x: -2.6d
 			y: 12.2d
 		}
 		{
@@ -3377,14 +2737,6 @@
 					id: "2258D7D8B52C6BB8"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 512 Thallasium Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "6D91533DCBA4B374"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3393,8 +2745,8 @@
 				id: "633A7EE77010312E"
 				type: "advancement"
 			}]
-			x: 3.9999999999999996d
-			y: 11.0d
+			x: -1.3d
+			y: 12.2d
 		}
 		{
 			dependencies: ["5EDA9E0AA869F048"]
@@ -3421,14 +2773,6 @@
 					id: "72F0AD9704988ABE"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work mining 1,024 Thallasium Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3D7CCE6BECB490B2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -3438,8 +2782,8 @@
 				id: "58C8930335E2EC3A"
 				type: "advancement"
 			}]
-			x: 3.9999999999999996d
-			y: 9.8d
+			x: 0.0d
+			y: 12.2d
 		}
 		{
 			disable_toast: true
@@ -3464,14 +2808,6 @@
 					id: "7322D1BFDB88CC26"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done mining 16 Amber Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "1D55EBCB21270C9D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3480,8 +2816,8 @@
 				id: "34E2A0D7166977C3"
 				type: "advancement"
 			}]
-			x: 5.6d
-			y: 14.6d
+			x: 1.3d
+			y: 12.2d
 		}
 		{
 			dependencies: ["429926EBDA07A82E"]
@@ -3508,14 +2844,6 @@
 					id: "7A546F37D70D4A35"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 64 Amber Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "263968506D78FF3A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3524,8 +2852,8 @@
 				id: "237CEED1889D9B59"
 				type: "advancement"
 			}]
-			x: 5.6d
-			y: 13.4d
+			x: 2.6d
+			y: 12.2d
 		}
 		{
 			dependencies: ["3B5DF5F6F4B5F0CD"]
@@ -3552,14 +2880,6 @@
 					id: "2E0E48DA32901654"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 128 Amber Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "135D4319F4919798"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3568,7 +2888,7 @@
 				id: "7A1CF669ED935F9F"
 				type: "advancement"
 			}]
-			x: 5.6d
+			x: 3.9d
 			y: 12.2d
 		}
 		{
@@ -3596,14 +2916,6 @@
 					id: "2F4CF65F34B11564"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, mining 256 Amber Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "24776CD27CB55397"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3612,8 +2924,8 @@
 				id: "12395C93039DE3DB"
 				type: "advancement"
 			}]
-			x: 5.6d
-			y: 11.0d
+			x: 5.2d
+			y: 12.2d
 		}
 		{
 			dependencies: ["1F7D982314D3EB58"]
@@ -3640,14 +2952,6 @@
 					id: "21A7D9A795C24532"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go mining 512 Amber Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "46550D7177FB1980"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -3657,8 +2961,8 @@
 				id: "50C0920EC1A74E7B"
 				type: "advancement"
 			}]
-			x: 5.6d
-			y: 9.8d
+			x: -5.2d
+			y: 13.5d
 		}
 		{
 			disable_toast: true
@@ -3683,14 +2987,6 @@
 					id: "7D51981270CC535D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work mining 16 Ender Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "7BEFE5887ACD905E"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3699,8 +2995,8 @@
 				id: "44AC901F7BDB3E1A"
 				type: "advancement"
 			}]
-			x: 7.199999999999999d
-			y: 14.6d
+			x: -3.9d
+			y: 13.5d
 		}
 		{
 			dependencies: ["459A75A4DED7DFF2"]
@@ -3727,14 +3023,6 @@
 					id: "7DF14AC1D9D01A48"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 64 Ender Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Mining XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "491E73F36CD02246"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3743,8 +3031,8 @@
 				id: "5FBBA10F25AB8291"
 				type: "advancement"
 			}]
-			x: 7.199999999999999d
-			y: 13.4d
+			x: -2.6d
+			y: 13.5d
 		}
 		{
 			dependencies: ["169756675FE24692"]
@@ -3771,14 +3059,6 @@
 					id: "17C4900F90B2069F"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work mining 128 Ender Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Mining XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "2478D30C0A0574E7"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3787,8 +3067,8 @@
 				id: "756CE8212F1D91E3"
 				type: "advancement"
 			}]
-			x: 7.199999999999999d
-			y: 12.2d
+			x: -1.3d
+			y: 13.5d
 		}
 		{
 			dependencies: ["5CD61903AE6AE18E"]
@@ -3815,14 +3095,6 @@
 					id: "1F53B6E76776A7CF"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 256 Ender Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "2831E0FA9D7FDC00"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3831,8 +3103,8 @@
 				id: "71D99B2FB39F97E0"
 				type: "advancement"
 			}]
-			x: 7.199999999999999d
-			y: 11.0d
+			x: 0.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["6E4F79BA595194DA"]
@@ -3859,14 +3131,6 @@
 					id: "455B6E3C6B34512E"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going mining 512 Ender Ore!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "7FD36B8544CC492A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.2d
@@ -3876,8 +3140,8 @@
 				id: "3319512241463947"
 				type: "advancement"
 			}]
-			x: 7.199999999999999d
-			y: 9.8d
+			x: 1.3d
+			y: 13.5d
 		}
 		{
 			disable_toast: true
@@ -3918,14 +3182,6 @@
 					id: "724BC00B93444776"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go chopping 256 logs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Woodcutting I feat plus 2 Gathering skill points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "79DA446C5F617513"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3934,8 +3190,8 @@
 				id: "253CD7305A90B3B8"
 				type: "advancement"
 			}]
-			x: -3.6d
-			y: 17.4d
+			x: -5.2d
+			y: 19.2d
 		}
 		{
 			dependencies: ["7EFEF4FCEA6A7395"]
@@ -3978,14 +3234,6 @@
 					id: "3A5FB012AE72D5F9"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work chopping 1,024 logs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Woodcutting II feat plus 2 Gathering skill points\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "57B949FC80D10DCC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -3994,8 +3242,8 @@
 				id: "2F0540515F643049"
 				type: "advancement"
 			}]
-			x: -1.8d
-			y: 17.4d
+			x: -3.9d
+			y: 19.2d
 		}
 		{
 			dependencies: ["31EACBAE0A8E8811"]
@@ -4038,14 +3286,6 @@
 					id: "51AFE5B105B9C712"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work chopping 2,048 logs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Woodcutting III feat plus 2 Gathering skill points\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "7D32748B82C513E0"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4054,8 +3294,8 @@
 				id: "69A4CA7068ADDE8C"
 				type: "advancement"
 			}]
-			x: 0.0d
-			y: 17.4d
+			x: -2.6d
+			y: 19.2d
 		}
 		{
 			dependencies: ["67110A6F6C29B7B0"]
@@ -4098,14 +3338,6 @@
 					id: "3B7177165880B7F1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work chopping 4,096 logs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Woodcutting IV feat plus 2 Gathering skill points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3FC69E22D7C32C91"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4114,8 +3346,8 @@
 				id: "64AA6E98473BEDEF"
 				type: "advancement"
 			}]
-			x: 1.8d
-			y: 17.4d
+			x: -1.3d
+			y: 19.2d
 		}
 		{
 			dependencies: ["2848781ABBE3DBD5"]
@@ -4158,14 +3390,6 @@
 					id: "5CBFDF66AB93A8CB"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work chopping 8,192 logs!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Woodcutting V feat plus 2 Gathering skill points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "5D39B6C86E29F799"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.0d
@@ -4175,8 +3399,8 @@
 				id: "1CC63EE2B5AC2CB1"
 				type: "advancement"
 			}]
-			x: 3.6d
-			y: 17.4d
+			x: 0.0d
+			y: 19.2d
 		}
 		{
 			disable_toast: true
@@ -4201,14 +3425,6 @@
 					id: "2C71599CDFF5B0A9"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Wooden Pickaxe!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Mining XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "7AD3885A998FC063"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4216,8 +3432,8 @@
 				item: { count: 1, id: "minecraft:wooden_pickaxe" }
 				type: "item"
 			}]
-			x: -7.6000000000000005d
-			y: 20.4d
+			x: -5.2d
+			y: 15.7d
 		}
 		{
 			dependencies: ["31D21BA89543454F"]
@@ -4244,14 +3460,6 @@
 					id: "78F111169B26FF37"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Stone Pickaxe!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "7526E709B2A006F8"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4259,8 +3467,8 @@
 				item: { count: 1, id: "minecraft:stone_pickaxe" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 20.4d
+			x: -3.9d
+			y: 15.7d
 		}
 		{
 			dependencies: ["2610BFFEF8E5D425"]
@@ -4287,14 +3495,6 @@
 					id: "75CD878196DDAB15"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Iron Pickaxe!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"35 Mining XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "6F4A8001EC95BAB2"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4302,8 +3502,8 @@
 				item: { count: 1, id: "minecraft:iron_pickaxe" }
 				type: "item"
 			}]
-			x: -4.4d
-			y: 20.4d
+			x: -2.6d
+			y: 15.7d
 		}
 		{
 			dependencies: ["54C8607BC3540EBA"]
@@ -4330,14 +3530,6 @@
 					id: "1697E6E2906C83DA"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Diamond Pickaxe!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"70 Mining XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "4C0280043D3EBC80"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4345,8 +3537,8 @@
 				item: { count: 1, id: "minecraft:diamond_pickaxe" }
 				type: "item"
 			}]
-			x: -2.8000000000000003d
-			y: 20.4d
+			x: -1.3d
+			y: 15.7d
 		}
 		{
 			dependencies: ["116C6658B96D4824"]
@@ -4373,14 +3565,6 @@
 					id: "706D75DE4F642FED"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Netherite Pickaxe!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"170 Mining XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "624277CD9C1C17FA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -4388,8 +3572,8 @@
 				item: { count: 1, id: "minecraft:netherite_pickaxe" }
 				type: "item"
 			}]
-			x: -1.2000000000000002d
-			y: 20.4d
+			x: 0.0d
+			y: 15.7d
 		}
 		{
 			disable_toast: true
@@ -4413,14 +3597,6 @@
 					criterion: ""
 					id: "673C860B44645F80"
 					type: "advancement"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Iron Armor!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "495C3B5DB8222F61"
-					permission_level: 2
-					silent: true
-					type: "command"
 				}
 			]
 			size: 1.0d
@@ -4446,8 +3622,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9999999999999996d
-			y: 20.4d
+			x: 1.3d
+			y: 15.7d
 		}
 		{
 			dependencies: ["50E61401408B01DE"]
@@ -4474,14 +3650,6 @@
 					id: "18C10802EF4782D0"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Diamond Armor!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "3C2770BD01BD146F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [
@@ -4506,8 +3674,8 @@
 					type: "item"
 				}
 			]
-			x: 4.6d
-			y: 20.4d
+			x: 2.6d
+			y: 15.7d
 		}
 		{
 			dependencies: ["2008184D2DF30FE6"]
@@ -4534,14 +3702,6 @@
 					id: "7F2C1458CC4BB66B"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Netherite Armor!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "29BC69EBF58479AC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [
@@ -4566,8 +3726,456 @@
 					type: "item"
 				}
 			]
-			x: 6.199999999999999d
-			y: 20.4d
+			x: 3.9d
+			y: 15.7d
+		}
+		{
+			dependencies: [
+				"5216A0A2B6AA23CF"
+				"202D561B9A8DCE96"
+				"14C9AC9EC1FBC6C3"
+				"696B83E0F4D86625"
+				"2BD29D1080420834"
+				"54CDAB844F190395"
+				"720BB00F1C08F79E"
+				"71C3351120DB9C1C"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "7AA7280E0FE6FB1D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "1416211D877983E5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/mine_over_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "6420B22E4EDA0FB4"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "3B92FDBF769AE245"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 5.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "271CDDEEB4C11AA5"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/mine_over"
+				criterion: ""
+				id: "4EF6FD37D53E21AA"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 5.2d
+		}
+		{
+			dependencies: [
+				"15C44275AABA7FA6"
+				"741AA5FDC3000FA0"
+				"78AA23ED8829D0F2"
+				"4819CDFB65BA4618"
+				"3F5F11D4DCF72C4C"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:ancient_debris"
+			}
+			id: "0ECB3F4F58B70B87"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "42C6EB7482FC30E4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/mine_nether_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "20DA84A928E75A32"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "5DF6E16A2850D481"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 10.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "635FE10F9F14DE71"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/mine_nether"
+				criterion: ""
+				id: "6F4190899EDAFDBA"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"2DA0E27035B05802"
+				"3A04D1F4F706D58F"
+				"75118D2A93039101"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "2014498DFA85D91D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "6E21193ECA1E2FC4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/mine_end_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "26385883F95590AF"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "78BEB28B0C018D30"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 13.5d
+		}
+		{
+			dependencies: ["4393618A45830958"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3E7F98E7799A743A"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/mine_end"
+				criterion: ""
+				id: "293590D8F6D413A0"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"31D21BA89543454F"
+				"2610BFFEF8E5D425"
+				"54C8607BC3540EBA"
+				"116C6658B96D4824"
+				"53056AF2A4CCA561"
+				"50E61401408B01DE"
+				"2008184D2DF30FE6"
+				"5204A299F7197A25"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "4D8845FBE02D5620"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "5038C147F2424177"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/mine_tools_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "4AC5181AD0A0037B"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "6C8882CF2F2E756A"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 15.7d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3D22B812F5F082AE"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/mine_tools"
+				criterion: ""
+				id: "01E47A7BD5421233"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 17.0d
+		}
+		{
+			dependencies: ["6CD021C905552575"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:iron_axe"
+			}
+			id: "2EEA38A9E59F01CD"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "0A92295BFEBA393D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/mine_wood_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "600A73E35C007C0A"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "02C2265FF4BB99D8"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 19.2d
+		}
+		{
+			dependencies: ["72B8CBA0F6D1C976"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "526950C63F3420A8"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/mine_wood"
+				criterion: ""
+				id: "73BBFF97BD941227"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 19.2d
+		}
+		{
+			dependencies: [
+				"7B29D31FE45F37C3"
+				"302295C2D32C060D"
+				"484D4D6DB1FBEE15"
+				"240EB9A66E190D65"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:netherite_pickaxe"
+			}
+			id: "54D0B76C042F8489"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 50"
+					id: "4C1B94640741F196"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:brann/mining_mastery_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "2E2E9C7269534353"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "54A1013416C8E6D7"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 23.900000000000002d
+		}
+		{
+			dependencies: ["4AF5E88C26CB4863"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "36E054669F8515CB"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:brann/mining_mastery"
+				criterion: ""
+				id: "21C40546D5E7BB85"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 23.900000000000002d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:iron_block"
+			}
+			id: "7CDD89A140D6B0AF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 25"
+					id: "2ED3F13B21158613"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:mining 10"
+					id: "16CDFD9CAFFD9CBB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "6AB205DFA48B08D5"
+				item: { count: 1, id: "minecraft:iron_block" }
+				type: "item"
+			}]
+			x: -5.2d
+			y: 25.9d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "24681A44CEBF9F1B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 40"
+					id: "12E0331A1DF08414"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:mining 10"
+					id: "275BF6AA17EC5EBC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "3DD8354667E49878"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: -3.9d
+			y: 25.9d
 		}
 	]
 }

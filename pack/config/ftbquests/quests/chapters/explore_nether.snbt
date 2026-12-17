@@ -8,26 +8,15 @@
 		id: "minecraft:netherrack"
 	}
 	id: "4B4867B617AB307D"
-	images: [
-		{
-			height: 2.0d
-			id: "21EE07731145DDD7"
-			image: "cobbledup:textures/quests/title_the_nether.png"
-			rotation: 0.0d
-			width: 11.6364d
-			x: 0.0d
-			y: -4.0d
-		}
-		{
-			height: 0.7d
-			id: "6A1944804051D404"
-			image: "cobbledup:textures/quests/collector_challenges_label_gold.png"
-			rotation: 0.0d
-			width: 6.784609999999999d
-			x: 0.0d
-			y: 9.85d
-		}
-	]
+	images: [{
+		height: 2.0d
+		id: "21EE07731145DDD7"
+		image: "cobbledup:textures/quests/title_the_nether.png"
+		rotation: 0.0d
+		width: 11.6364d
+		x: 0.0d
+		y: -4.0d
+	}]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
@@ -38,24 +27,14 @@
 				id: "betternether:jungle_moss"
 			}
 			id: "10715EDF693AE1FD"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 10"
-					id: "09FFB94C02860CFA"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, discovering the BetterNether!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3F3E2883BB7BCE0C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 10"
+				id: "09FFB94C02860CFA"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			shape: "hexagon"
 			size: 2.0d
 			tasks: [{
@@ -64,8 +43,8 @@
 				id: "2EE8A75A060B139B"
 				type: "advancement"
 			}]
-			x: 0.0d
-			y: 5.2d
+			x: -2.6d
+			y: 0.0d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -74,24 +53,14 @@
 				id: "minecraft:nether_bricks"
 			}
 			id: "56016B8F02385652"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "7316CD4D2BA1B492"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work finding a Nether Fortress!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "2AD6045BF6495D7D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "7316CD4D2BA1B492"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "minecraft:nether/find_fortress"
@@ -99,8 +68,8 @@
 				id: "24B1E8086BA8C7F6"
 				type: "advancement"
 			}]
-			x: 2.0206672185931328E-16d
-			y: 1.9000000000000004d
+			x: -5.2d
+			y: 2.2d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -125,14 +94,6 @@
 					id: "3304790CC31AC7E1"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding a Bastion!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "182C620603225CBC"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -140,8 +101,8 @@
 				structure: "minecraft:bastion_remnant"
 				type: "structure"
 			}]
-			x: 1.6500000000000004d
-			y: 2.342116167511353d
+			x: -2.6d
+			y: 2.2d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -150,24 +111,14 @@
 				id: "betternether:cincinnasite_carved"
 			}
 			id: "2747A81EEA7B1FDA"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "05644D0FC247217D"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work finding a long abandoned Nether City!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "1EF58F6971A8BE84"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "05644D0FC247217D"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "betternether:city"
@@ -175,8 +126,8 @@
 				id: "73653DA8ED878F1B"
 				type: "advancement"
 			}]
-			x: 2.8578838324886475d
-			y: 3.5500000000000007d
+			x: -5.2d
+			y: 6.6d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -185,24 +136,14 @@
 				id: "minecraft:chiseled_nether_bricks"
 			}
 			id: "2969E98479BBF458"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 15"
-					id: "2B7A2F30A911E167"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work finding a Nether Keep!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
-					id: "1B78A2A9A2616931"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 15"
+				id: "2B7A2F30A911E167"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:nether/find_keep"
@@ -210,8 +151,8 @@
 				id: "104E5E45F218145A"
 				type: "advancement"
 			}]
-			x: 3.3d
-			y: 5.2d
+			x: 0.0d
+			y: 4.4d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -220,24 +161,14 @@
 				id: "minecraft:polished_blackstone"
 			}
 			id: "586164561BA5407E"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 15"
-					id: "5156174333D3A798"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, finding a Piglin Hamlet!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "1F3F40CA37B1E902"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 15"
+				id: "5156174333D3A798"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:nether/find_hamlet"
@@ -245,8 +176,8 @@
 				id: "6AD22882AE4F6238"
 				type: "advancement"
 			}]
-			x: 2.8578838324886475d
-			y: 6.85d
+			x: -5.2d
+			y: 4.4d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -255,24 +186,14 @@
 				id: "minecraft:red_nether_bricks"
 			}
 			id: "339F637AA1CFA11A"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 15"
-					id: "3B910AB39104392C"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job finding a Nether Port!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "2D88BE693784C3BE"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 15"
+				id: "3B910AB39104392C"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:nether/find_port"
@@ -280,8 +201,8 @@
 				id: "23D53878DF8289D8"
 				type: "advancement"
 			}]
-			x: 1.6500000000000004d
-			y: 8.057883832488647d
+			x: 1.3d
+			y: 4.4d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -290,24 +211,14 @@
 				id: "minecraft:chiseled_polished_blackstone"
 			}
 			id: "5899C1C6679AE0C2"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 20"
-					id: "1C886CEF1A0874F9"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding a Piglin Donjon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "65F5BDB2B6D4285A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 20"
+				id: "1C886CEF1A0874F9"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:nether/find_donjon"
@@ -315,8 +226,8 @@
 				id: "6D35F857471C2F90"
 				type: "advancement"
 			}]
-			x: 2.0206672185931328E-16d
-			y: 8.5d
+			x: -2.6d
+			y: 4.4d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -325,24 +236,14 @@
 				id: "minecraft:gilded_blackstone"
 			}
 			id: "1D073DF807457E6D"
-			rewards: [
-				{
-					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:exploration 15"
-					id: "41692CB37B4644FB"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done breaking into a Piglin Outstation!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "1F9C637D56883443"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+			rewards: [{
+				auto: "invisible"
+				command: "puffish_skills experience add @s cobbledup:exploration 15"
+				id: "41692CB37B4644FB"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
 			size: 1.0d
 			tasks: [{
 				advancement: "nova_structures:nether/find_piglin_outpost"
@@ -350,8 +251,8 @@
 				id: "78B91B3BFA59C0D1"
 				type: "advancement"
 			}]
-			x: -1.6499999999999992d
-			y: 8.057883832488647d
+			x: -3.9d
+			y: 4.4d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -376,14 +277,6 @@
 					id: "4156F9D4D9BF6303"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work finding a Buried Bastion!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"20 Exploration XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "78CD547A4BAFC884"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -391,8 +284,8 @@
 				structure: "repurposed_structures:bastion_underground"
 				type: "structure"
 			}]
-			x: -2.8578838324886475d
-			y: 6.85d
+			x: -1.3d
+			y: 4.4d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -417,14 +310,6 @@
 					id: "2AA43B38215DAD1A"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job finding a Blazing City!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Exploration XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
-					id: "2A68BBB58587F6E3"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -432,8 +317,8 @@
 				structure: "repurposed_structures:city_nether"
 				type: "structure"
 			}]
-			x: -3.3d
-			y: 5.2d
+			x: -3.9d
+			y: 6.6d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -458,14 +343,6 @@
 					id: "563DB7B6C0E4E0FD"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done finding a Nether Pyramid!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "3612DF06B3D9AE7F"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -473,8 +350,8 @@
 				structure: "betternether:pyramid"
 				type: "structure"
 			}]
-			x: -2.857883832488647d
-			y: 3.55d
+			x: -2.6d
+			y: 6.6d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -499,14 +376,6 @@
 					id: "52DB9FCF3F23635D"
 					type: "advancement"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going finding a Ghast Hive!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Exploration XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "56E676CAC5E46F99"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			size: 1.0d
 			tasks: [{
@@ -514,8 +383,8 @@
 				structure: "betternether:ghast_hive"
 				type: "structure"
 			}]
-			x: -1.6500000000000015d
-			y: 2.3421161675113535d
+			x: -1.3d
+			y: 6.6d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -524,25 +393,15 @@
 				id: "minecraft:bone_block"
 			}
 			id: "2063114FB3DD32BA"
-			rewards: [
-				{
-					count: 2
-					id: "2F6B3259BEAC9BD7"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
+			rewards: [{
+				count: 2
+				id: "2F6B3259BEAC9BD7"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going visiting all Nether Skeleton Towers!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "6C256EA17E33DDA4"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+				type: "item"
+			}]
 			shape: "hexagon"
 			size: 1.3d
 			tasks: [{
@@ -551,8 +410,8 @@
 				id: "3F085D3E1A43CC12"
 				type: "advancement"
 			}]
-			x: -3.0d
-			y: 11.0d
+			x: 0.0d
+			y: 6.6d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -561,25 +420,15 @@
 				id: "minecraft:skeleton_skull"
 			}
 			id: "401CFBED96FB3797"
-			rewards: [
-				{
-					count: 2
-					id: "21D6325719E1B932"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
+			rewards: [{
+				count: 2
+				id: "21D6325719E1B932"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, exploring all Skeleton Camps!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
-					id: "2AB11385D4C4BC6A"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+				type: "item"
+			}]
 			shape: "hexagon"
 			size: 1.3d
 			tasks: [{
@@ -588,8 +437,8 @@
 				id: "199B5FBACD3543F3"
 				type: "advancement"
 			}]
-			x: -1.0d
-			y: 11.0d
+			x: 1.3d
+			y: 6.6d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -598,25 +447,15 @@
 				id: "minecraft:piglin_head"
 			}
 			id: "76D2C7B1AFA48ACD"
-			rewards: [
-				{
-					count: 2
-					id: "453099C461054B8B"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
+			rewards: [{
+				count: 2
+				id: "453099C461054B8B"
+				item: {
+					count: 1
+					id: "minecraft:diamond"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work exploring a Piglin Camp!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "169B2E6E8AB0FC57"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
-			]
+				type: "item"
+			}]
 			shape: "hexagon"
 			size: 1.3d
 			tasks: [{
@@ -625,8 +464,8 @@
 				id: "1FFC7C12A6A20BFE"
 				type: "advancement"
 			}]
-			x: 1.0d
-			y: 11.0d
+			x: 2.6d
+			y: 6.6d
 		}
 		{
 			dependencies: ["10715EDF693AE1FD"]
@@ -661,14 +500,6 @@
 					silent: true
 					type: "command"
 				}
-				{
-					auto: "invisible"
-					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job visiting all BetterNether Biomes!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"the gold Pathfinder IV feat plus 2 Exploration skill points\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
-					id: "14000E32E3A3F146"
-					permission_level: 2
-					silent: true
-					type: "command"
-				}
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -678,8 +509,629 @@
 				id: "282A377190FFA492"
 				type: "advancement"
 			}]
-			x: 3.0d
-			y: 11.0d
+			x: -3.9d
+			y: 8.8d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "2A80B4FF9813D8E8"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "7F129C955652414E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "55A7BFCE224E2EE1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:nether/brew_potion"
+				criterion: ""
+				id: "704CFF4366D28879"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
+			id: "1237981EDEB1A657"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "3CA690EDE447D4D9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "582B4BFEA8B33A09"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "24693B4EE671CE25"
+				item: { count: 1, id: "minecraft:golden_helmet" }
+				type: "item"
+			}]
+			x: -3.9d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2A80B4FF9813D8E8"
+				"1237981EDEB1A657"
+				"10715EDF693AE1FD"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:potion"
+			}
+			id: "173D602B81FCC883"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "1F7ADC66488329E8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ne_prep_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "1BBCBED3392F3D15"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "543202FA3F7774B1"
+				type: "advancement"
+			}]
+			x: -1.3d
+			y: 0.0d
+		}
+		{
+			dependencies: ["173D602B81FCC883"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "47A54D5B261F6DD7"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ne_prep"
+				criterion: ""
+				id: "64C2A0B466081806"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "799380E510DDB11B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "21D0D17EDBACD59F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "5D13C442836ADEB7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:nether/obtain_blaze_rod"
+				criterion: ""
+				id: "56FFDB481548B0B0"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 2.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "420610D0BBD32508"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "1FC55F409B203DC1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "1EA9DF276CF09BC7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:nether/distract_piglin"
+				criterion: ""
+				id: "48E843FE22EA2E0E"
+				type: "advancement"
+			}]
+			x: -1.3d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"56016B8F02385652"
+				"799380E510DDB11B"
+				"2A901141DD815D94"
+				"420610D0BBD32508"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "4234496C8903DA3B"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "72EB80106F811B82"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ne_fort_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "235F173A53182AB2"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "4613657BE8E52F63"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["4234496C8903DA3B"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "34EA0932C7F0541D"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ne_fort"
+				criterion: ""
+				id: "2A808F2333F43A33"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"586164561BA5407E"
+				"1D073DF807457E6D"
+				"5899C1C6679AE0C2"
+				"4AB3CB8C999C62CE"
+				"2969E98479BBF458"
+				"339F637AA1CFA11A"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:piglin_head"
+			}
+			id: "13E49DD9D003DA62"
+			min_required_dependencies: 4
+			rewards: [{
+				auto: "invisible"
+				command: "cuwallet keystones @s 5"
+				id: "3EA14137F6D4C618"
+				permission_level: 2
+				silent: true
+				type: "command"
+			}]
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "1CA4965DCEED40C2"
+				type: "advancement"
+			}]
+			x: 2.6d
+			y: 4.4d
+		}
+		{
+			dependencies: ["13E49DD9D003DA62"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:piglin_head"
+			}
+			id: "21E5080D1C66CCBB"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "50A07BC5B5A74E39"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ne_piglin_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "2CC0C504B32E8833"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "4288342A649D0ED7"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 4.4d
+		}
+		{
+			dependencies: ["21E5080D1C66CCBB"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "3BBB229625303CF2"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ne_piglin"
+				criterion: ""
+				id: "3CB49AF42F24D336"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 4.4d
+		}
+		{
+			dependencies: [
+				"2747A81EEA7B1FDA"
+				"73045A5FE2703766"
+				"66ADD3F04CE34AFD"
+				"2E26CE4474958D9C"
+				"2063114FB3DD32BA"
+				"401CFBED96FB3797"
+				"76D2C7B1AFA48ACD"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:nether_bricks"
+			}
+			id: "2E9D5B9483E48808"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "7885864CA513D77E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ne_cities_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "37FD1EB54D2226AD"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "6F8CCD13F894D8AA"
+				type: "advancement"
+			}]
+			x: 3.9d
+			y: 6.6d
+		}
+		{
+			dependencies: ["2E9D5B9483E48808"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "5893625993845638"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ne_cities"
+				criterion: ""
+				id: "1EB1B61459CC409B"
+				type: "advancement"
+			}]
+			x: 5.2d
+			y: 6.6d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:ancient_debris"
+			}
+			id: "5145194419C90E88"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "3335EDF5EE45C8AB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "3FEA31683F2E1DF8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "minecraft:nether/obtain_ancient_debris"
+				criterion: ""
+				id: "46D1DEB329EEB110"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 8.8d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:netherite_scrap"
+			}
+			id: "5EAB5AEFDAEC58EF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:exploration 15"
+					id: "4429494DC7384259"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "1FD40FBF15C3A9EC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "3FEB1C338B9CCD10"
+				item: { count: 1, id: "minecraft:netherite_scrap" }
+				type: "item"
+			}]
+			x: -2.6d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"5145194419C90E88"
+				"6A2FF72E995E3EAF"
+				"5EAB5AEFDAEC58EF"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:ancient_debris"
+			}
+			id: "7E9714AB92AA87CA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "140A2C7C38E9ED62"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ne_relic_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "12C3478EDB579B91"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "387A95E1E2A026BC"
+				type: "advancement"
+			}]
+			x: -1.3d
+			y: 8.8d
+		}
+		{
+			dependencies: ["7E9714AB92AA87CA"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6CDD01A3CC1C8EB6"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ne_relic"
+				criterion: ""
+				id: "53542AB66893B921"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"47A54D5B261F6DD7"
+				"34EA0932C7F0541D"
+				"3BBB229625303CF2"
+				"5893625993845638"
+				"6CDD01A3CC1C8EB6"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "7FC859935BCC0058"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 25"
+					id: "70A798DBE1BD3DDB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:wren/ne_mastery_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "27C37B5E2C0B4709"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "4A782D9778861CCD"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 11.3d
+		}
+		{
+			dependencies: ["7FC859935BCC0058"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4E902A45873495F3"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:wren/ne_mastery"
+				criterion: ""
+				id: "52EAD15B93C523C4"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 11.3d
 		}
 	]
 }

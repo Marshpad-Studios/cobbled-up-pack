@@ -1,0 +1,2486 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "pokemon_research"
+	group: "5E84E813EF5D372C"
+	icon: {
+		id: "cobblemon:pokedex_red"
+	}
+	id: "47A5B70D262D766C"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "7B530DECDE58C23E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "7EF9018939F04AB8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "28C16E8A9F62A2D4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 10L
+				biome: "minecraft:forest,minecraft:birch_forest,minecraft:dark_forest,minecraft:old_growth_birch_forest,minecraft:old_growth_pine_taiga,minecraft:old_growth_spruce_taiga,minecraft:flower_forest,minecraft:jungle,minecraft:sparse_jungle,minecraft:bamboo_jungle,minecraft:taiga,terralith:birch_taiga,terralith:lavender_forest,terralith:moonlight_grove,terralith:siberian_taiga,terralith:siberian_grove,terralith:amethyst_rainforest,terralith:tropical_jungle,terralith:rocky_jungle,terralith:jungle_mountains,terralith:cloud_forest,terralith:forested_highlands,terralith:shield,terralith:shield_clearing,terralith:sakura_grove,terralith:temperate_highlands"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "598F9638CFC633C1"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.2d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "4A4AFDDCCDBF62BE"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "4FFF11CDED23DDEE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "606F8AA02BA19F58"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 20L
+				biome: "minecraft:forest,minecraft:birch_forest,minecraft:dark_forest,minecraft:old_growth_birch_forest,minecraft:old_growth_pine_taiga,minecraft:old_growth_spruce_taiga,minecraft:flower_forest,minecraft:jungle,minecraft:sparse_jungle,minecraft:bamboo_jungle,minecraft:taiga,terralith:birch_taiga,terralith:lavender_forest,terralith:moonlight_grove,terralith:siberian_taiga,terralith:siberian_grove,terralith:amethyst_rainforest,terralith:tropical_jungle,terralith:rocky_jungle,terralith:jungle_mountains,terralith:cloud_forest,terralith:forested_highlands,terralith:shield,terralith:shield_clearing,terralith:sakura_grove,terralith:temperate_highlands"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1443C82EFCCB5DDA"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.9d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "1A296B22EFAAF9BB"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "76A52F340147B8B5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "7C4CA7883E7DE2D8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:forest,minecraft:birch_forest,minecraft:dark_forest,minecraft:old_growth_birch_forest,minecraft:old_growth_pine_taiga,minecraft:old_growth_spruce_taiga,minecraft:flower_forest,minecraft:jungle,minecraft:sparse_jungle,minecraft:bamboo_jungle,minecraft:taiga,terralith:birch_taiga,terralith:lavender_forest,terralith:moonlight_grove,terralith:siberian_taiga,terralith:siberian_grove,terralith:amethyst_rainforest,terralith:tropical_jungle,terralith:rocky_jungle,terralith:jungle_mountains,terralith:cloud_forest,terralith:forested_highlands,terralith:shield,terralith:shield_clearing,terralith:sakura_grove,terralith:temperate_highlands"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "2DB6206FA3482C42"
+				max_level: 0
+				min_level: 30
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -2.6d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "2BD6E7F5ED3F4C69"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 20"
+					id: "5B536B484DAC74F4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "1DD717570A6AD5EF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:forest,minecraft:birch_forest,minecraft:dark_forest,minecraft:old_growth_birch_forest,minecraft:old_growth_pine_taiga,minecraft:old_growth_spruce_taiga,minecraft:flower_forest,minecraft:jungle,minecraft:sparse_jungle,minecraft:bamboo_jungle,minecraft:taiga,terralith:birch_taiga,terralith:lavender_forest,terralith:moonlight_grove,terralith:siberian_taiga,terralith:siberian_grove,terralith:amethyst_rainforest,terralith:tropical_jungle,terralith:rocky_jungle,terralith:jungle_mountains,terralith:cloud_forest,terralith:forested_highlands,terralith:shield,terralith:shield_clearing,terralith:sakura_grove,terralith:temperate_highlands"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "7B63714845F57E1A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 23000L
+				time_min: 13000L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -1.3d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7B530DECDE58C23E"
+				"4A4AFDDCCDBF62BE"
+				"1A296B22EFAAF9BB"
+				"2BD6E7F5ED3F4C69"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "102D1608621F303E"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "7F14170D0CE4FBC2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:oak/hab_forest_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "539FCDC19FAB5691"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "2E529945D59C45F7"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["102D1608621F303E"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "237988220ABCB6B6"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/hab_forest"
+				criterion: ""
+				id: "1C37F4CEC77C7D74"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 0.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:dive_ball"
+			}
+			id: "65DEF6AA03055517"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "19BEA169BC80E454"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "45D93DE6E27E46F3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 10L
+				biome: "minecraft:ocean,minecraft:deep_ocean,minecraft:warm_ocean,minecraft:lukewarm_ocean,minecraft:deep_lukewarm_ocean,minecraft:cold_ocean,minecraft:deep_cold_ocean,minecraft:beach,minecraft:river,minecraft:mushroom_fields,terralith:deep_warm_ocean,terralith:warm_river,terralith:gravel_beach,terralith:mirage_isles,terralith:alpha_islands,minecraft:stony_shore,minecraft:frozen_river"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "22AC90A7DF0BA186"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.2d
+			y: 2.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "45EEB063F8C97A17"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "11852D48EBD46E29"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "46A1611FAEEB9879"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 20L
+				biome: "minecraft:ocean,minecraft:deep_ocean,minecraft:warm_ocean,minecraft:lukewarm_ocean,minecraft:deep_lukewarm_ocean,minecraft:cold_ocean,minecraft:deep_cold_ocean,minecraft:beach,minecraft:river,minecraft:mushroom_fields,terralith:deep_warm_ocean,terralith:warm_river,terralith:gravel_beach,terralith:mirage_isles,terralith:alpha_islands,minecraft:stony_shore,minecraft:frozen_river"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "101A8BCA335AB3DC"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.9d
+			y: 2.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "66E52FF3898BC11D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "5FEADECD310529DE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "3716C0A80C3E843F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:ocean,minecraft:deep_ocean,minecraft:warm_ocean,minecraft:lukewarm_ocean,minecraft:deep_lukewarm_ocean,minecraft:cold_ocean,minecraft:deep_cold_ocean,minecraft:beach,minecraft:river,minecraft:mushroom_fields,terralith:deep_warm_ocean,terralith:warm_river,terralith:gravel_beach,terralith:mirage_isles,terralith:alpha_islands,minecraft:stony_shore,minecraft:frozen_river"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1D82946CE0447364"
+				max_level: 0
+				min_level: 30
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -2.6d
+			y: 2.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "4AC0BB96946FADC4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 20"
+					id: "23ECFEBE08C258F9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "63012263A9F7C18D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:ocean,minecraft:deep_ocean,minecraft:warm_ocean,minecraft:lukewarm_ocean,minecraft:deep_lukewarm_ocean,minecraft:cold_ocean,minecraft:deep_cold_ocean,minecraft:beach,minecraft:river,minecraft:mushroom_fields,terralith:deep_warm_ocean,terralith:warm_river,terralith:gravel_beach,terralith:mirage_isles,terralith:alpha_islands,minecraft:stony_shore,minecraft:frozen_river"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "5D1EEEDB72A6887C"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 23000L
+				time_min: 13000L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -1.3d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"65DEF6AA03055517"
+				"45EEB063F8C97A17"
+				"66E52FF3898BC11D"
+				"4AC0BB96946FADC4"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:dive_ball"
+			}
+			id: "4B6071B914BE4BAA"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "5262522C72F3E91D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:oak/hab_ocean_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "645D6CE4805ACABE"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "2D039F5C6D118616"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["4B6071B914BE4BAA"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "23F446EAED62A214"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/hab_ocean"
+				criterion: ""
+				id: "33FEF6076A3355AE"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 2.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "5EF7089257C15A1F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "3BE5CAE41F327369"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "6AABCC8D192E5B05"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 10L
+				biome: "minecraft:windswept_hills,minecraft:windswept_gravelly_hills,minecraft:windswept_forest,minecraft:meadow,minecraft:grove,minecraft:snowy_slopes,minecraft:jagged_peaks,minecraft:frozen_peaks,minecraft:stony_peaks,minecraft:cherry_grove,terralith:alpine_grove,terralith:alpine_highlands,terralith:emerald_peaks,terralith:granite_cliffs,terralith:haze_mountain,terralith:highlands,terralith:painted_mountains,terralith:rocky_mountains,terralith:scarlet_mountains,terralith:stony_spires,terralith:windswept_spires,terralith:yosemite_cliffs,terralith:white_cliffs,terralith:frozen_cliffs,terralith:volcanic_peaks,terralith:temperate_highlands,terralith:forested_highlands,terralith:arid_highlands"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "6AF36CF5E410EBC8"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.2d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "57F0F50FDA1D0D34"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "754516985408285C"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "764D660739A4DDEE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 20L
+				biome: "minecraft:windswept_hills,minecraft:windswept_gravelly_hills,minecraft:windswept_forest,minecraft:meadow,minecraft:grove,minecraft:snowy_slopes,minecraft:jagged_peaks,minecraft:frozen_peaks,minecraft:stony_peaks,minecraft:cherry_grove,terralith:alpine_grove,terralith:alpine_highlands,terralith:emerald_peaks,terralith:granite_cliffs,terralith:haze_mountain,terralith:highlands,terralith:painted_mountains,terralith:rocky_mountains,terralith:scarlet_mountains,terralith:stony_spires,terralith:windswept_spires,terralith:yosemite_cliffs,terralith:white_cliffs,terralith:frozen_cliffs,terralith:volcanic_peaks,terralith:temperate_highlands,terralith:forested_highlands,terralith:arid_highlands"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "15EB3A78F58FCAEC"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.9d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "495471D826ECFD85"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "3CF3690FBD5660D1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "49BDC8F9892CB907"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:windswept_hills,minecraft:windswept_gravelly_hills,minecraft:windswept_forest,minecraft:meadow,minecraft:grove,minecraft:snowy_slopes,minecraft:jagged_peaks,minecraft:frozen_peaks,minecraft:stony_peaks,minecraft:cherry_grove,terralith:alpine_grove,terralith:alpine_highlands,terralith:emerald_peaks,terralith:granite_cliffs,terralith:haze_mountain,terralith:highlands,terralith:painted_mountains,terralith:rocky_mountains,terralith:scarlet_mountains,terralith:stony_spires,terralith:windswept_spires,terralith:yosemite_cliffs,terralith:white_cliffs,terralith:frozen_cliffs,terralith:volcanic_peaks,terralith:temperate_highlands,terralith:forested_highlands,terralith:arid_highlands"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "22ACB1332AB3CFB7"
+				max_level: 0
+				min_level: 30
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -2.6d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "1282CB6C3806E3F4"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 20"
+					id: "63E108A39E50DE76"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "203C292809E68235"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:windswept_hills,minecraft:windswept_gravelly_hills,minecraft:windswept_forest,minecraft:meadow,minecraft:grove,minecraft:snowy_slopes,minecraft:jagged_peaks,minecraft:frozen_peaks,minecraft:stony_peaks,minecraft:cherry_grove,terralith:alpine_grove,terralith:alpine_highlands,terralith:emerald_peaks,terralith:granite_cliffs,terralith:haze_mountain,terralith:highlands,terralith:painted_mountains,terralith:rocky_mountains,terralith:scarlet_mountains,terralith:stony_spires,terralith:windswept_spires,terralith:yosemite_cliffs,terralith:white_cliffs,terralith:frozen_cliffs,terralith:volcanic_peaks,terralith:temperate_highlands,terralith:forested_highlands,terralith:arid_highlands"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1B6745ABA5CFA6E7"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 23000L
+				time_min: 13000L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -1.3d
+			y: 4.4d
+		}
+		{
+			dependencies: [
+				"5EF7089257C15A1F"
+				"57F0F50FDA1D0D34"
+				"495471D826ECFD85"
+				"1282CB6C3806E3F4"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "3746928A209D463F"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "2A057B87246DFED3"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:oak/hab_mountain_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "7FED49363E57CBFF"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "1124EB338C733436"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 4.4d
+		}
+		{
+			dependencies: ["3746928A209D463F"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4CC5D373D7E42C5C"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/hab_mountain"
+				criterion: ""
+				id: "729430D72E4238A6"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 4.4d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:pointed_dripstone"
+			}
+			id: "2F03F490FFAA5750"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "7411BE280C26EC59"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "10820C8434BAB0C5"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 10L
+				biome: "minecraft:dripstone_caves,minecraft:lush_caves,minecraft:deep_dark,terralith:cave/andesite_caves,terralith:cave/deep_caves,terralith:cave/diorite_caves,terralith:cave/frostfire_caves,terralith:cave/fungal_caves,terralith:cave/granite_caves,terralith:cave/infested_caves,terralith:cave/mantle_caves,terralith:cave/thermal_caves,terralith:cave/tuff_caves,terralith:cave/underground_jungle"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "7002BEA9A219D890"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.2d
+			y: 6.6d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "6836AB1AA84B4448"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "604D1E093FD2EB6B"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "3DD641008B389BC8"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 20L
+				biome: "minecraft:dripstone_caves,minecraft:lush_caves,minecraft:deep_dark,terralith:cave/andesite_caves,terralith:cave/deep_caves,terralith:cave/diorite_caves,terralith:cave/frostfire_caves,terralith:cave/fungal_caves,terralith:cave/granite_caves,terralith:cave/infested_caves,terralith:cave/mantle_caves,terralith:cave/thermal_caves,terralith:cave/tuff_caves,terralith:cave/underground_jungle"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "3687EEF5E0FFE037"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.9d
+			y: 6.6d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "7B14D0BA89419501"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "36AF2D0F6284EFD0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "48A0CEC8A7781E86"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:dripstone_caves,minecraft:lush_caves,minecraft:deep_dark,terralith:cave/andesite_caves,terralith:cave/deep_caves,terralith:cave/diorite_caves,terralith:cave/frostfire_caves,terralith:cave/fungal_caves,terralith:cave/granite_caves,terralith:cave/infested_caves,terralith:cave/mantle_caves,terralith:cave/thermal_caves,terralith:cave/tuff_caves,terralith:cave/underground_jungle"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1C2A9BB73B263065"
+				max_level: 0
+				min_level: 30
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -2.6d
+			y: 6.6d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "7A1BBF12BED4BEE9"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 20"
+					id: "552C505149767DD2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "5CF86E25D917E1C7"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:dripstone_caves,minecraft:lush_caves,minecraft:deep_dark,terralith:cave/andesite_caves,terralith:cave/deep_caves,terralith:cave/diorite_caves,terralith:cave/frostfire_caves,terralith:cave/fungal_caves,terralith:cave/granite_caves,terralith:cave/infested_caves,terralith:cave/mantle_caves,terralith:cave/thermal_caves,terralith:cave/tuff_caves,terralith:cave/underground_jungle"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "5FA5E11A3DCBE72A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 23000L
+				time_min: 13000L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -1.3d
+			y: 6.6d
+		}
+		{
+			dependencies: [
+				"2F03F490FFAA5750"
+				"6836AB1AA84B4448"
+				"7B14D0BA89419501"
+				"7A1BBF12BED4BEE9"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:pointed_dripstone"
+			}
+			id: "1D9262FB2B2534AF"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "592263836535BB91"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:oak/hab_cave_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "361ECFF179296A73"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "76BA230A33EAB325"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 6.6d
+		}
+		{
+			dependencies: ["1D9262FB2B2534AF"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "31ABDA2EAB4F9A5B"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/hab_cave"
+				criterion: ""
+				id: "193D95E8EF831C4E"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 6.6d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:sand"
+			}
+			id: "10E863B59DE8A70D"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "78BBFA5C2A38FE0A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "2A1F5D300F903245"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 10L
+				biome: "minecraft:desert,minecraft:badlands,minecraft:eroded_badlands,minecraft:wooded_badlands,minecraft:savanna,minecraft:savanna_plateau,minecraft:windswept_savanna,terralith:ancient_sands,terralith:arid_highlands,terralith:ashen_savanna,terralith:brushland,terralith:bryce_canyon,terralith:desert_canyon,terralith:desert_oasis,terralith:desert_spires,terralith:fractured_savanna,terralith:gravel_desert,terralith:hot_shrubland,terralith:lush_desert,terralith:red_oasis,terralith:sandstone_valley,terralith:savanna_badlands,terralith:savanna_slopes,terralith:steppe,terralith:warped_mesa,terralith:white_mesa,terralith:shrubland,terralith:rocky_shrubland"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "5FC66D732901CD08"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.2d
+			y: 8.8d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "395686FB2028783C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "20D198FFB1F89CB6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "424C682056087345"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 20L
+				biome: "minecraft:desert,minecraft:badlands,minecraft:eroded_badlands,minecraft:wooded_badlands,minecraft:savanna,minecraft:savanna_plateau,minecraft:windswept_savanna,terralith:ancient_sands,terralith:arid_highlands,terralith:ashen_savanna,terralith:brushland,terralith:bryce_canyon,terralith:desert_canyon,terralith:desert_oasis,terralith:desert_spires,terralith:fractured_savanna,terralith:gravel_desert,terralith:hot_shrubland,terralith:lush_desert,terralith:red_oasis,terralith:sandstone_valley,terralith:savanna_badlands,terralith:savanna_slopes,terralith:steppe,terralith:warped_mesa,terralith:white_mesa,terralith:shrubland,terralith:rocky_shrubland"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "4BE5CA804CED2421"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.9d
+			y: 8.8d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "4EF1683DB3D99C73"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "754E18CB23CED597"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "50D7AC5915F6A8BC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:desert,minecraft:badlands,minecraft:eroded_badlands,minecraft:wooded_badlands,minecraft:savanna,minecraft:savanna_plateau,minecraft:windswept_savanna,terralith:ancient_sands,terralith:arid_highlands,terralith:ashen_savanna,terralith:brushland,terralith:bryce_canyon,terralith:desert_canyon,terralith:desert_oasis,terralith:desert_spires,terralith:fractured_savanna,terralith:gravel_desert,terralith:hot_shrubland,terralith:lush_desert,terralith:red_oasis,terralith:sandstone_valley,terralith:savanna_badlands,terralith:savanna_slopes,terralith:steppe,terralith:warped_mesa,terralith:white_mesa,terralith:shrubland,terralith:rocky_shrubland"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "319F12FFCE55168A"
+				max_level: 0
+				min_level: 30
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -2.6d
+			y: 8.8d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "330FC27D3D20D080"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 20"
+					id: "25E32DA320D02780"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "2D3CFD60A5A96D4E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:desert,minecraft:badlands,minecraft:eroded_badlands,minecraft:wooded_badlands,minecraft:savanna,minecraft:savanna_plateau,minecraft:windswept_savanna,terralith:ancient_sands,terralith:arid_highlands,terralith:ashen_savanna,terralith:brushland,terralith:bryce_canyon,terralith:desert_canyon,terralith:desert_oasis,terralith:desert_spires,terralith:fractured_savanna,terralith:gravel_desert,terralith:hot_shrubland,terralith:lush_desert,terralith:red_oasis,terralith:sandstone_valley,terralith:savanna_badlands,terralith:savanna_slopes,terralith:steppe,terralith:warped_mesa,terralith:white_mesa,terralith:shrubland,terralith:rocky_shrubland"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "49FD49BBC318AFF5"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 23000L
+				time_min: 13000L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -1.3d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"10E863B59DE8A70D"
+				"395686FB2028783C"
+				"4EF1683DB3D99C73"
+				"330FC27D3D20D080"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:sand"
+			}
+			id: "1B168979044F7EA2"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "37EFA03C8954A668"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:oak/hab_desert_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "23B483D0B5B766B3"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "293F477B96E67E08"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 8.8d
+		}
+		{
+			dependencies: ["1B168979044F7EA2"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "44592D7DD100D4AB"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/hab_desert"
+				criterion: ""
+				id: "2F8AFE7D7054C052"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 8.8d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:snowball"
+			}
+			id: "6E8E90345461A121"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "2BD99145DF13BB86"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "35A1D75C98B5B07E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 10L
+				biome: "minecraft:snowy_plains,minecraft:snowy_taiga,minecraft:ice_spikes,minecraft:frozen_peaks,minecraft:snowy_slopes,minecraft:grove,minecraft:jagged_peaks,minecraft:frozen_river,minecraft:snowy_beach,minecraft:frozen_ocean,minecraft:deep_frozen_ocean,terralith:alpha_islands_winter,terralith:frozen_cliffs,terralith:glacial_chasm,terralith:ice_marsh,terralith:snowy_badlands,terralith:snowy_cherry_grove,terralith:snowy_maple_forest,terralith:snowy_shield,terralith:wintry_forest,terralith:wintry_lowlands,terralith:skylands_winter,terralith:siberian_grove"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "467238429FE780D3"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.2d
+			y: 11.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "2CCBA58714FC2852"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "332A420A2E618CE1"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "588274B691F3E814"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 20L
+				biome: "minecraft:snowy_plains,minecraft:snowy_taiga,minecraft:ice_spikes,minecraft:frozen_peaks,minecraft:snowy_slopes,minecraft:grove,minecraft:jagged_peaks,minecraft:frozen_river,minecraft:snowy_beach,minecraft:frozen_ocean,minecraft:deep_frozen_ocean,terralith:alpha_islands_winter,terralith:frozen_cliffs,terralith:glacial_chasm,terralith:ice_marsh,terralith:snowy_badlands,terralith:snowy_cherry_grove,terralith:snowy_maple_forest,terralith:snowy_shield,terralith:wintry_forest,terralith:wintry_lowlands,terralith:skylands_winter,terralith:siberian_grove"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "6A3DD1C17B546257"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.9d
+			y: 11.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "1B906AB741B42C5C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "580896F9C241E491"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "33D1AD6648EE2E33"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:snowy_plains,minecraft:snowy_taiga,minecraft:ice_spikes,minecraft:frozen_peaks,minecraft:snowy_slopes,minecraft:grove,minecraft:jagged_peaks,minecraft:frozen_river,minecraft:snowy_beach,minecraft:frozen_ocean,minecraft:deep_frozen_ocean,terralith:alpha_islands_winter,terralith:frozen_cliffs,terralith:glacial_chasm,terralith:ice_marsh,terralith:snowy_badlands,terralith:snowy_cherry_grove,terralith:snowy_maple_forest,terralith:snowy_shield,terralith:wintry_forest,terralith:wintry_lowlands,terralith:skylands_winter,terralith:siberian_grove"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "29657F17AC52C81D"
+				max_level: 0
+				min_level: 30
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -2.6d
+			y: 11.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "10BC1855460F6B1C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 20"
+					id: "6B861B60F3483FEE"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "47547FABA4742C85"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: "minecraft:snowy_plains,minecraft:snowy_taiga,minecraft:ice_spikes,minecraft:frozen_peaks,minecraft:snowy_slopes,minecraft:grove,minecraft:jagged_peaks,minecraft:frozen_river,minecraft:snowy_beach,minecraft:frozen_ocean,minecraft:deep_frozen_ocean,terralith:alpha_islands_winter,terralith:frozen_cliffs,terralith:glacial_chasm,terralith:ice_marsh,terralith:snowy_badlands,terralith:snowy_cherry_grove,terralith:snowy_maple_forest,terralith:snowy_shield,terralith:wintry_forest,terralith:wintry_lowlands,terralith:skylands_winter,terralith:siberian_grove"
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "4EAF32DBAE8F6FA1"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 23000L
+				time_min: 13000L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -1.3d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"6E8E90345461A121"
+				"2CCBA58714FC2852"
+				"1B906AB741B42C5C"
+				"10BC1855460F6B1C"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:snowball"
+			}
+			id: "7301DA32D64E9765"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "2E90D1E5FBA17947"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:oak/hab_snow_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "387F3565B860859A"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "55025F825753A255"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7301DA32D64E9765"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7E5E92643BE6BCC4"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/hab_snow"
+				criterion: ""
+				id: "56263F96AD02FD00"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 11.0d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "4A2A92657600592A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "1750608CFC036CAA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "5CEEE05DFE28848A"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 10L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "402F86C4477E75C0"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 23000L
+				time_min: 13000L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.2d
+			y: 13.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "2476567D704223B5"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "1B484E54A8EA6089"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "132C3949557F2033"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "defeat"
+				amount: 20L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "472C616164D85F9F"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 23000L
+				time_min: 13000L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.9d
+			y: 13.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:ultra_ball"
+			}
+			id: "5BBC6939F4B29C12"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "360C044402CB8937"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "325A112B23360AF9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "10F229D7ABA5BC6F"
+				max_level: 0
+				min_level: 30
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 23000L
+				time_min: 13000L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -2.6d
+			y: 13.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:spell_tag"
+			}
+			id: "5E1EC1FED5B26ADC"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 20"
+					id: "1A1FCDF1F98BE111"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "20210C6AF7E99BDD"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "3DD2D70EAE0D172A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "ghost,dark"
+				region: ""
+				shiny: false
+				time_max: 23000L
+				time_min: 13000L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -1.3d
+			y: 13.2d
+		}
+		{
+			dependencies: [
+				"4A2A92657600592A"
+				"2476567D704223B5"
+				"5BBC6939F4B29C12"
+				"5E1EC1FED5B26ADC"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "6981B3F151B5286A"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "58EDB739F93EE2FF"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:oak/hab_night_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "4EB12BDC4A3F2B20"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "5A2099083758557E"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 13.2d
+		}
+		{
+			dependencies: ["6981B3F151B5286A"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "708BF8C463FC0937"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/hab_night"
+				criterion: ""
+				id: "4E8DDF27188F78F0"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 13.2d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:exp_candy_m"
+			}
+			id: "74F8A97213719AD7"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "703D765325F1D67D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "5EDE026799B0FCCB"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "evolve_into"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "71C3CFAD71D17E6A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:ivysaur,cobblemon:charmeleon,cobblemon:wartortle,cobblemon:bayleef,cobblemon:quilava,cobblemon:croconaw,cobblemon:grovyle,cobblemon:combusken,cobblemon:marshtomp,cobblemon:grotle,cobblemon:monferno,cobblemon:prinplup,cobblemon:servine,cobblemon:pignite,cobblemon:dewott,cobblemon:quilladin,cobblemon:braixen,cobblemon:frogadier,cobblemon:dartrix,cobblemon:torracat,cobblemon:brionne,cobblemon:thwackey,cobblemon:raboot,cobblemon:drizzile,cobblemon:floragato,cobblemon:crocalor,cobblemon:quaxwell"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -5.2d
+			y: 15.4d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:exp_candy_l"
+			}
+			id: "1B15CB0634D2F34C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "2FA921445D686EF9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 5"
+					id: "651425D3C34F0273"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "evolve_into"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "2DF6F6E4B1F8AFA8"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:venusaur,cobblemon:charizard,cobblemon:blastoise,cobblemon:meganium,cobblemon:typhlosion,cobblemon:feraligatr,cobblemon:sceptile,cobblemon:blaziken,cobblemon:swampert,cobblemon:torterra,cobblemon:infernape,cobblemon:empoleon,cobblemon:serperior,cobblemon:emboar,cobblemon:samurott,cobblemon:chesnaught,cobblemon:delphox,cobblemon:greninja,cobblemon:decidueye,cobblemon:incineroar,cobblemon:primarina,cobblemon:rillaboom,cobblemon:cinderace,cobblemon:inteleon,cobblemon:meowscarada,cobblemon:skeledirge,cobblemon:quaquaval"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -3.9d
+			y: 15.4d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "3404AEECE60CC223"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 30"
+					id: "74BF8B3F887316C2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 8"
+					id: "287B308D618E97A9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "level_up_to"
+				amount: 50L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "3D72033F78C6416A"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:bulbasaur,cobblemon:charmander,cobblemon:squirtle,cobblemon:chikorita,cobblemon:cyndaquil,cobblemon:totodile,cobblemon:treecko,cobblemon:torchic,cobblemon:mudkip,cobblemon:turtwig,cobblemon:chimchar,cobblemon:piplup,cobblemon:snivy,cobblemon:tepig,cobblemon:oshawott,cobblemon:chespin,cobblemon:fennekin,cobblemon:froakie,cobblemon:rowlet,cobblemon:litten,cobblemon:popplio,cobblemon:grookey,cobblemon:scorbunny,cobblemon:sobble,cobblemon:sprigatito,cobblemon:fuecoco,cobblemon:quaxly,cobblemon:ivysaur,cobblemon:charmeleon,cobblemon:wartortle,cobblemon:bayleef,cobblemon:quilava,cobblemon:croconaw,cobblemon:grovyle,cobblemon:combusken,cobblemon:marshtomp,cobblemon:grotle,cobblemon:monferno,cobblemon:prinplup,cobblemon:servine,cobblemon:pignite,cobblemon:dewott,cobblemon:quilladin,cobblemon:braixen,cobblemon:frogadier,cobblemon:dartrix,cobblemon:torracat,cobblemon:brionne,cobblemon:thwackey,cobblemon:raboot,cobblemon:drizzile,cobblemon:floragato,cobblemon:crocalor,cobblemon:quaxwell,cobblemon:venusaur,cobblemon:charizard,cobblemon:blastoise,cobblemon:meganium,cobblemon:typhlosion,cobblemon:feraligatr,cobblemon:sceptile,cobblemon:blaziken,cobblemon:swampert,cobblemon:torterra,cobblemon:infernape,cobblemon:empoleon,cobblemon:serperior,cobblemon:emboar,cobblemon:samurott,cobblemon:chesnaught,cobblemon:delphox,cobblemon:greninja,cobblemon:decidueye,cobblemon:incineroar,cobblemon:primarina,cobblemon:rillaboom,cobblemon:cinderace,cobblemon:inteleon,cobblemon:meowscarada,cobblemon:skeledirge,cobblemon:quaquaval"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -2.6d
+			y: 15.4d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "29059415C4217B63"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 50"
+					id: "6F43D532E8B59447"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 15"
+					id: "68E7ACFFFA704479"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "level_up_to"
+				amount: 100L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "7DCA774A6FFF0DE6"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:bulbasaur,cobblemon:charmander,cobblemon:squirtle,cobblemon:chikorita,cobblemon:cyndaquil,cobblemon:totodile,cobblemon:treecko,cobblemon:torchic,cobblemon:mudkip,cobblemon:turtwig,cobblemon:chimchar,cobblemon:piplup,cobblemon:snivy,cobblemon:tepig,cobblemon:oshawott,cobblemon:chespin,cobblemon:fennekin,cobblemon:froakie,cobblemon:rowlet,cobblemon:litten,cobblemon:popplio,cobblemon:grookey,cobblemon:scorbunny,cobblemon:sobble,cobblemon:sprigatito,cobblemon:fuecoco,cobblemon:quaxly,cobblemon:ivysaur,cobblemon:charmeleon,cobblemon:wartortle,cobblemon:bayleef,cobblemon:quilava,cobblemon:croconaw,cobblemon:grovyle,cobblemon:combusken,cobblemon:marshtomp,cobblemon:grotle,cobblemon:monferno,cobblemon:prinplup,cobblemon:servine,cobblemon:pignite,cobblemon:dewott,cobblemon:quilladin,cobblemon:braixen,cobblemon:frogadier,cobblemon:dartrix,cobblemon:torracat,cobblemon:brionne,cobblemon:thwackey,cobblemon:raboot,cobblemon:drizzile,cobblemon:floragato,cobblemon:crocalor,cobblemon:quaxwell,cobblemon:venusaur,cobblemon:charizard,cobblemon:blastoise,cobblemon:meganium,cobblemon:typhlosion,cobblemon:feraligatr,cobblemon:sceptile,cobblemon:blaziken,cobblemon:swampert,cobblemon:torterra,cobblemon:infernape,cobblemon:empoleon,cobblemon:serperior,cobblemon:emboar,cobblemon:samurott,cobblemon:chesnaught,cobblemon:delphox,cobblemon:greninja,cobblemon:decidueye,cobblemon:incineroar,cobblemon:primarina,cobblemon:rillaboom,cobblemon:cinderace,cobblemon:inteleon,cobblemon:meowscarada,cobblemon:skeledirge,cobblemon:quaquaval"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -1.3d
+			y: 15.4d
+		}
+		{
+			dependencies: [
+				"74F8A97213719AD7"
+				"1B15CB0634D2F34C"
+				"3404AEECE60CC223"
+				"29059415C4217B63"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "24D099AFF9605C95"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "460D21F0FEC4B92E"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:oak/partner_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "2B0A11FEC2766A6E"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "3D8C7BA5B4437E24"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 15.4d
+		}
+		{
+			dependencies: ["24D099AFF9605C95"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "5BCC1959F757209F"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/partner"
+				criterion: ""
+				id: "24CD265D2DECCEB6"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 15.4d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:adamant_mint"
+			}
+			id: "743D2ADE54D17986"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "586E23DACA625DB2"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "1C841AFA23A23FE0"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_mint"
+				criterion: ""
+				id: "1523DCA9CC86E8A1"
+				type: "advancement"
+			}]
+			x: -5.2d
+			y: 17.6d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:exp_candy_m"
+			}
+			id: "7BFEA52C207198EC"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 15"
+					id: "72AC34FF9C19D676"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 3"
+					id: "408B45A686116AFC"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				advancement: "cobblemon:agriculture/use_exp_candy"
+				criterion: ""
+				id: "4D1BE5948680B16D"
+				type: "advancement"
+			}]
+			x: -3.9d
+			y: 17.6d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:black_belt"
+			}
+			id: "1124B657BB61607C"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 25"
+					id: "56B834D5CE7C363F"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 6"
+					id: "4EB150982472A7B9"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "defeat_npc"
+				amount: 10L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "28261F42D97B4A18"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -2.6d
+			y: 17.6d
+		}
+		{
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:rare_candy"
+			}
+			id: "3CF4E8F5E1055B97"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "puffish_skills experience add @s cobbledup:trainer 40"
+					id: "5E8A8D41DE221BAA"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "6C2F9EB4A546306D"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				action: "level_up_to"
+				amount: 100L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "3392F289838D8529"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: -1.3d
+			y: 17.6d
+		}
+		{
+			dependencies: [
+				"743D2ADE54D17986"
+				"7BFEA52C207198EC"
+				"1124B657BB61607C"
+				"3CF4E8F5E1055B97"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:ability_capsule"
+			}
+			id: "3D0C90101B23FBF1"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 10"
+					id: "67D45C177FA5E3F6"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:oak/comp_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "5AD8C0895AEAD09A"
+					type: "advancement"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "5150AB4B9F87F749"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 17.6d
+		}
+		{
+			dependencies: ["3D0C90101B23FBF1"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "327E12A0E4D7C5C5"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/comp"
+				criterion: ""
+				id: "126530758B141E07"
+				type: "advancement"
+			}]
+			x: 1.3d
+			y: 17.6d
+		}
+		{
+			dependencies: [
+				"237988220ABCB6B6"
+				"23F446EAED62A214"
+				"4CC5D373D7E42C5C"
+				"31ABDA2EAB4F9A5B"
+				"44592D7DD100D4AB"
+				"7E5E92643BE6BCC4"
+				"708BF8C463FC0937"
+				"5BCC1959F757209F"
+				"327E12A0E4D7C5C5"
+			]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:lucky_egg"
+			}
+			id: "2225BCFAC0528318"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "cuwallet keystones @s 50"
+					id: "3CA1C18EA44972D4"
+					permission_level: 2
+					silent: true
+					type: "command"
+				}
+				{
+					advancement: "cobbledup:oak/research_mastery_ready"
+					auto: "invisible"
+					criterion: ""
+					id: "4B42EF1D557E9C30"
+					type: "advancement"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/tut/complete"
+				criterion: ""
+				id: "3EB7E5DC0A3FE5DB"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 20.1d
+		}
+		{
+			dependencies: ["2225BCFAC0528318"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "1005C59F27B9A648"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/research_mastery"
+				criterion: ""
+				id: "5C6ABCA9A05CE374"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 20.1d
+		}
+		{
+			dependencies: ["1005C59F27B9A648"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "cobblemon:pokedex_white"
+			}
+			id: "6C1E5A9D3B7F2041"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				advancement: "cobbledup:story/research/grand_survey"
+				criterion: ""
+				id: "6C1E5A9D3B7F2043"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 22.6d
+		}
+		{
+			dependencies: ["6C1E5A9D3B7F2041"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_until_deps_complete: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6C1E5A9D3B7F2042"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				advancement: "cobbledup:oak/grand_survey"
+				criterion: ""
+				id: "6C1E5A9D3B7F2044"
+				type: "advancement"
+			}]
+			x: 1.6d
+			y: 22.6d
+		}
+	]
+}

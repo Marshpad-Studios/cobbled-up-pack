@@ -1,4 +1,4 @@
-# verify 1.0.39
+# verify 1.0.40
 name = "Spell Power Attributes"
 filename = "spell_power-fabric-1.6.0+1.21.1.jar"
 side = "both"
