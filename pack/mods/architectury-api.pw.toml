@@ -1,4 +1,4 @@
-# verify 1.0.40
+# verify 1.0.41
 name = "Architectury API"
 filename = "architectury-13.0.8-fabric.jar"
 side = "both"

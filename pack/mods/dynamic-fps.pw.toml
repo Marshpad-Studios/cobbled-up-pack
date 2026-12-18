@@ -1,4 +1,4 @@
-# verify 1.0.40
+# verify 1.0.41
 name = "Dynamic FPS"
 filename = "dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar"
 side = "both"

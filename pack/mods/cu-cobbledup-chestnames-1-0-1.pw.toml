@@ -1,0 +1,9 @@
+# verify 1.0.41
+name = "cobbledup_chestnames-1.0.1"
+filename = "cobbledup_chestnames-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/3c31045cb9580f1ad31629aef72d1320e0517ac5"
+hash-format = "sha256"
+hash = "027fb182d87ad49175150263281aba674d692d7af6c7749731156f7ed4c7241c"

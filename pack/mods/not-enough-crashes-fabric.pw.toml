@@ -1,4 +1,4 @@
-# verify 1.0.40
+# verify 1.0.41
 name = "Not Enough Crashes (Fabric)"
 filename = "notenoughcrashes-fabric-4.4.9+1.21.1.jar"
 side = "both"

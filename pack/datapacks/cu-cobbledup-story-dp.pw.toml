@@ -1,9 +1,9 @@
-# verify 1.0.40
+# verify 1.0.41
 name = "CobbledUp-Story-DP"
 filename = "CobbledUp-Story-DP.zip"
 side = "both"
 
 [download]
-url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/6014b88da4f9d8ba8c426298c65cf73689437369"
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/878742ef86707234aec370b6dd6d97144d3ae8e5"
 hash-format = "sha256"
-hash = "7715fe915614c0223228462de486796c50fd0102b52a786cd487f7729afabcf3"
+hash = "bacb9e208a5658eab31e07ca047425c5496e1fb4392132f6b5ad3a110afa696b"

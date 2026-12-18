@@ -1,0 +1,9 @@
+# verify 1.0.41
+name = "CobbledUp-AAFixes-DP"
+filename = "CobbledUp-AAFixes-DP.zip"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/2850578572f98ce8c89a6e65e116d8a11ad55d52"
+hash-format = "sha256"
+hash = "7986cc4c19e4dd1ad54fdc3362e6acb78d39c8af1e8f7c31bb874716f5d70810"

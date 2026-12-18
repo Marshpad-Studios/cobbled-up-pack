@@ -1,0 +1,9 @@
+# verify 1.0.41
+name = "cobbledup_monitor-1.0.0"
+filename = "cobbledup_monitor-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/7261c6c3c67d62f07313711426c7c237fa35d4f9"
+hash-format = "sha256"
+hash = "8af1b2dd1a1641abe8d9c5ab7cf3dda6cf53592bf91684e7b1fd837ac8944442"

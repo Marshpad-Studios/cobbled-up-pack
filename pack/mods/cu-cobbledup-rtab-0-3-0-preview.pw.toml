@@ -1,0 +1,9 @@
+# verify 1.0.41
+name = "cobbledup_rtab-0.3.0-preview"
+filename = "cobbledup_rtab-0.3.0-preview.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/6665842b4fb719d6db9469ac4a702279c98170f8"
+hash-format = "sha256"
+hash = "de9f9fc0a4153e99ea500284b3036618d6e398f6ea907b720c3307f357bd12b7"
