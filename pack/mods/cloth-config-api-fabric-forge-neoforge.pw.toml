@@ -1,4 +1,4 @@
-# verify 1.0.41
+# verify 1.0.42
 name = "Cloth Config API (Fabric/Forge/NeoForge)"
 filename = "cloth-config-15.0.140-fabric.jar"
 side = "both"

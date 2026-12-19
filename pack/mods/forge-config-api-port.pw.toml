@@ -1,4 +1,4 @@
-# verify 1.0.41
+# verify 1.0.42
 name = "Forge Config API Port"
 filename = "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
 side = "both"
