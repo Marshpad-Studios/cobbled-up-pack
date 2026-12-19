@@ -5665,13 +5665,18 @@ hash = "ee4082c6a9bf734150f9b68ca53eff59215293934f991383fd0d0e77060330ec"
 metafile = true
 
 [[files]]
-file = "mods/cu-cobbledup-core-1-0-63.pw.toml"
-hash = "d386a92744f2934ffd1291d508575497358a3ad265b16219cf2ef46edc1b2b81"
+file = "mods/cu-cobbledup-core-1-0-65.pw.toml"
+hash = "6362b81005f43477c5617ee71114aebf27dd3ddf80339769ee345e0e45ad8d91"
 metafile = true
 
 [[files]]
 file = "mods/cu-cobbledup-gearroll-1-0-0.pw.toml"
 hash = "10a0cdf36efe1bb771233bb4ca272609268a5b08be956905d50fd7d99c5427c6"
+metafile = true
+
+[[files]]
+file = "mods/cu-cobbledup-keybinds-1-0-1.pw.toml"
+hash = "7d1838faa2a0d0360b53e75ba26c36b5ae3d7831568e33128664c2668ff34d27"
 metafile = true
 
 [[files]]

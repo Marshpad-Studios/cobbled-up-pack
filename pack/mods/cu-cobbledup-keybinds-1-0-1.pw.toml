@@ -1,0 +1,8 @@
+name = "cobbledup_keybinds-1.0.1"
+filename = "cobbledup_keybinds-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/e611c0a9cc07da98c12251fd88866564287a28e4"
+hash-format = "sha256"
+hash = "1fbeb888d7041ff7ca605d05bbcde39fc88e2f7b163ec0fc97b127cb1c5475ab"
