@@ -14,11 +14,11 @@
 	// The minimum level a Pokemon needs to be to fight back when provoked.
 	"minimum_attack_level": 15,
 	// The minimum level a Pokemon needs to be to attack unprovoked.
-	"minimum_attack_unprovoked_level": 25,
+	"minimum_attack_unprovoked_level": 35,
 	// If this is set to true, player's Pokemon won't attack shiny Pokemon
 	"not_attacking_wild_shiny": true,
 	// If a wild Pokemon's aggro is above this value, it will attack the player proactively
-	"aggressive_threshold": 100.0,
+	"aggressive_threshold": 140.0,
 	// If a wild Pokemon's aggro is above this value and lower than the aggressive_threshold, it will fight back when attacked,if the Pokemon's aggro is lower than this, it will just run away.
 	"neutral_threshold": 25.0,
 	// The value of the aggression if the Pokemon's level reaches 100.
@@ -162,7 +162,7 @@
 	// Do player Pokemon defend their owners when they attack or are attacked by other mobs?
 	"do_pokemon_defend_owner": true,
 	// Do player Pokemon defend their owners proactively? (follows the same rules as Iron Golems!!!)
-	"do_pokemon_defend_proactive": true,
+	"do_pokemon_defend_proactive": false,
 	// Can player Pokemon target other players?
 	"do_player_pokemon_attack_other_players": false,
 	// Can player Pokemon target other player's Pokemon?

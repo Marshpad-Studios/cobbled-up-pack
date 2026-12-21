@@ -1,4 +1,4 @@
-# verify 1.0.42
+# verify 1.0.44
 name = "Vanilla Backport"
 filename = "VanillaBackport-fabric-1.21.1-1.1.7.10.jar"
 side = "both"

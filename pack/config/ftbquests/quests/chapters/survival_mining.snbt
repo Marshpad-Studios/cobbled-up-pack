@@ -30,7 +30,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.coal matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "2DDF9E2B689BE559"
 					permission_level: 2
 					silent: true
@@ -46,7 +46,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_coal_128"
+				advancement: "cobbledup:stats/ore_coal_256"
 				criterion: ""
 				id: "1DAF12AD9798BE18"
 				type: "advancement"
@@ -66,7 +66,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.coal matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "71EB07ECA0F573CA"
 					permission_level: 2
 					silent: true
@@ -82,7 +82,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_coal_512"
+				advancement: "cobbledup:stats/ore_coal_1024"
 				criterion: ""
 				id: "5F68951A81F4EAD8"
 				type: "advancement"
@@ -102,7 +102,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.coal matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "4DE0850E872DD590"
 					permission_level: 2
 					silent: true
@@ -118,7 +118,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_coal_2048"
+				advancement: "cobbledup:stats/ore_coal_4096"
 				criterion: ""
 				id: "194963273E8FF7CD"
 				type: "advancement"
@@ -138,7 +138,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.coal matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "00A94ADF7F2717D4"
 					permission_level: 2
 					silent: true
@@ -154,7 +154,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_coal_4096"
+				advancement: "cobbledup:stats/ore_coal_6144"
 				criterion: ""
 				id: "50D255C9C87BD681"
 				type: "advancement"
@@ -174,7 +174,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.coal matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "70A7D480A6777E7C"
 					permission_level: 2
 					silent: true
@@ -191,7 +191,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_coal_8192"
+				advancement: "cobbledup:stats/ore_coal_10240"
 				criterion: ""
 				id: "696E7AE931F4B3C2"
 				type: "advancement"
@@ -209,7 +209,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.copper matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "0A67EA6105739884"
 					permission_level: 2
 					silent: true
@@ -225,7 +225,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_copper_128"
+				advancement: "cobbledup:stats/ore_copper_256"
 				criterion: ""
 				id: "1BFA3C732B2FB8E0"
 				type: "advancement"
@@ -245,7 +245,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.copper matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "2AA13D184CB940BE"
 					permission_level: 2
 					silent: true
@@ -261,7 +261,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_copper_512"
+				advancement: "cobbledup:stats/ore_copper_1024"
 				criterion: ""
 				id: "3803C3CF8F1FBA0F"
 				type: "advancement"
@@ -281,7 +281,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.copper matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "06884DDDCA6E029E"
 					permission_level: 2
 					silent: true
@@ -297,7 +297,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_copper_1024"
+				advancement: "cobbledup:stats/ore_copper_2048"
 				criterion: ""
 				id: "2AC012F958436023"
 				type: "advancement"
@@ -317,7 +317,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.copper matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "4312887FC1737E0B"
 					permission_level: 2
 					silent: true
@@ -333,7 +333,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_copper_2048"
+				advancement: "cobbledup:stats/ore_copper_3072"
 				criterion: ""
 				id: "13D17D53BE93830D"
 				type: "advancement"
@@ -353,7 +353,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.copper matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "6E0EE37E61EF44D2"
 					permission_level: 2
 					silent: true
@@ -370,7 +370,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_copper_4096"
+				advancement: "cobbledup:stats/ore_copper_5120"
 				criterion: ""
 				id: "1127382DE62375E3"
 				type: "advancement"
@@ -388,7 +388,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.iron matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "78782E3DD87A43F5"
 					permission_level: 2
 					silent: true
@@ -404,7 +404,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_iron_64"
+				advancement: "cobbledup:stats/ore_iron_128"
 				criterion: ""
 				id: "5684D26220AA60C9"
 				type: "advancement"
@@ -424,7 +424,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.iron matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "64E785D00AE3405C"
 					permission_level: 2
 					silent: true
@@ -440,7 +440,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_iron_256"
+				advancement: "cobbledup:stats/ore_iron_512"
 				criterion: ""
 				id: "575B92D82A008CE4"
 				type: "advancement"
@@ -460,7 +460,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.iron matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "1413E98C05963976"
 					permission_level: 2
 					silent: true
@@ -476,7 +476,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_iron_512"
+				advancement: "cobbledup:stats/ore_iron_1024"
 				criterion: ""
 				id: "207708174431EC4C"
 				type: "advancement"
@@ -496,7 +496,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.iron matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "43EC4151A22992DD"
 					permission_level: 2
 					silent: true
@@ -512,7 +512,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_iron_1024"
+				advancement: "cobbledup:stats/ore_iron_1536"
 				criterion: ""
 				id: "32C6FA3C54B43C29"
 				type: "advancement"
@@ -532,7 +532,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.iron matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "7154A30951F90682"
 					permission_level: 2
 					silent: true
@@ -549,7 +549,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_iron_2048"
+				advancement: "cobbledup:stats/ore_iron_2560"
 				criterion: ""
 				id: "5AE751A09F1B3088"
 				type: "advancement"
@@ -567,7 +567,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.gold matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "3CB253BEFC2EFF28"
 					permission_level: 2
 					silent: true
@@ -583,7 +583,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_gold_32"
+				advancement: "cobbledup:stats/ore_gold_64"
 				criterion: ""
 				id: "201291743D015412"
 				type: "advancement"
@@ -603,7 +603,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.gold matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "5B2472BAA3B67D90"
 					permission_level: 2
 					silent: true
@@ -619,7 +619,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_gold_128"
+				advancement: "cobbledup:stats/ore_gold_256"
 				criterion: ""
 				id: "13B50826DF647CB6"
 				type: "advancement"
@@ -639,7 +639,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.gold matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "6905ED180FC2A899"
 					permission_level: 2
 					silent: true
@@ -655,7 +655,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_gold_256"
+				advancement: "cobbledup:stats/ore_gold_512"
 				criterion: ""
 				id: "11F5C2B82E05D7C4"
 				type: "advancement"
@@ -675,7 +675,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.gold matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "437B30D8FC6CD691"
 					permission_level: 2
 					silent: true
@@ -691,7 +691,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_gold_512"
+				advancement: "cobbledup:stats/ore_gold_768"
 				criterion: ""
 				id: "11DB3FD1242E6301"
 				type: "advancement"
@@ -711,7 +711,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.gold matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "20C01CF2E2A1F437"
 					permission_level: 2
 					silent: true
@@ -728,7 +728,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_gold_1024"
+				advancement: "cobbledup:stats/ore_gold_1280"
 				criterion: ""
 				id: "43E9065A000DA927"
 				type: "advancement"
@@ -746,7 +746,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.redstone matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "229FAC023CB63B81"
 					permission_level: 2
 					silent: true
@@ -762,7 +762,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_redstone_64"
+				advancement: "cobbledup:stats/ore_redstone_128"
 				criterion: ""
 				id: "6339C339A22402B6"
 				type: "advancement"
@@ -782,7 +782,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.redstone matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "2ABD09DEA02D21DF"
 					permission_level: 2
 					silent: true
@@ -798,7 +798,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_redstone_256"
+				advancement: "cobbledup:stats/ore_redstone_512"
 				criterion: ""
 				id: "56508C66035A4666"
 				type: "advancement"
@@ -818,7 +818,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.redstone matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "06093C13E6B09CD0"
 					permission_level: 2
 					silent: true
@@ -834,7 +834,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_redstone_512"
+				advancement: "cobbledup:stats/ore_redstone_1024"
 				criterion: ""
 				id: "31F285C123C6742A"
 				type: "advancement"
@@ -854,7 +854,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.redstone matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "58CF55D202A29DD6"
 					permission_level: 2
 					silent: true
@@ -870,7 +870,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_redstone_1024"
+				advancement: "cobbledup:stats/ore_redstone_1536"
 				criterion: ""
 				id: "6728885FBB62112E"
 				type: "advancement"
@@ -890,7 +890,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.redstone matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "729C86A45E04ABAB"
 					permission_level: 2
 					silent: true
@@ -907,7 +907,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_redstone_2048"
+				advancement: "cobbledup:stats/ore_redstone_2560"
 				criterion: ""
 				id: "2ADCF57F10DFC446"
 				type: "advancement"
@@ -925,7 +925,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.lapis matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "72464BF76F8A5B20"
 					permission_level: 2
 					silent: true
@@ -941,7 +941,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_lapis_32"
+				advancement: "cobbledup:stats/ore_lapis_64"
 				criterion: ""
 				id: "775734E618B1CA46"
 				type: "advancement"
@@ -961,7 +961,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.lapis matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "1F7F8D0E45350437"
 					permission_level: 2
 					silent: true
@@ -977,7 +977,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_lapis_128"
+				advancement: "cobbledup:stats/ore_lapis_256"
 				criterion: ""
 				id: "7395ED948883643B"
 				type: "advancement"
@@ -997,7 +997,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.lapis matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "60DEDAB110DF25D9"
 					permission_level: 2
 					silent: true
@@ -1013,7 +1013,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_lapis_256"
+				advancement: "cobbledup:stats/ore_lapis_512"
 				criterion: ""
 				id: "7CDD03293F9CEEC6"
 				type: "advancement"
@@ -1033,7 +1033,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.lapis matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "657A14299A56CED7"
 					permission_level: 2
 					silent: true
@@ -1049,7 +1049,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_lapis_512"
+				advancement: "cobbledup:stats/ore_lapis_768"
 				criterion: ""
 				id: "42325FBE3EBC21AF"
 				type: "advancement"
@@ -1069,7 +1069,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.lapis matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "3FB9B67326385240"
 					permission_level: 2
 					silent: true
@@ -1086,7 +1086,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_lapis_1024"
+				advancement: "cobbledup:stats/ore_lapis_1280"
 				criterion: ""
 				id: "28918E04C6311541"
 				type: "advancement"
@@ -1104,7 +1104,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.diamond matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "3F3CD35BC807E277"
 					permission_level: 2
 					silent: true
@@ -1120,7 +1120,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_diamond_16"
+				advancement: "cobbledup:stats/ore_diamond_32"
 				criterion: ""
 				id: "1454C264484B7895"
 				type: "advancement"
@@ -1140,7 +1140,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.diamond matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "52ABC131DECB289E"
 					permission_level: 2
 					silent: true
@@ -1156,7 +1156,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_diamond_64"
+				advancement: "cobbledup:stats/ore_diamond_128"
 				criterion: ""
 				id: "4F88473AE305E237"
 				type: "advancement"
@@ -1176,7 +1176,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.diamond matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "489413E51E6662C6"
 					permission_level: 2
 					silent: true
@@ -1192,7 +1192,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_diamond_128"
+				advancement: "cobbledup:stats/ore_diamond_256"
 				criterion: ""
 				id: "1CF7150C1D01459D"
 				type: "advancement"
@@ -1212,7 +1212,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.diamond matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "2D43D056758F1EE9"
 					permission_level: 2
 					silent: true
@@ -1228,7 +1228,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_diamond_256"
+				advancement: "cobbledup:stats/ore_diamond_384"
 				criterion: ""
 				id: "3257B19BB37A7FF6"
 				type: "advancement"
@@ -1248,7 +1248,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.diamond matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "0C8F83AA83917F40"
 					permission_level: 2
 					silent: true
@@ -1265,7 +1265,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_diamond_512"
+				advancement: "cobbledup:stats/ore_diamond_640"
 				criterion: ""
 				id: "348EE7CD91247631"
 				type: "advancement"
@@ -1283,7 +1283,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.emerald matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "2076A2D2D8EE0D32"
 					permission_level: 2
 					silent: true
@@ -1299,7 +1299,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_emerald_4"
+				advancement: "cobbledup:stats/ore_emerald_8"
 				criterion: ""
 				id: "6A37A5E385E1C70B"
 				type: "advancement"
@@ -1319,7 +1319,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.emerald matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "08EF86D33D4F1BC9"
 					permission_level: 2
 					silent: true
@@ -1335,7 +1335,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_emerald_16"
+				advancement: "cobbledup:stats/ore_emerald_32"
 				criterion: ""
 				id: "1EB27EA620A8CA37"
 				type: "advancement"
@@ -1355,7 +1355,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.emerald matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "321725B71FA5C7F3"
 					permission_level: 2
 					silent: true
@@ -1371,7 +1371,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_emerald_32"
+				advancement: "cobbledup:stats/ore_emerald_64"
 				criterion: ""
 				id: "454B81EF68E4465A"
 				type: "advancement"
@@ -1391,7 +1391,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.emerald matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "067BCA818068070B"
 					permission_level: 2
 					silent: true
@@ -1407,7 +1407,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_emerald_64"
+				advancement: "cobbledup:stats/ore_emerald_96"
 				criterion: ""
 				id: "545F17CF26CCC038"
 				type: "advancement"
@@ -1427,7 +1427,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.emerald matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "29F418934B7F8440"
 					permission_level: 2
 					silent: true
@@ -1444,7 +1444,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_emerald_128"
+				advancement: "cobbledup:stats/ore_emerald_160"
 				criterion: ""
 				id: "4636F36F115BA91B"
 				type: "advancement"
@@ -1721,7 +1721,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.quartz matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "192ECCFA9EFDD832"
 					permission_level: 2
 					silent: true
@@ -1737,7 +1737,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_quartz_128"
+				advancement: "cobbledup:stats/ore_quartz_256"
 				criterion: ""
 				id: "709C175C3D3975AB"
 				type: "advancement"
@@ -1757,7 +1757,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.quartz matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "25BCA63A1A1B4E8F"
 					permission_level: 2
 					silent: true
@@ -1773,7 +1773,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_quartz_512"
+				advancement: "cobbledup:stats/ore_quartz_1024"
 				criterion: ""
 				id: "466B98C4666B9825"
 				type: "advancement"
@@ -1793,7 +1793,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.quartz matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "6A0E4E06A4584E0D"
 					permission_level: 2
 					silent: true
@@ -1809,7 +1809,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_quartz_1024"
+				advancement: "cobbledup:stats/ore_quartz_2048"
 				criterion: ""
 				id: "67B2C836392D2B8C"
 				type: "advancement"
@@ -1829,7 +1829,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.quartz matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "16AC44311CE2E768"
 					permission_level: 2
 					silent: true
@@ -1845,7 +1845,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_quartz_2048"
+				advancement: "cobbledup:stats/ore_quartz_3072"
 				criterion: ""
 				id: "62117416B2338389"
 				type: "advancement"
@@ -1865,7 +1865,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.quartz matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "0E553A2EC0623BBB"
 					permission_level: 2
 					silent: true
@@ -1882,7 +1882,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_quartz_4096"
+				advancement: "cobbledup:stats/ore_quartz_5120"
 				criterion: ""
 				id: "56C1D156218860DC"
 				type: "advancement"
@@ -1900,7 +1900,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.nether_gold matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "637889BC76C91648"
 					permission_level: 2
 					silent: true
@@ -1916,7 +1916,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_nether_gold_64"
+				advancement: "cobbledup:stats/ore_nether_gold_128"
 				criterion: ""
 				id: "145DB10428ACB3D4"
 				type: "advancement"
@@ -1936,7 +1936,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.nether_gold matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "37F6BB3979A426A7"
 					permission_level: 2
 					silent: true
@@ -1952,7 +1952,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_nether_gold_256"
+				advancement: "cobbledup:stats/ore_nether_gold_512"
 				criterion: ""
 				id: "5B9079A2107A9491"
 				type: "advancement"
@@ -1972,7 +1972,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.nether_gold matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "7A3488CEBB218BB4"
 					permission_level: 2
 					silent: true
@@ -1988,7 +1988,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_nether_gold_512"
+				advancement: "cobbledup:stats/ore_nether_gold_1024"
 				criterion: ""
 				id: "39EA5989A2169F4C"
 				type: "advancement"
@@ -2008,7 +2008,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.nether_gold matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "7B4243666422314B"
 					permission_level: 2
 					silent: true
@@ -2024,7 +2024,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_nether_gold_1024"
+				advancement: "cobbledup:stats/ore_nether_gold_1536"
 				criterion: ""
 				id: "43B31E5202E6775D"
 				type: "advancement"
@@ -2044,7 +2044,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.nether_gold matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "429226F0586EA61D"
 					permission_level: 2
 					silent: true
@@ -2061,7 +2061,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_nether_gold_2048"
+				advancement: "cobbledup:stats/ore_nether_gold_2560"
 				criterion: ""
 				id: "396630C354EFAF64"
 				type: "advancement"
@@ -2079,7 +2079,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.debris matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "4607ADA06E09041C"
 					permission_level: 2
 					silent: true
@@ -2095,7 +2095,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_debris_4"
+				advancement: "cobbledup:stats/ore_debris_8"
 				criterion: ""
 				id: "2F6C35519F1000E2"
 				type: "advancement"
@@ -2115,7 +2115,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.debris matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "2D23220762FA62AC"
 					permission_level: 2
 					silent: true
@@ -2131,7 +2131,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_debris_16"
+				advancement: "cobbledup:stats/ore_debris_32"
 				criterion: ""
 				id: "7B8180AD8634266F"
 				type: "advancement"
@@ -2151,7 +2151,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.debris matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "00880A1DF3C9D7DD"
 					permission_level: 2
 					silent: true
@@ -2167,7 +2167,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_debris_32"
+				advancement: "cobbledup:stats/ore_debris_64"
 				criterion: ""
 				id: "220DF0EA48F823C9"
 				type: "advancement"
@@ -2187,7 +2187,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.debris matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "4026BAE3A9FA8EC4"
 					permission_level: 2
 					silent: true
@@ -2203,7 +2203,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_debris_64"
+				advancement: "cobbledup:stats/ore_debris_96"
 				criterion: ""
 				id: "53E18F4C1490B510"
 				type: "advancement"
@@ -2223,7 +2223,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.debris matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "48516C29D9AD0933"
 					permission_level: 2
 					silent: true
@@ -2240,7 +2240,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_debris_128"
+				advancement: "cobbledup:stats/ore_debris_160"
 				criterion: ""
 				id: "454C1344FE2B4C32"
 				type: "advancement"
@@ -2258,7 +2258,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.cincinnasite matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "38DA59D84CBE7040"
 					permission_level: 2
 					silent: true
@@ -2274,7 +2274,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_cincinnasite_32"
+				advancement: "cobbledup:stats/ore_cincinnasite_64"
 				criterion: ""
 				id: "486392BD4CDD74A0"
 				type: "advancement"
@@ -2294,7 +2294,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.cincinnasite matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "675CA44177F1CD02"
 					permission_level: 2
 					silent: true
@@ -2310,7 +2310,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_cincinnasite_128"
+				advancement: "cobbledup:stats/ore_cincinnasite_256"
 				criterion: ""
 				id: "57ECCCA3F12A483B"
 				type: "advancement"
@@ -2330,7 +2330,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.cincinnasite matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "3AB8230A6F5C6607"
 					permission_level: 2
 					silent: true
@@ -2346,7 +2346,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_cincinnasite_256"
+				advancement: "cobbledup:stats/ore_cincinnasite_512"
 				criterion: ""
 				id: "225C5DF85C37BA7D"
 				type: "advancement"
@@ -2366,7 +2366,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.cincinnasite matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "3420F6679ED26095"
 					permission_level: 2
 					silent: true
@@ -2382,7 +2382,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_cincinnasite_512"
+				advancement: "cobbledup:stats/ore_cincinnasite_768"
 				criterion: ""
 				id: "3E6ED65D9F9FC2BB"
 				type: "advancement"
@@ -2402,7 +2402,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.cincinnasite matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "3D24D06A89A2AF1A"
 					permission_level: 2
 					silent: true
@@ -2419,7 +2419,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_cincinnasite_1024"
+				advancement: "cobbledup:stats/ore_cincinnasite_1280"
 				criterion: ""
 				id: "6E0E01F2311109B5"
 				type: "advancement"
@@ -2437,7 +2437,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.ruby matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "614ADA7D2FF22628"
 					permission_level: 2
 					silent: true
@@ -2453,7 +2453,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_ruby_16"
+				advancement: "cobbledup:stats/ore_ruby_32"
 				criterion: ""
 				id: "73ACFE8AE777DFD5"
 				type: "advancement"
@@ -2473,7 +2473,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.ruby matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "052E9C7B262F5F6A"
 					permission_level: 2
 					silent: true
@@ -2489,7 +2489,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_ruby_64"
+				advancement: "cobbledup:stats/ore_ruby_128"
 				criterion: ""
 				id: "121AA64336FF2178"
 				type: "advancement"
@@ -2509,7 +2509,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.ruby matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "79EA27B5EA219A80"
 					permission_level: 2
 					silent: true
@@ -2525,7 +2525,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_ruby_128"
+				advancement: "cobbledup:stats/ore_ruby_256"
 				criterion: ""
 				id: "1EF86BCA7EA03EB0"
 				type: "advancement"
@@ -2545,7 +2545,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.ruby matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "68AA173EC8C85C5A"
 					permission_level: 2
 					silent: true
@@ -2561,7 +2561,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_ruby_256"
+				advancement: "cobbledup:stats/ore_ruby_384"
 				criterion: ""
 				id: "2682BE62588BB5C8"
 				type: "advancement"
@@ -2581,7 +2581,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.ruby matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "7D30BB80E798B604"
 					permission_level: 2
 					silent: true
@@ -2598,7 +2598,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_ruby_512"
+				advancement: "cobbledup:stats/ore_ruby_640"
 				criterion: ""
 				id: "21DB687E26AD25C9"
 				type: "advancement"
@@ -2616,7 +2616,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.thallasium matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "2DBF09DF6779ED32"
 					permission_level: 2
 					silent: true
@@ -2632,7 +2632,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_thallasium_32"
+				advancement: "cobbledup:stats/ore_thallasium_64"
 				criterion: ""
 				id: "76B8E06BBC41408B"
 				type: "advancement"
@@ -2652,7 +2652,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.thallasium matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "1874788E8D61021A"
 					permission_level: 2
 					silent: true
@@ -2668,7 +2668,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_thallasium_128"
+				advancement: "cobbledup:stats/ore_thallasium_256"
 				criterion: ""
 				id: "2EA7AAFBBADCD137"
 				type: "advancement"
@@ -2688,7 +2688,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.thallasium matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "1ADCA4ED6B684A55"
 					permission_level: 2
 					silent: true
@@ -2704,7 +2704,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_thallasium_256"
+				advancement: "cobbledup:stats/ore_thallasium_512"
 				criterion: ""
 				id: "3B72FCA40F1F4449"
 				type: "advancement"
@@ -2724,7 +2724,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.thallasium matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "00B1BB6CC7EC1A79"
 					permission_level: 2
 					silent: true
@@ -2740,7 +2740,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_thallasium_512"
+				advancement: "cobbledup:stats/ore_thallasium_768"
 				criterion: ""
 				id: "633A7EE77010312E"
 				type: "advancement"
@@ -2760,7 +2760,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.thallasium matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "3A04866DD5751ADB"
 					permission_level: 2
 					silent: true
@@ -2777,7 +2777,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_thallasium_1024"
+				advancement: "cobbledup:stats/ore_thallasium_1280"
 				criterion: ""
 				id: "58C8930335E2EC3A"
 				type: "advancement"
@@ -2795,7 +2795,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.amber matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "18F87D35D052414D"
 					permission_level: 2
 					silent: true
@@ -2811,7 +2811,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_amber_16"
+				advancement: "cobbledup:stats/ore_amber_32"
 				criterion: ""
 				id: "34E2A0D7166977C3"
 				type: "advancement"
@@ -2831,7 +2831,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.amber matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "235AF0A322CD013B"
 					permission_level: 2
 					silent: true
@@ -2847,7 +2847,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_amber_64"
+				advancement: "cobbledup:stats/ore_amber_128"
 				criterion: ""
 				id: "237CEED1889D9B59"
 				type: "advancement"
@@ -2867,7 +2867,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.amber matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "72169FA107933B46"
 					permission_level: 2
 					silent: true
@@ -2883,7 +2883,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_amber_128"
+				advancement: "cobbledup:stats/ore_amber_256"
 				criterion: ""
 				id: "7A1CF669ED935F9F"
 				type: "advancement"
@@ -2903,7 +2903,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.amber matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "1485D30B79361DC3"
 					permission_level: 2
 					silent: true
@@ -2919,7 +2919,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_amber_256"
+				advancement: "cobbledup:stats/ore_amber_384"
 				criterion: ""
 				id: "12395C93039DE3DB"
 				type: "advancement"
@@ -2939,7 +2939,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.amber matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "307351161172AD46"
 					permission_level: 2
 					silent: true
@@ -2956,7 +2956,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_amber_512"
+				advancement: "cobbledup:stats/ore_amber_640"
 				criterion: ""
 				id: "50C0920EC1A74E7B"
 				type: "advancement"
@@ -2974,7 +2974,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 10"
+					command: "execute unless score @s cu.op.ender matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "332289D48D34B6EB"
 					permission_level: 2
 					silent: true
@@ -2990,7 +2990,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_ender_16"
+				advancement: "cobbledup:stats/ore_ender_32"
 				criterion: ""
 				id: "44AC901F7BDB3E1A"
 				type: "advancement"
@@ -3010,7 +3010,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 20"
+					command: "execute unless score @s cu.op.ender matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "2879290C327780C5"
 					permission_level: 2
 					silent: true
@@ -3026,7 +3026,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_ender_64"
+				advancement: "cobbledup:stats/ore_ender_128"
 				criterion: ""
 				id: "5FBBA10F25AB8291"
 				type: "advancement"
@@ -3046,7 +3046,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 40"
+					command: "execute unless score @s cu.op.ender matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "21EA606EE7F3FE2F"
 					permission_level: 2
 					silent: true
@@ -3062,7 +3062,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_ender_128"
+				advancement: "cobbledup:stats/ore_ender_256"
 				criterion: ""
 				id: "756CE8212F1D91E3"
 				type: "advancement"
@@ -3082,7 +3082,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 80"
+					command: "execute unless score @s cu.op.ender matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "29FCE17C702F1602"
 					permission_level: 2
 					silent: true
@@ -3098,7 +3098,7 @@
 			]
 			size: 1.0d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_ender_256"
+				advancement: "cobbledup:stats/ore_ender_384"
 				criterion: ""
 				id: "71D99B2FB39F97E0"
 				type: "advancement"
@@ -3118,7 +3118,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "puffish_skills experience add @s cobbledup:mining 150"
+					command: "execute unless score @s cu.op.ender matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "27798DEA14EEFE6D"
 					permission_level: 2
 					silent: true
@@ -3135,7 +3135,7 @@
 			shape: "hexagon"
 			size: 1.2d
 			tasks: [{
-				advancement: "cobbledup:stats/ore_ender_512"
+				advancement: "cobbledup:stats/ore_ender_640"
 				criterion: ""
 				id: "3319512241463947"
 				type: "advancement"

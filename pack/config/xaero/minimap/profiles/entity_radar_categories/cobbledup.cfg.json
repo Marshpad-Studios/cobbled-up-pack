@@ -82,7 +82,8 @@
               "name": "gui.xaero_entity_category_tracked",
               "protection": true,
               "settingOverrides": {
-                "icons": 2.0
+                "icons": 2.0,
+                "displayed": false
               },
               "subCategories": []
             },

@@ -671,7 +671,7 @@
 	quest.101B63ACAA870853.quest_subtitle: "What the rumors say"
 	quest.101B63ACAA870853.title: "Bring the pages to Ronan"
 	quest.101D802B4082B73F.quest_desc: [
-		"Mine 128 Nether Ruby Ore."
+		"Mine 256 Nether Ruby Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -679,7 +679,7 @@
 		"&7Why: &fRubies make Better Nether's ruby tools and armor."
 		"&7How: &fUse an iron pickaxe or better and explore the custom Nether biomes."
 	]
-	quest.101D802B4082B73F.quest_subtitle: "Mine 128 Nether Ruby Ore"
+	quest.101D802B4082B73F.quest_subtitle: "Mine 256 Nether Ruby Ore"
 	quest.101D802B4082B73F.title: "Nether Ruby III"
 	quest.102B7C4114C2FF83.quest_desc: [
 		"Very rare. Only found in chests."
@@ -1304,7 +1304,7 @@
 	quest.14005D129B1CA3C4.quest_subtitle: "Bring the right thing for this fight"
 	quest.14005D129B1CA3C4.title: "Prepare"
 	quest.141EA5BE8C746C49.quest_desc: [
-		"Mine 128 Nether Quartz Ore."
+		"Mine 256 Nether Quartz Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -1312,7 +1312,7 @@
 		"&7Why: &fQuartz makes comparators, observers and quartz blocks, and gives lots of XP."
 		"&7How: &fAny pickaxe works. Look in netherrack walls anywhere in the Nether."
 	]
-	quest.141EA5BE8C746C49.quest_subtitle: "Mine 128 Nether Quartz Ore"
+	quest.141EA5BE8C746C49.quest_subtitle: "Mine 256 Nether Quartz Ore"
 	quest.141EA5BE8C746C49.title: "Nether Quartz I"
 	quest.1432D4CD5790565B.quest_desc: [
 		"Vael built an observatory to read the stars. Something up there still reads them."
@@ -1382,7 +1382,7 @@
 	quest.14C676FEC955F184.quest_subtitle: "150 Breezes in total"
 	quest.14C676FEC955F184.title: "Breeze V"
 	quest.14C9AC9EC1FBC6C3.quest_desc: [
-		"Mine 2,048 Iron Ore."
+		"Mine 2,560 Iron Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -1390,7 +1390,7 @@
 		"&7Why: &fIron is your first real armor, buckets, rails and the anvil for Reforge."
 		"&7How: &fUse a stone pickaxe or better. Mountain tops often have huge veins."
 	]
-	quest.14C9AC9EC1FBC6C3.quest_subtitle: "Mine 2,048 Iron Ore"
+	quest.14C9AC9EC1FBC6C3.quest_subtitle: "Mine 2,560 Iron Ore"
 	quest.14C9AC9EC1FBC6C3.title: "Iron V"
 	quest.14CF416B7B5D1473.quest_desc: [
 		"The Forgotten Watcher is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
@@ -1432,7 +1432,7 @@
 	quest.14ED5088089D8D3E.quest_subtitle: "1,000 Zombies in total"
 	quest.14ED5088089D8D3E.title: "Zombie III"
 	quest.14ED5A974559FE72.quest_desc: [
-		"Mine 512 Cincinnasite Ore."
+		"Mine 768 Cincinnasite Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -1440,7 +1440,7 @@
 		"&7Why: &fCincinnasite makes Better Nether's golden gear and lanterns."
 		"&7How: &fUse a stone pickaxe or better. Look in the walls of the Nether's custom biomes."
 	]
-	quest.14ED5A974559FE72.quest_subtitle: "Mine 512 Cincinnasite Ore"
+	quest.14ED5A974559FE72.quest_subtitle: "Mine 768 Cincinnasite Ore"
 	quest.14ED5A974559FE72.title: "Cincinnasite IV"
 	quest.150EA8EB27A980FD.quest_desc: [
 		"Have a Turtle Shell, or 3 Potions of Water Breathing."
@@ -1580,7 +1580,7 @@
 	quest.15AD253912A4699C.quest_subtitle: "Frozen Sanctum"
 	quest.15AD253912A4699C.title: "Chien-Pao"
 	quest.15AE64671534D830.quest_desc: [
-		"Mine 128 Thallasium Ore."
+		"Mine 256 Thallasium Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -1588,7 +1588,7 @@
 		"&7Why: &fThallasium is the first metal of the End, for tools and anvils."
 		"&7How: &fUse an iron pickaxe or better. Look in the islands' end stone walls."
 	]
-	quest.15AE64671534D830.quest_subtitle: "Mine 128 Thallasium Ore"
+	quest.15AE64671534D830.quest_subtitle: "Mine 256 Thallasium Ore"
 	quest.15AE64671534D830.title: "Thallasium II"
 	quest.15B1127CC9323867.quest_desc: [
 		"Start your second league."
@@ -1615,7 +1615,7 @@
 	]
 	quest.15C3F45D01A5B394.title: "Pomeg Berry"
 	quest.15C44275AABA7FA6.quest_desc: [
-		"Mine 4,096 Nether Quartz Ore."
+		"Mine 5,120 Nether Quartz Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -1623,7 +1623,7 @@
 		"&7Why: &fQuartz makes comparators, observers and quartz blocks, and gives lots of XP."
 		"&7How: &fAny pickaxe works. Look in netherrack walls anywhere in the Nether."
 	]
-	quest.15C44275AABA7FA6.quest_subtitle: "Mine 4,096 Nether Quartz Ore"
+	quest.15C44275AABA7FA6.quest_subtitle: "Mine 5,120 Nether Quartz Ore"
 	quest.15C44275AABA7FA6.title: "Nether Quartz V"
 	quest.15CA83F604F9DC1C.quest_desc: [
 		"Clear &dThe Nether Forge&r in under &e14 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
@@ -1759,7 +1759,7 @@
 	quest.162E84DD7DE26970.quest_subtitle: "20 Phantoms in total"
 	quest.162E84DD7DE26970.title: "Phantom I"
 	quest.1641066F1269109C.quest_desc: [
-		"Mine 128 Lapis Ore."
+		"Mine 256 Lapis Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -1767,7 +1767,7 @@
 		"&7Why: &fLapis is what the enchanting table runs on."
 		"&7How: &fUse a stone pickaxe or better. It often hides in cave walls where air touches it."
 	]
-	quest.1641066F1269109C.quest_subtitle: "Mine 128 Lapis Ore"
+	quest.1641066F1269109C.quest_subtitle: "Mine 256 Lapis Ore"
 	quest.1641066F1269109C.title: "Lapis II"
 	quest.164307415A0686A8.quest_desc: [
 		"Evolve any Steel-type Pokémon."
@@ -1803,7 +1803,7 @@
 	quest.16742AD8EA334150.quest_subtitle: "Caves and Mushrooms"
 	quest.16742AD8EA334150.title: "Rocky Roller"
 	quest.1678E048F8F10B54.quest_desc: [
-		"Mine 32 Gold Ore."
+		"Mine 64 Gold Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -1811,7 +1811,7 @@
 		"&7Why: &fGold makes Golden Carrots and Apples, and it keeps Piglins calm in the Nether."
 		"&7How: &fUse an iron pickaxe or better. Badlands have far more of it."
 	]
-	quest.1678E048F8F10B54.quest_subtitle: "Mine 32 Gold Ore"
+	quest.1678E048F8F10B54.quest_subtitle: "Mine 64 Gold Ore"
 	quest.1678E048F8F10B54.title: "Gold I"
 	quest.167E10CA62B1C81B.quest_desc: [
 		"Have 8 in your inventory."
@@ -1832,7 +1832,7 @@
 	quest.16882735DE4D57BB.quest_subtitle: "150 Witches in total"
 	quest.16882735DE4D57BB.title: "Witch III"
 	quest.169756675FE24692.quest_desc: [
-		"Mine 64 Ender Ore."
+		"Mine 128 Ender Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -1840,7 +1840,7 @@
 		"&7Why: &fEnder shards craft into Ender Pearls, so you need fewer Endermen."
 		"&7How: &fUse an iron pickaxe or better. Look in the islands' end stone walls."
 	]
-	quest.169756675FE24692.quest_subtitle: "Mine 64 Ender Ore"
+	quest.169756675FE24692.quest_subtitle: "Mine 128 Ender Ore"
 	quest.169756675FE24692.title: "Ender Ore II"
 	quest.169FFF1921CF25AC.quest_desc: [
 		"Clear &dThe Sunfall Crater&r without anyone in your party falling. A rematch counts too."
@@ -1866,7 +1866,7 @@
 	]
 	quest.16C1416BBA7B12F5.title: "Pale Garden"
 	quest.170001B825B10EF7.quest_desc: [
-		"Mine 1,024 Nether Gold Ore."
+		"Mine 1,536 Nether Gold Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -1874,7 +1874,7 @@
 		"&7Why: &fAn easy source of gold nuggets on every Nether trip."
 		"&7How: &fAny pickaxe works. Mining it near Piglins makes them angry, so check first."
 	]
-	quest.170001B825B10EF7.quest_subtitle: "Mine 1,024 Nether Gold Ore"
+	quest.170001B825B10EF7.quest_subtitle: "Mine 1,536 Nether Gold Ore"
 	quest.170001B825B10EF7.title: "Nether Gold IV"
 	quest.17080A1F2832102E.quest_desc: [
 		"You picked &eKanto&r with &eCoach Dale&r at the Founder's Arena. This ticks by itself."
@@ -2503,7 +2503,7 @@
 	quest.1AE6606737BA3632.quest_subtitle: "Water and Odd Crops: pick your reward."
 	quest.1AE6606737BA3632.title: "Talk to Hazel"
 	quest.1AF2FC7BEDC3D5B1.quest_desc: [
-		"Mine 4 Ancient Debris."
+		"Mine 8 Ancient Debris."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -2511,7 +2511,7 @@
 		"&7Why: &fAncient Debris becomes Netherite, the strongest gear in the game."
 		"&7How: &fUse a diamond pickaxe. It survives explosions, so TNT or beds can blast tunnels to find it."
 	]
-	quest.1AF2FC7BEDC3D5B1.quest_subtitle: "Mine 4 Ancient Debris"
+	quest.1AF2FC7BEDC3D5B1.quest_subtitle: "Mine 8 Ancient Debris"
 	quest.1AF2FC7BEDC3D5B1.title: "Ancient Debris I"
 	quest.1AF616EDE0A1E38F.quest_desc: [
 		"Some Pokémon can carry you. Try riding one for the first time."
@@ -2731,7 +2731,7 @@
 	]
 	quest.1CB5CCC587AED8BC.title: "Breed Froststalkers"
 	quest.1CC1E7A9A55B0DFD.quest_desc: [
-		"Mine 512 Nether Quartz Ore."
+		"Mine 1,024 Nether Quartz Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -2739,7 +2739,7 @@
 		"&7Why: &fQuartz makes comparators, observers and quartz blocks, and gives lots of XP."
 		"&7How: &fAny pickaxe works. Look in netherrack walls anywhere in the Nether."
 	]
-	quest.1CC1E7A9A55B0DFD.quest_subtitle: "Mine 512 Nether Quartz Ore"
+	quest.1CC1E7A9A55B0DFD.quest_subtitle: "Mine 1,024 Nether Quartz Ore"
 	quest.1CC1E7A9A55B0DFD.title: "Nether Quartz II"
 	quest.1CCAF7DBD3F0D1E3.quest_desc: [
 		"Spot a Cachalot Whale in the wild."
@@ -2767,7 +2767,7 @@
 	quest.1CD5FFBA46A2EF92.quest_subtitle: "Dynamax Mastered: pick your reward."
 	quest.1CD5FFBA46A2EF92.title: "Talk to Professor Oak"
 	quest.1CDD00F9CBBCA03F.quest_desc: [
-		"Mine 512 Iron Ore."
+		"Mine 1,024 Iron Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -2775,7 +2775,7 @@
 		"&7Why: &fIron is your first real armor, buckets, rails and the anvil for Reforge."
 		"&7How: &fUse a stone pickaxe or better. Mountain tops often have huge veins."
 	]
-	quest.1CDD00F9CBBCA03F.quest_subtitle: "Mine 512 Iron Ore"
+	quest.1CDD00F9CBBCA03F.quest_subtitle: "Mine 1,024 Iron Ore"
 	quest.1CDD00F9CBBCA03F.title: "Iron III"
 	quest.1CE6C76BB52E47DF.quest_desc: [
 		"Hazel runs the Request Board in Dawnleaf Town."
@@ -3173,7 +3173,7 @@
 	quest.1F68F65063544B7E.quest_subtitle: "Get any mega bracelet"
 	quest.1F68F65063544B7E.title: "Brace Yourself for Mega!"
 	quest.1F7D982314D3EB58.quest_desc: [
-		"Mine 256 Amber Ore."
+		"Mine 384 Amber Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -3181,7 +3181,7 @@
 		"&7Why: &fAmber is a rare End material for Better End crafting."
 		"&7How: &fFind Amber Land with the world map or a Nature's Compass, then mine with an iron pickaxe or better."
 	]
-	quest.1F7D982314D3EB58.quest_subtitle: "Mine 256 Amber Ore"
+	quest.1F7D982314D3EB58.quest_subtitle: "Mine 384 Amber Ore"
 	quest.1F7D982314D3EB58.title: "Amber IV"
 	quest.1F8768A6619B937B.quest_desc: [
 		"Proof of the night's work. Brann doesn't ask what he does with it."
@@ -3353,7 +3353,7 @@
 	quest.20114EE7AA9DE8C4.quest_subtitle: "100 Husks in total"
 	quest.20114EE7AA9DE8C4.title: "Husk II"
 	quest.2018514659162927.quest_desc: [
-		"Mine 64 Nether Ruby Ore."
+		"Mine 128 Nether Ruby Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -3361,14 +3361,14 @@
 		"&7Why: &fRubies make Better Nether's ruby tools and armor."
 		"&7How: &fUse an iron pickaxe or better and explore the custom Nether biomes."
 	]
-	quest.2018514659162927.quest_subtitle: "Mine 64 Nether Ruby Ore"
+	quest.2018514659162927.quest_subtitle: "Mine 128 Nether Ruby Ore"
 	quest.2018514659162927.title: "Nether Ruby II"
 	quest.201F5A2D99E51BF5.quest_desc: [
 		"&7Where: &fStony Peaks, a Stony Shore, Dripstone Caves or badlands."
 	]
 	quest.201F5A2D99E51BF5.title: "Rock: Catch one among the rocks"
 	quest.202BADB0C75FAFE3.quest_desc: [
-		"Mine 1,024 Iron Ore."
+		"Mine 1,536 Iron Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -3376,7 +3376,7 @@
 		"&7Why: &fIron is your first real armor, buckets, rails and the anvil for Reforge."
 		"&7How: &fUse a stone pickaxe or better. Mountain tops often have huge veins."
 	]
-	quest.202BADB0C75FAFE3.quest_subtitle: "Mine 1,024 Iron Ore"
+	quest.202BADB0C75FAFE3.quest_subtitle: "Mine 1,536 Iron Ore"
 	quest.202BADB0C75FAFE3.title: "Iron IV"
 	quest.202CBB1F71E39431.quest_desc: [
 		"Have 64 Carrots. It is not taken."
@@ -3384,7 +3384,7 @@
 	quest.202CBB1F71E39431.quest_subtitle: "Finish every step, then see Professor Oak."
 	quest.202CBB1F71E39431.title: "A Big Harvest: 64 Carrots"
 	quest.202D561B9A8DCE96.quest_desc: [
-		"Mine 4,096 Copper Ore."
+		"Mine 5,120 Copper Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -3392,7 +3392,7 @@
 		"&7Why: &fCopper builds lightning rods, spyglasses, brushes and the Trial Chambers' doors."
 		"&7How: &fUse a stone pickaxe or better. Big veins show up in cave walls."
 	]
-	quest.202D561B9A8DCE96.quest_subtitle: "Mine 4,096 Copper Ore"
+	quest.202D561B9A8DCE96.quest_subtitle: "Mine 5,120 Copper Ore"
 	quest.202D561B9A8DCE96.title: "Copper V"
 	quest.203DE9E8F371BA77.quest_desc: [
 		"Get Ronan's blade."
@@ -3430,7 +3430,7 @@
 	quest.2063114FB3DD32BA.quest_subtitle: "Visit all Nether Skeleton Towers"
 	quest.2063114FB3DD32BA.title: "Skeleton Towers"
 	quest.206F58E465DC96DE.quest_desc: [
-		"Mine 16 Ancient Debris."
+		"Mine 32 Ancient Debris."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -3438,7 +3438,7 @@
 		"&7Why: &fAncient Debris becomes Netherite, the strongest gear in the game."
 		"&7How: &fUse a diamond pickaxe. It survives explosions, so TNT or beds can blast tunnels to find it."
 	]
-	quest.206F58E465DC96DE.quest_subtitle: "Mine 16 Ancient Debris"
+	quest.206F58E465DC96DE.quest_subtitle: "Mine 32 Ancient Debris"
 	quest.206F58E465DC96DE.title: "Ancient Debris II"
 	quest.20710970EEE171EE.quest_desc: [
 		"Prove you know Steel-types inside out."
@@ -3500,7 +3500,7 @@
 	quest.20D63AF0A3B0AEA6.quest_subtitle: "100 Zombified Piglins in total"
 	quest.20D63AF0A3B0AEA6.title: "Zombified Piglin II"
 	quest.21094692E075113A.quest_desc: [
-		"Mine 512 Lapis Ore."
+		"Mine 768 Lapis Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -3508,7 +3508,7 @@
 		"&7Why: &fLapis is what the enchanting table runs on."
 		"&7How: &fUse a stone pickaxe or better. It often hides in cave walls where air touches it."
 	]
-	quest.21094692E075113A.quest_subtitle: "Mine 512 Lapis Ore"
+	quest.21094692E075113A.quest_subtitle: "Mine 768 Lapis Ore"
 	quest.21094692E075113A.title: "Lapis IV"
 	quest.210F9FA341702603.quest_desc: [
 		"Ice and fire side by side."
@@ -4811,7 +4811,7 @@
 	quest.2969E98479BBF458.quest_subtitle: "Stumble upon a Nether Keep"
 	quest.2969E98479BBF458.title: "Nether Keep"
 	quest.297EBE751839F6FF.quest_desc: [
-		"Mine 64 Iron Ore."
+		"Mine 128 Iron Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -4819,7 +4819,7 @@
 		"&7Why: &fIron is your first real armor, buckets, rails and the anvil for Reforge."
 		"&7How: &fUse a stone pickaxe or better. Mountain tops often have huge veins."
 	]
-	quest.297EBE751839F6FF.quest_subtitle: "Mine 64 Iron Ore"
+	quest.297EBE751839F6FF.quest_subtitle: "Mine 128 Iron Ore"
 	quest.297EBE751839F6FF.title: "Iron I"
 	quest.2987FB0F89B244EF.quest_desc: [
 		"A big temple buried in the desert. Watch out for traps."
@@ -4965,7 +4965,7 @@
 	]
 	quest.2A80B4FF9813D8E8.title: "Brew a Potion"
 	quest.2A843BA4FB3BAEBB.quest_desc: [
-		"Mine 64 Nether Gold Ore."
+		"Mine 128 Nether Gold Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -4973,7 +4973,7 @@
 		"&7Why: &fAn easy source of gold nuggets on every Nether trip."
 		"&7How: &fAny pickaxe works. Mining it near Piglins makes them angry, so check first."
 	]
-	quest.2A843BA4FB3BAEBB.quest_subtitle: "Mine 64 Nether Gold Ore"
+	quest.2A843BA4FB3BAEBB.quest_subtitle: "Mine 128 Nether Gold Ore"
 	quest.2A843BA4FB3BAEBB.title: "Nether Gold I"
 	quest.2A85B5A9E7B01C97.quest_desc: [
 		"Steel-type Pokémon on your team gain 5 levels in total (battles, candies, anything)."
@@ -5059,7 +5059,7 @@
 	]
 	quest.2B09EDB18F15BE61.title: "Catch Bulbasaur"
 	quest.2B1722A0B7855DCD.quest_desc: [
-		"Mine 256 Nether Gold Ore."
+		"Mine 512 Nether Gold Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -5067,7 +5067,7 @@
 		"&7Why: &fAn easy source of gold nuggets on every Nether trip."
 		"&7How: &fAny pickaxe works. Mining it near Piglins makes them angry, so check first."
 	]
-	quest.2B1722A0B7855DCD.quest_subtitle: "Mine 256 Nether Gold Ore"
+	quest.2B1722A0B7855DCD.quest_subtitle: "Mine 512 Nether Gold Ore"
 	quest.2B1722A0B7855DCD.title: "Nether Gold II"
 	quest.2B197A5C82AF5FD9.quest_desc: [
 		"The Fallen Icon is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
@@ -5176,7 +5176,7 @@
 	quest.2BD02B50432C4571.quest_subtitle: "Optional challenge"
 	quest.2BD02B50432C4571.title: "&eLone Wolf"
 	quest.2BD29D1080420834.quest_desc: [
-		"Mine 2,048 Redstone Ore."
+		"Mine 2,560 Redstone Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -5184,7 +5184,7 @@
 		"&7Why: &fRedstone runs every machine, and it's in the Pokémon healing and PC recipes too."
 		"&7How: &fUse an iron pickaxe or better. Branch mine near y -58."
 	]
-	quest.2BD29D1080420834.quest_subtitle: "Mine 2,048 Redstone Ore"
+	quest.2BD29D1080420834.quest_subtitle: "Mine 2,560 Redstone Ore"
 	quest.2BD29D1080420834.title: "Redstone V"
 	quest.2BD6E7F5ED3F4C69.quest_desc: [
 		"Catch a Pokémon there between dusk and dawn."
@@ -5255,7 +5255,7 @@
 	quest.2C32A66036CF037D.quest_subtitle: "Join your first raid."
 	quest.2C32A66036CF037D.title: "Cobblemon Raid Dens"
 	quest.2C590351B2FF36FB.quest_desc: [
-		"Mine 256 Nether Ruby Ore."
+		"Mine 384 Nether Ruby Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -5263,7 +5263,7 @@
 		"&7Why: &fRubies make Better Nether's ruby tools and armor."
 		"&7How: &fUse an iron pickaxe or better and explore the custom Nether biomes."
 	]
-	quest.2C590351B2FF36FB.quest_subtitle: "Mine 256 Nether Ruby Ore"
+	quest.2C590351B2FF36FB.quest_subtitle: "Mine 384 Nether Ruby Ore"
 	quest.2C590351B2FF36FB.title: "Nether Ruby IV"
 	quest.2C5AC581347C4485.quest_desc: [
 		"Use tools on your Pokémon to collect resources from them."
@@ -5523,7 +5523,7 @@
 	quest.2DA0CC15AD8983B0.quest_subtitle: "Find the End Lighthouse"
 	quest.2DA0CC15AD8983B0.title: "End Lighthouse"
 	quest.2DA0E27035B05802.quest_desc: [
-		"Mine 1,024 Thallasium Ore."
+		"Mine 1,280 Thallasium Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -5531,7 +5531,7 @@
 		"&7Why: &fThallasium is the first metal of the End, for tools and anvils."
 		"&7How: &fUse an iron pickaxe or better. Look in the islands' end stone walls."
 	]
-	quest.2DA0E27035B05802.quest_subtitle: "Mine 1,024 Thallasium Ore"
+	quest.2DA0E27035B05802.quest_subtitle: "Mine 1,280 Thallasium Ore"
 	quest.2DA0E27035B05802.title: "Thallasium V"
 	quest.2DED1340D6180D6F.quest_desc: [
 		"Melons grow wild in jungles."
@@ -5542,7 +5542,7 @@
 	]
 	quest.2DED1340D6180D6F.title: "Melon"
 	quest.2DF4A6930EC92257.quest_desc: [
-		"Mine 16 Diamond Ore."
+		"Mine 32 Diamond Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -5550,7 +5550,7 @@
 		"&7Why: &fDiamond gear, enchanting tables and the next Reforge steps all need them."
 		"&7How: &fUse an iron pickaxe or better. Branch mine at y -58 and watch for lava."
 	]
-	quest.2DF4A6930EC92257.quest_subtitle: "Mine 16 Diamond Ore"
+	quest.2DF4A6930EC92257.quest_subtitle: "Mine 32 Diamond Ore"
 	quest.2DF4A6930EC92257.title: "Diamond I"
 	quest.2DFAB75A18A312B3.quest_desc: [
 		"Defeat 10 Bogged."
@@ -5746,7 +5746,7 @@
 	quest.2F43A97AC0522DF0.quest_subtitle: "Elite Four · Fire"
 	quest.2F43A97AC0522DF0.title: "Elite Four Flint"
 	quest.2F75485341BFAF94.quest_desc: [
-		"Mine 32 Thallasium Ore."
+		"Mine 64 Thallasium Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -5754,7 +5754,7 @@
 		"&7Why: &fThallasium is the first metal of the End, for tools and anvils."
 		"&7How: &fUse an iron pickaxe or better. Look in the islands' end stone walls."
 	]
-	quest.2F75485341BFAF94.quest_subtitle: "Mine 32 Thallasium Ore"
+	quest.2F75485341BFAF94.quest_subtitle: "Mine 64 Thallasium Ore"
 	quest.2F75485341BFAF94.title: "Thallasium I"
 	quest.2F8E4EE783B32D18.quest_desc: [
 		"Bright white chalk cliffs by the sea."
@@ -5870,7 +5870,7 @@
 	]
 	quest.3057715561C7FB43.title: "Raise a Normal-type to 50"
 	quest.305B4CFD270CD843.quest_desc: [
-		"Mine 16 Nether Ruby Ore."
+		"Mine 32 Nether Ruby Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -5878,7 +5878,7 @@
 		"&7Why: &fRubies make Better Nether's ruby tools and armor."
 		"&7How: &fUse an iron pickaxe or better and explore the custom Nether biomes."
 	]
-	quest.305B4CFD270CD843.quest_subtitle: "Mine 16 Nether Ruby Ore"
+	quest.305B4CFD270CD843.quest_subtitle: "Mine 32 Nether Ruby Ore"
 	quest.305B4CFD270CD843.title: "Nether Ruby I"
 	quest.305B7A7FA40A1C13.quest_desc: [
 		"People talk about the Fallen Icon near here. Reach the place and you find a page about it."
@@ -6494,7 +6494,7 @@
 	]
 	quest.34B81110AE582EAA.title: "Figy Berry"
 	quest.34CDCB8257E608DC.quest_desc: [
-		"Mine 64 Redstone Ore."
+		"Mine 128 Redstone Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -6502,7 +6502,7 @@
 		"&7Why: &fRedstone runs every machine, and it's in the Pokémon healing and PC recipes too."
 		"&7How: &fUse an iron pickaxe or better. Branch mine near y -58."
 	]
-	quest.34CDCB8257E608DC.quest_subtitle: "Mine 64 Redstone Ore"
+	quest.34CDCB8257E608DC.quest_subtitle: "Mine 128 Redstone Ore"
 	quest.34CDCB8257E608DC.title: "Redstone I"
 	quest.34D2FAE35F642B54.quest_desc: [
 		"The knight who guarded the moon's cathedral fell long ago. Something still wears the armor."
@@ -6681,7 +6681,7 @@
 	]
 	quest.35D27E429B3AEA34.title: "Tell Juniper"
 	quest.35D5D3EDDE56DF68.quest_desc: [
-		"Mine 2,048 Copper Ore."
+		"Mine 3,072 Copper Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -6689,7 +6689,7 @@
 		"&7Why: &fCopper builds lightning rods, spyglasses, brushes and the Trial Chambers' doors."
 		"&7How: &fUse a stone pickaxe or better. Big veins show up in cave walls."
 	]
-	quest.35D5D3EDDE56DF68.quest_subtitle: "Mine 2,048 Copper Ore"
+	quest.35D5D3EDDE56DF68.quest_subtitle: "Mine 3,072 Copper Ore"
 	quest.35D5D3EDDE56DF68.title: "Copper IV"
 	quest.35F25CF3604B2E8F.quest_desc: [
 		"People talk about the Permafrost near here. Reach the place and you find a page about it."
@@ -6779,7 +6779,7 @@
 	quest.368D7B292F99E3F2.quest_subtitle: "10 Pillagers in total"
 	quest.368D7B292F99E3F2.title: "Pillager I"
 	quest.36953D4D25C9ACCF.quest_desc: [
-		"Mine 512 Coal Ore."
+		"Mine 1,024 Coal Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -6787,7 +6787,7 @@
 		"&7Why: &fCoal means torches and smelting. Every expedition runs on it."
 		"&7How: &fAny pickaxe works. Every ore block you mine counts, Fortune or not."
 	]
-	quest.36953D4D25C9ACCF.quest_subtitle: "Mine 512 Coal Ore"
+	quest.36953D4D25C9ACCF.quest_subtitle: "Mine 1,024 Coal Ore"
 	quest.36953D4D25C9ACCF.title: "Coal II"
 	quest.36C96B2A307A0710.quest_desc: [
 		"Destroy the &5Void Worm&r."
@@ -6799,7 +6799,7 @@
 	quest.36C96B2A307A0710.quest_subtitle: "Destroy the Void Worm."
 	quest.36C96B2A307A0710.title: "&5The Void Worm"
 	quest.36F68F2B0F8C5293.quest_desc: [
-		"Mine 256 Redstone Ore."
+		"Mine 512 Redstone Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -6807,7 +6807,7 @@
 		"&7Why: &fRedstone runs every machine, and it's in the Pokémon healing and PC recipes too."
 		"&7How: &fUse an iron pickaxe or better. Branch mine near y -58."
 	]
-	quest.36F68F2B0F8C5293.quest_subtitle: "Mine 256 Redstone Ore"
+	quest.36F68F2B0F8C5293.quest_subtitle: "Mine 512 Redstone Ore"
 	quest.36F68F2B0F8C5293.title: "Redstone II"
 	quest.3702B5C28DEBB513.quest_desc: [
 		"Clear &dThe Rime Cavern&r on your own, with no party. A rematch counts too."
@@ -6989,7 +6989,7 @@
 	quest.382A1F839096FF66.quest_subtitle: "Obtain one of every Berry in Cobblemon"
 	quest.382A1F839096FF66.title: "Oops, all Berries!"
 	quest.3848742144732469.quest_desc: [
-		"Mine 4,096 Coal Ore."
+		"Mine 6,144 Coal Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -6997,7 +6997,7 @@
 		"&7Why: &fCoal means torches and smelting. Every expedition runs on it."
 		"&7How: &fAny pickaxe works. Every ore block you mine counts, Fortune or not."
 	]
-	quest.3848742144732469.quest_subtitle: "Mine 4,096 Coal Ore"
+	quest.3848742144732469.quest_subtitle: "Mine 6,144 Coal Ore"
 	quest.3848742144732469.title: "Coal IV"
 	quest.38561F3A96BBFA8B.quest_desc: [
 		"Leader &eBlaine&r uses &eFire&r-type Pokémon."
@@ -7079,7 +7079,7 @@
 	quest.3918C2A88B0A8083.quest_subtitle: "Sea Sanctum"
 	quest.3918C2A88B0A8083.title: "Cresselia"
 	quest.392C00F894FFB0E0.quest_desc: [
-		"Mine 32 Emerald Ore."
+		"Mine 64 Emerald Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -7087,7 +7087,7 @@
 		"&7Why: &fEmeralds are villager money. Map Guides and other traders want them."
 		"&7How: &fUse an iron pickaxe or better. Look in exposed mountain cliffs."
 	]
-	quest.392C00F894FFB0E0.quest_subtitle: "Mine 32 Emerald Ore"
+	quest.392C00F894FFB0E0.quest_subtitle: "Mine 64 Emerald Ore"
 	quest.392C00F894FFB0E0.title: "Emerald III"
 	quest.394726AA6EB43914.quest_desc: [
 		"Clear &dThe Eclipse Sanctum&r in under &e18 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
@@ -7197,7 +7197,7 @@
 	]
 	quest.39E50897A6260B34.title: "Nanab Berry"
 	quest.3A04D1F4F706D58F.quest_desc: [
-		"Mine 512 Amber Ore."
+		"Mine 640 Amber Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -7205,7 +7205,7 @@
 		"&7Why: &fAmber is a rare End material for Better End crafting."
 		"&7How: &fFind Amber Land with the world map or a Nature's Compass, then mine with an iron pickaxe or better."
 	]
-	quest.3A04D1F4F706D58F.quest_subtitle: "Mine 512 Amber Ore"
+	quest.3A04D1F4F706D58F.quest_subtitle: "Mine 640 Amber Ore"
 	quest.3A04D1F4F706D58F.title: "Amber V"
 	quest.3A4BC6D81B7B08A6.quest_desc: [
 		"Ronan wants a word before he opens &dThe Eclipse Sanctum&r for you. He'll tell you what to prove first."
@@ -7292,7 +7292,7 @@
 	quest.3AD53A384ED8C773.quest_subtitle: "1,000 Cave Spiders in total"
 	quest.3AD53A384ED8C773.title: "Cave Spider IV"
 	quest.3AE03550F47D9348.quest_desc: [
-		"Mine 512 Copper Ore."
+		"Mine 1,024 Copper Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -7300,7 +7300,7 @@
 		"&7Why: &fCopper builds lightning rods, spyglasses, brushes and the Trial Chambers' doors."
 		"&7How: &fUse a stone pickaxe or better. Big veins show up in cave walls."
 	]
-	quest.3AE03550F47D9348.quest_subtitle: "Mine 512 Copper Ore"
+	quest.3AE03550F47D9348.quest_subtitle: "Mine 1,024 Copper Ore"
 	quest.3AE03550F47D9348.title: "Copper II"
 	quest.3AEC18BDC11DE203.quest_desc: [
 		"Catch a &eChikorita&r, one of the Johto starters. Starters can also be found in the wild."
@@ -7347,7 +7347,7 @@
 	quest.3B3A9EDD39302D3A.quest_subtitle: "Optional challenge"
 	quest.3B3A9EDD39302D3A.title: "&eDeathless"
 	quest.3B5DF5F6F4B5F0CD.quest_desc: [
-		"Mine 64 Amber Ore."
+		"Mine 128 Amber Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -7355,7 +7355,7 @@
 		"&7Why: &fAmber is a rare End material for Better End crafting."
 		"&7How: &fFind Amber Land with the world map or a Nature's Compass, then mine with an iron pickaxe or better."
 	]
-	quest.3B5DF5F6F4B5F0CD.quest_subtitle: "Mine 64 Amber Ore"
+	quest.3B5DF5F6F4B5F0CD.quest_subtitle: "Mine 128 Amber Ore"
 	quest.3B5DF5F6F4B5F0CD.title: "Amber II"
 	quest.3B6D1A2C5E7F4091.quest_desc: [
 		"Spot an animal for Juniper, then tell her about it."
@@ -7367,7 +7367,7 @@
 	quest.3B6D1A2C5E7F4091.quest_subtitle: "Spot an animal for Juniper, then tell her about it."
 	quest.3B6D1A2C5E7F4091.title: "Meet Juniper"
 	quest.3B787DD90C417909.quest_desc: [
-		"Mine 256 Cincinnasite Ore."
+		"Mine 512 Cincinnasite Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -7375,7 +7375,7 @@
 		"&7Why: &fCincinnasite makes Better Nether's golden gear and lanterns."
 		"&7How: &fUse a stone pickaxe or better. Look in the walls of the Nether's custom biomes."
 	]
-	quest.3B787DD90C417909.quest_subtitle: "Mine 256 Cincinnasite Ore"
+	quest.3B787DD90C417909.quest_subtitle: "Mine 512 Cincinnasite Ore"
 	quest.3B787DD90C417909.title: "Cincinnasite III"
 	quest.3B839D7BCAD2F057.quest_desc: [
 		"Elite Four member &eLucian&r uses &ePsychic&r-type Pokémon."
@@ -7619,7 +7619,7 @@
 	]
 	quest.3D8A09677E7DD956.title: "Get an Orca's blessing"
 	quest.3D93ABF2DF0F56C1.quest_desc: [
-		"Mine 128 Copper Ore."
+		"Mine 256 Copper Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -7627,7 +7627,7 @@
 		"&7Why: &fCopper builds lightning rods, spyglasses, brushes and the Trial Chambers' doors."
 		"&7How: &fUse a stone pickaxe or better. Big veins show up in cave walls."
 	]
-	quest.3D93ABF2DF0F56C1.quest_subtitle: "Mine 128 Copper Ore"
+	quest.3D93ABF2DF0F56C1.quest_subtitle: "Mine 256 Copper Ore"
 	quest.3D93ABF2DF0F56C1.title: "Copper I"
 	quest.3DC78AB51AD1F9E0.quest_desc: [
 		"Keldeo trains at the &bCerulean Cave&r in the &bSea Sanctum&r."
@@ -7793,7 +7793,7 @@
 	quest.3EC7FA0364ECB604.quest_subtitle: "Win 2 badges."
 	quest.3EC7FA0364ECB604.title: "Loyalists"
 	quest.3ECA924D9A8FBBE2.quest_desc: [
-		"Mine 512 Gold Ore."
+		"Mine 768 Gold Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -7801,7 +7801,7 @@
 		"&7Why: &fGold makes Golden Carrots and Apples, and it keeps Piglins calm in the Nether."
 		"&7How: &fUse an iron pickaxe or better. Badlands have far more of it."
 	]
-	quest.3ECA924D9A8FBBE2.quest_subtitle: "Mine 512 Gold Ore"
+	quest.3ECA924D9A8FBBE2.quest_subtitle: "Mine 768 Gold Ore"
 	quest.3ECA924D9A8FBBE2.title: "Gold IV"
 	quest.3ECE237A7A7F1A7A.quest_desc: [
 		"Open 25 structure containers."
@@ -7900,7 +7900,7 @@
 	quest.3F4BC1B3F3E04D27.quest_subtitle: "Bring the right thing for this fight"
 	quest.3F4BC1B3F3E04D27.title: "Prepare"
 	quest.3F5F11D4DCF72C4C.quest_desc: [
-		"Mine 512 Nether Ruby Ore."
+		"Mine 640 Nether Ruby Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -7908,7 +7908,7 @@
 		"&7Why: &fRubies make Better Nether's ruby tools and armor."
 		"&7How: &fUse an iron pickaxe or better and explore the custom Nether biomes."
 	]
-	quest.3F5F11D4DCF72C4C.quest_subtitle: "Mine 512 Nether Ruby Ore"
+	quest.3F5F11D4DCF72C4C.quest_subtitle: "Mine 640 Nether Ruby Ore"
 	quest.3F5F11D4DCF72C4C.title: "Nether Ruby V"
 	quest.3F6BE59EC6E7F275.quest_desc: [
 		"Use a Revive, Max Revive or Revival Herb to bring back a fainted Pokémon."
@@ -8274,7 +8274,7 @@
 	quest.41945A1A45590124.quest_subtitle: "Ocean · water breathing"
 	quest.41945A1A45590124.title: "&3The Elder Guardian"
 	quest.41AD62255AEF1814.quest_desc: [
-		"Mine 32 Ancient Debris."
+		"Mine 64 Ancient Debris."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -8282,10 +8282,10 @@
 		"&7Why: &fAncient Debris becomes Netherite, the strongest gear in the game."
 		"&7How: &fUse a diamond pickaxe. It survives explosions, so TNT or beds can blast tunnels to find it."
 	]
-	quest.41AD62255AEF1814.quest_subtitle: "Mine 32 Ancient Debris"
+	quest.41AD62255AEF1814.quest_subtitle: "Mine 64 Ancient Debris"
 	quest.41AD62255AEF1814.title: "Ancient Debris III"
 	quest.41BCF7A05F8754D5.quest_desc: [
-		"Mine 256 Lapis Ore."
+		"Mine 512 Lapis Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -8293,7 +8293,7 @@
 		"&7Why: &fLapis is what the enchanting table runs on."
 		"&7How: &fUse a stone pickaxe or better. It often hides in cave walls where air touches it."
 	]
-	quest.41BCF7A05F8754D5.quest_subtitle: "Mine 256 Lapis Ore"
+	quest.41BCF7A05F8754D5.quest_subtitle: "Mine 512 Lapis Ore"
 	quest.41BCF7A05F8754D5.title: "Lapis III"
 	quest.41CD80A32E9B1EBA.quest_desc: [
 		"Wren is at the Request Board in Dawnleaf Town."
@@ -8339,7 +8339,7 @@
 	quest.421F36285808E55F.quest_subtitle: "1,000 Slimes in total"
 	quest.421F36285808E55F.title: "Slime IV"
 	quest.4231A357E11A47B8.quest_desc: [
-		"Mine 1,024 Nether Quartz Ore."
+		"Mine 2,048 Nether Quartz Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -8347,7 +8347,7 @@
 		"&7Why: &fQuartz makes comparators, observers and quartz blocks, and gives lots of XP."
 		"&7How: &fAny pickaxe works. Look in netherrack walls anywhere in the Nether."
 	]
-	quest.4231A357E11A47B8.quest_subtitle: "Mine 1,024 Nether Quartz Ore"
+	quest.4231A357E11A47B8.quest_subtitle: "Mine 2,048 Nether Quartz Ore"
 	quest.4231A357E11A47B8.title: "Nether Quartz III"
 	quest.4234496C8903DA3B.quest_desc: [
 		"The two big landmarks of the Nether."
@@ -8394,7 +8394,7 @@
 	quest.426D5A6D9F655201.quest_subtitle: "12 animals"
 	quest.426D5A6D9F655201.title: "Savannas and Deserts"
 	quest.429926EBDA07A82E.quest_desc: [
-		"Mine 16 Amber Ore."
+		"Mine 32 Amber Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -8402,7 +8402,7 @@
 		"&7Why: &fAmber is a rare End material for Better End crafting."
 		"&7How: &fFind Amber Land with the world map or a Nature's Compass, then mine with an iron pickaxe or better."
 	]
-	quest.429926EBDA07A82E.quest_subtitle: "Mine 16 Amber Ore"
+	quest.429926EBDA07A82E.quest_subtitle: "Mine 32 Amber Ore"
 	quest.429926EBDA07A82E.title: "Amber I"
 	quest.42B0F347631D8DA3.quest_desc: [
 		"Light the portal and step into the Otherside."
@@ -8594,7 +8594,7 @@
 	quest.44A73A51910F0292.quest_subtitle: "Catch Giratina, the banished overlord of the Distortion World"
 	quest.44A73A51910F0292.title: "Shadow of the Distortion"
 	quest.44A91F016CA0F347.quest_desc: [
-		"Mine 128 Cincinnasite Ore."
+		"Mine 256 Cincinnasite Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -8602,7 +8602,7 @@
 		"&7Why: &fCincinnasite makes Better Nether's golden gear and lanterns."
 		"&7How: &fUse a stone pickaxe or better. Look in the walls of the Nether's custom biomes."
 	]
-	quest.44A91F016CA0F347.quest_subtitle: "Mine 128 Cincinnasite Ore"
+	quest.44A91F016CA0F347.quest_subtitle: "Mine 256 Cincinnasite Ore"
 	quest.44A91F016CA0F347.title: "Cincinnasite II"
 	quest.44AF6B320E6DFC42.quest_desc: [
 		"You picked &eHoenn&r with &eCoach Dale&r at the Founder's Arena. This ticks by itself."
@@ -8795,7 +8795,7 @@
 	quest.45913AF32736F483.quest_subtitle: "Ronan's contract"
 	quest.45913AF32736F483.title: "Report to Ronan"
 	quest.459A75A4DED7DFF2.quest_desc: [
-		"Mine 16 Ender Ore."
+		"Mine 32 Ender Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -8803,7 +8803,7 @@
 		"&7Why: &fEnder shards craft into Ender Pearls, so you need fewer Endermen."
 		"&7How: &fUse an iron pickaxe or better. Look in the islands' end stone walls."
 	]
-	quest.459A75A4DED7DFF2.quest_subtitle: "Mine 16 Ender Ore"
+	quest.459A75A4DED7DFF2.quest_subtitle: "Mine 32 Ender Ore"
 	quest.459A75A4DED7DFF2.title: "Ender Ore I"
 	quest.45A3DA6A13311ADE.quest_desc: [
 		"Tall red rock spires."
@@ -9070,7 +9070,7 @@
 	quest.481898A565B75ADC.quest_subtitle: "The Nether"
 	quest.481898A565B75ADC.title: "Warped Toad"
 	quest.4819CDFB65BA4618.quest_desc: [
-		"Mine 1,024 Cincinnasite Ore."
+		"Mine 1,280 Cincinnasite Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -9078,7 +9078,7 @@
 		"&7Why: &fCincinnasite makes Better Nether's golden gear and lanterns."
 		"&7How: &fUse a stone pickaxe or better. Look in the walls of the Nether's custom biomes."
 	]
-	quest.4819CDFB65BA4618.quest_subtitle: "Mine 1,024 Cincinnasite Ore"
+	quest.4819CDFB65BA4618.quest_subtitle: "Mine 1,280 Cincinnasite Ore"
 	quest.4819CDFB65BA4618.title: "Cincinnasite V"
 	quest.4833866B88C4CA95.quest_desc: [
 		"Ronan wants a word before he opens &dThe Soul Citadel&r for you. He'll tell you what to prove first."
@@ -9175,7 +9175,7 @@
 	quest.48ECF1CA2A17CFC1.quest_subtitle: "Prove you're ready for The Champion's Barrow"
 	quest.48ECF1CA2A17CFC1.title: "Ronan's contract"
 	quest.48F042D0064CCAB6.quest_desc: [
-		"Mine 16 Emerald Ore."
+		"Mine 32 Emerald Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -9183,7 +9183,7 @@
 		"&7Why: &fEmeralds are villager money. Map Guides and other traders want them."
 		"&7How: &fUse an iron pickaxe or better. Look in exposed mountain cliffs."
 	]
-	quest.48F042D0064CCAB6.quest_subtitle: "Mine 16 Emerald Ore"
+	quest.48F042D0064CCAB6.quest_subtitle: "Mine 32 Emerald Ore"
 	quest.48F042D0064CCAB6.title: "Emerald II"
 	quest.4904D038B99771E4.quest_desc: [
 		"Ride a horse, donkey, mule, camel or llama."
@@ -9573,7 +9573,7 @@
 	]
 	quest.4B661C5CE5EAF4B8.title: "Defeat 25 Pokémon"
 	quest.4B7FABD222F89750.quest_desc: [
-		"Mine 2,048 Nether Quartz Ore."
+		"Mine 3,072 Nether Quartz Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -9581,7 +9581,7 @@
 		"&7Why: &fQuartz makes comparators, observers and quartz blocks, and gives lots of XP."
 		"&7How: &fAny pickaxe works. Look in netherrack walls anywhere in the Nether."
 	]
-	quest.4B7FABD222F89750.quest_subtitle: "Mine 2,048 Nether Quartz Ore"
+	quest.4B7FABD222F89750.quest_subtitle: "Mine 3,072 Nether Quartz Ore"
 	quest.4B7FABD222F89750.title: "Nether Quartz IV"
 	quest.4B9D4AB80861E80E.quest_desc: [
 		"Spot a Banana Slug in the wild."
@@ -9635,7 +9635,7 @@
 	quest.4BFD6C724560E9BB.quest_subtitle: "Boss dungeon · tier 5"
 	quest.4BFD6C724560E9BB.title: "&bThe Starlight Golem"
 	quest.4C15667ED86F6A25.quest_desc: [
-		"Mine 32 Cincinnasite Ore."
+		"Mine 64 Cincinnasite Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -9643,7 +9643,7 @@
 		"&7Why: &fCincinnasite makes Better Nether's golden gear and lanterns."
 		"&7How: &fUse a stone pickaxe or better. Look in the walls of the Nether's custom biomes."
 	]
-	quest.4C15667ED86F6A25.quest_subtitle: "Mine 32 Cincinnasite Ore"
+	quest.4C15667ED86F6A25.quest_subtitle: "Mine 64 Cincinnasite Ore"
 	quest.4C15667ED86F6A25.title: "Cincinnasite I"
 	quest.4C1E1E61292BBBC7.quest_desc: [
 		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
@@ -9912,7 +9912,7 @@
 	quest.4DC583F3B1165FDA.quest_subtitle: "Jungles"
 	quest.4DC583F3B1165FDA.title: "Toucan"
 	quest.4DD2DF3C04A84E05.quest_desc: [
-		"Mine 64 Diamond Ore."
+		"Mine 128 Diamond Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -9920,7 +9920,7 @@
 		"&7Why: &fDiamond gear, enchanting tables and the next Reforge steps all need them."
 		"&7How: &fUse an iron pickaxe or better. Branch mine at y -58 and watch for lava."
 	]
-	quest.4DD2DF3C04A84E05.quest_subtitle: "Mine 64 Diamond Ore"
+	quest.4DD2DF3C04A84E05.quest_subtitle: "Mine 128 Diamond Ore"
 	quest.4DD2DF3C04A84E05.title: "Diamond II"
 	quest.4E0D128BB3657535.quest_desc: [
 		"Find a &6Pinap Berry&r. Berries grow wild, and you can plant them to grow your own."
@@ -10093,7 +10093,7 @@
 	quest.4ED7577A1515EF89.quest_subtitle: "Catch Dialga, the Legendary Pokémon that governs the flow of time"
 	quest.4ED7577A1515EF89.title: "Ruler of Time"
 	quest.4ED9E4736BD0B0A8.quest_desc: [
-		"Mine 128 Amber Ore."
+		"Mine 256 Amber Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -10101,7 +10101,7 @@
 		"&7Why: &fAmber is a rare End material for Better End crafting."
 		"&7How: &fFind Amber Land with the world map or a Nature's Compass, then mine with an iron pickaxe or better."
 	]
-	quest.4ED9E4736BD0B0A8.quest_subtitle: "Mine 128 Amber Ore"
+	quest.4ED9E4736BD0B0A8.quest_subtitle: "Mine 256 Amber Ore"
 	quest.4ED9E4736BD0B0A8.title: "Amber III"
 	quest.4EF12EBFAE6C1502.quest_desc: [
 		"Become a Specialist in every type, then see Professor Oak."
@@ -10276,7 +10276,7 @@
 	]
 	quest.50E61401408B01DE.title: "Iron Armor"
 	quest.50EF18FC7EAF2A61.quest_desc: [
-		"Mine 256 Gold Ore."
+		"Mine 512 Gold Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -10284,7 +10284,7 @@
 		"&7Why: &fGold makes Golden Carrots and Apples, and it keeps Piglins calm in the Nether."
 		"&7How: &fUse an iron pickaxe or better. Badlands have far more of it."
 	]
-	quest.50EF18FC7EAF2A61.quest_subtitle: "Mine 256 Gold Ore"
+	quest.50EF18FC7EAF2A61.quest_subtitle: "Mine 512 Gold Ore"
 	quest.50EF18FC7EAF2A61.title: "Gold III"
 	quest.50EF21D03CB845A0.quest_desc: [
 		"&6Page one (Undead Crypt):&r"
@@ -10470,7 +10470,7 @@
 	]
 	quest.5204A299F7197A25.title: "Netherite Armor"
 	quest.5216A0A2B6AA23CF.quest_desc: [
-		"Mine 8,192 Coal Ore."
+		"Mine 10,240 Coal Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -10478,7 +10478,7 @@
 		"&7Why: &fCoal means torches and smelting. Every expedition runs on it."
 		"&7How: &fAny pickaxe works. Every ore block you mine counts, Fortune or not."
 	]
-	quest.5216A0A2B6AA23CF.quest_subtitle: "Mine 8,192 Coal Ore"
+	quest.5216A0A2B6AA23CF.quest_subtitle: "Mine 10,240 Coal Ore"
 	quest.5216A0A2B6AA23CF.title: "Coal V"
 	quest.523443339B7E2D98.quest_desc: [
 		"A grove that grows under a moon that isn't ours. The biggest thing in it is hungry."
@@ -10828,7 +10828,7 @@
 	]
 	quest.549CBF22023A5F78.title: "Raise a Fairy-type to 50"
 	quest.54A87842ABBE8416.quest_desc: [
-		"Mine 64 Emerald Ore."
+		"Mine 96 Emerald Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -10836,7 +10836,7 @@
 		"&7Why: &fEmeralds are villager money. Map Guides and other traders want them."
 		"&7How: &fUse an iron pickaxe or better. Look in exposed mountain cliffs."
 	]
-	quest.54A87842ABBE8416.quest_subtitle: "Mine 64 Emerald Ore"
+	quest.54A87842ABBE8416.quest_subtitle: "Mine 96 Emerald Ore"
 	quest.54A87842ABBE8416.title: "Emerald IV"
 	quest.54BA49790B52BA03.quest_desc: [
 		"Find a Keystone."
@@ -10856,7 +10856,7 @@
 	]
 	quest.54C8607BC3540EBA.title: "Iron Pickaxe"
 	quest.54CDAB844F190395.quest_desc: [
-		"Mine 1,024 Lapis Ore."
+		"Mine 1,280 Lapis Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -10864,7 +10864,7 @@
 		"&7Why: &fLapis is what the enchanting table runs on."
 		"&7How: &fUse a stone pickaxe or better. It often hides in cave walls where air touches it."
 	]
-	quest.54CDAB844F190395.quest_subtitle: "Mine 1,024 Lapis Ore"
+	quest.54CDAB844F190395.quest_subtitle: "Mine 1,280 Lapis Ore"
 	quest.54CDAB844F190395.title: "Lapis V"
 	quest.550A71D9E7332E75.quest_desc: [
 		"Prove you know Fighting-types inside out."
@@ -11049,7 +11049,7 @@
 	quest.56AA3287BA02A100.quest_subtitle: "Desert Sanctum"
 	quest.56AA3287BA02A100.title: "Registeel"
 	quest.56C3448F42DA0C6F.quest_desc: [
-		"Mine 2,048 Coal Ore."
+		"Mine 4,096 Coal Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -11057,7 +11057,7 @@
 		"&7Why: &fCoal means torches and smelting. Every expedition runs on it."
 		"&7How: &fAny pickaxe works. Every ore block you mine counts, Fortune or not."
 	]
-	quest.56C3448F42DA0C6F.quest_subtitle: "Mine 2,048 Coal Ore"
+	quest.56C3448F42DA0C6F.quest_subtitle: "Mine 4,096 Coal Ore"
 	quest.56C3448F42DA0C6F.title: "Coal III"
 	quest.57057FD54F7A0A25.quest_desc: [
 		"The deep caves, all the way down."
@@ -11245,7 +11245,7 @@
 	]
 	quest.58E4FAC1452CA540.title: "Chorus Fruit"
 	quest.5909EEA1A24CE262.quest_desc: [
-		"Mine 512 Nether Gold Ore."
+		"Mine 1,024 Nether Gold Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -11253,7 +11253,7 @@
 		"&7Why: &fAn easy source of gold nuggets on every Nether trip."
 		"&7How: &fAny pickaxe works. Mining it near Piglins makes them angry, so check first."
 	]
-	quest.5909EEA1A24CE262.quest_subtitle: "Mine 512 Nether Gold Ore"
+	quest.5909EEA1A24CE262.quest_subtitle: "Mine 1,024 Nether Gold Ore"
 	quest.5909EEA1A24CE262.title: "Nether Gold III"
 	quest.59252BD800D0F78D.quest_desc: [
 		"Clear &dThe Moonlit Cathedral&r in under &e17 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
@@ -11332,7 +11332,7 @@
 	quest.5A125FB05ADD8F94.quest_subtitle: "Optional challenge"
 	quest.5A125FB05ADD8F94.title: "&eDeathless"
 	quest.5A26B5DFB9EE1C1D.quest_desc: [
-		"Mine 512 Redstone Ore."
+		"Mine 1,024 Redstone Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -11340,7 +11340,7 @@
 		"&7Why: &fRedstone runs every machine, and it's in the Pokémon healing and PC recipes too."
 		"&7How: &fUse an iron pickaxe or better. Branch mine near y -58."
 	]
-	quest.5A26B5DFB9EE1C1D.quest_subtitle: "Mine 512 Redstone Ore"
+	quest.5A26B5DFB9EE1C1D.quest_subtitle: "Mine 1,024 Redstone Ore"
 	quest.5A26B5DFB9EE1C1D.title: "Redstone III"
 	quest.5A3EE1DF6EA84469.quest_desc: [
 		"Defeat 300 Husks more (400 in total)."
@@ -11602,7 +11602,7 @@
 	quest.5CC272910D36FB7A.quest_subtitle: "Catch Regirock, the Rock Peak Pokémon"
 	quest.5CC272910D36FB7A.title: "Stone Colossus"
 	quest.5CD61903AE6AE18E.quest_desc: [
-		"Mine 128 Ender Ore."
+		"Mine 256 Ender Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -11610,7 +11610,7 @@
 		"&7Why: &fEnder shards craft into Ender Pearls, so you need fewer Endermen."
 		"&7How: &fUse an iron pickaxe or better. Look in the islands' end stone walls."
 	]
-	quest.5CD61903AE6AE18E.quest_subtitle: "Mine 128 Ender Ore"
+	quest.5CD61903AE6AE18E.quest_subtitle: "Mine 256 Ender Ore"
 	quest.5CD61903AE6AE18E.title: "Ender Ore III"
 	quest.5CD9B60C5D3167B2.quest_desc: [
 		"Clear &dThe Forsaken Keep&r on your own, with no party. A rematch counts too."
@@ -11757,7 +11757,7 @@
 	quest.5DA4E89E77EDDD17.quest_subtitle: "Open your first Lootr minecart!"
 	quest.5DA4E89E77EDDD17.title: "Chest Minecart"
 	quest.5DAD3BE055797D8B.quest_desc: [
-		"Mine 256 Diamond Ore."
+		"Mine 384 Diamond Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -11765,7 +11765,7 @@
 		"&7Why: &fDiamond gear, enchanting tables and the next Reforge steps all need them."
 		"&7How: &fUse an iron pickaxe or better. Branch mine at y -58 and watch for lava."
 	]
-	quest.5DAD3BE055797D8B.quest_subtitle: "Mine 256 Diamond Ore"
+	quest.5DAD3BE055797D8B.quest_subtitle: "Mine 384 Diamond Ore"
 	quest.5DAD3BE055797D8B.title: "Diamond IV"
 	quest.5DC9443808C88EE6.quest_desc: [
 		"Clear &dThe Forsaken Keep&r in under &e15 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
@@ -11894,7 +11894,7 @@
 	quest.5E9D6BCCB8316998.quest_subtitle: "Optional challenge"
 	quest.5E9D6BCCB8316998.title: "&eDeathless"
 	quest.5EA237175CD0D112.quest_desc: [
-		"Mine 256 Thallasium Ore."
+		"Mine 512 Thallasium Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -11902,7 +11902,7 @@
 		"&7Why: &fThallasium is the first metal of the End, for tools and anvils."
 		"&7How: &fUse an iron pickaxe or better. Look in the islands' end stone walls."
 	]
-	quest.5EA237175CD0D112.quest_subtitle: "Mine 256 Thallasium Ore"
+	quest.5EA237175CD0D112.quest_subtitle: "Mine 512 Thallasium Ore"
 	quest.5EA237175CD0D112.title: "Thallasium III"
 	quest.5EAB5AEFDAEC58EF.quest_desc: [
 		"Have 1 in your inventory."
@@ -11937,7 +11937,7 @@
 	]
 	quest.5EB25F5457B9C298.title: "Tame a Cosmaw"
 	quest.5EDA9E0AA869F048.quest_desc: [
-		"Mine 512 Thallasium Ore."
+		"Mine 768 Thallasium Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -11945,7 +11945,7 @@
 		"&7Why: &fThallasium is the first metal of the End, for tools and anvils."
 		"&7How: &fUse an iron pickaxe or better. Look in the islands' end stone walls."
 	]
-	quest.5EDA9E0AA869F048.quest_subtitle: "Mine 512 Thallasium Ore"
+	quest.5EDA9E0AA869F048.quest_subtitle: "Mine 768 Thallasium Ore"
 	quest.5EDA9E0AA869F048.title: "Thallasium IV"
 	quest.5EDCDB446EEDDB5A.quest_desc: [
 		"Defeat 250 Vindicators more (400 in total)."
@@ -12149,7 +12149,7 @@
 	quest.60478196398DA7E6.quest_subtitle: "Let Mom heal your team."
 	quest.60478196398DA7E6.title: "Home healing"
 	quest.60CEF17362FBCCA6.quest_desc: [
-		"Mine 128 Gold Ore."
+		"Mine 256 Gold Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -12157,7 +12157,7 @@
 		"&7Why: &fGold makes Golden Carrots and Apples, and it keeps Piglins calm in the Nether."
 		"&7How: &fUse an iron pickaxe or better. Badlands have far more of it."
 	]
-	quest.60CEF17362FBCCA6.quest_subtitle: "Mine 128 Gold Ore"
+	quest.60CEF17362FBCCA6.quest_subtitle: "Mine 256 Gold Ore"
 	quest.60CEF17362FBCCA6.title: "Gold II"
 	quest.60E09245588D14DC.quest_desc: [
 		"A piece of the sun fell here. It learned to hiss."
@@ -12256,7 +12256,7 @@
 	]
 	quest.61A24A3372F42C76.title: "Catch a Ghost-type"
 	quest.61BC09CECD0B7383.quest_desc: [
-		"Mine 256 Iron Ore."
+		"Mine 512 Iron Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -12264,7 +12264,7 @@
 		"&7Why: &fIron is your first real armor, buckets, rails and the anvil for Reforge."
 		"&7How: &fUse a stone pickaxe or better. Mountain tops often have huge veins."
 	]
-	quest.61BC09CECD0B7383.quest_subtitle: "Mine 256 Iron Ore"
+	quest.61BC09CECD0B7383.quest_subtitle: "Mine 512 Iron Ore"
 	quest.61BC09CECD0B7383.title: "Iron II"
 	quest.61C6AD1C9BB0AB80.quest_desc: [
 		"Professor Oak is in his lab in Dawnleaf Town."
@@ -12973,7 +12973,7 @@
 	]
 	quest.6759E0637702F8D3.title: "Craft a Falconry Hood"
 	quest.67636FB6CD198176.quest_desc: [
-		"Mine 64 Ancient Debris."
+		"Mine 96 Ancient Debris."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -12981,7 +12981,7 @@
 		"&7Why: &fAncient Debris becomes Netherite, the strongest gear in the game."
 		"&7How: &fUse a diamond pickaxe. It survives explosions, so TNT or beds can blast tunnels to find it."
 	]
-	quest.67636FB6CD198176.quest_subtitle: "Mine 64 Ancient Debris"
+	quest.67636FB6CD198176.quest_subtitle: "Mine 96 Ancient Debris"
 	quest.67636FB6CD198176.title: "Ancient Debris IV"
 	quest.67A39E019DEA627A.quest_desc: [
 		"Professor Oak is in his lab in Dawnleaf Town."
@@ -13226,7 +13226,7 @@
 	]
 	quest.69689AE6FAAE9D31.title: "Wanted: Spider Queen"
 	quest.696B83E0F4D86625.quest_desc: [
-		"Mine 1,024 Gold Ore."
+		"Mine 1,280 Gold Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -13234,7 +13234,7 @@
 		"&7Why: &fGold makes Golden Carrots and Apples, and it keeps Piglins calm in the Nether."
 		"&7How: &fUse an iron pickaxe or better. Badlands have far more of it."
 	]
-	quest.696B83E0F4D86625.quest_subtitle: "Mine 1,024 Gold Ore"
+	quest.696B83E0F4D86625.quest_subtitle: "Mine 1,280 Gold Ore"
 	quest.696B83E0F4D86625.title: "Gold V"
 	quest.6981B3F151B5286A.quest_desc: [
 		"Professor Oak's field research: what lives in the night?"
@@ -13807,7 +13807,7 @@
 	quest.6D95EB9DEC51FFED.quest_subtitle: "A page about the Ossukage"
 	quest.6D95EB9DEC51FFED.title: "Rumor: Bamboo Jungle"
 	quest.6D9C70C932FFB4CE.quest_desc: [
-		"Mine 4 Emerald Ore."
+		"Mine 8 Emerald Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -13815,7 +13815,7 @@
 		"&7Why: &fEmeralds are villager money. Map Guides and other traders want them."
 		"&7How: &fUse an iron pickaxe or better. Look in exposed mountain cliffs."
 	]
-	quest.6D9C70C932FFB4CE.quest_subtitle: "Mine 4 Emerald Ore"
+	quest.6D9C70C932FFB4CE.quest_subtitle: "Mine 8 Emerald Ore"
 	quest.6D9C70C932FFB4CE.title: "Emerald I"
 	quest.6DCFAACAF2516AB3.quest_desc: [
 		"Professor Oak is in his lab in Dawnleaf Town."
@@ -13837,7 +13837,7 @@
 	quest.6E11243F37CFF53A.quest_subtitle: "Optional challenge"
 	quest.6E11243F37CFF53A.title: "&eSwift"
 	quest.6E4F79BA595194DA.quest_desc: [
-		"Mine 256 Ender Ore."
+		"Mine 384 Ender Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -13845,7 +13845,7 @@
 		"&7Why: &fEnder shards craft into Ender Pearls, so you need fewer Endermen."
 		"&7How: &fUse an iron pickaxe or better. Look in the islands' end stone walls."
 	]
-	quest.6E4F79BA595194DA.quest_subtitle: "Mine 256 Ender Ore"
+	quest.6E4F79BA595194DA.quest_subtitle: "Mine 384 Ender Ore"
 	quest.6E4F79BA595194DA.title: "Ender Ore IV"
 	quest.6E6AFA023EABEE75.quest_desc: [
 		"Defeat 600 Witches more (1,000 in total)."
@@ -14088,7 +14088,7 @@
 	quest.6FD4852580C4DE05.quest_subtitle: "Defeat the Nether Gauntlet Boss"
 	quest.6FD4852580C4DE05.title: "&cThe Nether Gauntlet"
 	quest.6FD86CEC903CB7A3.quest_desc: [
-		"Mine 32 Lapis Ore."
+		"Mine 64 Lapis Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -14096,7 +14096,7 @@
 		"&7Why: &fLapis is what the enchanting table runs on."
 		"&7How: &fUse a stone pickaxe or better. It often hides in cave walls where air touches it."
 	]
-	quest.6FD86CEC903CB7A3.quest_subtitle: "Mine 32 Lapis Ore"
+	quest.6FD86CEC903CB7A3.quest_subtitle: "Mine 64 Lapis Ore"
 	quest.6FD86CEC903CB7A3.title: "Lapis I"
 	quest.6FECBFF7D6826966.quest_desc: [
 		"Evolve any Psychic-type Pokémon."
@@ -14111,7 +14111,7 @@
 	]
 	quest.6FF685F652CD48D8.title: "Catch a Fire-type"
 	quest.6FF838EDDCF56015.quest_desc: [
-		"Mine 1,024 Redstone Ore."
+		"Mine 1,536 Redstone Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -14119,7 +14119,7 @@
 		"&7Why: &fRedstone runs every machine, and it's in the Pokémon healing and PC recipes too."
 		"&7How: &fUse an iron pickaxe or better. Branch mine near y -58."
 	]
-	quest.6FF838EDDCF56015.quest_subtitle: "Mine 1,024 Redstone Ore"
+	quest.6FF838EDDCF56015.quest_subtitle: "Mine 1,536 Redstone Ore"
 	quest.6FF838EDDCF56015.title: "Redstone IV"
 	quest.701BBE9BBD86089C.quest_desc: [
 		"A fishing boat anchored off the coast."
@@ -14380,7 +14380,7 @@
 	quest.71B4DE4CC8C1E2EC.quest_subtitle: "100 Phantoms in total"
 	quest.71B4DE4CC8C1E2EC.title: "Phantom II"
 	quest.71C3351120DB9C1C.quest_desc: [
-		"Mine 128 Emerald Ore."
+		"Mine 160 Emerald Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -14388,7 +14388,7 @@
 		"&7Why: &fEmeralds are villager money. Map Guides and other traders want them."
 		"&7How: &fUse an iron pickaxe or better. Look in exposed mountain cliffs."
 	]
-	quest.71C3351120DB9C1C.quest_subtitle: "Mine 128 Emerald Ore"
+	quest.71C3351120DB9C1C.quest_subtitle: "Mine 160 Emerald Ore"
 	quest.71C3351120DB9C1C.title: "Emerald V"
 	quest.71D0657F1F8287FF.quest_desc: [
 		"Prove you know Ghost-types inside out."
@@ -14418,7 +14418,7 @@
 	quest.720536366D19DBD6.quest_subtitle: "Level them up 5 times."
 	quest.720536366D19DBD6.title: "Train Your Dark-types"
 	quest.720BB00F1C08F79E.quest_desc: [
-		"Mine 512 Diamond Ore."
+		"Mine 640 Diamond Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -14426,7 +14426,7 @@
 		"&7Why: &fDiamond gear, enchanting tables and the next Reforge steps all need them."
 		"&7How: &fUse an iron pickaxe or better. Branch mine at y -58 and watch for lava."
 	]
-	quest.720BB00F1C08F79E.quest_subtitle: "Mine 512 Diamond Ore"
+	quest.720BB00F1C08F79E.quest_subtitle: "Mine 640 Diamond Ore"
 	quest.720BB00F1C08F79E.title: "Diamond V"
 	quest.720CF72A4C0F83B6.quest_desc: [
 		"Spot a Hammerhead Shark in the wild."
@@ -14647,7 +14647,7 @@
 	]
 	quest.740CFC81FC546347.title: "Defeat a Raid Captain"
 	quest.741AA5FDC3000FA0.quest_desc: [
-		"Mine 2,048 Nether Gold Ore."
+		"Mine 2,560 Nether Gold Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -14655,7 +14655,7 @@
 		"&7Why: &fAn easy source of gold nuggets on every Nether trip."
 		"&7How: &fAny pickaxe works. Mining it near Piglins makes them angry, so check first."
 	]
-	quest.741AA5FDC3000FA0.quest_subtitle: "Mine 2,048 Nether Gold Ore"
+	quest.741AA5FDC3000FA0.quest_subtitle: "Mine 2,560 Nether Gold Ore"
 	quest.741AA5FDC3000FA0.title: "Nether Gold V"
 	quest.7429FEB778E56EF6.quest_desc: [
 		"A catacomb full of zombies."
@@ -14771,7 +14771,7 @@
 	]
 	quest.74F8A97213719AD7.title: "Partner: First Evolution"
 	quest.75118D2A93039101.quest_desc: [
-		"Mine 512 Ender Ore."
+		"Mine 640 Ender Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -14779,10 +14779,10 @@
 		"&7Why: &fEnder shards craft into Ender Pearls, so you need fewer Endermen."
 		"&7How: &fUse an iron pickaxe or better. Look in the islands' end stone walls."
 	]
-	quest.75118D2A93039101.quest_subtitle: "Mine 512 Ender Ore"
+	quest.75118D2A93039101.quest_subtitle: "Mine 640 Ender Ore"
 	quest.75118D2A93039101.title: "Ender Ore V"
 	quest.751410D3E4DCCCF2.quest_desc: [
-		"Mine 1,024 Copper Ore."
+		"Mine 2,048 Copper Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -14790,7 +14790,7 @@
 		"&7Why: &fCopper builds lightning rods, spyglasses, brushes and the Trial Chambers' doors."
 		"&7How: &fUse a stone pickaxe or better. Big veins show up in cave walls."
 	]
-	quest.751410D3E4DCCCF2.quest_subtitle: "Mine 1,024 Copper Ore"
+	quest.751410D3E4DCCCF2.quest_subtitle: "Mine 2,048 Copper Ore"
 	quest.751410D3E4DCCCF2.title: "Copper III"
 	quest.75345E6E6A28F2A2.quest_desc: [
 		"Use a bucket on a cow or goat."
@@ -15045,7 +15045,7 @@
 	quest.76DBE417E8C8EE55.quest_subtitle: "Enter an Woodland Mansion"
 	quest.76DBE417E8C8EE55.title: "Woodland Mansion"
 	quest.76DF64488CF41369.quest_desc: [
-		"Mine 128 Coal Ore."
+		"Mine 256 Coal Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -15053,7 +15053,7 @@
 		"&7Why: &fCoal means torches and smelting. Every expedition runs on it."
 		"&7How: &fAny pickaxe works. Every ore block you mine counts, Fortune or not."
 	]
-	quest.76DF64488CF41369.quest_subtitle: "Mine 128 Coal Ore"
+	quest.76DF64488CF41369.quest_subtitle: "Mine 256 Coal Ore"
 	quest.76DF64488CF41369.title: "Coal I"
 	quest.76F77136C5C33854.quest_desc: [
 		"Craft a Dynamax Band."
@@ -15206,7 +15206,7 @@
 	]
 	quest.78A4BDB5C983E1E4.title: "Qualot Berry"
 	quest.78AA23ED8829D0F2.quest_desc: [
-		"Mine 128 Ancient Debris."
+		"Mine 160 Ancient Debris."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -15214,7 +15214,7 @@
 		"&7Why: &fAncient Debris becomes Netherite, the strongest gear in the game."
 		"&7How: &fUse a diamond pickaxe. It survives explosions, so TNT or beds can blast tunnels to find it."
 	]
-	quest.78AA23ED8829D0F2.quest_subtitle: "Mine 128 Ancient Debris"
+	quest.78AA23ED8829D0F2.quest_subtitle: "Mine 160 Ancient Debris"
 	quest.78AA23ED8829D0F2.title: "Ancient Debris V"
 	quest.78E46300F96D1534.quest_desc: [
 		"Win 6 badges."
@@ -15463,7 +15463,7 @@
 	]
 	quest.7AA387B7916E8601.title: "Catch Piplup"
 	quest.7AADA6BFE610884B.quest_desc: [
-		"Mine 128 Diamond Ore."
+		"Mine 256 Diamond Ore."
 		""
 		"&7Counts every ore block you have mined in this world. Your count shows above your hotbar while you mine."
 		""
@@ -15471,7 +15471,7 @@
 		"&7Why: &fDiamond gear, enchanting tables and the next Reforge steps all need them."
 		"&7How: &fUse an iron pickaxe or better. Branch mine at y -58 and watch for lava."
 	]
-	quest.7AADA6BFE610884B.quest_subtitle: "Mine 128 Diamond Ore"
+	quest.7AADA6BFE610884B.quest_subtitle: "Mine 256 Diamond Ore"
 	quest.7AADA6BFE610884B.title: "Diamond III"
 	quest.7AB7B7DB7039789F.quest_desc: [
 		"Hazel runs the Request Board in Dawnleaf Town."

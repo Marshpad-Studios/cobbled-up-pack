@@ -1,4 +1,4 @@
-# verify 1.0.42
+# verify 1.0.44
 name = "Bookshelf"
 filename = "bookshelf-fabric-1.21.1-21.1.81.jar"
 side = "both"

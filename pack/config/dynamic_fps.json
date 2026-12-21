@@ -31,7 +31,7 @@
             "run_garbage_collector": false
         },
         "unfocused": {
-            "frame_rate_target": 1,
+            "frame_rate_target": 60,
             "enable_vsync": "false",
             "volume_multipliers": {},
             "graphics_state": "default",

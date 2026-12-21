@@ -37,7 +37,7 @@
 		#Number of inventory slots in the backpack
 		# Default: 45
 		# Range: 1 ~ 144
-		inventorySlotCount = 45
+		inventorySlotCount = 36
 		#Number of upgrade slots in the backpack
 		# Default: 1
 		# Range: 0 ~ 10
@@ -48,7 +48,7 @@
 		#Number of inventory slots in the backpack
 		# Default: 54
 		# Range: 1 ~ 144
-		inventorySlotCount = 81
+		inventorySlotCount = 45
 		#Number of upgrade slots in the backpack
 		# Default: 2
 		# Range: 0 ~ 10
@@ -59,7 +59,7 @@
 		#Number of inventory slots in the backpack
 		# Default: 81
 		# Range: 1 ~ 144
-		inventorySlotCount = 96
+		inventorySlotCount = 54
 		#Number of upgrade slots in the backpack
 		# Default: 3
 		# Range: 0 ~ 10
@@ -70,7 +70,7 @@
 		#Number of inventory slots in the backpack
 		# Default: 108
 		# Range: 1 ~ 144
-		inventorySlotCount = 108
+		inventorySlotCount = 63
 		#Number of upgrade slots in the backpack
 		# Default: 5
 		# Range: 0 ~ 10
@@ -81,7 +81,7 @@
 		#Number of inventory slots in the backpack
 		# Default: 120
 		# Range: 1 ~ 144
-		inventorySlotCount = 120
+		inventorySlotCount = 72
 		#Number of upgrade slots in the backpack
 		# Default: 7
 		# Range: 0 ~ 10

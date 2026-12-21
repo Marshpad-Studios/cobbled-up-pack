@@ -1,7 +1,7 @@
 {
   "_comment": "Trainer Card gym pointer. tags: RCT trainer id -> structure tag of their gym. names: shown name. min_levels_below_cap: -1 = point as soon as RCT allows the battle; N = only once your strongest Pokemon is within N levels of your cap.",
   "enabled": true,
-  "search_radius": 16,
+  "search_radius": 100,
   "research_distance": 512,
   "min_levels_below_cap": 10,
   "entity_aim_range": 160,

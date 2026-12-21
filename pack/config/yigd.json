@@ -55,7 +55,7 @@
     },
     "graveTimeout": {
       "enabled": true,
-      "afterTime": 15,
+      "afterTime": 20,
       "timeUnit": "MINUTES",
       "dropContentsOnTimeout": false
     },

@@ -1,4 +1,4 @@
-# verify 1.0.42
+# verify 1.0.44
 name = "spark"
 filename = "spark-1.10.109-fabric.jar"
 side = "both"

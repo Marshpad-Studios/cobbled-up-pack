@@ -1,4 +1,4 @@
-# verify 1.0.42
+# verify 1.0.44
 name = "StackDeobfuscator"
 filename = "StackDeobfuscatorFabric-1.4.3+08e71cc.jar"
 side = "both"
