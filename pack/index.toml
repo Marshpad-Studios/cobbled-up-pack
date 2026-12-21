@@ -5665,8 +5665,8 @@ hash = "e69268c92a9bd6fb7195451640de24fdd2943d2cabb638cb6c91c6385c5e802d"
 metafile = true
 
 [[files]]
-file = "mods/cu-cobbledup-core-1-0-90.pw.toml"
-hash = "552661b2fbe845e409a6ab6ef1d45708b13f6597120db1af4b8e83d5fee8a541"
+file = "mods/cu-cobbledup-core-1-0-92.pw.toml"
+hash = "3d11102e35a78b7ff559eb5b8ce869e774644f42ffff15abb1e6fad4fbebf771"
 metafile = true
 
 [[files]]

@@ -1,9 +1,0 @@
-# verify 1.0.44
-name = "cobbledup_core-1.0.90"
-filename = "cobbledup_core-1.0.90.jar"
-side = "both"
-
-[download]
-url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/11e5e0c29db9865ca78887caa84ff2ff1462e2d2"
-hash-format = "sha256"
-hash = "1b387a521b00dd9b66e91c2b46516e9316601439b1f5f85ea8adf8ff7f877fb0"
