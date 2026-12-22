@@ -28,8 +28,9 @@ $out    = Join-Path $Root ("backpack_resize_{0}{1}" -f $stamp, $(if ($Test) { '_
 New-Item -ItemType Directory $out | Out-Null
 Start-Transcript (Join-Path $out 'run.log') | Out-Null
 
-function ServerJava { Get-CimInstance Win32_Process -Filter "Name='java.exe' OR Name='javaw.exe'" | Where-Object { $_.CommandLine -and ($_.ExecutablePath -like "$Root*" -or $_.CommandLine -match 'fabric|minecraft|nogui') } }
-$code = 1
+# The service runs under its own account, so a normal user sees its java.exe with an empty command line: count that as the server.
+function ServerJava { Get-CimInstance Win32_Process -Filter "Name='java.exe' OR Name='javaw.exe'" | Where-Object { -not $_.CommandLine -or $_.ExecutablePath -like "$Root*" -or $_.CommandLine -match 'fabric|minecraft|nogui' } }
+$code = 1; $applied = $false
 try {
     if ($Live) {
         Write-Output "Stopping $Service"
@@ -46,12 +47,30 @@ try {
     }
     & $Java -Xmx2G -jar $jar apply $World $config (Join-Path $out 'result') | Out-Host
     if ($LASTEXITCODE -ne 0) { throw "The resize stopped (exit $LASTEXITCODE). The world was not changed." }
+    $applied = $true
+    # Swapped-in files keep the permissions of the output folder, which the server's service account can't write to:
+    # give each one its world folder's permissions again, or players' progress would no longer be saved.
+    $orig = Join-Path $out 'result\originals'
+    foreach ($f in Get-ChildItem $orig -Recurse -File) {
+        $target = Join-Path $World $f.FullName.Substring($orig.Length + 1)
+        if ($f.Name -eq 'NEW_FILES.txt') { continue }
+        icacls $target /reset /Q | Out-Null
+        if ($LASTEXITCODE -ne 0) { throw "Could not restore the permissions of $target." }
+        $want = (Get-Acl (Split-Path $target)).Access | Where-Object { $_.InheritanceFlags -match 'ObjectInherit' } | ForEach-Object { "$($_.IdentityReference)" } | Sort-Object -Unique
+        $have = (Get-Acl $target).Access | ForEach-Object { "$($_.IdentityReference)" } | Sort-Object -Unique
+        if ("$want" -ne "$have") { throw "Wrong permissions on ${target}: $have" }
+    }
+    Get-Content (Join-Path $orig 'NEW_FILES.txt') -ErrorAction SilentlyContinue | ForEach-Object { icacls (Join-Path $World $_) /reset /Q | Out-Null; if ($LASTEXITCODE -ne 0) { throw "Could not restore the permissions of $_." } }
+    Write-Output 'Permissions of the changed files checked'
     & $Java -Xmx2G -jar $jar scan $World $config (Join-Path $out 'check_after') | Out-Host
     if ($LASTEXITCODE -ne 0) { throw 'The check after the resize failed.' }
     if (-not (Select-String -Path (Join-Path $out 'check_after\summary.txt') -Pattern 'old size: 0 ' -Quiet)) { throw 'The check still finds old-size backpacks.' }
     $code = 0
     Write-Output 'RESIZE OK'
-} catch { Write-Output "FAILED: $_" }
+} catch {
+    Write-Output "FAILED: $_"
+    if ($applied) { Write-Output 'Putting the original files back'; & $Java -jar $jar undo $World (Join-Path $out 'result') | Out-Host }
+}
 finally {
     if ($Live) {
         $log = Join-Path $server 'logs\latest.log'; $from = Get-Date
