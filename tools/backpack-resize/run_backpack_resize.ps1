@@ -51,10 +51,13 @@ function StopServer {
 # Up means: the log says Done and the same Minecraft process is still there a minute later.
 function StartServer {
     $log = Join-Path $server 'logs\latest.log'; $from = Get-Date
-    Start-Service $Service
+    # nothing in here may throw: this runs in finally, and an error would skip the rollback
+    try { Start-Service $Service } catch { Write-Host "The service did not start: $_"; return $false }
     while (((Get-Date) - $from).TotalMinutes -lt $StartMinutes) {
         Start-Sleep 5
-        if ((Test-Path $log) -and (Get-Item $log).LastWriteTime -gt $from -and (Select-String -Path $log -Pattern 'Done \(' -Quiet)) {
+        $said = $false
+        try { $said = (Test-Path $log) -and (Get-Item $log).LastWriteTime -gt $from -and (Select-String -Path $log -Pattern 'Done \(' -Quiet) } catch { }   # the log is being swapped: look again
+        if ($said) {
             $before = @(ServerJava | ForEach-Object { $_.ProcessId })
             Start-Sleep 60
             $after = @(ServerJava | ForEach-Object { $_.ProcessId })
@@ -64,14 +67,14 @@ function StartServer {
     return $false
 }
 function CheckPath([string]$p) {
-    if ($p -match '\.\.|^[\\/]|:' -or $p -match '^(world|logs)([\\/]|$)' -or $p -match 'sophisticatedbackpacks-server\.toml$') { throw "The release may not touch $p." }
+    if ($p -match '\.\.|^[\\/]|:|(^|[\\/])\.([\\/]|$)' -or $p -match '^(world|logs)([\\/]|$)' -or $p -match 'sophisticatedbackpacks-server\.toml$') { throw "The release may not touch $p." }
 }
 function ReadRelease {
     if (-not $Release -or -not (Test-Path $Release)) { return 'no release folder' }
     if (-not (Test-Path (Join-Path $Release 'READY.txt'))) { return 'READY.txt is not there' }
     try {
         $files = Join-Path $Release 'files'
-        $list = @(Get-Content (Join-Path $Release 'manifest.tsv') | Where-Object { $_.Trim() } | ForEach-Object { $h, $p = $_ -split "`t", 2; [pscustomobject]@{ Hash = $h.Trim(); Path = $p.Trim().Replace('/', '\') } })
+        $list = @(Get-Content (Join-Path $Release 'manifest.tsv') -Encoding UTF8 | Where-Object { $_.Trim() } | ForEach-Object { $h, $p = $_ -split "`t", 2; [pscustomobject]@{ Hash = $h.Trim(); Path = $p.Trim().Replace('/', '\') } })
         foreach ($f in $list) {
             CheckPath $f.Path
             if ((Get-FileHash -LiteralPath (Join-Path $files $f.Path) -Algorithm SHA256).Hash -ne $f.Hash) { throw "$($f.Path) does not match the manifest." }
@@ -79,7 +82,7 @@ function ReadRelease {
         $n = @(Get-ChildItem $files -Recurse -File -Force).Count
         if ($list.Count -eq 0 -or $n -ne $list.Count) { throw "$n files, but $($list.Count) in the manifest." }
         $rm = Join-Path $Release 'remove.txt'
-        $gone = @(if (Test-Path $rm) { Get-Content $rm | Where-Object { $_.Trim() } | ForEach-Object { $_.Trim().Replace('/', '\') } })
+        $gone = @(if (Test-Path $rm) { Get-Content $rm -Encoding UTF8 | Where-Object { $_.Trim() } | ForEach-Object { $_.Trim().Replace('/', '\') } })
         foreach ($p in $gone) { CheckPath $p; if (-not (Test-Path -LiteralPath (Join-Path $server $p) -PathType Leaf)) { throw "remove.txt: $p is not on the server." } }
         $script:relFiles = $list; $script:relRemove = $gone
         return ''
@@ -101,11 +104,18 @@ function InstallRelease {
     }
 }
 function UndoRelease {
+    $bad = @()
     foreach ($p in ($relTouched | Select-Object -Unique)) {
-        $old = Join-Path $backup $p
-        if (Test-Path -LiteralPath $old) { PutFile $old $p } elseif (Test-Path -LiteralPath (Join-Path $server $p)) { Remove-Item -LiteralPath (Join-Path $server $p) -Force }
+        $old = Join-Path $backup $p; $cur = Join-Path $server $p
+        # one file that can't be put back (in use) must not stop the others; a file that never changed needs nothing
+        try {
+            if (Test-Path -LiteralPath $old) {
+                if (-not (Test-Path -LiteralPath $cur) -or (Get-FileHash -LiteralPath $cur -Algorithm SHA256).Hash -ne (Get-FileHash -LiteralPath $old -Algorithm SHA256).Hash) { PutFile $old $p }
+            } elseif (Test-Path -LiteralPath $cur) { Remove-Item -LiteralPath $cur -Force }
+        } catch { $bad += $p; Write-Host "Could not put back ${p}: $_" }
     }
-    $script:relTouched = @()
+    $script:relTouched = $bad
+    if ($bad) { throw "not put back: $($bad -join ', ')" }
 }
 try {
     if ($Live) {
@@ -123,7 +133,7 @@ try {
         Write-Output "Backup checked: $($b.Count) files, $($b.Sum) bytes"
         if (-not $why) {
             try { InstallRelease; Write-Output 'RELEASE FILES IN'; $release_ = 'in' }
-            catch { Write-Output "RELEASE FAILED: $_"; $release_ = "rolled back (copying failed: $_)"; UndoRelease; Write-Output 'The old release files are back' }
+            catch { Write-Output "RELEASE FAILED: $_"; $release_ = "rolled back (copying failed: $_)"; try { UndoRelease; Write-Output 'The old release files are back' } catch { Write-Output "ROLLBACK NOT COMPLETE: $_"; $release_ += "; $_" } }
         }
     }
     & $Java -Xmx2G -jar $jar apply $World $config (Join-Path $out 'result') | Out-Host
@@ -170,7 +180,7 @@ finally {
                 $up = StartServer
             } catch { Write-Output "Could not put the world back: $_" }
         }
-        Write-Output $(if ($up) { 'SERVER IS UP' } else { 'SERVER DID NOT REPORT Done WITHIN 10 MINUTES' })
+        Write-Output $(if ($up) { 'SERVER IS UP' } else { "SERVER IS NOT UP (waited $StartMinutes minutes per start)" })
         if (-not $up) { $code = 1 }
         if ($Release -and (Test-Path $Release)) {
             Set-Content (Join-Path $Release 'RESULT.txt') @("release: $release_", "resize: $resize_", "server up: $up", "started: $stamp", "finished: $(Get-Date -Format 'yyyy-MM-dd_HHmmss') (local time)", "backup: $backup", "log: $out")
