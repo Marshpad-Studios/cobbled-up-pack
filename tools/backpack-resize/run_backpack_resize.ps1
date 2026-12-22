@@ -8,9 +8,17 @@ One-time backpack resize on the server PC (Windows PowerShell 5.1).
 
 Real run: stop the server, back up the whole server folder, resize, start the server, wait for "Done".
 If the backup or the resize fails, the world is left as it was and the server is started again.
+
+Pack release in the same stop (optional): -Release <folder> holding
+    files\        the new server files, laid out as under server\
+    manifest.tsv  one line per file in files\: <sha256><TAB><path under server\>
+    remove.txt    optional: paths under server\ to delete, one per line
+    READY.txt     put there last, when the folder is complete
+It goes in after the backup and before the resize. A folder that isn't ready or doesn't match its list is skipped, and the
+resize still runs. If the server doesn't come up with it, those files are put back from the backup and it is started again.
 #>
 param([switch]$Live, [switch]$Test, [string]$World,
-      [string]$Root = 'C:\CobbledUpServer', [string]$Service = 'CobbledUpControl', [string]$Java = 'java')
+      [string]$Root = 'C:\CobbledUpServer', [string]$Service = 'CobbledUpControl', [string]$Java = 'java', [string]$Release = '')
 $ErrorActionPreference = 'Stop'
 $notBefore = [datetime]::new(2026, 12, 23, 4, 59, 0, [DateTimeKind]::Utc)   # 11:59 PM ET, Dec 22
 if ($Live -eq $Test) { throw 'Say either -Live or -Test.' }
@@ -30,13 +38,72 @@ Start-Transcript (Join-Path $out 'run.log') | Out-Null
 
 # The service runs under its own account, so a normal user sees its java.exe with an empty command line: count that as the server.
 function ServerJava { Get-CimInstance Win32_Process -Filter "Name='java.exe' OR Name='javaw.exe'" | Where-Object { -not $_.CommandLine -or $_.ExecutablePath -like "$Root*" -or $_.CommandLine -match 'fabric|minecraft|nogui' } }
-$code = 1; $applied = $false
+$code = 1; $applied = $false; $backup = $null; $relFiles = @(); $relRemove = @(); $relTouched = @()
+
+function StopServer {
+    Stop-Service $Service
+    $t = Get-Date
+    while (ServerJava) { if (((Get-Date) - $t).TotalSeconds -gt 180) { throw 'The Minecraft server did not close within 3 minutes.' }; Start-Sleep 2 }
+}
+function StartServer {
+    $log = Join-Path $server 'logs\latest.log'; $from = Get-Date
+    Start-Service $Service
+    while (((Get-Date) - $from).TotalMinutes -lt 10) {
+        Start-Sleep 5
+        if ((Test-Path $log) -and (Get-Item $log).LastWriteTime -gt $from -and (Select-String -Path $log -Pattern 'Done \(' -Quiet)) { return $true }
+    }
+    return $false
+}
+function CheckPath([string]$p) {
+    if ($p -match '\.\.|^[\\/]|:' -or $p -match '^(world|logs)([\\/]|$)' -or $p -match 'sophisticatedbackpacks-server\.toml$') { throw "The release may not touch $p." }
+}
+function ReadRelease {
+    if (-not $Release -or -not (Test-Path $Release)) { return 'no release folder' }
+    if (-not (Test-Path (Join-Path $Release 'READY.txt'))) { return 'READY.txt is not there' }
+    try {
+        $files = Join-Path $Release 'files'
+        $list = @(Get-Content (Join-Path $Release 'manifest.tsv') | Where-Object { $_.Trim() } | ForEach-Object { $h, $p = $_ -split "`t", 2; [pscustomobject]@{ Hash = $h.Trim(); Path = $p.Trim().Replace('/', '\') } })
+        foreach ($f in $list) {
+            CheckPath $f.Path
+            if ((Get-FileHash -LiteralPath (Join-Path $files $f.Path) -Algorithm SHA256).Hash -ne $f.Hash) { throw "$($f.Path) does not match the manifest." }
+        }
+        $n = @(Get-ChildItem $files -Recurse -File -Force).Count
+        if ($list.Count -eq 0 -or $n -ne $list.Count) { throw "$n files, but $($list.Count) in the manifest." }
+        $rm = Join-Path $Release 'remove.txt'
+        $gone = @(if (Test-Path $rm) { Get-Content $rm | Where-Object { $_.Trim() } | ForEach-Object { $_.Trim().Replace('/', '\') } })
+        foreach ($p in $gone) { CheckPath $p; if (-not (Test-Path -LiteralPath (Join-Path $server $p) -PathType Leaf)) { throw "remove.txt: $p is not on the server." } }
+        $script:relFiles = $list; $script:relRemove = $gone
+        return ''
+    } catch { return "$_" }
+}
+function PutFile([string]$from, [string]$rel) {
+    $to = Join-Path $server $rel
+    New-Item -ItemType Directory -Force (Split-Path $to) | Out-Null
+    Copy-Item -LiteralPath $from -Destination $to -Force
+    icacls $to /reset /Q | Out-Null
+    if ($LASTEXITCODE -ne 0) { throw "Could not set the permissions of $to." }
+}
+function InstallRelease {
+    foreach ($p in $relRemove) { $script:relTouched += $p; Remove-Item -LiteralPath (Join-Path $server $p) -Force }
+    foreach ($f in $relFiles) {
+        $script:relTouched += $f.Path
+        PutFile (Join-Path $Release "files\$($f.Path)") $f.Path
+        if ((Get-FileHash -LiteralPath (Join-Path $server $f.Path) -Algorithm SHA256).Hash -ne $f.Hash) { throw "$($f.Path) was not copied correctly." }
+    }
+}
+function UndoRelease {
+    foreach ($p in ($relTouched | Select-Object -Unique)) {
+        $old = Join-Path $backup $p
+        if (Test-Path -LiteralPath $old) { PutFile $old $p } elseif (Test-Path -LiteralPath (Join-Path $server $p)) { Remove-Item -LiteralPath (Join-Path $server $p) -Force }
+    }
+    $script:relTouched = @()
+}
 try {
     if ($Live) {
+        $why = ReadRelease
+        Write-Output $(if ($why) { "RELEASE SKIPPED: $why" } else { "Release checked: $($relFiles.Count) files, $($relRemove.Count) to remove" })
         Write-Output "Stopping $Service"
-        Stop-Service $Service
-        $t = Get-Date
-        while (ServerJava) { if (((Get-Date) - $t).TotalSeconds -gt 180) { throw 'The Minecraft server did not close within 3 minutes.' }; Start-Sleep 2 }
+        StopServer
         $backup = Join-Path $Root "backup_$($stamp)_before_backpack_resize"
         Write-Output "Backing up $server to $backup"
         robocopy $server $backup /E /COPY:DAT /DCOPY:T /R:2 /W:2 /MT:4 /NFL /NDL /NP | Out-Host
@@ -44,6 +111,10 @@ try {
         $a = (Get-ChildItem $server -Recurse -File -Force | Measure-Object Length -Sum); $b = (Get-ChildItem $backup -Recurse -File -Force | Measure-Object Length -Sum)
         if ($a.Count -ne $b.Count -or $a.Sum -ne $b.Sum) { throw "The backup does not match: $($a.Count) files / $($a.Sum) bytes against $($b.Count) / $($b.Sum)." }
         Write-Output "Backup checked: $($b.Count) files, $($b.Sum) bytes"
+        if (-not $why) {
+            try { InstallRelease; Write-Output 'RELEASE FILES IN' }
+            catch { Write-Output "RELEASE FAILED: $_"; UndoRelease; Write-Output 'The old release files are back' }
+        }
     }
     & $Java -Xmx2G -jar $jar apply $World $config (Join-Path $out 'result') | Out-Host
     if ($LASTEXITCODE -ne 0) { throw "The resize stopped (exit $LASTEXITCODE). The world was not changed." }
@@ -73,10 +144,12 @@ try {
 }
 finally {
     if ($Live) {
-        $log = Join-Path $server 'logs\latest.log'; $from = Get-Date
-        Start-Service $Service
-        $up = $false
-        while (-not $up -and ((Get-Date) - $from).TotalMinutes -lt 10) { Start-Sleep 5; if ((Test-Path $log) -and (Get-Item $log).LastWriteTime -gt $from) { $up = [bool](Select-String -Path $log -Pattern 'Done \(' -Quiet) } }
+        $up = StartServer
+        if (-not $up -and $relTouched) {
+            Write-Output 'RELEASE FAILED: the server did not start with it. Putting the old files back'
+            try { StopServer; UndoRelease } catch { Write-Output "Could not put everything back: $_" }
+            $up = StartServer; $code = 1
+        }
         Write-Output $(if ($up) { 'SERVER IS UP' } else { 'SERVER DID NOT REPORT Done WITHIN 10 MINUTES' })
         if (-not $up) { $code = 1 }
     }
