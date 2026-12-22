@@ -16,9 +16,11 @@ Pack release in the same stop (optional): -Release <folder> holding
     READY.txt     put there last, when the folder is complete
 It goes in after the backup and before the resize. A folder that isn't ready or doesn't match its list is skipped, and the
 resize still runs. If the server doesn't come up with it, those files are put back from the backup and it is started again.
+If it still doesn't come up, the whole world goes back to the backup as well. Files in remove.txt stay in the backup.
+The outcome is written to RESULT.txt in the release folder.
 #>
 param([switch]$Live, [switch]$Test, [string]$World,
-      [string]$Root = 'C:\CobbledUpServer', [string]$Service = 'CobbledUpControl', [string]$Java = 'java', [string]$Release = '')
+      [string]$Root = 'C:\CobbledUpServer', [string]$Service = 'CobbledUpControl', [string]$Java = 'java', [string]$Release = '', [int]$StartMinutes = 10)
 $ErrorActionPreference = 'Stop'
 $notBefore = [datetime]::new(2026, 12, 23, 4, 59, 0, [DateTimeKind]::Utc)   # 11:59 PM ET, Dec 22
 if ($Live -eq $Test) { throw 'Say either -Live or -Test.' }
@@ -39,18 +41,25 @@ Start-Transcript (Join-Path $out 'run.log') | Out-Null
 # The service runs under its own account, so a normal user sees its java.exe with an empty command line: count that as the server.
 function ServerJava { Get-CimInstance Win32_Process -Filter "Name='java.exe' OR Name='javaw.exe'" | Where-Object { -not $_.CommandLine -or $_.ExecutablePath -like "$Root*" -or $_.CommandLine -match 'fabric|minecraft|nogui' } }
 $code = 1; $applied = $false; $backup = $null; $relFiles = @(); $relRemove = @(); $relTouched = @()
+$release_ = 'none'; $resize_ = 'not run'
 
 function StopServer {
     Stop-Service $Service
     $t = Get-Date
     while (ServerJava) { if (((Get-Date) - $t).TotalSeconds -gt 180) { throw 'The Minecraft server did not close within 3 minutes.' }; Start-Sleep 2 }
 }
+# Up means: the log says Done and the same Minecraft process is still there a minute later.
 function StartServer {
     $log = Join-Path $server 'logs\latest.log'; $from = Get-Date
     Start-Service $Service
-    while (((Get-Date) - $from).TotalMinutes -lt 10) {
+    while (((Get-Date) - $from).TotalMinutes -lt $StartMinutes) {
         Start-Sleep 5
-        if ((Test-Path $log) -and (Get-Item $log).LastWriteTime -gt $from -and (Select-String -Path $log -Pattern 'Done \(' -Quiet)) { return $true }
+        if ((Test-Path $log) -and (Get-Item $log).LastWriteTime -gt $from -and (Select-String -Path $log -Pattern 'Done \(' -Quiet)) {
+            $before = @(ServerJava | ForEach-Object { $_.ProcessId })
+            Start-Sleep 60
+            $after = @(ServerJava | ForEach-Object { $_.ProcessId })
+            return ($before.Count -gt 0 -and @($before | Where-Object { $after -notcontains $_ }).Count -eq 0)
+        }
     }
     return $false
 }
@@ -101,6 +110,7 @@ function UndoRelease {
 try {
     if ($Live) {
         $why = ReadRelease
+        $release_ = $(if ($why) { "skipped ($why)" } else { 'checked' })
         Write-Output $(if ($why) { "RELEASE SKIPPED: $why" } else { "Release checked: $($relFiles.Count) files, $($relRemove.Count) to remove" })
         Write-Output "Stopping $Service"
         StopServer
@@ -112,8 +122,8 @@ try {
         if ($a.Count -ne $b.Count -or $a.Sum -ne $b.Sum) { throw "The backup does not match: $($a.Count) files / $($a.Sum) bytes against $($b.Count) / $($b.Sum)." }
         Write-Output "Backup checked: $($b.Count) files, $($b.Sum) bytes"
         if (-not $why) {
-            try { InstallRelease; Write-Output 'RELEASE FILES IN' }
-            catch { Write-Output "RELEASE FAILED: $_"; UndoRelease; Write-Output 'The old release files are back' }
+            try { InstallRelease; Write-Output 'RELEASE FILES IN'; $release_ = 'in' }
+            catch { Write-Output "RELEASE FAILED: $_"; $release_ = "rolled back (copying failed: $_)"; UndoRelease; Write-Output 'The old release files are back' }
         }
     }
     & $Java -Xmx2G -jar $jar apply $World $config (Join-Path $out 'result') | Out-Host
@@ -137,9 +147,9 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'The check after the resize failed.' }
     if (-not (Select-String -Path (Join-Path $out 'check_after\summary.txt') -Pattern 'old size: 0 ' -Quiet)) { throw 'The check still finds old-size backpacks.' }
     $code = 0
-    Write-Output 'RESIZE OK'
+    Write-Output 'RESIZE OK'; $resize_ = 'ok'
 } catch {
-    Write-Output "FAILED: $_"
+    Write-Output "FAILED: $_"; $resize_ = "failed, world as before ($_)"
     if ($applied) { Write-Output 'Putting the original files back'; & $Java -jar $jar undo $World (Join-Path $out 'result') | Out-Host }
 }
 finally {
@@ -147,11 +157,24 @@ finally {
         $up = StartServer
         if (-not $up -and $relTouched) {
             Write-Output 'RELEASE FAILED: the server did not start with it. Putting the old files back'
-            try { StopServer; UndoRelease } catch { Write-Output "Could not put everything back: $_" }
-            $up = StartServer; $code = 1
+            $release_ = 'rolled back (the server did not start with it)'; $code = 1
+            try { StopServer; UndoRelease; $up = StartServer } catch { Write-Output "Could not put everything back: $_" }
+        }
+        if (-not $up -and $resize_ -eq 'ok') {
+            Write-Output 'Still not up. Putting the whole world back from the backup'
+            $resize_ = 'undone (the server did not start)'; $code = 1
+            try {
+                StopServer
+                robocopy (Join-Path $backup 'world') $liveWorld /MIR /COPY:DAT /DCOPY:T /R:2 /W:2 /NFL /NDL /NP | Out-Host
+                if ($LASTEXITCODE -ge 8) { throw "robocopy $LASTEXITCODE" }
+                $up = StartServer
+            } catch { Write-Output "Could not put the world back: $_" }
         }
         Write-Output $(if ($up) { 'SERVER IS UP' } else { 'SERVER DID NOT REPORT Done WITHIN 10 MINUTES' })
         if (-not $up) { $code = 1 }
+        if ($Release -and (Test-Path $Release)) {
+            Set-Content (Join-Path $Release 'RESULT.txt') @("release: $release_", "resize: $resize_", "server up: $up", "started: $stamp", "finished: $(Get-Date -Format 'yyyy-MM-dd_HHmmss') (local time)", "backup: $backup", "log: $out")
+        }
     }
     Stop-Transcript | Out-Null
 }
