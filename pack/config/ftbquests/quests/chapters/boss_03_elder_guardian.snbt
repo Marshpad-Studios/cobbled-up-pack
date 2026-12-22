@@ -52,7 +52,7 @@
 			id: "361A911580082CA8"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "02D2DDFB0C0C7358"
 					permission_level: 2
@@ -67,7 +67,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work finding an Ocean Monument!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "22B1674F4B17BCF1"
 					permission_level: 2
@@ -109,7 +109,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "6A9A529CA5830DF9"
 					permission_level: 2
@@ -117,7 +117,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, defeating 1 more Elder Guardian!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "7B6704B5F75D8D32"
 					permission_level: 2
@@ -228,7 +228,7 @@
 			}
 			id: "58B261EC0CF89ED9"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "4E427A4B2061CB28"
 				permission_level: 2
@@ -251,7 +251,7 @@
 			}
 			id: "641687BCBE6E7D27"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "52CD8533BE423D87"
 				permission_level: 2
@@ -328,7 +328,7 @@
 			id: "5177252AD7EFC883"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 25"
 				id: "6E1AC9A3D060A04C"
 				permission_level: 2
@@ -354,7 +354,7 @@
 			id: "6FAA01F1EC447C0E"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 25"
 				id: "7D5A0437A1463BCA"
 				permission_level: 2
@@ -380,7 +380,7 @@
 			id: "41D55D7118D19124"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 25"
 				id: "4F6642AAED5C8BFE"
 				permission_level: 2

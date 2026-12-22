@@ -114,7 +114,7 @@
 			id: "467CA1A75166A10A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "2C19D5E5D95387AB"
 					permission_level: 2
@@ -166,7 +166,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "3091473375D48732"
 					permission_level: 2
@@ -174,7 +174,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Day Stalker and the Night Prowler!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"10 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"4 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "1F0975FA9336E22C"
 					permission_level: 2
@@ -201,7 +201,7 @@
 			}
 			id: "478DE0819C869536"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "00C23F47FF4EF903"
 				permission_level: 2
@@ -224,7 +224,7 @@
 			}
 			id: "132A141D2D38B65E"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "2621191D872B425D"
 				permission_level: 2
@@ -301,7 +301,7 @@
 			id: "06F559CB8181DC62"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 55"
 				id: "09AB615CBBC7855C"
 				permission_level: 2
@@ -327,7 +327,7 @@
 			id: "394726AA6EB43914"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 55"
 				id: "36430D0B6990DFCB"
 				permission_level: 2
@@ -353,7 +353,7 @@
 			id: "064AF35AFEB93EB3"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 55"
 				id: "58D1C544C1228B83"
 				permission_level: 2

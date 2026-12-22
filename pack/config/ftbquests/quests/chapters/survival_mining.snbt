@@ -29,7 +29,7 @@
 			id: "76DF64488CF41369"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.coal matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "2DDF9E2B689BE559"
 					permission_level: 2
@@ -65,7 +65,7 @@
 			id: "36953D4D25C9ACCF"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.coal matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "71EB07ECA0F573CA"
 					permission_level: 2
@@ -101,7 +101,7 @@
 			id: "56C3448F42DA0C6F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.coal matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "4DE0850E872DD590"
 					permission_level: 2
@@ -137,7 +137,7 @@
 			id: "3848742144732469"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.coal matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "00A94ADF7F2717D4"
 					permission_level: 2
@@ -173,7 +173,7 @@
 			id: "5216A0A2B6AA23CF"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.coal matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "70A7D480A6777E7C"
 					permission_level: 2
@@ -208,7 +208,7 @@
 			id: "3D93ABF2DF0F56C1"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.copper matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "0A67EA6105739884"
 					permission_level: 2
@@ -244,7 +244,7 @@
 			id: "3AE03550F47D9348"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.copper matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "2AA13D184CB940BE"
 					permission_level: 2
@@ -280,7 +280,7 @@
 			id: "751410D3E4DCCCF2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.copper matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "06884DDDCA6E029E"
 					permission_level: 2
@@ -316,7 +316,7 @@
 			id: "35D5D3EDDE56DF68"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.copper matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "4312887FC1737E0B"
 					permission_level: 2
@@ -352,7 +352,7 @@
 			id: "202D561B9A8DCE96"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.copper matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "6E0EE37E61EF44D2"
 					permission_level: 2
@@ -387,7 +387,7 @@
 			id: "297EBE751839F6FF"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.iron matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "78782E3DD87A43F5"
 					permission_level: 2
@@ -423,7 +423,7 @@
 			id: "61BC09CECD0B7383"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.iron matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "64E785D00AE3405C"
 					permission_level: 2
@@ -459,7 +459,7 @@
 			id: "1CDD00F9CBBCA03F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.iron matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "1413E98C05963976"
 					permission_level: 2
@@ -495,7 +495,7 @@
 			id: "202BADB0C75FAFE3"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.iron matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "43EC4151A22992DD"
 					permission_level: 2
@@ -531,7 +531,7 @@
 			id: "14C9AC9EC1FBC6C3"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.iron matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "7154A30951F90682"
 					permission_level: 2
@@ -566,7 +566,7 @@
 			id: "1678E048F8F10B54"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.gold matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "3CB253BEFC2EFF28"
 					permission_level: 2
@@ -602,7 +602,7 @@
 			id: "60CEF17362FBCCA6"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.gold matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "5B2472BAA3B67D90"
 					permission_level: 2
@@ -638,7 +638,7 @@
 			id: "50EF18FC7EAF2A61"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.gold matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "6905ED180FC2A899"
 					permission_level: 2
@@ -674,7 +674,7 @@
 			id: "3ECA924D9A8FBBE2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.gold matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "437B30D8FC6CD691"
 					permission_level: 2
@@ -710,7 +710,7 @@
 			id: "696B83E0F4D86625"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.gold matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "20C01CF2E2A1F437"
 					permission_level: 2
@@ -745,7 +745,7 @@
 			id: "34CDCB8257E608DC"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.redstone matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "229FAC023CB63B81"
 					permission_level: 2
@@ -781,7 +781,7 @@
 			id: "36F68F2B0F8C5293"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.redstone matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "2ABD09DEA02D21DF"
 					permission_level: 2
@@ -817,7 +817,7 @@
 			id: "5A26B5DFB9EE1C1D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.redstone matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "06093C13E6B09CD0"
 					permission_level: 2
@@ -853,7 +853,7 @@
 			id: "6FF838EDDCF56015"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.redstone matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "58CF55D202A29DD6"
 					permission_level: 2
@@ -889,7 +889,7 @@
 			id: "2BD29D1080420834"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.redstone matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "729C86A45E04ABAB"
 					permission_level: 2
@@ -924,7 +924,7 @@
 			id: "6FD86CEC903CB7A3"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.lapis matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "72464BF76F8A5B20"
 					permission_level: 2
@@ -960,7 +960,7 @@
 			id: "1641066F1269109C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.lapis matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "1F7F8D0E45350437"
 					permission_level: 2
@@ -996,7 +996,7 @@
 			id: "41BCF7A05F8754D5"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.lapis matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "60DEDAB110DF25D9"
 					permission_level: 2
@@ -1032,7 +1032,7 @@
 			id: "21094692E075113A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.lapis matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "657A14299A56CED7"
 					permission_level: 2
@@ -1068,7 +1068,7 @@
 			id: "54CDAB844F190395"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.lapis matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "3FB9B67326385240"
 					permission_level: 2
@@ -1103,7 +1103,7 @@
 			id: "2DF4A6930EC92257"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.diamond matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "3F3CD35BC807E277"
 					permission_level: 2
@@ -1139,7 +1139,7 @@
 			id: "4DD2DF3C04A84E05"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.diamond matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "52ABC131DECB289E"
 					permission_level: 2
@@ -1175,7 +1175,7 @@
 			id: "7AADA6BFE610884B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.diamond matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "489413E51E6662C6"
 					permission_level: 2
@@ -1211,7 +1211,7 @@
 			id: "5DAD3BE055797D8B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.diamond matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "2D43D056758F1EE9"
 					permission_level: 2
@@ -1247,7 +1247,7 @@
 			id: "720BB00F1C08F79E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.diamond matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "0C8F83AA83917F40"
 					permission_level: 2
@@ -1282,7 +1282,7 @@
 			id: "6D9C70C932FFB4CE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.emerald matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "2076A2D2D8EE0D32"
 					permission_level: 2
@@ -1318,7 +1318,7 @@
 			id: "48F042D0064CCAB6"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.emerald matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "08EF86D33D4F1BC9"
 					permission_level: 2
@@ -1354,7 +1354,7 @@
 			id: "392C00F894FFB0E0"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.emerald matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "321725B71FA5C7F3"
 					permission_level: 2
@@ -1390,7 +1390,7 @@
 			id: "54A87842ABBE8416"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.emerald matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "067BCA818068070B"
 					permission_level: 2
@@ -1426,7 +1426,7 @@
 			id: "71C3351120DB9C1C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.emerald matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "29F418934B7F8440"
 					permission_level: 2
@@ -1479,7 +1479,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills points add @s cobbledup:mining 2 cobbledup:quests"
 					id: "1BF042F8E0638814"
 					permission_level: 2
@@ -1531,7 +1531,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills points add @s cobbledup:mining 2 cobbledup:quests"
 					id: "490729CD9CB333B7"
 					permission_level: 2
@@ -1583,7 +1583,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills points add @s cobbledup:mining 2 cobbledup:quests"
 					id: "2C9332932EC50E2F"
 					permission_level: 2
@@ -1635,7 +1635,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills points add @s cobbledup:mining 2 cobbledup:quests"
 					id: "0CDA502998927476"
 					permission_level: 2
@@ -1687,7 +1687,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills points add @s cobbledup:mining 2 cobbledup:quests"
 					id: "15FF74ECCEC22CEC"
 					permission_level: 2
@@ -1720,7 +1720,7 @@
 			id: "141EA5BE8C746C49"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.quartz matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "192ECCFA9EFDD832"
 					permission_level: 2
@@ -1756,7 +1756,7 @@
 			id: "1CC1E7A9A55B0DFD"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.quartz matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "25BCA63A1A1B4E8F"
 					permission_level: 2
@@ -1792,7 +1792,7 @@
 			id: "4231A357E11A47B8"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.quartz matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "6A0E4E06A4584E0D"
 					permission_level: 2
@@ -1828,7 +1828,7 @@
 			id: "4B7FABD222F89750"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.quartz matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "16AC44311CE2E768"
 					permission_level: 2
@@ -1864,7 +1864,7 @@
 			id: "15C44275AABA7FA6"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.quartz matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "0E553A2EC0623BBB"
 					permission_level: 2
@@ -1899,7 +1899,7 @@
 			id: "2A843BA4FB3BAEBB"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.nether_gold matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "637889BC76C91648"
 					permission_level: 2
@@ -1935,7 +1935,7 @@
 			id: "2B1722A0B7855DCD"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.nether_gold matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "37F6BB3979A426A7"
 					permission_level: 2
@@ -1971,7 +1971,7 @@
 			id: "5909EEA1A24CE262"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.nether_gold matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "7A3488CEBB218BB4"
 					permission_level: 2
@@ -2007,7 +2007,7 @@
 			id: "170001B825B10EF7"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.nether_gold matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "7B4243666422314B"
 					permission_level: 2
@@ -2043,7 +2043,7 @@
 			id: "741AA5FDC3000FA0"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.nether_gold matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "429226F0586EA61D"
 					permission_level: 2
@@ -2078,7 +2078,7 @@
 			id: "1AF2FC7BEDC3D5B1"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.debris matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "4607ADA06E09041C"
 					permission_level: 2
@@ -2114,7 +2114,7 @@
 			id: "206F58E465DC96DE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.debris matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "2D23220762FA62AC"
 					permission_level: 2
@@ -2150,7 +2150,7 @@
 			id: "41AD62255AEF1814"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.debris matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "00880A1DF3C9D7DD"
 					permission_level: 2
@@ -2186,7 +2186,7 @@
 			id: "67636FB6CD198176"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.debris matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "4026BAE3A9FA8EC4"
 					permission_level: 2
@@ -2222,7 +2222,7 @@
 			id: "78AA23ED8829D0F2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.debris matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "48516C29D9AD0933"
 					permission_level: 2
@@ -2257,7 +2257,7 @@
 			id: "4C15667ED86F6A25"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.cincinnasite matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "38DA59D84CBE7040"
 					permission_level: 2
@@ -2293,7 +2293,7 @@
 			id: "44A91F016CA0F347"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.cincinnasite matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "675CA44177F1CD02"
 					permission_level: 2
@@ -2329,7 +2329,7 @@
 			id: "3B787DD90C417909"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.cincinnasite matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "3AB8230A6F5C6607"
 					permission_level: 2
@@ -2365,7 +2365,7 @@
 			id: "14ED5A974559FE72"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.cincinnasite matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "3420F6679ED26095"
 					permission_level: 2
@@ -2401,7 +2401,7 @@
 			id: "4819CDFB65BA4618"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.cincinnasite matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "3D24D06A89A2AF1A"
 					permission_level: 2
@@ -2436,7 +2436,7 @@
 			id: "305B4CFD270CD843"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.ruby matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "614ADA7D2FF22628"
 					permission_level: 2
@@ -2472,7 +2472,7 @@
 			id: "2018514659162927"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.ruby matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "052E9C7B262F5F6A"
 					permission_level: 2
@@ -2508,7 +2508,7 @@
 			id: "101D802B4082B73F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.ruby matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "79EA27B5EA219A80"
 					permission_level: 2
@@ -2544,7 +2544,7 @@
 			id: "2C590351B2FF36FB"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.ruby matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "68AA173EC8C85C5A"
 					permission_level: 2
@@ -2580,7 +2580,7 @@
 			id: "3F5F11D4DCF72C4C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.ruby matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "7D30BB80E798B604"
 					permission_level: 2
@@ -2615,7 +2615,7 @@
 			id: "2F75485341BFAF94"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.thallasium matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "2DBF09DF6779ED32"
 					permission_level: 2
@@ -2651,7 +2651,7 @@
 			id: "15AE64671534D830"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.thallasium matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "1874788E8D61021A"
 					permission_level: 2
@@ -2687,7 +2687,7 @@
 			id: "5EA237175CD0D112"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.thallasium matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "1ADCA4ED6B684A55"
 					permission_level: 2
@@ -2723,7 +2723,7 @@
 			id: "5EDA9E0AA869F048"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.thallasium matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "00B1BB6CC7EC1A79"
 					permission_level: 2
@@ -2759,7 +2759,7 @@
 			id: "2DA0E27035B05802"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.thallasium matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "3A04866DD5751ADB"
 					permission_level: 2
@@ -2794,7 +2794,7 @@
 			id: "429926EBDA07A82E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.amber matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "18F87D35D052414D"
 					permission_level: 2
@@ -2830,7 +2830,7 @@
 			id: "3B5DF5F6F4B5F0CD"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.amber matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "235AF0A322CD013B"
 					permission_level: 2
@@ -2866,7 +2866,7 @@
 			id: "4ED9E4736BD0B0A8"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.amber matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "72169FA107933B46"
 					permission_level: 2
@@ -2902,7 +2902,7 @@
 			id: "1F7D982314D3EB58"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.amber matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "1485D30B79361DC3"
 					permission_level: 2
@@ -2938,7 +2938,7 @@
 			id: "3A04D1F4F706D58F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.amber matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "307351161172AD46"
 					permission_level: 2
@@ -2973,7 +2973,7 @@
 			id: "459A75A4DED7DFF2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.ender matches 1.. run puffish_skills experience add @s cobbledup:mining 10"
 					id: "332289D48D34B6EB"
 					permission_level: 2
@@ -3009,7 +3009,7 @@
 			id: "169756675FE24692"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.ender matches 2.. run puffish_skills experience add @s cobbledup:mining 20"
 					id: "2879290C327780C5"
 					permission_level: 2
@@ -3045,7 +3045,7 @@
 			id: "5CD61903AE6AE18E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.ender matches 3.. run puffish_skills experience add @s cobbledup:mining 40"
 					id: "21EA606EE7F3FE2F"
 					permission_level: 2
@@ -3081,7 +3081,7 @@
 			id: "6E4F79BA595194DA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.ender matches 4.. run puffish_skills experience add @s cobbledup:mining 80"
 					id: "29FCE17C702F1602"
 					permission_level: 2
@@ -3117,7 +3117,7 @@
 			id: "75118D2A93039101"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "execute unless score @s cu.op.ender matches 5.. run puffish_skills experience add @s cobbledup:mining 150"
 					id: "27798DEA14EEFE6D"
 					permission_level: 2
@@ -3160,7 +3160,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills points add @s cobbledup:gathering 2 cobbledup:quests"
 					id: "6EEC8E642F40AD1F"
 					permission_level: 2
@@ -3168,7 +3168,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 10"
 					id: "3CC77A049DFFF653"
 					permission_level: 2
@@ -3212,7 +3212,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills points add @s cobbledup:gathering 2 cobbledup:quests"
 					id: "66E4754F1EA6BA7D"
 					permission_level: 2
@@ -3220,7 +3220,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 20"
 					id: "61E47F1969818D83"
 					permission_level: 2
@@ -3264,7 +3264,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills points add @s cobbledup:gathering 2 cobbledup:quests"
 					id: "2D13C5A4A51F6D04"
 					permission_level: 2
@@ -3272,7 +3272,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 40"
 					id: "6FD2876D29FD14E9"
 					permission_level: 2
@@ -3316,7 +3316,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills points add @s cobbledup:gathering 2 cobbledup:quests"
 					id: "6C389AFE7416C9A0"
 					permission_level: 2
@@ -3324,7 +3324,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 80"
 					id: "108695C4EF157764"
 					permission_level: 2
@@ -3368,7 +3368,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills points add @s cobbledup:gathering 2 cobbledup:quests"
 					id: "56A69356A7852ADD"
 					permission_level: 2
@@ -3376,7 +3376,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 150"
 					id: "1CC6D6D7D27C6B98"
 					permission_level: 2
@@ -3411,7 +3411,7 @@
 			id: "31D21BA89543454F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:mining 10"
 					id: "1AD978178B1ACB23"
 					permission_level: 2
@@ -3446,7 +3446,7 @@
 			id: "2610BFFEF8E5D425"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:mining 15"
 					id: "6DF0B3C045D8BEA4"
 					permission_level: 2
@@ -3481,7 +3481,7 @@
 			id: "54C8607BC3540EBA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:mining 35"
 					id: "57550BBB432441F4"
 					permission_level: 2
@@ -3516,7 +3516,7 @@
 			id: "116C6658B96D4824"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:mining 70"
 					id: "20637E6476CE25CD"
 					permission_level: 2
@@ -3551,7 +3551,7 @@
 			id: "53056AF2A4CCA561"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:mining 170"
 					id: "02AB0AA075236C8E"
 					permission_level: 2
@@ -3584,7 +3584,7 @@
 			id: "50E61401408B01DE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 15"
 					id: "2CD149C4359A9F01"
 					permission_level: 2
@@ -3636,7 +3636,7 @@
 			id: "2008184D2DF30FE6"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 40"
 					id: "17C45AB132A1D2B8"
 					permission_level: 2
@@ -3688,7 +3688,7 @@
 			id: "5204A299F7197A25"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 80"
 					id: "7B78C8F04E920652"
 					permission_level: 2
@@ -3749,7 +3749,7 @@
 			id: "7AA7280E0FE6FB1D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "1416211D877983E5"
 					permission_level: 2
@@ -3776,6 +3776,7 @@
 			y: 5.2d
 		}
 		{
+			dependencies: ["7AA7280E0FE6FB1D"]
 			disable_toast: true
 			hide_dependency_lines: true
 			hide_until_deps_complete: false
@@ -3811,7 +3812,7 @@
 			id: "0ECB3F4F58B70B87"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "42C6EB7482FC30E4"
 					permission_level: 2
@@ -3838,6 +3839,7 @@
 			y: 10.0d
 		}
 		{
+			dependencies: ["0ECB3F4F58B70B87"]
 			disable_toast: true
 			hide_dependency_lines: true
 			hide_until_deps_complete: false
@@ -3871,7 +3873,7 @@
 			id: "2014498DFA85D91D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "6E21193ECA1E2FC4"
 					permission_level: 2
@@ -3898,7 +3900,7 @@
 			y: 13.5d
 		}
 		{
-			dependencies: ["4393618A45830958"]
+			dependencies: ["2014498DFA85D91D"]
 			disable_toast: true
 			hide_dependency_lines: true
 			hide_until_deps_complete: false
@@ -3937,7 +3939,7 @@
 			id: "4D8845FBE02D5620"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "5038C147F2424177"
 					permission_level: 2
@@ -3964,6 +3966,7 @@
 			y: 15.7d
 		}
 		{
+			dependencies: ["4D8845FBE02D5620"]
 			disable_toast: true
 			hide_dependency_lines: true
 			hide_until_deps_complete: false
@@ -3993,7 +3996,7 @@
 			id: "2EEA38A9E59F01CD"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "0A92295BFEBA393D"
 					permission_level: 2
@@ -4020,7 +4023,7 @@
 			y: 19.2d
 		}
 		{
-			dependencies: ["72B8CBA0F6D1C976"]
+			dependencies: ["2EEA38A9E59F01CD"]
 			disable_toast: true
 			hide_dependency_lines: true
 			hide_until_deps_complete: false
@@ -4041,10 +4044,12 @@
 		}
 		{
 			dependencies: [
-				"7B29D31FE45F37C3"
-				"302295C2D32C060D"
-				"484D4D6DB1FBEE15"
 				"240EB9A66E190D65"
+				"271CDDEEB4C11AA5"
+				"635FE10F9F14DE71"
+				"3E7F98E7799A743A"
+				"3D22B812F5F082AE"
+				"526950C63F3420A8"
 			]
 			disable_toast: true
 			hide_dependency_lines: true
@@ -4055,7 +4060,7 @@
 			id: "54D0B76C042F8489"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 50"
 					id: "4C1B94640741F196"
 					permission_level: 2
@@ -4082,7 +4087,7 @@
 			y: 23.900000000000002d
 		}
 		{
-			dependencies: ["4AF5E88C26CB4863"]
+			dependencies: ["54D0B76C042F8489"]
 			disable_toast: true
 			hide_dependency_lines: true
 			hide_until_deps_complete: false
@@ -4111,7 +4116,7 @@
 			id: "7CDD89A140D6B0AF"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 25"
 					id: "2ED3F13B21158613"
 					permission_level: 2
@@ -4119,7 +4124,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:mining 10"
 					id: "16CDFD9CAFFD9CBB"
 					permission_level: 2
@@ -4149,7 +4154,7 @@
 			id: "24681A44CEBF9F1B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 40"
 					id: "12E0331A1DF08414"
 					permission_level: 2
@@ -4157,7 +4162,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:mining 10"
 					id: "275BF6AA17EC5EBC"
 					permission_level: 2

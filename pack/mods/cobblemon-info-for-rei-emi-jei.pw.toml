@@ -1,4 +1,4 @@
-# verify 1.0.44
+# verify 1.0.46
 name = "Cobblemon Info for REI / EMI / JEI"
 filename = "cobbledex-rei-emi-jei-fabric-2.32.0.jar"
 side = "both"

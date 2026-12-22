@@ -171,6 +171,7 @@
 	chapter_group.34F1A10F2C89206A.title: "&6Survival"
 	chapter_group.4EC6052336A88AD1.title: "&4Bosses"
 	chapter_group.5E84E813EF5D372C.title: "&cPokémon"
+	chapter_group.5A1D0C7E93B246F8.title: "&aAnimals"
 	chapter_group.6EA3B5B682FC2457.title: "&aExploration"
 	chapter_group.72F013933B382533.title: "&6Story"
 	file.0000000000000001.title: "&6Cobbled Up"
@@ -242,11 +243,11 @@
 	quest.00E507CB6EDBB9C6.quest_subtitle: "Defeat the Returning Knight"
 	quest.00E507CB6EDBB9C6.title: "&bThe Returning Knight"
 	quest.00E63EC41B4A3A29.quest_desc: [
-		"Feed a tiger meat."
+		"Drop meat for a tiger."
 		""
 		"&7Where: &fBamboo jungles and cherry groves."
-		"&7Why: &fA tiger's blessing makes you hard to see."
-		"&7How: &fFeed a tiger meat. Be careful: tigers attack."
+		"&7Why: &fWith a tiger's blessing, tigers leave you alone and help you when you are attacked."
+		"&7How: &fPress [key:key.drop] to drop meat near a tiger and stay back while it eats. Porkchops work best (4 in 10 each), then chicken (3 in 10). Be careful: tigers attack."
 	]
 	quest.00E63EC41B4A3A29.title: "Get a Tiger's blessing"
 	quest.0100BCBEF738687B.quest_desc: [
@@ -279,7 +280,7 @@
 		""
 		"It waits at the end of &dThe Throne of Chaos&r, behind the Boss Gate in Ronan's lair. Clear &dThe Soul Citadel&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Throne of Chaos, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fA king whose throne is everywhere at once. Beating him lets Ronan set your contract for The Moonlit Cathedral."
@@ -539,7 +540,7 @@
 		""
 		"&7Where: &fWarm oceans and mangroves."
 		"&7Why: &fA tamed mantis shrimp punches hard and guards you underwater."
-		"&7How: &fFeed it lots of tropical fish until hearts appear."
+		"&7How: &fFeed it tropical fish until hearts appear. It takes 11 to 31."
 	]
 	quest.0BBFE18C02669EE2.title: "Tame a Mantis Shrimp"
 	quest.0C8DF14C3A3F5C96.quest_desc: [
@@ -692,9 +693,9 @@
 	quest.102BD0A2BDF12BD5.quest_desc: [
 		"Find a &6Chilan Berry&r. Berries grow wild, and you can plant them to grow your own."
 		""
-		"&7Where: &fWild groves grow in forest and plains and plains and savanna biomes."
+		"&7Where: &fWild groves grow in forest, plains and savanna biomes."
 		"&7Why: &fHeld, it halves one Normal-type hit. As Poké Bait or in a Poké Snack: 10× the chance of Normal-type Pokémon."
-		"&7How: &fUse [key:key.use] on a ripe tree to pick it. Plant it on grass or dirt to grow your own; trees in forest and plains and plains and savanna biomes give extra berries."
+		"&7How: &fUse [key:key.use] on a ripe tree to pick it. Plant it on grass or dirt to grow your own; trees in forest, plains and savanna biomes give extra berries."
 	]
 	quest.102BD0A2BDF12BD5.title: "Chilan Berry"
 	quest.102BE6CB849D994A.quest_desc: ["Helper quest."]
@@ -736,7 +737,7 @@
 	quest.104567B6CD872AC6.quest_subtitle: "Prepare a custom Poké Bait in a Campfire Pot and use it to reel in a Pokémon"
 	quest.104567B6CD872AC6.title: "That's Bait"
 	quest.105CD87255189979.quest_desc: [
-		"Find a &6Wiki Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Wiki Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Chesto Berry next to a Persim Berry and one of them can grow a Wiki Berry."
 		"&7Why: &fHeld, it heals a third of max HP at a quarter HP, but confuses a Pokémon whose nature lowers Sp. Atk. As Poké Bait or in a Poké Snack: 50% chance the Pokémon has a nature that raises Sp. Atk."
@@ -880,14 +881,11 @@
 	quest.110C7026E34F0BE4.quest_subtitle: "150 Silverfish in total"
 	quest.110C7026E34F0BE4.title: "Silverfish III"
 	quest.111A6203A83EDE97.quest_desc: [
-		"Finish every line in this chapter, then see Brann."
-		""
-		"&7Prize: &fHunter's Edge."
+		"Get any Fire-type Pokémon to level 50."
 	]
-	quest.111A6203A83EDE97.quest_subtitle: "Finish every line here. Prize: Hunter's Edge."
-	quest.111A6203A83EDE97.title: "&6Hunter's Edge"
+	quest.111A6203A83EDE97.title: "Raise a Fire-type to 50"
 	quest.112342EA3B755675.quest_desc: [
-		"Find a &6Eggant Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find an &6Eggant Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Leppa Berry next to any of these and one of them can grow an Eggant Berry: Aguav Berry, Figy Berry, Iapapa Berry, Mago Berry and Wiki Berry."
 		"&7Why: &fHeld, it cures infatuation. As Poké Bait or in a Poké Snack: 10× the chance of Ditto egg group Pokémon."
@@ -949,7 +947,7 @@
 	quest.11959E1072ACF0A4.quest_subtitle: "Obtain a Fossil Pokémon from a Resurrection Machine"
 	quest.11959E1072ACF0A4.title: "Life Finds a Way"
 	quest.11CA1C763AA46FB6.quest_desc: [
-		"Find a &6Ganlon Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Ganlon Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Qualot Berry next to a Watmel Berry and one of them can grow a Ganlon Berry."
 		"&7Why: &fHeld, it raises Defense when a Pokémon drops to a quarter HP. As Poké Bait or in a Poké Snack: +5 Defense IV."
@@ -1004,7 +1002,7 @@
 	quest.12389BB18C6B9ADF.quest_desc: [
 		"Evolve any Rock-type Pokémon."
 	]
-	quest.12389BB18C6B9ADF.title: "Evolve A Rock-type"
+	quest.12389BB18C6B9ADF.title: "Evolve a Rock-type"
 	quest.1244609C8F4A6070.quest_desc: [
 		"Catch 3 Ice-type Pokémon. Any species counts."
 	]
@@ -1063,7 +1061,7 @@
 		""
 		"It waits at the end of &dThe Gravebound Catacombs&r, behind the Boss Gate in Ronan's lair. Clear &dThe Bone Shrine&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Gravebound Catacombs, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fThe warden chained under the shrine with the dead of Vael."
@@ -1138,7 +1136,7 @@
 		""
 		"&7Where: &fThe kitchen: every region's dishes, cooked anywhere you have the right station."
 		"&7Why: &fYou fed people and Pokémon from every region. This is the last cooking quest."
-		"&7How: &fCook every regional dish the kitchen quests ask for, for people and for Pokémon. When they're all done, click the big checkmark at the bottom right."
+		"&7How: &fCook every regional dish the kitchen quests ask for, for people and for Pokémon. When they're all done, press Done at the bottom of the page."
 	]
 	quest.12F5E822A87AEC0A.title: "Master Chef"
 	quest.131DFE2C4A155BDC.quest_desc: [
@@ -1169,7 +1167,7 @@
 	quest.13256E45DFA1727A.quest_desc: [
 		"Evolve any Grass-type Pokémon."
 	]
-	quest.13256E45DFA1727A.title: "Evolve A Grass-type"
+	quest.13256E45DFA1727A.title: "Evolve a Grass-type"
 	quest.1325BB4096E905E3.quest_desc: [
 		"Spot an Elephant in the wild."
 		""
@@ -1219,11 +1217,6 @@
 	]
 	quest.134B81E6B6E79DB9.quest_subtitle: "Ronan's contract"
 	quest.134B81E6B6E79DB9.title: "Report to Ronan"
-	quest.134CE46C3159C92F.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.134CE46C3159C92F.quest_subtitle: "Claim Hunter's Edge."
-	quest.134CE46C3159C92F.title: "Talk to Brann"
 	quest.136B8276888DFAA9.quest_desc: [
 		"&o\"Where life is found, its destroyer follows.\"&r"
 		""
@@ -1319,7 +1312,7 @@
 		""
 		"It waits at the end of &dThe Forgotten Observatory&r, behind the Boss Gate in Ronan's lair. Clear &dThe Gravebound Catacombs&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Forgotten Observatory, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fSomething in Vael's observatory still reads the stars."
@@ -1607,7 +1600,7 @@
 	quest.15C0EED66014F3FE.quest_subtitle: "Finish every step, then see Wren."
 	quest.15C0EED66014F3FE.title: "&eFar Islands"
 	quest.15C3F45D01A5B394.quest_desc: [
-		"Find a &6Pomeg Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Pomeg Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Haban Berry next to a Sitrus Berry and one of them can grow a Pomeg Berry."
 		"&7Why: &fFed to a Pokémon, it lowers its HP EVs by 10 and raises its friendship, so you can retrain it. As Poké Bait or in a Poké Snack: draws Pokémon that give HP EVs."
@@ -1688,7 +1681,7 @@
 		""
 		"It waits at the end of &dThe Overgrown Hollow&r, behind the Boss Gate in Ronan's lair. Reach Warfare level 20 to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Overgrown Hollow, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fIt's the first boss behind the Boss Gate. Its Void Thorn goes into the Charged Ender Pearl, and beating it lets Ronan set your contract for The Gatekeeper's Hall."
@@ -1772,7 +1765,7 @@
 	quest.164307415A0686A8.quest_desc: [
 		"Evolve any Steel-type Pokémon."
 	]
-	quest.164307415A0686A8.title: "Evolve A Steel-type"
+	quest.164307415A0686A8.title: "Evolve a Steel-type"
 	quest.164BBBA94EF65748.quest_desc: [
 		"You picked &eHoenn&r with &eCoach Dale&r at the Founder's Arena. This ticks by itself."
 		""
@@ -2064,7 +2057,7 @@
 		"&7How: &fSpot each animal in this row: look at it from 24 blocks or closer, or up to 64 through a spyglass. Each animal's quest says where it lives."
 		"&7Reward: &f1000 CobbleDollars from Juniper"
 		""
-		"When the row is done, click the big checkmark at the bottom right."
+		"When the row is done, press Done at the bottom of the page."
 	]
 	quest.183E597C907199B2.quest_subtitle: "7 animals"
 	quest.183E597C907199B2.title: "Mountains and Snow"
@@ -2246,11 +2239,11 @@
 	]
 	quest.1945FAE60831E07E.title: "Catch a Steel-type"
 	quest.1948836117D8FD1B.quest_desc: [
-		"You are a Champion! Pick your next league with &eCoach Dale&r. Click the big checkmark at the bottom right to see your leagues so far."
+		"You are a Champion! Pick your next league with &eCoach Dale&r. Press Done at the bottom of the page to see your leagues so far."
 		""
 		"&7Where: &fCoach Dale at the Founder's Arena in Keystone City."
 		"&7Why: &fYour league decides which eight gyms your Trainer Card points to. Each league ends with its Elite Four and Champion, and every Champion title opens that region's legends."
-		"&7How: &fTalk to Coach Dale and pick a region, then click the big checkmark at the bottom right. Hold your Trainer Card and the arrow at the top of the screen points to your next gym."
+		"&7How: &fTalk to Coach Dale and pick a region, then press Done at the bottom of the page. Hold your Trainer Card and the arrow at the top of the screen points to your next gym."
 	]
 	quest.1948836117D8FD1B.title: "Pick Your Third Region"
 	quest.1948E259DDD03582.quest_desc: [
@@ -2357,7 +2350,7 @@
 		"&7Why: &fPillagers guard the tower. Killing their captain can start a village raid, so be ready."
 		"&7How: &fExplore, or search for it by name with the Explorer's Compass from Pell (2 badges, 40 Keystones)."
 	]
-	quest.1A19626AF0AF64B1.quest_subtitle: "Aproach an Pillager Outpost"
+	quest.1A19626AF0AF64B1.quest_subtitle: "Approach a Pillager Outpost"
 	quest.1A19626AF0AF64B1.title: "Pillager Outpost"
 	quest.1A247A8D9716DA67.quest_desc: [
 		"Evolve an Eevee into &eLeafeon&r."
@@ -2497,11 +2490,6 @@
 	]
 	quest.1AE1AFC3453ED003.quest_subtitle: "Follow the brewing tree and create a Full Restore with a Lum Berry and Max Potion"
 	quest.1AE1AFC3453ED003.title: "Champion's Choice"
-	quest.1AE6606737BA3632.quest_desc: [
-		"Hazel runs the Request Board in Dawnleaf Town."
-	]
-	quest.1AE6606737BA3632.quest_subtitle: "Water and Odd Crops: pick your reward."
-	quest.1AE6606737BA3632.title: "Talk to Hazel"
 	quest.1AF2FC7BEDC3D5B1.quest_desc: [
 		"Mine 8 Ancient Debris."
 		""
@@ -2631,7 +2619,7 @@
 		"&7Why: &fA village built on stilts over the water, with its own trades and loot."
 		"&7How: &fExplore, or search for it by name with the Explorer's Compass from Pell (2 badges, 40 Keystones)."
 	]
-	quest.1C05A9A023E947EE.quest_subtitle: "Visit an Swamp Village"
+	quest.1C05A9A023E947EE.quest_subtitle: "Visit a Swamp Village"
 	quest.1C05A9A023E947EE.title: "Swamp Village"
 	quest.1C09473D390D1074.quest_desc: [
 		"A fort in the snow, held by Strays."
@@ -2686,7 +2674,7 @@
 	quest.1C6A78CE29F0C251.quest_desc: [
 		"Reach tier IV on Zombies, Skeletons, Creepers, Spiders, Endermen, Witches, Drowned and Slimes."
 		""
-		"Reward: unlocks the gold &6Combat Mastery IV&r feat in your Warfare (Combat) tree (&e[key:key.puffish_skills.open]&r): +1 armor toughness, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Combat Mastery IV&r feat in your Warfare (Combat) tree (&e[key:key.puffish_skills.open]&r): +2 armor toughness, plus &e2 skill points&r."
 		""
 		"&7Where: &fEverywhere you fight: these tiers count the main overworld monsters."
 		"&7Why: &fRonan Kross wants hunters who can handle anything the night throws at them."
@@ -2777,11 +2765,6 @@
 	]
 	quest.1CDD00F9CBBCA03F.quest_subtitle: "Mine 1,024 Iron Ore"
 	quest.1CDD00F9CBBCA03F.title: "Iron III"
-	quest.1CE6C76BB52E47DF.quest_desc: [
-		"Hazel runs the Request Board in Dawnleaf Town."
-	]
-	quest.1CE6C76BB52E47DF.quest_subtitle: "Grains and Bread: pick your reward."
-	quest.1CE6C76BB52E47DF.title: "Talk to Hazel"
 	quest.1CF438ABAE7F64FC.quest_desc: [
 		"Ronan wants a word before he opens &dThe Obsidian Vault&r for you. He'll tell you what to prove first."
 		""
@@ -2813,7 +2796,7 @@
 		"&7Why: &fA Piglin outstation with a vault to break into."
 		"&7How: &fExplore, or search for it by name with the Explorer's Compass from Pell (2 badges, 40 Keystones)."
 	]
-	quest.1D073DF807457E6D.quest_subtitle: "Break into an Piglin Outstation"
+	quest.1D073DF807457E6D.quest_subtitle: "Break into a Piglin Outstation"
 	quest.1D073DF807457E6D.title: "Piglin Outstation"
 	quest.1D184AED2E168850.quest_desc: [
 		"Defeat &bthe Gravebound Warden&r. Its chains pull you close. Keep out of their reach."
@@ -2824,11 +2807,6 @@
 	]
 	quest.1D184AED2E168850.quest_subtitle: "Defeat the Gravebound Warden"
 	quest.1D184AED2E168850.title: "&bThe Gravebound Warden"
-	quest.1D1DA84856E050A4.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.1D1DA84856E050A4.quest_subtitle: "Undead Hunt: pick your reward."
-	quest.1D1DA84856E050A4.title: "Talk to Brann"
 	quest.1D21F6043E7C6491.quest_desc: [
 		"Catch any &eFlying&r-type Pokémon."
 		""
@@ -2838,7 +2816,7 @@
 	]
 	quest.1D21F6043E7C6491.title: "Catch a Flying-type"
 	quest.1D2D1E6B96BB320D.quest_desc: [
-		"Find a &6Occa Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find an &6Occa Berry&r. Berries grow wild, and you can plant them to grow your own."
 		""
 		"&7Where: &fWild groves grow in jungle, sandy, hot spring and volcanic biomes."
 		"&7Why: &fHeld, it halves one super-effective Fire hit. As Poké Bait or in a Poké Snack: 10× the chance of Fire-type Pokémon."
@@ -2922,7 +2900,7 @@
 	quest.1DA2D34861557243.quest_desc: [
 		"Reach tier II on Zombies, Skeletons, Creepers, Spiders, Endermen, Witches, Drowned and Slimes."
 		""
-		"Reward: unlocks the gold &6Combat Mastery II&r feat in your Warfare (Combat) tree (&e[key:key.puffish_skills.open]&r): +0.5 armor, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Combat Mastery II&r feat in your Warfare (Combat) tree (&e[key:key.puffish_skills.open]&r): +2% armor (on top of what you wear), plus &e2 skill points&r."
 		""
 		"&7Where: &fEverywhere you fight: these tiers count the main overworld monsters."
 		"&7Why: &fRonan Kross wants hunters who can handle anything the night throws at them."
@@ -3105,7 +3083,7 @@
 	]
 	quest.1F0967F102F9568A.title: "Jungle Temple"
 	quest.1F1DA60F6251937F.quest_desc: [
-		"Find a &6Leppa Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Leppa Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant an Oran Berry next to any of these and one of them can grow a Leppa Berry: Bluk Berry, Nanab Berry, Pinap Berry, Razz Berry and Wepear Berry."
 		"&7Why: &fHeld, it gives back 10 PP when a move runs out. As Poké Bait or in a Poké Snack: +5 levels."
@@ -3152,9 +3130,9 @@
 	]
 	quest.1F4E8319DB691AB5.title: "Wanted: The Freeze"
 	quest.1F5E1A2130548687.quest_desc: [
-		"Give a Mint to a Pokémon."
+		"Get any Ice-type Pokémon to level 50."
 	]
-	quest.1F5E1A2130548687.title: "Feed a Mint"
+	quest.1F5E1A2130548687.title: "Raise an Ice-type to 50"
 	quest.1F638ABBD05DC3BA.quest_desc: [
 		"People talk about the Void Blossom near here. Reach the place and you find a page about it."
 		""
@@ -3217,7 +3195,7 @@
 	quest.1F916AF909DD734E.quest_subtitle: "Finish every step, then see Wren."
 	quest.1F916AF909DD734E.title: "&eGreen and Strange"
 	quest.1FA8B3692F5375B0.quest_desc: [
-		"Find a &6Rabuta Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Rabuta Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant an Aguav Berry next to a Wepear Berry and one of them can grow a Rabuta Berry."
 		"&7Why: &fIt does nothing when held in battle; it is a cooking and bait berry. As Poké Bait or in a Poké Snack: 75% chance the Pokémon has a nature that raises Sp. Def."
@@ -3246,9 +3224,9 @@
 	quest.1FC5EDED2F577638.quest_subtitle: "400 Hoglins in total"
 	quest.1FC5EDED2F577638.title: "Hoglin IV"
 	quest.1FCC67895DA62607.quest_desc: [
-		"Place a Campfire Pot on a campfire."
+		"&7Where: &fAny snowy or frozen biome."
 	]
-	quest.1FCC67895DA62607.title: "Set Up a Campfire Pot"
+	quest.1FCC67895DA62607.title: "Ice: Catch one in the snow"
 	quest.1FCE23B4684AEE4A.quest_desc: [
 		"Spot all 13 animals of Beaches and Oceans."
 		""
@@ -3257,7 +3235,7 @@
 		"&7How: &fSpot each animal in this row: look at it from 24 blocks or closer, or up to 64 through a spyglass. Each animal's quest says where it lives."
 		"&7Reward: &f1000 CobbleDollars from Juniper"
 		""
-		"When the row is done, click the big checkmark at the bottom right."
+		"When the row is done, press Done at the bottom of the page."
 	]
 	quest.1FCE23B4684AEE4A.quest_subtitle: "13 animals"
 	quest.1FCE23B4684AEE4A.title: "Beaches and Oceans"
@@ -3286,12 +3264,12 @@
 	quest.1FDB4A5D97B93030.quest_subtitle: "Master all five battle gimmicks. Prize: the Power Player Band."
 	quest.1FDB4A5D97B93030.title: "&6Power Player"
 	quest.1FE3E6AE29848C5A.quest_desc: [
-		"Pokémon berries, from the first one to the strange ones."
+		"Prove you know Ice-types inside out."
 		""
-		"&7Reward: &fTalk to Hazel and pick one of three rewards."
+		"&7Reward: &fTalk to Professor Oak and pick one of three rewards."
 	]
-	quest.1FE3E6AE29848C5A.quest_subtitle: "Finish every step, then see Hazel."
-	quest.1FE3E6AE29848C5A.title: "&eBerry Grower"
+	quest.1FE3E6AE29848C5A.quest_subtitle: "Finish every step, then see Professor Oak."
+	quest.1FE3E6AE29848C5A.title: "&eIce Specialist"
 	quest.1FEC4E66F64E1C60.quest_desc: [
 		"Bug-type Pokémon on your team gain 5 levels in total (battles, candies, anything)."
 		""
@@ -3379,10 +3357,12 @@
 	quest.202BADB0C75FAFE3.quest_subtitle: "Mine 1,536 Iron Ore"
 	quest.202BADB0C75FAFE3.title: "Iron IV"
 	quest.202CBB1F71E39431.quest_desc: [
-		"Have 64 Carrots. It is not taken."
+		"Prove you know Grass-types inside out."
+		""
+		"&7Reward: &fTalk to Professor Oak and pick one of three rewards."
 	]
 	quest.202CBB1F71E39431.quest_subtitle: "Finish every step, then see Professor Oak."
-	quest.202CBB1F71E39431.title: "A Big Harvest: 64 Carrots"
+	quest.202CBB1F71E39431.title: "&eGrass Specialist"
 	quest.202D561B9A8DCE96.quest_desc: [
 		"Mine 5,120 Copper Ore."
 		""
@@ -3564,7 +3544,7 @@
 	]
 	quest.212C42A23798EA76.title: "Catch a Dark-type"
 	quest.214C32BE50F36751.quest_desc: [
-		"Find a &6Jaboca Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Jaboca Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Charti Berry next to a Durin Berry and one of them can grow a Jaboca Berry."
 		"&7Why: &fHeld, a physical attacker takes an eighth of its own max HP in damage. As Poké Bait or in a Poké Snack: bigger Pokémon (+50% size)."
@@ -3602,7 +3582,7 @@
 		""
 		"&7Where: &fEverywhere: each type lives in its own kind of place."
 		"&7Why: &fKnowing every type makes it easy to answer any gym. This ticks once all 18 type quests are done."
-		"&7How: &fFinish the 18 \"Catch a ...-type\" quests around this one, then click the big checkmark at the bottom right."
+		"&7How: &fFinish the 18 \"Catch a ...-type\" quests around this one, then press Done at the bottom of the page."
 	]
 	quest.219805D64E4C3A5E.quest_subtitle: "All 18 types"
 	quest.219805D64E4C3A5E.title: "&eType Master"
@@ -3616,7 +3596,7 @@
 	quest.21B26FB4CFA8CCFD.quest_desc: [
 		"Evolve any Ghost-type Pokémon."
 	]
-	quest.21B26FB4CFA8CCFD.title: "Evolve A Ghost-type"
+	quest.21B26FB4CFA8CCFD.title: "Evolve a Ghost-type"
 	quest.21CBE229697127AB.quest_desc: [
 		"Wren is at the Request Board in Dawnleaf Town."
 		""
@@ -3676,7 +3656,7 @@
 	quest.2224B9170257A255.quest_desc: [
 		"Evolve any Poison-type Pokémon."
 	]
-	quest.2224B9170257A255.title: "Evolve A Poison-type"
+	quest.2224B9170257A255.title: "Evolve a Poison-type"
 	quest.2225BCFAC0528318.quest_desc: [
 		"Finish every research line in this chapter, then see Professor Oak."
 		""
@@ -3711,19 +3691,12 @@
 	]
 	quest.22774C89787F42B0.quest_subtitle: "250 Creepers in total"
 	quest.22774C89787F42B0.title: "Creeper II"
-	quest.2280ED684793D157.quest_desc: [
-		"Plant it, grow it, bake it."
-		""
-		"&7Reward: &fTalk to Hazel and pick one of three rewards."
-	]
-	quest.2280ED684793D157.quest_subtitle: "Finish every step, then see Hazel."
-	quest.2280ED684793D157.title: "&eGrains and Bread"
 	quest.22818E62F1D67245.quest_desc: [
 		"The bones of a fallen kingdom rest in a shrine. Their keeper never stopped keeping them."
 		""
 		"It waits at the end of &dThe Bone Shrine&r, behind the Boss Gate in Ronan's lair. Clear &dThe Abyssal Rift&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Bone Shrine, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fThe keeper of a fallen kingdom's bones. It starts the last four fights of the chain, the story of Vael."
@@ -3755,11 +3728,11 @@
 	]
 	quest.22853983D4D55DC2.title: "12 Eyes of Ender"
 	quest.22872A26A3B01746.quest_desc: [
-		"You are a Champion! Pick your next league with &eCoach Dale&r. Click the big checkmark at the bottom right to see your leagues so far."
+		"You are a Champion! Pick your next league with &eCoach Dale&r. Press Done at the bottom of the page to see your leagues so far."
 		""
 		"&7Where: &fCoach Dale at the Founder's Arena in Keystone City."
 		"&7Why: &fYour league decides which eight gyms your Trainer Card points to. Each league ends with its Elite Four and Champion, and every Champion title opens that region's legends."
-		"&7How: &fTalk to Coach Dale and pick a region, then click the big checkmark at the bottom right. Hold your Trainer Card and the arrow at the top of the screen points to your next gym."
+		"&7How: &fTalk to Coach Dale and pick a region, then press Done at the bottom of the page. Hold your Trainer Card and the arrow at the top of the screen points to your next gym."
 	]
 	quest.22872A26A3B01746.title: "Pick Your Second Region"
 	quest.22917F2FFDE68867.quest_desc: [
@@ -3970,7 +3943,7 @@
 	quest.240EB9A66E190D65.quest_desc: [
 		"Reach tier V on every main overworld ore (coal, copper, iron, gold, redstone, lapis and diamond)."
 		""
-		"Reward: unlocks the gold &6Mining Mastery V&r feat in your Delving (Mining) tree (&e[key:key.puffish_skills.open]&r): +0.1 Fortune, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Mining Mastery V&r feat in your Delving (Mining) tree (&e[key:key.puffish_skills.open]&r): 10% chance of an extra Fortune level, plus &e2 skill points&r."
 		""
 		"&7Where: &fUnderground, at every height of the overworld."
 		"&7Why: &fA miner who knows every ore never runs short of anything."
@@ -4014,7 +3987,7 @@
 	quest.241E4197134920B9.quest_subtitle: "Explore the depths for a temple"
 	quest.241E4197134920B9.title: "Ancient Temple"
 	quest.242CAD0574639D22.quest_desc: [
-		"Find a &6Hondew Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Hondew Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Rabuta Berry next to a Shuca Berry and one of them can grow a Hondew Berry."
 		"&7Why: &fFed to a Pokémon, it lowers its Sp. Atk EVs by 10 and raises its friendship, so you can retrain it. As Poké Bait or in a Poké Snack: draws Pokémon that give Sp. Atk EVs."
@@ -4038,7 +4011,7 @@
 	quest.245E1ED30FA46FC1.quest_subtitle: "Then the Boss Gate opens The Rime Cavern"
 	quest.245E1ED30FA46FC1.title: "Tell Ronan you're ready"
 	quest.2465384B43FA85AE.quest_desc: [
-		"Find a &6Salac Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Salac Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Spelon Berry next to a Tamato Berry and one of them can grow a Salac Berry."
 		"&7Why: &fHeld, it raises Speed when a Pokémon drops to a quarter HP. As Poké Bait or in a Poké Snack: +5 Speed IV."
@@ -4280,13 +4253,6 @@
 	]
 	quest.2599CD19B1EB602F.quest_subtitle: "2,500 Cave Spiders in total"
 	quest.2599CD19B1EB602F.title: "Cave Spider V"
-	quest.259F05A5045C2ED8.quest_desc: [
-		"Pillagers, vindicators, evokers and their beasts."
-		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
-	]
-	quest.259F05A5045C2ED8.quest_subtitle: "Finish every step, then see Brann."
-	quest.259F05A5045C2ED8.title: "&eThe Illager Problem"
 	quest.25ACA673EB5189BD.quest_desc: [
 		"Mix dirt, straw, rotten flesh, bone meal and tree bark into &eOrganic Compost&r. Left alone near light, it slowly turns into Rich Soil."
 		""
@@ -4366,9 +4332,9 @@
 	]
 	quest.266BF16A810D29D3.title: "Megalake"
 	quest.26799BD0703B9E07.quest_desc: [
-		"Grow a berry that mutated from two different berries planted side by side."
+		"Evolve any Ice-type Pokémon."
 	]
-	quest.26799BD0703B9E07.title: "Grow a Mutated Berry"
+	quest.26799BD0703B9E07.title: "Evolve an Ice-type"
 	quest.268F4A51621D2563.quest_desc: [
 		"Destroy the End Crystals on top of the pillars, then defeat the &5Ender Dragon&r."
 		""
@@ -4443,7 +4409,7 @@
 	]
 	quest.2713C2DDF844090A.title: "Nether Wart"
 	quest.27192A745E1B9465.quest_desc: [
-		"Find a &6Iapapa Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find an &6Iapapa Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant an Aspear Berry next to a Persim Berry and one of them can grow an Iapapa Berry."
 		"&7Why: &fHeld, it heals a third of max HP at a quarter HP, but confuses a Pokémon whose nature lowers Defense. As Poké Bait or in a Poké Snack: 50% chance the Pokémon has a nature that raises Defense."
@@ -4455,7 +4421,7 @@
 		""
 		"It waits at the end of &dThe Champion's Barrow&r, behind the Boss Gate in Ronan's lair. Clear &dThe Golem Forge&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Champion's Barrow, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fA buried champion still fights for his grave. Beating him frees the Frenzied Shade and opens its crypt."
@@ -4628,7 +4594,7 @@
 	quest.282903DB2DB05DD7.quest_desc: [
 		"Evolve any Flying-type Pokémon."
 	]
-	quest.282903DB2DB05DD7.title: "Evolve A Flying-type"
+	quest.282903DB2DB05DD7.title: "Evolve a Flying-type"
 	quest.282D49E69E45E727.quest_desc: [
 		"Defeat the &aVoid Blossom&r. It attacks with spikes, poison and petals."
 		""
@@ -4652,7 +4618,7 @@
 	quest.2848781ABBE3DBD5.quest_desc: [
 		"Chop 4,096 logs (any overworld tree, plus crimson and warped stems)."
 		""
-		"Reward: unlocks the gold &6Woodcutting IV&r feat in your Wildcraft (Gathering) tree (&e[key:key.puffish_skills.open]&r): +0.5 mining efficiency, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Woodcutting IV&r feat in your Wildcraft (Gathering) tree (&e[key:key.puffish_skills.open]&r): +6% axe speed, plus &e2 skill points&r."
 		""
 		"&7Where: &fAny forest: overworld trees, and Crimson and Warped stems in the Nether."
 		"&7Why: &fEvery build, tool and campfire starts with wood."
@@ -4743,12 +4709,12 @@
 	quest.28DF1933E6D952A6.quest_desc: [
 		"Evolve any Fairy-type Pokémon."
 	]
-	quest.28DF1933E6D952A6.title: "Evolve A Fairy-type"
+	quest.28DF1933E6D952A6.title: "Evolve a Fairy-type"
 	quest.28F3F464B711C4FB.quest_desc: [
-		"Hazel runs the Request Board in Dawnleaf Town."
+		"Professor Oak is in his lab in Dawnleaf Town."
 	]
-	quest.28F3F464B711C4FB.quest_subtitle: "Berry Grower: pick your reward."
-	quest.28F3F464B711C4FB.title: "Talk to Hazel"
+	quest.28F3F464B711C4FB.quest_subtitle: "Ice Specialist: pick your reward."
+	quest.28F3F464B711C4FB.title: "Talk to Professor Oak"
 	quest.28FFF1135AD014BF.quest_desc: [
 		"Defeat &bthe Lunar Monstrosity&r. A giant plant from another moon. Fire is its weakness: lure it to a brazier and strike the fire to set it ablaze."
 		""
@@ -5084,7 +5050,7 @@
 	quest.2B3943B4081B167A.quest_desc: [
 		"Every fifth boss you bring down earns a rank with Ronan, and a signature item to go with it."
 		""
-		"Click the big checkmark to begin."
+		"Press Done to begin."
 	]
 	quest.2B3943B4081B167A.quest_subtitle: "Every 5 bosses, Ronan gives you a rank"
 	quest.2B3943B4081B167A.title: "&6Slayer Ranks"
@@ -5104,13 +5070,6 @@
 		"&7How: &fExplore plains and hills, or search for it with the Explorer's Compass."
 	]
 	quest.2B65C911DC3A0806.title: "The Cook's House"
-	quest.2B73AAB75CF1974B.quest_desc: [
-		"Guardians in the sea, breezes in the trials."
-		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
-	]
-	quest.2B73AAB75CF1974B.quest_subtitle: "Finish every step, then see Brann."
-	quest.2B73AAB75CF1974B.title: "&eDepths and Winds"
 	quest.2B7F0DFB68F34168.quest_desc: [
 		"Defeat 100 Vexes more (150 in total)."
 		""
@@ -5293,7 +5252,7 @@
 	quest.2C6B3ABE9D2951ED.quest_desc: [
 		"Reach tier V on Zombies, Skeletons, Creepers, Spiders, Endermen, Witches, Drowned and Slimes."
 		""
-		"Reward: unlocks the gold &6Combat Mastery V&r feat in your Warfare (Combat) tree (&e[key:key.puffish_skills.open]&r): +half a heart, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Combat Mastery V&r feat in your Warfare (Combat) tree (&e[key:key.puffish_skills.open]&r): +4% ranged damage, plus &e2 skill points&r."
 		""
 		"&7Where: &fEverywhere you fight: these tiers count the main overworld monsters."
 		"&7Why: &fRonan Kross wants hunters who can handle anything the night throws at them."
@@ -5343,7 +5302,7 @@
 		"&7How: &fSpot each animal in this row: look at it from 24 blocks or closer, or up to 64 through a spyglass. Each animal's quest says where it lives."
 		"&7Reward: &f1000 CobbleDollars from Juniper"
 		""
-		"When the row is done, click the big checkmark at the bottom right."
+		"When the row is done, press Done at the bottom of the page."
 	]
 	quest.2C97F767E07B042F.quest_subtitle: "11 animals"
 	quest.2C97F767E07B042F.title: "Forests and Plains"
@@ -5369,7 +5328,7 @@
 		""
 		"It waits at the end of &dThe Rotting Court&r, behind the Boss Gate in Ronan's lair. Clear &dThe Obsidian Vault&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Rotting Court, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fA rotting king still holds court. Beating him lets Ronan set your contract for The Eclipse Sanctum."
@@ -5393,7 +5352,7 @@
 	quest.2CE163C7E18A6B87.quest_subtitle: "1,000 Skeletons in total"
 	quest.2CE163C7E18A6B87.title: "Skeleton III"
 	quest.2D000C0B664C33D8.quest_desc: [
-		"Find a &6Grepa Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Grepa Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Nomel Berry next to a Yache Berry and one of them can grow a Grepa Berry."
 		"&7Why: &fFed to a Pokémon, it lowers its Sp. Def EVs by 10 and raises its friendship, so you can retrain it. As Poké Bait or in a Poké Snack: draws Pokémon that give Sp. Def EVs."
@@ -5422,7 +5381,7 @@
 	quest.2D101B8991E61455.quest_desc: [
 		"Reach tier I on every main overworld ore (coal, copper, iron, gold, redstone, lapis and diamond)."
 		""
-		"Reward: unlocks the gold &6Mining Mastery I&r feat in your Delving (Mining) tree (&e[key:key.puffish_skills.open]&r): +3% pickaxe speed, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Mining Mastery I&r feat in your Delving (Mining) tree (&e[key:key.puffish_skills.open]&r): +4% pickaxe speed, plus &e2 skill points&r."
 		""
 		"&7Where: &fUnderground, at every height of the overworld."
 		"&7Why: &fA miner who knows every ore never runs short of anything."
@@ -5433,7 +5392,7 @@
 	quest.2D162688A3DDE4F7.quest_desc: [
 		"Open 50 structure containers."
 		""
-		"Also unlocks the gold &6Pathfinder II&r feat in your Wayfinding (Exploration) tree (&e[key:key.puffish_skills.open]&r): +0.25 safe fall, plus &e2 skill points&r."
+		"Also unlocks the gold &6Pathfinder II&r feat in your Wayfinding (Exploration) tree (&e[key:key.puffish_skills.open]&r): -4% fall damage, plus &e2 skill points&r."
 		""
 		"&7Where: &fStructure containers everywhere."
 		"&7Why: &fFifty chests means you've explored a big piece of the world."
@@ -5689,13 +5648,6 @@
 		"Catch 10 Pokémon. &7Where: &fAny cave biome."
 	]
 	quest.2F03F490FFAA5750.title: "Cave: Catch 10"
-	quest.2F11A4B502A224EE.quest_desc: [
-		"Every ore the Overworld has, down to the last emerald."
-		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
-	]
-	quest.2F11A4B502A224EE.quest_subtitle: "Finish every step, then see Brann."
-	quest.2F11A4B502A224EE.title: "&eOverworld Ores"
 	quest.2F1CBE2178CDF457.quest_desc: [
 		"Wren is at the Request Board in Dawnleaf Town."
 		""
@@ -5704,7 +5656,7 @@
 	quest.2F1CBE2178CDF457.quest_subtitle: "Green and Strange: pick your reward."
 	quest.2F1CBE2178CDF457.title: "Talk to Wren"
 	quest.2F1CCF1987708FA2.quest_desc: [
-		"Find a &6Kelpsy Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Kelpsy Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Cornn Berry next to a Rindo Berry and one of them can grow a Kelpsy Berry."
 		"&7Why: &fFed to a Pokémon, it lowers its Attack EVs by 10 and raises its friendship, so you can retrain it. As Poké Bait or in a Poké Snack: draws Pokémon that give Attack EVs."
@@ -5804,12 +5756,12 @@
 	]
 	quest.2FF67C14BC5180AD.title: "Before a Fight"
 	quest.2FF9C7CB2505A849.quest_desc: [
-		"Piglins, hoglins, ghasts and blazes."
+		"Fire-type Pokémon on your team gain 5 levels in total (battles, candies, anything)."
 		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
+		"&7Why: &fProfessor Oak wants to see you raise them, not just catch them."
 	]
-	quest.2FF9C7CB2505A849.quest_subtitle: "Finish every step, then see Brann."
-	quest.2FF9C7CB2505A849.title: "&eNether Hunt"
+	quest.2FF9C7CB2505A849.quest_subtitle: "Level them up 5 times."
+	quest.2FF9C7CB2505A849.title: "Train Your Fire-types"
 	quest.3007BAB835CEC149.quest_desc: [
 		"Defeat 20 Drowned."
 		""
@@ -5831,7 +5783,7 @@
 	quest.301CCC687135B896.quest_desc: [
 		"Reach tier III on Zombies, Skeletons, Creepers, Spiders, Endermen, Witches, Drowned and Slimes."
 		""
-		"Reward: unlocks the gold &6Combat Mastery III&r feat in your Warfare (Combat) tree (&e[key:key.puffish_skills.open]&r): +4% melee damage, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Combat Mastery III&r feat in your Warfare (Combat) tree (&e[key:key.puffish_skills.open]&r): +4% melee damage (every melee weapon), plus &e2 skill points&r."
 		""
 		"&7Where: &fEverywhere you fight: these tiers count the main overworld monsters."
 		"&7Why: &fRonan Kross wants hunters who can handle anything the night throws at them."
@@ -5839,11 +5791,6 @@
 	]
 	quest.301CCC687135B896.quest_subtitle: "Unlocks a gold Combat perk"
 	quest.301CCC687135B896.title: "Combat Mastery III"
-	quest.302295C2D32C060D.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.302295C2D32C060D.quest_subtitle: "Tools of the Trade: pick your reward."
-	quest.302295C2D32C060D.title: "Talk to Brann"
 	quest.303CA7CF0CC33F7A.quest_desc: [
 		"Professor Oak is in his lab in Dawnleaf Town."
 	]
@@ -5997,7 +5944,7 @@
 		""
 		"It waits at the end of &dThe Obsidian Vault&r, behind the Boss Gate in Ronan's lair. Clear the dungeon before it, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Obsidian Vault, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fIts Obsidian Heart makes the Mob Ward and the Blast Amplifier, and beating it lets Ronan set your contract for The Rotting Court."
@@ -6006,7 +5953,7 @@
 	quest.3101F4B02EE6CE34.quest_subtitle: "Boss dungeon · netherite and pearls"
 	quest.3101F4B02EE6CE34.title: "&5The Obsidilith"
 	quest.3113CF2CEAE1B85E.quest_desc: [
-		"Find a &6Belue Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Belue Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Nomel Berry next to a Payapa Berry and one of them can grow a Belue Berry."
 		"&7Why: &fIt does nothing when held in battle; it is a cooking and bait berry. As Poké Bait or in a Poké Snack: 100% chance the Pokémon has a nature that raises Defense."
@@ -6115,7 +6062,7 @@
 	quest.31EACBAE0A8E8811.quest_desc: [
 		"Chop 1,024 logs (any overworld tree, plus crimson and warped stems)."
 		""
-		"Reward: unlocks the gold &6Woodcutting II&r feat in your Wildcraft (Gathering) tree (&e[key:key.puffish_skills.open]&r): +0.1 block reach, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Woodcutting II&r feat in your Wildcraft (Gathering) tree (&e[key:key.puffish_skills.open]&r): +2% block reach, plus &e2 skill points&r."
 		""
 		"&7Where: &fAny forest: overworld trees, and Crimson and Warped stems in the Nether."
 		"&7Why: &fEvery build, tool and campfire starts with wood."
@@ -6273,11 +6220,6 @@
 	]
 	quest.33276D5F3E5A2E39.quest_subtitle: "Poison · Soul Badge"
 	quest.33276D5F3E5A2E39.title: "Koga"
-	quest.334EB9B43F597175.quest_desc: [
-		"Hazel runs the Request Board in Dawnleaf Town."
-	]
-	quest.334EB9B43F597175.quest_subtitle: "Claim Golden Watering Can."
-	quest.334EB9B43F597175.title: "Talk to Hazel"
 	quest.334F3A4AB31B039F.quest_desc: [
 		"Defeat Champion &eLance&r to become the Champion of Johto."
 		""
@@ -6317,7 +6259,7 @@
 		"&7Why: &fA port on the lava, with loot."
 		"&7How: &fExplore, or search for it by name with the Explorer's Compass from Pell (2 badges, 40 Keystones)."
 	]
-	quest.339F637AA1CFA11A.quest_subtitle: "Aproach a Nether Port"
+	quest.339F637AA1CFA11A.quest_subtitle: "Approach a Nether Port"
 	quest.339F637AA1CFA11A.title: "Nether Port"
 	quest.33B07E354F0AB318.quest_desc: [
 		"Elite Four member &eLorelei&r uses &eIce&r-type Pokémon."
@@ -6335,7 +6277,7 @@
 	quest.33B07E354F0AB318.quest_subtitle: "Elite Four · Ice"
 	quest.33B07E354F0AB318.title: "Elite Four Lorelei"
 	quest.33B5A6BF0DCCB6B8.quest_desc: [
-		"Find a &6Mago Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Mago Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Pecha Berry next to a Persim Berry and one of them can grow a Mago Berry."
 		"&7Why: &fHeld, it heals a third of max HP at a quarter HP, but confuses a Pokémon whose nature lowers Speed. As Poké Bait or in a Poké Snack: 50% chance the Pokémon has a nature that raises Speed."
@@ -6384,13 +6326,6 @@
 	]
 	quest.33EF8B2717861F34.quest_subtitle: "What the rumors say"
 	quest.33EF8B2717861F34.title: "Bring the pages to Ronan"
-	quest.33F62140771B196A.quest_desc: [
-		"Carrots, potatoes, pumpkins and melons."
-		""
-		"&7Reward: &fTalk to Hazel and pick one of three rewards."
-	]
-	quest.33F62140771B196A.quest_subtitle: "Finish every step, then see Hazel."
-	quest.33F62140771B196A.title: "&eThe Vegetable Patch"
 	quest.3404AEECE60CC223.quest_desc: [
 		"Raise your starter (any stage) to level 50."
 	]
@@ -6414,7 +6349,7 @@
 	quest.3453C46E808DAEA9.quest_desc: [
 		"Reach tier III on every main overworld ore (coal, copper, iron, gold, redstone, lapis and diamond)."
 		""
-		"Reward: unlocks the gold &6Mining Mastery III&r feat in your Delving (Mining) tree (&e[key:key.puffish_skills.open]&r): +0.25 block reach, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Mining Mastery III&r feat in your Delving (Mining) tree (&e[key:key.puffish_skills.open]&r): +4% shovel speed, plus &e2 skill points&r."
 		""
 		"&7Where: &fUnderground, at every height of the overworld."
 		"&7Why: &fA miner who knows every ore never runs short of anything."
@@ -6486,7 +6421,7 @@
 	]
 	quest.34A0488E74339615.title: "Trial Key"
 	quest.34B81110AE582EAA.quest_desc: [
-		"Find a &6Figy Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Figy Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Cheri Berry next to a Persim Berry and one of them can grow a Figy Berry."
 		"&7Why: &fHeld, it heals a third of max HP at a quarter HP, but confuses a Pokémon whose nature lowers Attack. As Poké Bait or in a Poké Snack: 50% chance the Pokémon has a nature that raises Attack."
@@ -6509,7 +6444,7 @@
 		""
 		"It waits at the end of &dThe Moonlit Cathedral&r, behind the Boss Gate in Ronan's lair. Clear &dThe Rift of the End&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Moonlit Cathedral, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fThe cathedral's fallen guardian still wears its armor."
@@ -6531,7 +6466,7 @@
 	quest.34F9CC6CF573B8C2.quest_desc: [
 		"Evolve any Ground-type Pokémon."
 	]
-	quest.34F9CC6CF573B8C2.title: "Evolve A Ground-type"
+	quest.34F9CC6CF573B8C2.title: "Evolve a Ground-type"
 	quest.3501A77A05F8DE1E.quest_desc: [
 		"Spot a Murmur in the wild."
 		""
@@ -6575,7 +6510,7 @@
 	quest.3540D6045F4EB599.quest_desc: [
 		"Evolve any Fire-type Pokémon."
 	]
-	quest.3540D6045F4EB599.title: "Evolve A Fire-type"
+	quest.3540D6045F4EB599.title: "Evolve a Fire-type"
 	quest.35592D368C541770.quest_desc: [
 		"Leather and Hair of Bear."
 		""
@@ -6604,7 +6539,7 @@
 	]
 	quest.356FBB77867D0BC4.title: "Fighting: Beat 3 trainers"
 	quest.357F141CA03CB093.quest_desc: [
-		"Find a &6Pamtre Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Pamtre Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Cornn Berry next to a Passho Berry and one of them can grow a Pamtre Berry."
 		"&7Why: &fIt does nothing when held in battle; it is a cooking and bait berry. As Poké Bait or in a Poké Snack: 100% chance the Pokémon has a nature that raises Sp. Atk."
@@ -6862,7 +6797,7 @@
 	quest.3750C0589C28404F.quest_desc: [
 		"Evolve any Bug-type Pokémon."
 	]
-	quest.3750C0589C28404F.title: "Evolve A Bug-type"
+	quest.3750C0589C28404F.title: "Evolve a Bug-type"
 	quest.3759042577304748.quest_desc: [
 		"Legendary and Mythical Pokémon live at special places around the world. Many need an item or a ritual before they appear."
 		""
@@ -6901,18 +6836,10 @@
 	]
 	quest.37B150FC13D07BD3.quest_subtitle: "A page about the Night Lich"
 	quest.37B150FC13D07BD3.title: "Rumor: Snowy Slopes"
-	quest.37BD65E0B6946A5F.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.37BD65E0B6946A5F.quest_subtitle: "Claim Brann's Deep Pick."
-	quest.37BD65E0B6946A5F.title: "Talk to Brann"
 	quest.37CD75DC5F4B3E5F.quest_desc: [
-		"Berries, cocoa, honey and cake."
-		""
-		"&7Reward: &fTalk to Hazel and pick one of three rewards."
+		"Evolve any Electric-type Pokémon."
 	]
-	quest.37CD75DC5F4B3E5F.quest_subtitle: "Finish every step, then see Hazel."
-	quest.37CD75DC5F4B3E5F.title: "&eSweets and Fruit"
+	quest.37CD75DC5F4B3E5F.title: "Evolve an Electric-type"
 	quest.37D954E76D714513.quest_desc: [
 		"Defeat 10 Ghasts."
 		""
@@ -6929,7 +6856,7 @@
 		""
 		"It waits at the end of &dThe Hollow Citadel&r, behind the Boss Gate in Ronan's lair. Clear &dThe Forgotten Observatory&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Hollow Citadel, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fThe last king of Vael and the final boss of the whole chain."
@@ -7181,11 +7108,11 @@
 	quest.39D932EB1398683B.quest_subtitle: "A page about the Solar Creeper"
 	quest.39D932EB1398683B.title: "Rumor: Creeping Crypt"
 	quest.39DCDC3FA873B6F1.quest_desc: [
-		"Feed it bananas. Its Field Guide page says where it lives."
+		"Drop bananas near it. Its Field Guide page says where it lives."
 		""
 		"&7Where: &fJungles."
 		"&7Why: &fA tamed gorilla is a strong friend that guards you."
-		"&7How: &fFeed it bananas until hearts appear."
+		"&7How: &fHold a banana and press [key:key.drop] to drop it near the gorilla. It picks it up and eats it. Each banana has a 3 in 10 chance, so bring about ten. Handing it over does not work."
 	]
 	quest.39DCDC3FA873B6F1.title: "Tame a Gorilla"
 	quest.39E50897A6260B34.quest_desc: [
@@ -7649,7 +7576,7 @@
 	]
 	quest.3DD3A5446C72E426.title: "&4Hidden Bosses"
 	quest.3E14E2AF04C9BC15.quest_desc: [
-		"Find a &6Magost Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Magost Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Mago Berry next to a Nanab Berry and one of them can grow a Magost Berry."
 		"&7Why: &fIt does nothing when held in battle; it is a cooking and bait berry. As Poké Bait or in a Poké Snack: 75% chance the Pokémon has a nature that raises Speed."
@@ -7683,7 +7610,7 @@
 	quest.3E283D0EDB9BBFCE.quest_subtitle: "10 Ravagers in total"
 	quest.3E283D0EDB9BBFCE.title: "Ravager II"
 	quest.3E3CD632EBB6C8DD.quest_desc: [
-		"Find a &6Apicot Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find an &6Apicot Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Belue Berry next to a Grepa Berry and one of them can grow an Apicot Berry."
 		"&7Why: &fHeld, it raises Sp. Def when a Pokémon drops to a quarter HP. As Poké Bait or in a Poké Snack: +5 Sp. Def IV."
@@ -7704,9 +7631,9 @@
 	quest.3E589C5A1CF630BF.quest_desc: [
 		"Find a &6Shuca Berry&r. Berries grow wild, and you can plant them to grow your own."
 		""
-		"&7Where: &fWild groves grow in desert, badlands and savanna and plains and savanna biomes."
+		"&7Where: &fWild groves grow in desert, badlands, plains and savanna biomes."
 		"&7Why: &fHeld, it halves one super-effective Ground hit. As Poké Bait or in a Poké Snack: 10× the chance of Ground-type Pokémon."
-		"&7How: &fUse [key:key.use] on a ripe tree to pick it. Plant it on grass or dirt to grow your own; trees in desert, badlands and savanna and plains and savanna biomes give extra berries."
+		"&7How: &fUse [key:key.use] on a ripe tree to pick it. Plant it on grass or dirt to grow your own; trees in desert, badlands, plains and savanna biomes give extra berries."
 	]
 	quest.3E589C5A1CF630BF.title: "Shuca Berry"
 	quest.3E63D59438FD3256.quest_desc: [
@@ -7852,7 +7779,7 @@
 	quest.3F060F66EE59745F.quest_desc: [
 		"Open 100 structure containers."
 		""
-		"Also unlocks the gold &6Pathfinder III&r feat in your Wayfinding (Exploration) tree (&e[key:key.puffish_skills.open]&r): +0.1 Luck, plus &e2 skill points&r."
+		"Also unlocks the gold &6Pathfinder III&r feat in your Wayfinding (Exploration) tree (&e[key:key.puffish_skills.open]&r): +4% riding handling, plus &e2 skill points&r."
 		""
 		"&7Where: &fStructure containers everywhere."
 		"&7Why: &fA hundred chests means you've seen the world."
@@ -8056,7 +7983,7 @@
 	quest.4045970E167BE5E9.quest_subtitle: "Elite Four · Fighting"
 	quest.4045970E167BE5E9.title: "Elite Four Bruno"
 	quest.405BA1908F0BD84D.quest_desc: [
-		"Find a &6Aspear Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find an &6Aspear Berry&r. Berries grow wild, and you can plant them to grow your own."
 		""
 		"&7Where: &fWild groves grow in mountain and taiga biomes."
 		"&7Why: &fHeld, it thaws a frozen Pokémon. As Poké Bait or in a Poké Snack: 10× the chance of Water 1 egg group Pokémon; 10× the chance of Water 2 egg group Pokémon."
@@ -8135,11 +8062,6 @@
 	]
 	quest.40E20BA5019ADE77.quest_subtitle: "Defeat a tier one raid."
 	quest.40E20BA5019ADE77.title: "First Steps"
-	quest.40E45D877CC292F3.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.40E45D877CC292F3.quest_subtitle: "Overworld Ores: pick your reward."
-	quest.40E45D877CC292F3.title: "Talk to Brann"
 	quest.40E4C01C0681FB40.quest_desc: [
 		"Juniper wants to hear about it."
 		""
@@ -8198,13 +8120,6 @@
 	]
 	quest.413ECF7AF5FDD68B.quest_subtitle: "Swamps and Rivers"
 	quest.413ECF7AF5FDD68B.title: "Platypus"
-	quest.4141F710C98662D9.quest_desc: [
-		"Quartz, gold, rubies and debris from the Nether."
-		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
-	]
-	quest.4141F710C98662D9.quest_subtitle: "Finish every step, then see Brann."
-	quest.4141F710C98662D9.title: "&eNether Ores"
 	quest.4153AF6C774E80BC.quest_desc: [
 		"Ronan's goals before he sends you in."
 	]
@@ -8233,11 +8148,6 @@
 	]
 	quest.4163F42BFB81397B.quest_subtitle: "Johto Sanctum"
 	quest.4163F42BFB81397B.title: "Celebi"
-	quest.4169B9A9D5CD0741.quest_desc: [
-		"Hazel runs the Request Board in Dawnleaf Town."
-	]
-	quest.4169B9A9D5CD0741.quest_subtitle: "The Vegetable Patch: pick your reward."
-	quest.4169B9A9D5CD0741.title: "Talk to Hazel"
 	quest.4174DCF50849641F.quest_desc: [
 		"&7Where: &fLush Caves."
 		"&7Why: &fWren keeps a photo of every expedition on her wall."
@@ -8255,7 +8165,7 @@
 	quest.417EBCEAE6467D4D.quest_subtitle: "Craft any mega stone"
 	quest.417EBCEAE6467D4D.title: "Cooking with Extra Evolution!"
 	quest.418193943E87722D.quest_desc: [
-		"Find a &6Petaya Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Petaya Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Durin Berry next to a Hondew Berry and one of them can grow a Petaya Berry."
 		"&7Why: &fHeld, it raises Sp. Atk when a Pokémon drops to a quarter HP. As Poké Bait or in a Poké Snack: +5 Sp. Atk IV."
@@ -8265,7 +8175,7 @@
 	quest.41945A1A45590124.quest_desc: [
 		"Huge temples stand on the ocean floor, guarded by ancient fish that curse anyone who comes close."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fOcean Monuments, big prismarine temples on the floor of deep oceans."
 		"&7Why: &fElder Guardians give Mining Fatigue to anyone nearby, and the monument's gold blocks and sponges are worth the trip."
@@ -8389,7 +8299,7 @@
 		"&7How: &fSpot each animal in this row: look at it from 24 blocks or closer, or up to 64 through a spyglass. Each animal's quest says where it lives."
 		"&7Reward: &f1000 CobbleDollars from Juniper"
 		""
-		"When the row is done, click the big checkmark at the bottom right."
+		"When the row is done, press Done at the bottom of the page."
 	]
 	quest.426D5A6D9F655201.quest_subtitle: "12 animals"
 	quest.426D5A6D9F655201.title: "Savannas and Deserts"
@@ -8441,7 +8351,7 @@
 		""
 		"It waits at the end of &dThe Nether Forge&r, behind the Boss Gate in Ronan's lair. Clear the dungeon before it, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Nether Forge, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fIts Blazing Eye is needed for the Blast Amplifier, and beating it lets Ronan set your contract for The Sunfall Crater."
@@ -8469,12 +8379,9 @@
 	]
 	quest.437AEF3FDB05F97B.title: "Dress up an elephant"
 	quest.4393618A45830958.quest_desc: [
-		"Thallasium, amber and ender ore from the End."
-		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
+		"Evolve any Water-type Pokémon."
 	]
-	quest.4393618A45830958.quest_subtitle: "Finish every step, then see Brann."
-	quest.4393618A45830958.title: "&eFar Ores"
+	quest.4393618A45830958.title: "Evolve a Water-type"
 	quest.439A9BEF6B0B2DF2.quest_desc: [
 		"&o\"The king's steeds return when the king does.\"&r"
 		""
@@ -8692,7 +8599,7 @@
 		""
 		"It waits at the end of &dThe Forsaken Keep&r, behind the Boss Gate in Ronan's lair. Clear &dThe Sunfall Crater&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Forsaken Keep, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fThe keep's lord came home from the war he lost and wants his keep back."
@@ -8738,7 +8645,7 @@
 		""
 		"It waits at the end of &dThe Eclipse Sanctum&r, behind the Boss Gate in Ronan's lair. Clear &dThe Rotting Court&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Eclipse Sanctum, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fSun and moon share a grudge. Two bosses at once, and the hardest pair in the chain."
@@ -8864,7 +8771,7 @@
 		""
 		"The quests point you in the right direction, but finding and waking each boss is up to you."
 		""
-		"Click the big checkmark at the bottom right to open the first boss chapter: &aThe Void Blossom&r."
+		"Press Done at the bottom of the page to open the first boss chapter: &aThe Void Blossom&r."
 		""
 		"&7Where: &fRonan Kross's lair, where the Boss Gate stands."
 		"&7Why: &fRonan has hunted these things for years. He needs someone who can finish the job."
@@ -8883,11 +8790,6 @@
 	]
 	quest.461D9A0A4CEF6104.quest_subtitle: "Team Galactic"
 	quest.461D9A0A4CEF6104.title: "Commander Jupiter"
-	quest.46296870312D9F79.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.46296870312D9F79.quest_subtitle: "Nether Hunt: pick your reward."
-	quest.46296870312D9F79.title: "Talk to Brann"
 	quest.463AF561CAE01F69.quest_desc: [
 		"Coach Dale invites you to the Competitive Series."
 		""
@@ -8968,7 +8870,7 @@
 	quest.4713B77152A7003E.quest_subtitle: "Finish every step, then see Wren."
 	quest.4713B77152A7003E.title: "&eThe Eye"
 	quest.47183A6BE71F9947.quest_desc: [
-		"Find a &6Custap Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Custap Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Chilan Berry next to a Watmel Berry and one of them can grow a Custap Berry."
 		"&7Why: &fHeld, the Pokémon moves first in its priority bracket once it is at a quarter HP. As Poké Bait or in a Poké Snack: an extra roll for its held item."
@@ -9052,7 +8954,7 @@
 		""
 		"&7Where: &fCoach Dale at the Founder's Arena in Keystone City."
 		"&7Why: &fYour league decides which eight gyms your Trainer Card points to. Each league ends with its Elite Four and Champion, and every Champion title opens that region's legends."
-		"&7How: &fTalk to Coach Dale and pick a region, then click the big checkmark at the bottom right. Hold your Trainer Card and the arrow at the top of the screen points to your next gym."
+		"&7How: &fTalk to Coach Dale and pick a region, then press Done at the bottom of the page. Hold your Trainer Card and the arrow at the top of the screen points to your next gym."
 	]
 	quest.47E2E74EC650DE4D.title: "&cThe Leagues"
 	quest.48170E0E6C1C309A.quest_desc: [
@@ -9095,10 +8997,10 @@
 	quest.484944BD573453C9.quest_subtitle: "Prove you're ready for The Eclipse Sanctum"
 	quest.484944BD573453C9.title: "Ronan's contract"
 	quest.484D4D6DB1FBEE15.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+		"Professor Oak is in his lab in Dawnleaf Town."
 	]
-	quest.484D4D6DB1FBEE15.quest_subtitle: "Woodcutter: pick your reward."
-	quest.484D4D6DB1FBEE15.title: "Talk to Brann"
+	quest.484D4D6DB1FBEE15.quest_subtitle: "Water Specialist: pick your reward."
+	quest.484D4D6DB1FBEE15.title: "Talk to Professor Oak"
 	quest.486B0875CDA057EE.quest_desc: [
 		"Meet Professor Oak's aide."
 		""
@@ -9146,13 +9048,6 @@
 	]
 	quest.48BB4D4852DBED45.quest_subtitle: "2,500 Endermen in total"
 	quest.48BB4D4852DBED45.title: "Enderman V"
-	quest.48C99F74188D3779.quest_desc: [
-		"Eggs, milk, wool and every kind of roast."
-		""
-		"&7Reward: &fTalk to Hazel and pick one of three rewards."
-	]
-	quest.48C99F74188D3779.quest_subtitle: "Finish every step, then see Hazel."
-	quest.48C99F74188D3779.title: "&eFrom the Barn"
 	quest.48CDB516CFE448E8.quest_desc: [
 		"&7Where: &fThe Lake Valor in the Sinnoh Sanctum. Take the Sanctum Gate: Sinnoh Sanctum in the Hall of Sanctums."
 		"&7Why: &fAzelf lives in the sanctums now, not out in the wild. This quest ticks when you catch it there."
@@ -9300,7 +9195,7 @@
 	quest.49B24D9CEBA9A903.quest_subtitle: "Bring Ronan the news"
 	quest.49B24D9CEBA9A903.title: "The aftermath"
 	quest.49C470C594AD2290.quest_desc: [
-		"Find a &6Cornn Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Cornn Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Bluk Berry next to a Wiki Berry and one of them can grow a Cornn Berry."
 		"&7Why: &fIt does nothing when held in battle; it is a cooking and bait berry. As Poké Bait or in a Poké Snack: 75% chance the Pokémon has a nature that raises Sp. Atk."
@@ -9334,7 +9229,7 @@
 	quest.49CBEBA888976AED.quest_subtitle: "Savannas and Deserts"
 	quest.49CBEBA888976AED.title: "Rhinoceros"
 	quest.49D6A67F989DAF39.quest_desc: [
-		"Find a &6Lansat Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Lansat Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Chople Berry next to a Spelon Berry and one of them can grow a Lansat Berry."
 		"&7Why: &fHeld, it makes critical hits more likely when a Pokémon drops to a quarter HP. As Poké Bait or in a Poké Snack: +5 HP IV."
@@ -9502,12 +9397,9 @@
 	quest.4AEDA2893DF08864.quest_subtitle: "10 Breezes in total"
 	quest.4AEDA2893DF08864.title: "Breeze II"
 	quest.4AF5E88C26CB4863.quest_desc: [
-		"Finish every line in this chapter, then see Brann."
-		""
-		"&7Prize: &fBrann's Deep Pick."
+		"Catch 3 Grass-type Pokémon. Any species counts."
 	]
-	quest.4AF5E88C26CB4863.quest_subtitle: "Finish every line here. Prize: Brann's Deep Pick."
-	quest.4AF5E88C26CB4863.title: "&6Brann's Deep Pick"
+	quest.4AF5E88C26CB4863.title: "Catch 3 Grass-types"
 	quest.4AFD8B9C80FFAC6D.quest_desc: [
 		"Clear &dThe Golem Forge&r without anyone in your party falling. A rematch counts too."
 		""
@@ -9543,7 +9435,7 @@
 	]
 	quest.4B33DA1B75AC5A7B.title: "Spot every animal"
 	quest.4B3A26A636BC234D.quest_desc: [
-		"Find a &6Lum Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Lum Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant an Oran Berry next to any of these and one of them can grow a Lum Berry: Aspear Berry, Cheri Berry, Chesto Berry, Pecha Berry and Rawst Berry."
 		"&7Why: &fHeld, it cures any status problem or confusion once. As Poké Bait or in a Poké Snack: 10× the chance of Dragon egg group Pokémon; 10× the chance of Monster egg group Pokémon."
@@ -9626,7 +9518,7 @@
 		""
 		"It waits at the end of &dThe Golem Forge&r, behind the Boss Gate in Ronan's lair. Clear &dThe Deep Dark&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Golem Forge, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fThe forge's last machine is still running. Beating it lets Ronan set your contract for The Champion's Barrow."
@@ -9645,11 +9537,6 @@
 	]
 	quest.4C15667ED86F6A25.quest_subtitle: "Mine 64 Cincinnasite Ore"
 	quest.4C15667ED86F6A25.title: "Cincinnasite I"
-	quest.4C1E1E61292BBBC7.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.4C1E1E61292BBBC7.quest_subtitle: "Things That Crawl: pick your reward."
-	quest.4C1E1E61292BBBC7.title: "Talk to Brann"
 	quest.4C3788F4DD9A5983.quest_desc: [
 		"Take 3 readings at old ruins."
 		""
@@ -9680,10 +9567,6 @@
 	]
 	quest.4C615BB3034607BD.quest_subtitle: "Repeatable: 20 Keystones every time."
 	quest.4C615BB3034607BD.title: "Turn In: 16 Red Apricorns"
-	quest.4C7345F4C2D65FFB.quest_desc: [
-		"Have 64 Wheat. It is not taken."
-	]
-	quest.4C7345F4C2D65FFB.title: "A Big Harvest: 64 Wheat"
 	quest.4C76708FD9DD53E4.quest_desc: [
 		"The Void Worm is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
 		""
@@ -9713,7 +9596,7 @@
 	quest.4CAF8FCCF8A6DEAB.quest_subtitle: "Then the Boss Gate opens The Obsidian Vault"
 	quest.4CAF8FCCF8A6DEAB.title: "Tell Ronan you're ready"
 	quest.4CBFADABDF7314DE.quest_desc: [
-		"Find a &6Touga Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Touga Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Figy Berry next to a Razz Berry and one of them can grow a Touga Berry."
 		"&7Why: &fHeld, it snaps a Pokémon out of confusion. As Poké Bait or in a Poké Snack: 75% chance the Pokémon has a nature that raises Attack."
@@ -9770,7 +9653,7 @@
 	quest.4D4B1327FD8E0F1E.quest_desc: [
 		"Visit every End biome."
 		""
-		"Also unlocks the gold &6Pathfinder V&r feat in your Wayfinding (Exploration) tree (&e[key:key.puffish_skills.open]&r): +0.5 safe fall, plus &e2 skill points&r."
+		"Also unlocks the gold &6Pathfinder V&r feat in your Wayfinding (Exploration) tree (&e[key:key.puffish_skills.open]&r): -6% fall damage, plus &e2 skill points&r."
 		""
 		"&7Where: &fThe End's outer islands, including Better End's biomes."
 		"&7Why: &fEach End biome has its own plants, mobs and materials. Mapping them all also helps Xerneas' 50-biome clue."
@@ -9778,13 +9661,6 @@
 	]
 	quest.4D4B1327FD8E0F1E.quest_subtitle: "Visit all BetterEnd Biomes"
 	quest.4D4B1327FD8E0F1E.title: "Every End Biome"
-	quest.4D55EF515F784723.quest_desc: [
-		"Every pickaxe and armor tier, wood to netherite."
-		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
-	]
-	quest.4D55EF515F784723.quest_subtitle: "Finish every step, then see Brann."
-	quest.4D55EF515F784723.title: "&eTools of the Trade"
 	quest.4D60458C2F03BC9B.quest_desc: [
 		"Defeat 1,500 Creepers more (2,500 in total)."
 		""
@@ -9876,7 +9752,7 @@
 	quest.4DB2D15B1C37F531.quest_desc: [
 		"Cities of an ancient people lie in the deep dark, far below the surface. Something blind still guards them."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fAncient Cities, deep in the Deep Dark under mountains, around y -50."
 		"&7Why: &fIts Heart of the Deep lights the Ancient City portal to the Otherside, a whole new dimension."
@@ -9884,13 +9760,6 @@
 	]
 	quest.4DB2D15B1C37F531.quest_subtitle: "Deep dark · stealth"
 	quest.4DB2D15B1C37F531.title: "&3The Warden"
-	quest.4DBE3180F34C0AAC.quest_desc: [
-		"Fish, kelp, cane, cactus, wart and chorus."
-		""
-		"&7Reward: &fTalk to Hazel and pick one of three rewards."
-	]
-	quest.4DBE3180F34C0AAC.quest_subtitle: "Finish every step, then see Hazel."
-	quest.4DBE3180F34C0AAC.title: "&eWater and Odd Crops"
 	quest.4DBF044B52852BB8.quest_desc: [
 		"Defeat 600 Drowned more (1,000 in total)."
 		""
@@ -10044,7 +9913,7 @@
 	quest.4EA06254E7F30812.quest_subtitle: "A page about the Decaying King"
 	quest.4EA06254E7F30812.title: "Rumor: Toxic Lair"
 	quest.4EA9E7C8EEEF28B9.quest_desc: [
-		"Find a &6Starf Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Starf Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Pomeg Berry next to any of these and one of them can grow a Starf Berry: Grepa Berry, Hondew Berry, Kelpsy Berry, Qualot Berry and Tamato Berry."
 		"&7Why: &fHeld, it raises a random stat by 2 stages when a Pokémon drops to a quarter HP. As Poké Bait or in a Poké Snack: 4× the shiny chance."
@@ -10115,12 +9984,9 @@
 	]
 	quest.4EF1683DB3D99C73.title: "Desert: A Strong One"
 	quest.4EFE754C16ADCF1F.quest_desc: [
-		"Zombies and skeletons, every kind."
-		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
+		"Catch 3 Normal-type Pokémon. Any species counts."
 	]
-	quest.4EFE754C16ADCF1F.quest_subtitle: "Finish every step, then see Brann."
-	quest.4EFE754C16ADCF1F.title: "&eUndead Hunt"
+	quest.4EFE754C16ADCF1F.title: "Catch 3 Normal-types"
 	quest.4F49BEE01F039026.quest_desc: [
 		"&o\"When sea and land are both yours, the sky answers.\"&r"
 		""
@@ -10204,7 +10070,7 @@
 		"&7How: &fSpot each animal in this row: look at it from 24 blocks or closer, or up to 64 through a spyglass. Each animal's quest says where it lives."
 		"&7Reward: &f1000 CobbleDollars from Juniper"
 		""
-		"When the row is done, click the big checkmark at the bottom right."
+		"When the row is done, press Done at the bottom of the page."
 	]
 	quest.4FD5BDEFC933B567.quest_subtitle: "8 animals"
 	quest.4FD5BDEFC933B567.title: "Caves and Mushrooms"
@@ -10222,7 +10088,7 @@
 		""
 		"It waits at the end of &dThe Wailing Crypt&r, behind the Boss Gate in Ronan's lair. Clear &dThe Champion's Barrow&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Wailing Crypt, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fIt's the shade that tore free when you beat the Old Champion. Finish it so it can't haunt the barrow again."
@@ -10421,11 +10287,6 @@
 	]
 	quest.518CF9F7AD03094D.quest_subtitle: "Take a photo with the Cobblewatch camera."
 	quest.518CF9F7AD03094D.title: "Photo from the Summit"
-	quest.519929C40901A7E6.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.519929C40901A7E6.quest_subtitle: "End Hunt: pick your reward."
-	quest.519929C40901A7E6.title: "Talk to Brann"
 	quest.51A3C1E9D8F5D954.quest_desc: [
 		"Find the &bWishing Weald&r."
 		""
@@ -10485,7 +10346,7 @@
 		""
 		"It waits at the end of &dThe Lunar Grove&r, behind the Boss Gate in Ronan's lair. Clear &dThe Sunken Temple&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Lunar Grove, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fA plant from another moon has taken over the grove. Beating it lets Ronan set your contract for The Golem Forge."
@@ -10549,7 +10410,7 @@
 	]
 	quest.52EE1026C657EB8D.title: "Blooming Plateau"
 	quest.52F05D4E89BED97F.quest_desc: [
-		"Find a &6Kee Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Kee Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant an Enigma Berry next to a Kasib Berry and one of them can grow a Kee Berry."
 		"&7Why: &fHeld, it raises Defense after a physical hit. As Poké Bait or in a Poké Snack: 25% chance it is female."
@@ -10644,7 +10505,7 @@
 		""
 		"It waits at the end of &dThe Rime Cavern&r, behind the Boss Gate in Ronan's lair. Clear &dThe Frozen Spire&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Rime Cavern, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fThe cold here drains strength from anyone who stands still. Beating it lets Ronan set your contract for The Lunar Grove."
@@ -10881,7 +10742,7 @@
 		"&7How: &fSpot each animal in this row: look at it from 24 blocks or closer, or up to 64 through a spyglass. Each animal's quest says where it lives."
 		"&7Reward: &f1000 CobbleDollars from Juniper"
 		""
-		"When the row is done, click the big checkmark at the bottom right."
+		"When the row is done, press Done at the bottom of the page."
 	]
 	quest.5543B338837A9B72.quest_subtitle: "5 animals"
 	quest.5543B338837A9B72.title: "The End"
@@ -10934,14 +10795,14 @@
 		"&7How: &fSpot each animal in this row: look at it from 24 blocks or closer, or up to 64 through a spyglass. Each animal's quest says where it lives."
 		"&7Reward: &f1000 CobbleDollars from Juniper"
 		""
-		"When the row is done, click the big checkmark at the bottom right."
+		"When the row is done, press Done at the bottom of the page."
 	]
 	quest.559D98CAE4E5967D.quest_subtitle: "9 animals"
 	quest.559D98CAE4E5967D.title: "Swamps and Rivers"
 	quest.55B79537264A69A8.quest_desc: [
 		"Reach tier I on Zombies, Skeletons, Creepers, Spiders, Endermen, Witches, Drowned and Slimes."
 		""
-		"Reward: unlocks the gold &6Combat Mastery I&r feat in your Warfare (Combat) tree (&e[key:key.puffish_skills.open]&r): +1% attack speed, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Combat Mastery I&r feat in your Warfare (Combat) tree (&e[key:key.puffish_skills.open]&r): +2% attack speed, plus &e2 skill points&r."
 		""
 		"&7Where: &fEverywhere you fight: these tiers count the main overworld monsters."
 		"&7Why: &fRonan Kross wants hunters who can handle anything the night throws at them."
@@ -10968,12 +10829,9 @@
 	quest.56016B8F02385652.quest_subtitle: "advancements.nether.find_fortress.description"
 	quest.56016B8F02385652.title: "Nether Fortress"
 	quest.5636E5DADAA75685.quest_desc: [
-		"Finish every line in this chapter, then see Hazel."
-		""
-		"&7Prize: &fGolden Watering Can."
+		"Catch 3 Fighting-type Pokémon. Any species counts."
 	]
-	quest.5636E5DADAA75685.quest_subtitle: "Finish every line here. Prize: Golden Watering Can."
-	quest.5636E5DADAA75685.title: "&6Golden Watering Can"
+	quest.5636E5DADAA75685.title: "Catch 3 Fighting-types"
 	quest.564196FB9D474675.quest_desc: [
 		"Feasts are placed as blocks and served with a bowl. Make a &eRoast Chicken&r, a &eShepherd's Pie&r and a &eHoney Glazed Ham&r."
 		""
@@ -11371,9 +11229,9 @@
 	quest.5A5CAB1231436A68.quest_desc: [
 		"Find a &6Wacan Berry&r. Berries grow wild, and you can plant them to grow your own."
 		""
-		"&7Where: &fWild groves grow in plains and savanna, and hills biomes."
+		"&7Where: &fWild groves grow in plains, savanna and hill biomes."
 		"&7Why: &fHeld, it halves one super-effective Electric hit. As Poké Bait or in a Poké Snack: 10× the chance of Electric-type Pokémon."
-		"&7How: &fUse [key:key.use] on a ripe tree to pick it. Plant it on grass or dirt to grow your own; trees in plains and savanna, and hills biomes give extra berries."
+		"&7How: &fUse [key:key.use] on a ripe tree to pick it. Plant it on grass or dirt to grow your own; trees in plains, savanna and hill biomes give extra berries."
 	]
 	quest.5A5CAB1231436A68.title: "Wacan Berry"
 	quest.5A6678109DBFFD85.quest_desc: [
@@ -11383,11 +11241,6 @@
 	]
 	quest.5A6678109DBFFD85.quest_subtitle: "Coast and Treasure: pick your reward."
 	quest.5A6678109DBFFD85.title: "Talk to Wren"
-	quest.5A6AF5C2A589AF67.quest_desc: [
-		"Hazel runs the Request Board in Dawnleaf Town."
-	]
-	quest.5A6AF5C2A589AF67.quest_subtitle: "From the Barn: pick your reward."
-	quest.5A6AF5C2A589AF67.title: "Talk to Hazel"
 	quest.5A7BDF937E321304.quest_desc: [
 		"Catch 25 Shiny Pokémon. Shiny Pokémon caught."
 		""
@@ -11437,7 +11290,7 @@
 	quest.5B298B64271A1B31.quest_subtitle: "A page about the Starlight Golem"
 	quest.5B298B64271A1B31.title: "Rumor: Amethyst Canyon"
 	quest.5B4A159371200BA9.quest_desc: [
-		"Find a &6Rowap Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Rowap Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Belue Berry next to a Coba Berry and one of them can grow a Rowap Berry."
 		"&7Why: &fHeld, a special attacker takes an eighth of its own max HP in damage. As Poké Bait or in a Poké Snack: smaller Pokémon (-50% size)."
@@ -11555,7 +11408,7 @@
 	quest.5C544A521C8E12E4.quest_desc: [
 		"Open 10 structure containers."
 		""
-		"Also unlocks the gold &6Pathfinder I&r feat in your Wayfinding (Exploration) tree (&e[key:key.puffish_skills.open]&r): +0.05 Luck, plus &e2 skill points&r."
+		"Also unlocks the gold &6Pathfinder I&r feat in your Wayfinding (Exploration) tree (&e[key:key.puffish_skills.open]&r): +4% riding stamina, plus &e2 skill points&r."
 		""
 		"&7Where: &fStructure chests, barrels and decorated pots everywhere."
 		"&7Why: &fExplorers who open chests find better gear faster, and the counter keeps climbing as you go."
@@ -11674,7 +11527,7 @@
 	quest.5D21F59150F1BC3D.quest_desc: [
 		"Evolve any Normal-type Pokémon."
 	]
-	quest.5D21F59150F1BC3D.title: "Evolve A Normal-type"
+	quest.5D21F59150F1BC3D.title: "Evolve a Normal-type"
 	quest.5D31AD927288BC68.quest_desc: [
 		"Get any Grass-type Pokémon to level 50."
 	]
@@ -11721,7 +11574,7 @@
 	quest.5D6344BF9D4C093C.quest_desc: [
 		"Evolve any Fighting-type Pokémon."
 	]
-	quest.5D6344BF9D4C093C.title: "Evolve A Fighting-type"
+	quest.5D6344BF9D4C093C.title: "Evolve a Fighting-type"
 	quest.5D74E229CD293DB2.quest_desc: [
 		"Spot a Guster in the wild."
 		""
@@ -12064,7 +11917,7 @@
 	quest.5FA459D0B518CF2E.quest_subtitle: "Electric · Thunder Badge"
 	quest.5FA459D0B518CF2E.title: "Lt. Surge"
 	quest.5FB94F6014B7CF23.quest_desc: [
-		"Find a &6Oran Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find an &6Oran Berry&r. Berries grow wild, and you can plant them to grow your own."
 		""
 		"&7Where: &fWild groves grow in every biome."
 		"&7Why: &fHeld, it heals 10 HP when a Pokémon drops to half HP. As Poké Bait or in a Poké Snack: Pokémon bite 33% sooner."
@@ -12080,7 +11933,7 @@
 		""
 		"&7Where: &fDeserts."
 		"&7Why: &fA tamed tarantula hawk fights spiders for you and can be ridden."
-		"&7How: &fFeed it spider eyes until hearts appear."
+		"&7How: &fFeed it spider eyes until hearts appear. It takes 15 to 26, so bring a stack."
 	]
 	quest.5FE0BE79B03F4722.title: "Tame a Tarantula Hawk"
 	quest.6001536E39155DFA.quest_desc: [
@@ -12117,11 +11970,6 @@
 	]
 	quest.601ED351D58BB848.quest_subtitle: "Optional challenge"
 	quest.601ED351D58BB848.title: "&eLone Wolf"
-	quest.6032BDFE59A0C739.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.6032BDFE59A0C739.quest_subtitle: "The Illager Problem: pick your reward."
-	quest.6032BDFE59A0C739.title: "Talk to Brann"
 	quest.603515FA12899F4E.quest_desc: [
 		"&6Revival Herbs&r grow in lush caves."
 		""
@@ -12164,7 +12012,7 @@
 		""
 		"It waits at the end of &dThe Sunfall Crater&r, behind the Boss Gate in Ronan's lair. Clear &dThe Nether Forge&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Sunfall Crater, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fA fallen piece of the sun learned to hiss. Beating it lets Ronan set your contract for The Forsaken Keep."
@@ -12204,7 +12052,7 @@
 		""
 		"It waits at the end of &dThe Frozen Spire&r, behind the Boss Gate in Ronan's lair. Clear the dungeon before it, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Frozen Spire, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fWhile it lives, its curse keeps your world in night. Its Ancient Anima goes into the Charged Ender Pearl and the Mob Ward, and beating it lets Ronan set your contract for The Rime Cavern."
@@ -12314,12 +12162,9 @@
 	quest.6206FCFFFD5F3BB8.quest_subtitle: "Frozen Sanctum"
 	quest.6206FCFFFD5F3BB8.title: "Regigigas"
 	quest.6222D96A4BD06C69.quest_desc: [
-		"Endermen, witches and phantoms."
-		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
+		"&7Where: &fPlains, Sunflower Plains or a Meadow."
 	]
-	quest.6222D96A4BD06C69.quest_subtitle: "Finish every step, then see Brann."
-	quest.6222D96A4BD06C69.title: "&eNight Terrors"
+	quest.6222D96A4BD06C69.title: "Normal: Catch one in the plains"
 	quest.62240320E259160F.quest_desc: [
 		"Do all 9 encounters."
 		""
@@ -12374,7 +12219,7 @@
 	quest.628987A9FBD376D2.quest_subtitle: "Optional challenge"
 	quest.628987A9FBD376D2.title: "&eLone Wolf"
 	quest.629D5659ADD46FD9.quest_desc: [
-		"Find a &6Sitrus Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Sitrus Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Lum Berry next to any of these and one of them can grow a Sitrus Berry: Aguav Berry, Figy Berry, Iapapa Berry, Mago Berry and Wiki Berry."
 		"&7Why: &fHeld, it heals a quarter of max HP when a Pokémon drops to half. As Poké Bait or in a Poké Snack: Pokémon bite 50% sooner."
@@ -12714,7 +12559,7 @@
 	quest.6533328760790F68.quest_subtitle: "150 Hoglins in total"
 	quest.6533328760790F68.title: "Hoglin III"
 	quest.6544E8FAF5E61DA4.quest_desc: [
-		"Find a &6Tamato Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Tamato Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant an Occa Berry next to a Touga Berry and one of them can grow a Tamato Berry."
 		"&7Why: &fFed to a Pokémon, it lowers its Speed EVs by 10 and raises its friendship, so you can retrain it. As Poké Bait or in a Poké Snack: draws Pokémon that give Speed EVs."
@@ -12728,13 +12573,6 @@
 	]
 	quest.6564369A58DA8C8C.quest_subtitle: "Finish every step, then see Wren."
 	quest.6564369A58DA8C8C.title: "&eOdd Corners"
-	quest.656642F2C6ABA7A8.quest_desc: [
-		"Creepers, spiders and the things in the walls."
-		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
-	]
-	quest.656642F2C6ABA7A8.quest_subtitle: "Finish every step, then see Brann."
-	quest.656642F2C6ABA7A8.title: "&eThings That Crawl"
 	quest.656B8D0B65E059CE.quest_desc: [
 		"Bake a &6Poké Snack&r, a cake that attracts certain Pokémon."
 		""
@@ -12836,10 +12674,12 @@
 	quest.663DC5E0818620E6.quest_subtitle: "150 Ghasts in total"
 	quest.663DC5E0818620E6.title: "Ghast III"
 	quest.6695702CC11AD1C8.quest_desc: [
-		"Get any berry from a berry bush."
+		"Ice-type Pokémon on your team gain 5 levels in total (battles, candies, anything)."
+		""
+		"&7Why: &fProfessor Oak wants to see you raise them, not just catch them."
 	]
 	quest.6695702CC11AD1C8.quest_subtitle: "Level them up 5 times."
-	quest.6695702CC11AD1C8.title: "Grow a Berry"
+	quest.6695702CC11AD1C8.title: "Train Your Ice-types"
 	quest.669F1C8114E802D4.quest_desc: [
 		"Find a &6Rawst Berry&r. Berries grow wild, and you can plant them to grow your own."
 		""
@@ -12849,7 +12689,7 @@
 	]
 	quest.669F1C8114E802D4.title: "Rawst Berry"
 	quest.66A19158E3FB0986.quest_desc: [
-		"Find a &6Micle Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Micle Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Kebia Berry next to a Pamtre Berry and one of them can grow a Micle Berry."
 		"&7Why: &fHeld, its next move gets 1.2× accuracy when a Pokémon drops to a quarter HP. As Poké Bait or in a Poké Snack: +5% chance of a mark."
@@ -12903,7 +12743,7 @@
 		""
 		"It waits at the end of &dThe Abyssal Rift&r, behind the Boss Gate in Ronan's lair. Clear the dungeon before it, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Abyssal Rift, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fIt's one of the hardest fights in the chain, and beating it lets Ronan set your contract for The Bone Shrine."
@@ -13039,13 +12879,6 @@
 	]
 	quest.682C4E6584FD2DF3.quest_subtitle: "20 Endermen in total"
 	quest.682C4E6584FD2DF3.title: "Enderman I"
-	quest.682DA80B92BF0A31.quest_desc: [
-		"Endermites and shulkers at the edge of the world."
-		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
-	]
-	quest.682DA80B92BF0A31.quest_subtitle: "Finish every step, then see Brann."
-	quest.682DA80B92BF0A31.title: "&eEnd Hunt"
 	quest.6836AB1AA84B4448.quest_desc: [
 		"Defeat 20 wild Pokémon. &7Where: &fAny cave biome."
 	]
@@ -13130,7 +12963,7 @@
 	quest.68C915BDD4431628.quest_desc: [
 		"Evolve any Dragon-type Pokémon."
 	]
-	quest.68C915BDD4431628.title: "Evolve A Dragon-type"
+	quest.68C915BDD4431628.title: "Evolve a Dragon-type"
 	quest.68E62A45E562270B.quest_desc: [
 		"Spot a Blue Jay in the wild."
 		""
@@ -13206,7 +13039,7 @@
 	]
 	quest.69576F5A429A6980.title: "Tame 2 different wild animals"
 	quest.695BACA16DEBCFD2.quest_desc: [
-		"Find a &6Spelon Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Spelon Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Colbur Berry next to a Touga Berry and one of them can grow a Spelon Berry."
 		"&7Why: &fIt does nothing when held in battle; it is a cooking and bait berry. As Poké Bait or in a Poké Snack: 100% chance the Pokémon has a nature that raises Attack."
@@ -13316,7 +13149,7 @@
 	quest.69D4EFEEE2956A64.quest_subtitle: "Defeat a tier five raid."
 	quest.69D4EFEEE2956A64.title: "Raid Master"
 	quest.69E5242EA104CD8A.quest_desc: [
-		"Find a &6Maranga Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Maranga Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant an Enigma Berry next to a Wacan Berry and one of them can grow a Maranga Berry."
 		"&7Why: &fHeld, it raises Sp. Def after a special hit. As Poké Bait or in a Poké Snack: 25% chance it is male."
@@ -13334,7 +13167,7 @@
 	quest.6A2FF72E995E3EAF.quest_desc: [
 		"Visit every Nether biome."
 		""
-		"Also unlocks the gold &6Pathfinder IV&r feat in your Wayfinding (Exploration) tree (&e[key:key.puffish_skills.open]&r): Burning lasts 5% shorter, plus &e2 skill points&r."
+		"Also unlocks the gold &6Pathfinder IV&r feat in your Wayfinding (Exploration) tree (&e[key:key.puffish_skills.open]&r): +4% swim speed, plus &e2 skill points&r."
 		""
 		"&7Where: &fAll over the Nether, including the extra biomes from Better Nether."
 		"&7Why: &fEach Nether biome has its own blocks, plants, monsters and Pokémon. Mapping them all also helps Xerneas' 50-biome clue."
@@ -13343,7 +13176,7 @@
 	quest.6A2FF72E995E3EAF.quest_subtitle: "Visit all BetterNether Biomes"
 	quest.6A2FF72E995E3EAF.title: "Every Nether Biome"
 	quest.6A36CB9CC7F8C553.quest_desc: [
-		"Find a &6Enigma Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find an &6Enigma Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Hopo Berry next to any of these and one of them can grow an Enigma Berry: Babiri Berry, Charti Berry, Chilan Berry, Chople Berry, Coba Berry, Colbur Berry, Haban Berry, Kasib Berry, Kebia Berry, Occa Berry, Passho Berry, Payapa Berry, Rindo Berry, Roseli Berry, Shuca Berry, Tanga Berry, Wacan Berry and Yache Berry."
 		"&7Why: &fHeld, it heals a quarter of max HP after a super-effective hit. As Poké Bait or in a Poké Snack: 5% chance of its hidden ability."
@@ -13389,7 +13222,7 @@
 		"&7How: &fSpot each animal in this row: look at it from 24 blocks or closer, or up to 64 through a spyglass. Each animal's quest says where it lives."
 		"&7Reward: &f1000 CobbleDollars from Juniper"
 		""
-		"When the row is done, click the big checkmark at the bottom right."
+		"When the row is done, press Done at the bottom of the page."
 	]
 	quest.6A6942E19A1E2A2A.quest_subtitle: "7 animals"
 	quest.6A6942E19A1E2A2A.title: "Jungles"
@@ -13462,7 +13295,7 @@
 		"&7Why: &fA frozen citadel standing alone, with loot inside."
 		"&7How: &fExplore, or search for it by name with the Explorer's Compass from Pell (2 badges, 40 Keystones)."
 	]
-	quest.6B348BDE977A70E7.quest_subtitle: "Aproach the lone citadel"
+	quest.6B348BDE977A70E7.quest_subtitle: "Approach the lone citadel"
 	quest.6B348BDE977A70E7.title: "Lone Citadel"
 	quest.6B568B27891F47A7.quest_desc: [
 		"Potatoes are found in village farms."
@@ -13517,7 +13350,7 @@
 	]
 	quest.6B9F7BB18BF237BE.title: "Fire: Catch one somewhere hot"
 	quest.6BADDD6518B129E8.quest_desc: [
-		"Find a &6Hopo Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Hopo Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Leppa Berry next to a Lum Berry and one of them can grow a Hopo Berry."
 		"&7Why: &fFed to a Pokémon, it gives back 10 PP to the move you pick. As Poké Bait or in a Poké Snack: 2% chance of an Alpha Pokémon."
@@ -13563,9 +13396,9 @@
 	quest.6BDECF642D82EFE7.quest_desc: [
 		"Find a &6Rindo Berry&r. Berries grow wild, and you can plant them to grow your own."
 		""
-		"&7Where: &fWild groves grow in jungle, forest and plains and lush cave biomes."
+		"&7Where: &fWild groves grow in jungle, forest, plains and lush cave biomes."
 		"&7Why: &fHeld, it halves one super-effective Grass hit. As Poké Bait or in a Poké Snack: 10× the chance of Grass-type Pokémon."
-		"&7How: &fUse [key:key.use] on a ripe tree to pick it. Plant it on grass or dirt to grow your own; trees in jungle, forest and plains and lush cave biomes give extra berries."
+		"&7How: &fUse [key:key.use] on a ripe tree to pick it. Plant it on grass or dirt to grow your own; trees in jungle, forest, plains and lush cave biomes give extra berries."
 	]
 	quest.6BDECF642D82EFE7.title: "Rindo Berry"
 	quest.6BEB28CD9B5A9356.quest_desc: [
@@ -13575,10 +13408,6 @@
 	]
 	quest.6BEB28CD9B5A9356.quest_subtitle: "Prove you're ready for The Forgotten Observatory"
 	quest.6BEB28CD9B5A9356.title: "Ronan's contract"
-	quest.6BEBE606D0AA7290.quest_desc: [
-		"Cook a Poké Snack in a Campfire Pot. Pokémon food from your own crops."
-	]
-	quest.6BEBE606D0AA7290.title: "Cook a Poké Snack"
 	quest.6BEDB9C7222D4E46.quest_desc: [
 		"Pick your first league with &eCoach Dale&r at the Founder's Arena in Keystone City."
 		""
@@ -13766,10 +13595,6 @@
 	]
 	quest.6CDD01A3CC1C8EB6.quest_subtitle: "The Relic: pick your reward."
 	quest.6CDD01A3CC1C8EB6.title: "Talk to Wren"
-	quest.6CF6C65D235A2BC8.quest_desc: [
-		"Have 32 Steak. It is not taken."
-	]
-	quest.6CF6C65D235A2BC8.title: "A Feast: 32 Steak"
 	quest.6D33E0712492A795.quest_desc: [
 		"Clear &dThe Rotting Court&r on your own, with no party. A rematch counts too."
 		""
@@ -13825,7 +13650,7 @@
 	quest.6DD3A7487CEC362F.quest_desc: [
 		"Evolve any Dark-type Pokémon."
 	]
-	quest.6DD3A7487CEC362F.title: "Evolve A Dark-type"
+	quest.6DD3A7487CEC362F.title: "Evolve a Dark-type"
 	quest.6E11243F37CFF53A.quest_desc: [
 		"Clear &dThe Rime Cavern&r in under &e12 minutes&r, timed from when you step in until the boss goes down. A rematch counts too."
 		""
@@ -13867,10 +13692,12 @@
 	]
 	quest.6E753B648D5639E7.title: "Chople Berry"
 	quest.6E85B5E781B68F8A.quest_desc: [
-		"Pick an Apricorn from an Apricorn tree."
+		"Electric-type Pokémon on your team gain 5 levels in total (battles, candies, anything)."
+		""
+		"&7Why: &fProfessor Oak wants to see you raise them, not just catch them."
 	]
 	quest.6E85B5E781B68F8A.quest_subtitle: "Level them up 5 times."
-	quest.6E85B5E781B68F8A.title: "Harvest an Apricorn"
+	quest.6E85B5E781B68F8A.title: "Train Your Electric-types"
 	quest.6E8E90345461A121.quest_desc: [
 		"Catch 10 Pokémon. &7Where: &fAny snow biome."
 	]
@@ -14101,7 +13928,7 @@
 	quest.6FECBFF7D6826966.quest_desc: [
 		"Evolve any Psychic-type Pokémon."
 	]
-	quest.6FECBFF7D6826966.title: "Evolve A Psychic-type"
+	quest.6FECBFF7D6826966.title: "Evolve a Psychic-type"
 	quest.6FF685F652CD48D8.quest_desc: [
 		"Catch any &eFire&r-type Pokémon."
 		""
@@ -14151,7 +13978,7 @@
 	quest.703B6137E1F441A9.quest_desc: [
 		"The Eye of Ender always pulls toward a hidden stronghold, and the stronghold holds a portal to the End."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe End, through the portal in a stronghold."
 		"&7Why: &fBeating the dragon opens the End Gateways to the outer islands: End Cities, Elytra and Shulkers."
@@ -14192,11 +14019,11 @@
 	quest.709AF63A315F3940.quest_subtitle: "Press [key:key.use] on a fully grown Apricorn"
 	quest.709AF63A315F3940.title: "Is it a Fruit or is it a Nut?"
 	quest.70A73439EAA7C3B4.quest_desc: [
-		"You are a Champion! Pick your next league with &eCoach Dale&r. Click the big checkmark at the bottom right to see your leagues so far."
+		"You are a Champion! Pick your next league with &eCoach Dale&r. Press Done at the bottom of the page to see your leagues so far."
 		""
 		"&7Where: &fCoach Dale at the Founder's Arena in Keystone City."
 		"&7Why: &fYour league decides which eight gyms your Trainer Card points to. Each league ends with its Elite Four and Champion, and every Champion title opens that region's legends."
-		"&7How: &fTalk to Coach Dale and pick a region, then click the big checkmark at the bottom right. Hold your Trainer Card and the arrow at the top of the screen points to your next gym."
+		"&7How: &fTalk to Coach Dale and pick a region, then press Done at the bottom of the page. Hold your Trainer Card and the arrow at the top of the screen points to your next gym."
 	]
 	quest.70A73439EAA7C3B4.title: "Pick Your Last Region"
 	quest.70C9379D476A422A.quest_desc: [
@@ -14266,7 +14093,7 @@
 	quest.70FB82900F85A281.quest_subtitle: "100 Magma Cubes in total"
 	quest.70FB82900F85A281.title: "Magma Cube II"
 	quest.7117BEB3C8C74017.quest_desc: [
-		"Find a &6Nomel Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Nomel Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant an Iapapa Berry next to a Pinap Berry and one of them can grow a Nomel Berry."
 		"&7Why: &fIt does nothing when held in battle; it is a cooking and bait berry. As Poké Bait or in a Poké Snack: 75% chance the Pokémon has a nature that raises Defense."
@@ -14498,26 +14325,16 @@
 	quest.72A5159897573CA5.quest_subtitle: "Optional challenge"
 	quest.72A5159897573CA5.title: "&eLone Wolf"
 	quest.72B8CBA0F6D1C976.quest_desc: [
-		"Logs, and lots of them."
+		"Prove you know Water-types inside out."
 		""
-		"&7Reward: &fTalk to Brann and pick one of three rewards."
+		"&7Reward: &fTalk to Professor Oak and pick one of three rewards."
 	]
-	quest.72B8CBA0F6D1C976.quest_subtitle: "Finish every step, then see Brann."
-	quest.72B8CBA0F6D1C976.title: "&eWoodcutter"
-	quest.72C5073A1C30DD4C.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.72C5073A1C30DD4C.quest_subtitle: "Night Terrors: pick your reward."
-	quest.72C5073A1C30DD4C.title: "Talk to Brann"
+	quest.72B8CBA0F6D1C976.quest_subtitle: "Finish every step, then see Professor Oak."
+	quest.72B8CBA0F6D1C976.title: "&eWater Specialist"
 	quest.72D797EEA5BE2DDE.quest_desc: [
 		"&7Where: &fAny Electric-type at level 25 or higher."
 	]
 	quest.72D797EEA5BE2DDE.title: "Electric: Catch a strong one"
-	quest.72E18F768B3BF034.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.72E18F768B3BF034.quest_subtitle: "Depths and Winds: pick your reward."
-	quest.72E18F768B3BF034.title: "Talk to Brann"
 	quest.72FB5EE7DA45DF5B.quest_desc: [
 		"The Starlight Golem is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
 		""
@@ -14593,7 +14410,7 @@
 	quest.73D38EE5B70BB41D.quest_desc: [
 		"A three-headed horror that you build yourself. You will need the skulls of the skeletons that haunt the Nether's fortresses."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fYou build it yourself. The skulls come from Wither Skeletons in Nether fortresses."
 		"&7Why: &fThe Wither drops a Nether Star, which makes a Beacon: a big speed, strength or haste boost for your base."
@@ -14849,7 +14666,7 @@
 	quest.75C4ED309AD37700.quest_desc: [
 		"Reach tier II on every main overworld ore (coal, copper, iron, gold, redstone, lapis and diamond)."
 		""
-		"Reward: unlocks the gold &6Mining Mastery II&r feat in your Delving (Mining) tree (&e[key:key.puffish_skills.open]&r): +0.5 mining efficiency, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Mining Mastery II&r feat in your Delving (Mining) tree (&e[key:key.puffish_skills.open]&r): +4% pickaxe speed, plus &e2 skill points&r."
 		""
 		"&7Where: &fUnderground, at every height of the overworld."
 		"&7Why: &fA miner who knows every ore never runs short of anything."
@@ -14935,7 +14752,7 @@
 	quest.7627F37340083B86.quest_subtitle: "1,000 Strays in total"
 	quest.7627F37340083B86.title: "Stray IV"
 	quest.763F8F623F5B689D.quest_desc: [
-		"Find a &6Watmel Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Watmel Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Magost Berry next to a Tanga Berry and one of them can grow a Watmel Berry."
 		"&7Why: &fIt does nothing when held in battle; it is a cooking and bait berry. As Poké Bait or in a Poké Snack: 100% chance the Pokémon has a nature that raises Speed."
@@ -14992,11 +14809,6 @@
 	]
 	quest.7694C161FFB87BBE.quest_subtitle: "What the rumors say"
 	quest.7694C161FFB87BBE.title: "Bring the pages to Ronan"
-	quest.76A2BDC0CB8D0A17.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.76A2BDC0CB8D0A17.quest_subtitle: "Far Ores: pick your reward."
-	quest.76A2BDC0CB8D0A17.title: "Talk to Brann"
 	quest.76B72D6058997F74.quest_desc: [
 		"&6Nature Mints&r grow high in the mountains. They change how a Pokémon's nature affects its stats."
 		""
@@ -15042,7 +14854,7 @@
 		"&7Why: &fThe biggest structure in the overworld, full of Illagers and loot."
 		"&7How: &fBuy a Woodland Explorer Map from a Map Guide (tier 3) to find one."
 	]
-	quest.76DBE417E8C8EE55.quest_subtitle: "Enter an Woodland Mansion"
+	quest.76DBE417E8C8EE55.quest_subtitle: "Enter a Woodland Mansion"
 	quest.76DBE417E8C8EE55.title: "Woodland Mansion"
 	quest.76DF64488CF41369.quest_desc: [
 		"Mine 256 Coal Ore."
@@ -15080,7 +14892,7 @@
 		"&7How: &fSpot each animal in this row: look at it from 24 blocks or closer, or up to 64 through a spyglass. Each animal's quest says where it lives."
 		"&7Reward: &f1000 CobbleDollars from Juniper"
 		""
-		"When the row is done, click the big checkmark at the bottom right."
+		"When the row is done, press Done at the bottom of the page."
 	]
 	quest.77127345CD1C40C1.quest_subtitle: "7 animals"
 	quest.77127345CD1C40C1.title: "The Nether"
@@ -15096,7 +14908,7 @@
 	quest.77182CEF6E78FE7C.quest_subtitle: "2,500 Magma Cubes in total"
 	quest.77182CEF6E78FE7C.title: "Magma Cube V"
 	quest.777DBCE442BD3533.quest_desc: [
-		"Find a &6Durin Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Durin Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Babiri Berry next to a Rabuta Berry and one of them can grow a Durin Berry."
 		"&7Why: &fIt does nothing when held in battle; it is a cooking and bait berry. As Poké Bait or in a Poké Snack: 100% chance the Pokémon has a nature that raises Sp. Def."
@@ -15198,7 +15010,7 @@
 	quest.78988FD4559506F9.quest_subtitle: "Bring the right thing for this fight"
 	quest.78988FD4559506F9.title: "Prepare"
 	quest.78A4BDB5C983E1E4.quest_desc: [
-		"Find a &6Qualot Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find a &6Qualot Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Magost Berry next to a Roseli Berry and one of them can grow a Qualot Berry."
 		"&7Why: &fFed to a Pokémon, it lowers its Defense EVs by 10 and raises its friendship, so you can retrain it. As Poké Bait or in a Poké Snack: draws Pokémon that give Defense EVs."
@@ -15290,11 +15102,11 @@
 	quest.7940B63EDDB55A80.quest_subtitle: "Win 6 badges."
 	quest.7940B63EDDB55A80.title: "The tear"
 	quest.795FA143570B88DF.quest_desc: [
-		"Feed it honey and salmon. Its Field Guide page says where it lives."
+		"Drop honey near it, then salmon. Its Field Guide page says where it lives."
 		""
 		"&7Where: &fForests and taigas."
 		"&7Why: &fA tamed grizzly bear is a big, tough friend that can be ridden."
-		"&7How: &fFeed it honey and salmon until hearts appear. Keep your distance until it's tamed."
+		"&7How: &fPress [key:key.drop] to drop a honeycomb or honey bottle near it and let it eat. For the next 35 seconds it is calm: drop salmon for it to eat. Each salmon has a 3 in 10 chance. Drop more honey when it wears off. Keep your distance until it's tamed."
 	]
 	quest.795FA143570B88DF.title: "Tame a Grizzly Bear"
 	quest.798005F5624A7E17.quest_desc: [
@@ -15473,11 +15285,6 @@
 	]
 	quest.7AADA6BFE610884B.quest_subtitle: "Mine 256 Diamond Ore"
 	quest.7AADA6BFE610884B.title: "Diamond III"
-	quest.7AB7B7DB7039789F.quest_desc: [
-		"Hazel runs the Request Board in Dawnleaf Town."
-	]
-	quest.7AB7B7DB7039789F.quest_subtitle: "Sweets and Fruit: pick your reward."
-	quest.7AB7B7DB7039789F.title: "Talk to Hazel"
 	quest.7ABAC05B15809A89.quest_desc: [
 		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Rift of the End&r at the Boss Gate."
 		""
@@ -15541,11 +15348,6 @@
 	quest.7B215BAC3606E62D.title: "A league of your own"
 	quest.7B242CF2EB63D147.quest_desc: ["Helper quest."]
 	quest.7B242CF2EB63D147.title: "Hoenn can be picked once"
-	quest.7B29D31FE45F37C3.quest_desc: [
-		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
-	]
-	quest.7B29D31FE45F37C3.quest_subtitle: "Nether Ores: pick your reward."
-	quest.7B29D31FE45F37C3.title: "Talk to Brann"
 	quest.7B3D48AEC00D1F9C.quest_desc: [
 		"Defeat 10 Blazes."
 		""
@@ -15618,7 +15420,7 @@
 	quest.7B82EFF30BF344BC.quest_subtitle: "1,000 Zombified Piglins in total"
 	quest.7B82EFF30BF344BC.title: "Zombified Piglin IV"
 	quest.7BBF6DF418954689.quest_desc: [
-		"Find a &6Aguav Berry&r. Berries grow wild, and you can plant them to grow your own."
+		"Find an &6Aguav Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
 		"&7Where: &fIt never grows wild. Plant a Persim Berry next to a Rawst Berry and one of them can grow an Aguav Berry."
 		"&7Why: &fHeld, it heals a third of max HP at a quarter HP, but confuses a Pokémon whose nature lowers Sp. Def. As Poké Bait or in a Poké Snack: 50% chance the Pokémon has a nature that raises Sp. Def."
@@ -15664,7 +15466,7 @@
 		""
 		"It waits at the end of &dThe Gatekeeper's Hall&r, behind the Boss Gate in Ronan's lair. Clear &dThe Overgrown Hollow&r, then finish Ronan's contract, to open this one."
 		""
-		"Click the big checkmark at the bottom right to begin."
+		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Gatekeeper's Hall, through the Boss Gate in Ronan Kross's lair in Keystone City."
 		"&7Why: &fIt's a duelist that copies a sword fighter's habits. Beating it proves you can win a fair one-on-one."
@@ -15902,7 +15704,7 @@
 		"&7Why: &fThe Spider Queen lives here, the Dungeons and Taverns miniboss."
 		"&7How: &fExplore, or search for it by name with the Explorer's Compass from Pell (2 badges, 40 Keystones)."
 	]
-	quest.7DFCB33F46D09EDA.quest_subtitle: "Aproach the toxic lair"
+	quest.7DFCB33F46D09EDA.quest_subtitle: "Approach the toxic lair"
 	quest.7DFCB33F46D09EDA.title: "Toxic Lair"
 	quest.7DFD561338AD641D.quest_desc: [
 		"Catch 3 Dragon-type Pokémon. Any species counts."
@@ -16052,7 +15854,7 @@
 	quest.7EFEF4FCEA6A7395.quest_desc: [
 		"Chop 256 logs (any overworld tree, plus crimson and warped stems)."
 		""
-		"Reward: unlocks the gold &6Woodcutting I&r feat in your Wildcraft (Gathering) tree (&e[key:key.puffish_skills.open]&r): +3% axe speed, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Woodcutting I&r feat in your Wildcraft (Gathering) tree (&e[key:key.puffish_skills.open]&r): +4% axe speed, plus &e2 skill points&r."
 		""
 		"&7Where: &fAny forest: overworld trees, and Crimson and Warped stems in the Nether."
 		"&7Why: &fEvery build, tool and campfire starts with wood."
@@ -16108,13 +15910,13 @@
 		""
 		"&7Where: &fLush caves."
 		"&7Why: &fFlutters are shy cave flowers that follow a patient friend."
-		"&7How: &fGive it many different kinds of flowers until hearts appear."
+		"&7How: &fGive it one flower at a time, each a different kind. It takes 4 to 7 kinds, and it shakes its head at one it already had."
 	]
 	quest.7F70407A73A293A1.title: "Tame a Flutter"
 	quest.7F79B776E89DBA27.quest_desc: [
 		"Reach tier IV on every main overworld ore (coal, copper, iron, gold, redstone, lapis and diamond)."
 		""
-		"Reward: unlocks the gold &6Mining Mastery IV&r feat in your Delving (Mining) tree (&e[key:key.puffish_skills.open]&r): +1 mining efficiency, plus &e2 skill points&r."
+		"Reward: unlocks the gold &6Mining Mastery IV&r feat in your Delving (Mining) tree (&e[key:key.puffish_skills.open]&r): +2 tool efficiency, plus &e2 skill points&r."
 		""
 		"&7Where: &fUnderground, at every height of the overworld."
 		"&7Why: &fA miner who knows every ore never runs short of anything."
@@ -16223,7 +16025,7 @@
 	task.10E99AAE9FF0EA92.title: "Finish the trial and get the key"
 	task.111D754E64E50124.title: "Unlock the key trial"
 	task.1121ACD31D322F3A.title: "Catch Palkia"
-	task.1127382DE62375E3.title: "Mine 4,096 Copper Ore"
+	task.1127382DE62375E3.title: "Mine 5,120 Copper Ore"
 	task.1127A9970BFC3D61.title: "Reach: Stronghold"
 	task.114222C618AC0C5D.title: "Reach Warfare level 90"
 	task.116439993A3F1C90.title: "Win 6 badges"
@@ -16233,10 +16035,10 @@
 	task.11CDEB6074755F0D.title: "Catch Eternatus"
 	task.11D0FF4BF36E921F.title: "Unlock the key trial"
 	task.11D7E8E484C66664.title: "Defeat the Lunar Monstrosity"
-	task.11DB3FD1242E6301.title: "Mine 512 Gold Ore"
-	task.11F5C2B82E05D7C4.title: "Mine 256 Gold Ore"
-	task.121AA64336FF2178.title: "Mine 64 Nether Ruby Ore"
-	task.12395C93039DE3DB.title: "Mine 256 Amber Ore"
+	task.11DB3FD1242E6301.title: "Mine 768 Gold Ore"
+	task.11F5C2B82E05D7C4.title: "Mine 512 Gold Ore"
+	task.121AA64336FF2178.title: "Mine 128 Nether Ruby Ore"
+	task.12395C93039DE3DB.title: "Mine 384 Amber Ore"
 	task.125CD536469F382C.title: "Finish the trial and get the key"
 	task.127974A093BDFC7A.title: "Reach: Amethyst Canyon"
 	task.12924F85858ED1BC.title: "Choose the Sinnoh league"
@@ -16248,8 +16050,8 @@
 	task.1377F946D701C1AF.title: "Find an End Stronghold"
 	task.139D6C94A5ED26A4.title: "Beat the Champion"
 	task.13A9815871155C74.title: "Unlock the key trial"
-	task.13B50826DF647CB6.title: "Mine 128 Gold Ore"
-	task.13D17D53BE93830D.title: "Mine 2,048 Copper Ore"
+	task.13B50826DF647CB6.title: "Mine 256 Gold Ore"
+	task.13D17D53BE93830D.title: "Mine 3,072 Copper Ore"
 	task.13E964D1CCCC7907.title: "Finish the trial and get the key"
 	task.13F36E768E65F6A8.title: "Catch Pecharunt"
 	task.1409A89BFE45DC26.title: "Reach: Snowy Slopes"
@@ -16258,8 +16060,8 @@
 	task.142658D5CA4C541B.title: "Talk to Juniper"
 	task.143E700A68DA1EB6.title: "Finish the trial and get the key"
 	task.144B9C7E6339AA40.title: "Finish the trial and get the key"
-	task.1454C264484B7895.title: "Mine 16 Diamond Ore"
-	task.145DB10428ACB3D4.title: "Mine 64 Nether Gold Ore"
+	task.1454C264484B7895.title: "Mine 32 Diamond Ore"
+	task.145DB10428ACB3D4.title: "Mine 128 Nether Gold Ore"
 	task.14A5942187BFA2AE.title: "Spot a Potoo"
 	task.14AC42A3F16A36A2.title: "Throw 20 Ender Pearls"
 	task.14C29598525BB06F.title: "Defeat the Hollow Sovereign"
@@ -16313,7 +16115,7 @@
 	task.190A7A83AF14E6CA.title: "Finish the trial and get the key"
 	task.19107F4D8FF90DAB.title: "Obtain a Nature Mint"
 	task.1921607B40C9DAB8.title: "Win 6 badges"
-	task.194963273E8FF7CD.title: "Mine 2,048 Coal Ore"
+	task.194963273E8FF7CD.title: "Mine 4,096 Coal Ore"
 	task.194EED141A1B1755.title: "Visit a Moonlight Grove or Mushroom Fields"
 	task.19599055CB1AE1EE.title: "Unlock the key trial"
 	task.195D5530F0368530.title: "Lone Wolf: The Moonlit Cathedral"
@@ -16335,7 +16137,7 @@
 	task.1B804F13D45D687E.title: "Breed Crocodiles"
 	task.1B84E1ABBC4518B2.title: "Let Mom heal your team"
 	task.1B8DBC19D88E97C3.title: "Deathless: The Forsaken Keep"
-	task.1BFA3C732B2FB8E0.title: "Mine 128 Copper Ore"
+	task.1BFA3C732B2FB8E0.title: "Mine 256 Copper Ore"
 	task.1C024040333D24B6.title: "Open the way to Arceus"
 	task.1C06D9AF28462C4C.title: "Talk to Juniper"
 	task.1C0A4836CFBE7A27.title: "Find a Ruined Town"
@@ -16344,12 +16146,12 @@
 	task.1C8D53938C12E983.title: "Visit a Sakura or Cherry Grove"
 	task.1CC63EE2B5AC2CB1.title: "Chop 8,192 logs"
 	task.1CC8697BB5BE2B1F.title: "Talk to the Warden"
-	task.1CF7150C1D01459D.title: "Mine 128 Diamond Ore"
+	task.1CF7150C1D01459D.title: "Mine 256 Diamond Ore"
 	task.1D48DF873E44FC60.title: "Unlock the key trial"
 	task.1D6537DDD8D3967A.title: "Unlock the key trial"
 	task.1D8EBD54FEC13099.title: "Unlock the key trial"
 	task.1DAC420AB5671070.title: "Defeat the Day Stalker and the Night Prowler"
-	task.1DAF12AD9798BE18.title: "Mine 128 Coal Ore"
+	task.1DAF12AD9798BE18.title: "Mine 256 Coal Ore"
 	task.1DFC3ABEBD578C8C.title: "Finish the trial and get the key"
 	task.1E1810DE2BE4ADCF.title: "Finish the trial and get the key"
 	task.1E21250A14AAAE8D.title: "Slay 10 Vindicators with a sword"
@@ -16360,8 +16162,8 @@
 	task.1E698FED2444700A.title: "Talk to Ronan"
 	task.1E7E6A83666A7BEF.title: "Start your third league"
 	task.1E98086C1C6DB4E8.title: "Finish the trial and get the key"
-	task.1EB27EA620A8CA37.title: "Mine 16 Emerald Ore"
-	task.1EF86BCA7EA03EB0.title: "Mine 128 Nether Ruby Ore"
+	task.1EB27EA620A8CA37.title: "Mine 32 Emerald Ore"
+	task.1EF86BCA7EA03EB0.title: "Mine 256 Nether Ruby Ore"
 	task.1F2393F508293CEF.title: "Deathless: The Rime Cavern"
 	task.1F2B8F72D3DB6066.title: "Spot a Bald Eagle"
 	task.1F2E7E8657726115.title: "Talk to Ronan"
@@ -16371,31 +16173,31 @@
 	task.1F644081671AE263.title: "Finish the trial and get the key"
 	task.1F9DC56CECFE738A.title: "Finish the trial and get the key"
 	task.20128B26E3A37DCA.title: "Spot a Mungus"
-	task.201291743D015412.title: "Mine 32 Gold Ore"
+	task.201291743D015412.title: "Mine 64 Gold Ore"
 	task.202F88A227F10592.title: "Find an Igloo"
 	task.2057958109886993.title: "Reach: Creeping Crypt"
-	task.207708174431EC4C.title: "Mine 512 Iron Ore"
+	task.207708174431EC4C.title: "Mine 1,024 Iron Ore"
 	task.20AA973636CB4468.title: "Spot a Tiger"
 	task.20DAAC4ED48BC343.title: "Spot a Frilled Shark"
 	task.20EA09068ED609C7.title: "Spot a Bone Serpent"
 	task.213EE724D939785F.title: "Reach: Nether City"
 	task.21B9A42C9EA97EDB.title: "Spot a Cosmic Cod"
-	task.21DB687E26AD25C9.title: "Mine 512 Nether Ruby Ore"
+	task.21DB687E26AD25C9.title: "Mine 640 Nether Ruby Ore"
 	task.21F9F29B380C1919.title: "Unlock the key trial"
-	task.220DF0EA48F823C9.title: "Mine 32 Ancient Debris"
+	task.220DF0EA48F823C9.title: "Mine 64 Ancient Debris"
 	task.22159F1E8A86E2BE.title: "Unlock the key trial"
 	task.222F09D13ED736DD.title: "Spot a Maned Wolf"
 	task.2233545E343EA38A.title: "Tell Ronan you're ready"
 	task.223DB8A670602C74.title: "Talk to Ronan"
 	task.22411673209DDADF.title: "Talk to Ronan"
-	task.225C5DF85C37BA7D.title: "Mine 256 Cincinnasite Ore"
+	task.225C5DF85C37BA7D.title: "Mine 512 Cincinnasite Ore"
 	task.22624100D18BAF43.title: "Talk to Ronan"
 	task.22F9F5A1E1847750.title: "Sneak 300 blocks in the Deep Dark"
 	task.2327A764321B004D.title: "Lone Wolf: The Rime Cavern"
 	task.23282EC03B8728D5.title: "Find an Ocean Ancient City"
 	task.232BC465CFA8604D.title: "Finish the trial and get the key"
 	task.232D0FB96B2D0FA2.title: "Unlock the key trial"
-	task.237CEED1889D9B59.title: "Mine 64 Amber Ore"
+	task.237CEED1889D9B59.title: "Mine 128 Amber Ore"
 	task.2392D20EAD439B53.title: "Win 4 badges"
 	task.2393136C9E991B7A.title: "Reach Wayfinding level 25"
 	task.23C16515AC735D1E.title: "Slay 10 Phantoms"
@@ -16422,7 +16224,7 @@
 	task.266723705DD4CAF0.title: "Finish the trial and get the key"
 	task.2670D54EE30F1067.title: "See an emu dodge"
 	task.267261494124B708.title: "Tell Ronan you're ready"
-	task.2682BE62588BB5C8.title: "Mine 256 Nether Ruby Ore"
+	task.2682BE62588BB5C8.title: "Mine 384 Nether Ruby Ore"
 	task.2685083E3FE1972F.title: "Reach: End City"
 	task.268CA1636EDC589E.title: "Have 2 Potions of Slow Falling on you"
 	task.26C4489F891B681A.title: "Talk to Ronan"
@@ -16439,7 +16241,7 @@
 	task.27F0EF784E2D28AD.title: "Find an Overworld City"
 	task.2814F5673F4B7512.title: "Finish the trial and get the key"
 	task.287882225CF48443.title: "Unlock the key trial"
-	task.28918E04C6311541.title: "Mine 1,024 Lapis Ore"
+	task.28918E04C6311541.title: "Mine 1,280 Lapis Ore"
 	task.289578F2F0F86885.title: "Talk to Ronan"
 	task.28CDAFF3E23A577A.title: "Choose the Hoenn league"
 	task.2912E99A7787112A.title: "Breed Froststalkers"
@@ -16455,9 +16257,9 @@
 	task.2A5D9AF0F87AB107.title: "Find a Stray Fort or an Igloo"
 	task.2A77D241717D7792.title: "Reach: Frozen Ocean"
 	task.2A8F9E8CBCEF766B.title: "Obtain a Big Root"
-	task.2AC012F958436023.title: "Mine 1,024 Copper Ore"
+	task.2AC012F958436023.title: "Mine 2,048 Copper Ore"
 	task.2AD49A32F77B4886.title: "Choose the Sinnoh league"
-	task.2ADCF57F10DFC446.title: "Mine 2,048 Redstone Ore"
+	task.2ADCF57F10DFC446.title: "Mine 2,560 Redstone Ore"
 	task.2AF5DC29F870FFAE.title: "Catch Zekrom"
 	task.2B681CF823061DE2.title: "Swift: The Hollow Citadel"
 	task.2BA93AC47907A13F.title: "Defeat the Monarch of Chaos"
@@ -16494,7 +16296,7 @@
 	task.2E3EC189098F6FAD.title: "Unlock the key trial"
 	task.2E77750ED2F26FA5.title: "Unlock the key trial"
 	task.2E7784CAFAB57E03.title: "Talk to Ronan"
-	task.2EA7AAFBBADCD137.title: "Mine 128 Thallasium Ore"
+	task.2EA7AAFBBADCD137.title: "Mine 256 Thallasium Ore"
 	task.2EC3E0E570169495.title: "Talk to Ronan"
 	task.2EEF97E79620F35F.title: "Talk to Ronan"
 	task.2EF5A4F77A83E9EF.title: "Find a Pillager Outpost"
@@ -16502,7 +16304,7 @@
 	task.2F086807CAF4507D.title: "Visit a Warped Forest"
 	task.2F389FF5088D63E9.title: "Swift: The Wailing Crypt"
 	task.2F3C457FBC264964.title: "Get a Tiger's blessing"
-	task.2F6C35519F1000E2.title: "Mine 4 Ancient Debris"
+	task.2F6C35519F1000E2.title: "Mine 8 Ancient Debris"
 	task.2F725A49EEEB66C5.title: "Deathless: The Abyssal Rift"
 	task.2F8253F397127CBF.title: "Win 4 badges"
 	task.2F82FC595E787708.title: "Tell Ronan you're ready"
@@ -16519,28 +16321,28 @@
 	task.310C252F5756C660.title: "Reach Warfare level 70"
 	task.312952DB106D80CF.title: "Talk to Juniper"
 	task.314B398160BCBAEA.title: "Talk to Ronan"
-	task.31F285C123C6742A.title: "Mine 512 Redstone Ore"
+	task.31F285C123C6742A.title: "Mine 1,024 Redstone Ore"
 	task.320A7FA4E9F5729F.title: "Find a Pyramid"
 	task.322083EA6E9DDECB.title: "Feed a Maned Wolf an apple"
-	task.3257B19BB37A7FF6.title: "Mine 256 Diamond Ore"
+	task.3257B19BB37A7FF6.title: "Mine 384 Diamond Ore"
 	task.3266DB7579DF3F24.title: "Catch Hoopa"
 	task.3269EB06C757CF02.title: "Lone Wolf: The Gravebound Catacombs"
 	task.326A26A0541ABE5B.title: "Talk to Ronan"
 	task.327993172EB6C2B5.title: "Unlock the key trial"
 	task.32AE40F90397C758.title: "Spot an Underminer"
 	task.32B87F1A7FEDF25D.title: "Win 8 badges"
-	task.32C6FA3C54B43C29.title: "Mine 1,024 Iron Ore"
+	task.32C6FA3C54B43C29.title: "Mine 1,536 Iron Ore"
 	task.32D8F0DE17180FDB.title: "Find a Mage Tower"
 	task.3311F0ACDC004668.title: "Defeat the Gravebound Warden"
-	task.3319512241463947.title: "Mine 512 Ender Ore"
+	task.3319512241463947.title: "Mine 640 Ender Ore"
 	task.3342FAD9618B29D7.title: "Deathless: The Golem Forge"
 	task.33AACA5FD569D703.title: "Talk to Ronan"
 	task.33AFEBEB7E199CE6.title: "Lone Wolf: The Hollow Citadel"
 	task.34036DE65C68125C.title: "Find a Witch Hut"
 	task.3450A9340E2B46E0.title: "Tame a Bald Eagle"
-	task.348EE7CD91247631.title: "Mine 512 Diamond Ore"
+	task.348EE7CD91247631.title: "Mine 640 Diamond Ore"
 	task.34C6773755306988.title: "Reach: Skeleton Towers"
-	task.34E2A0D7166977C3.title: "Mine 16 Amber Ore"
+	task.34E2A0D7166977C3.title: "Mine 32 Amber Ore"
 	task.34F074C3EFAEE1BC.title: "Talk to Ronan"
 	task.34FE5470C51F7C0E.title: "Lone Wolf: The Nether Forge"
 	task.35014D0B83B74775.title: "Deathless: The Wailing Crypt"
@@ -16565,7 +16367,7 @@
 	task.37499FA7EEE6B068.title: "Breed Anteaters"
 	task.374F35C397E6554C.title: "Talk to Ronan"
 	task.37EBB850ADEC33C9.title: "Unlock the key trial"
-	task.3803C3CF8F1FBA0F.title: "Mine 512 Copper Ore"
+	task.3803C3CF8F1FBA0F.title: "Mine 1,024 Copper Ore"
 	task.3810B3180B5EFFC3.title: "Wear a full set of iron armor or better"
 	task.3835955569AFBB63.title: "Finish the trial and get the key"
 	task.384391BC7C091E7A.title: "Spot a Laviathan"
@@ -16575,14 +16377,14 @@
 	task.390C69F26976933A.title: "Reach: Trident Trial Monument"
 	task.3933B4C72F889AB0.title: "Catch Xerneas"
 	task.394BB82392C091EB.title: "Tell Ronan you're ready"
-	task.396630C354EFAF64.title: "Mine 2,048 Nether Gold Ore"
+	task.396630C354EFAF64.title: "Mine 2,560 Nether Gold Ore"
 	task.3984BBC13783BCC1.title: "Slay 25 mobs below Y -40"
 	task.398A82FB242281D1.title: "Talk to Ronan"
 	task.399173547C37AD21.title: "Spot an Anaconda"
 	task.3995144A4A922D3B.title: "Cure a Zombie Villager"
 	task.39B28E008BF97898.title: "Tame an Elephant"
 	task.39DF7C57B76EA1CD.title: "Swift: The Gatekeeper's Hall"
-	task.39EA5989A2169F4C.title: "Mine 512 Nether Gold Ore"
+	task.39EA5989A2169F4C.title: "Mine 1,024 Nether Gold Ore"
 	task.39F96A6CFB184304.title: "Lone Wolf: The Sunken Temple"
 	task.3A0F818D36E71970.title: "Talk to Ronan"
 	task.3A32E8EFE18B1151.title: "Reach Wayfinding level 22"
@@ -16591,7 +16393,7 @@
 	task.3A987D29DA3616FF.title: "Watch a Bison"
 	task.3B2E2B69066B07AB.title: "Unlock the key trial"
 	task.3B72ED3AE87F9DED.title: "Reach: Ghast Hive"
-	task.3B72FCA40F1F4449.title: "Mine 256 Thallasium Ore"
+	task.3B72FCA40F1F4449.title: "Mine 512 Thallasium Ore"
 	task.3B865CE2B2629C6C.title: "Finish the trial and get the key"
 	task.3BC92743E70A652C.title: "Tell Ronan you're ready"
 	task.3BE0576C7E80AC27.title: "Find a Ghast Hive"
@@ -16610,7 +16412,7 @@
 	task.3DA8960404306219.title: "Reach Warfare level 37"
 	task.3DAAAC598C1053E6.title: "Block 60 damage with a shield"
 	task.3E343D6E6696B7C5.title: "Finish the trial and get the key"
-	task.3E6ED65D9F9FC2BB.title: "Mine 512 Cincinnasite Ore"
+	task.3E6ED65D9F9FC2BB.title: "Mine 768 Cincinnasite Ore"
 	task.3E7745D4F3E94040.title: "Lone Wolf: The Forsaken Keep"
 	task.3EAA118955532377.title: "Finish the trial and get the key"
 	task.3ECDFB5EC0B37282.title: "Reach: Bamboo Jungle"
@@ -16636,7 +16438,7 @@
 	task.41EA70B61BB990B5.title: "Spot a Rhinoceros"
 	task.41FD0AEB5F5384F9.title: "Get an Apricorn Seed"
 	task.420A8CBB9305AC65.title: "Catch Volcanion"
-	task.42325FBE3EBC21AF.title: "Mine 512 Lapis Ore"
+	task.42325FBE3EBC21AF.title: "Mine 768 Lapis Ore"
 	task.4261673FF3B8BD0B.title: "Spot a Mantis Shrimp"
 	task.4263BBF58D0BD606.title: "Unlock the key trial"
 	task.427FCB711B0B456F.title: "Spot a Comb Jelly"
@@ -16647,29 +16449,29 @@
 	task.43590B8B311725A4.title: "Talk to Ronan"
 	task.436BA83C98974CE6.title: "Reach: Ruined Town"
 	task.438D98C369C2C083.title: "Reach: Witch Villa"
-	task.43B31E5202E6775D.title: "Mine 1,024 Nether Gold Ore"
-	task.43E9065A000DA927.title: "Mine 1,024 Gold Ore"
+	task.43B31E5202E6775D.title: "Mine 1,536 Nether Gold Ore"
+	task.43E9065A000DA927.title: "Mine 1,280 Gold Ore"
 	task.44123D8E0627FAEC.title: "Tell Ronan you're ready"
 	task.443C67F6B077727B.title: "Deathless: The Overgrown Hollow"
 	task.4456CC51C3755169.title: "Talk to Ronan"
 	task.4462E1AD7616A397.title: "Unlock the key trial"
 	task.4468B9989BBD4A06.title: "Spot a Crocodile"
 	task.44A76E1569122E3C.title: "Spot a Mudskipper"
-	task.44AC901F7BDB3E1A.title: "Mine 16 Ender Ore"
+	task.44AC901F7BDB3E1A.title: "Mine 32 Ender Ore"
 	task.44E6585742ABA4A4.title: "Unlock the key trial"
 	task.4511318AC4CC7E3E.title: "Spot a Catfish"
 	task.452A47D1AEC83C66.title: "Have 3 Golden Apples on you"
 	task.4532415478EDD5CD.title: "Find an Old Refinery"
-	task.454B81EF68E4465A.title: "Mine 32 Emerald Ore"
-	task.454C1344FE2B4C32.title: "Mine 128 Ancient Debris"
+	task.454B81EF68E4465A.title: "Mine 64 Emerald Ore"
+	task.454C1344FE2B4C32.title: "Mine 160 Ancient Debris"
 	task.455FB840E0F87274.title: "Finish the trial and get the key"
 	task.4561593B0D14759E.title: "Catch Suicune"
 	task.456626EF304FD8C8.title: "Reach: Frozen River"
 	task.457027D8AF14E5CF.title: "Swift: The Obsidian Vault"
 	task.45B4868EBBBE671F.title: "Catch Yveltal"
-	task.4636F36F115BA91B.title: "Mine 128 Emerald Ore"
+	task.4636F36F115BA91B.title: "Mine 160 Emerald Ore"
 	task.4668595225A20F1D.title: "Have a Turtle Shell, or 3 Potions of Water Breathing"
-	task.466B98C4666B9825.title: "Mine 512 Nether Quartz Ore"
+	task.466B98C4666B9825.title: "Mine 1,024 Nether Quartz Ore"
 	task.46754F2F7CED4DD2.title: "Tame a Grizzly Bear"
 	task.467C3EFA0CB0D32E.title: "Talk to Ronan"
 	task.46ACB604DC53DDBF.title: "Finish the trial and get the key"
@@ -16682,7 +16484,7 @@
 	task.47E32D4CCEAE25C4.title: "Reach Warfare level 40"
 	task.4812D43F638A5E64.title: "Spot a Crimson Mosquito"
 	task.48317A7BCB1E7476.title: "Unlock the key trial"
-	task.486392BD4CDD74A0.title: "Mine 32 Cincinnasite Ore"
+	task.486392BD4CDD74A0.title: "Mine 64 Cincinnasite Ore"
 	task.48AB96703579AFE6.title: "Swift: The Soul Citadel"
 	task.48C778DCCB619B9F.title: "Talk to Ronan"
 	task.48CE5C5EE31ACA05.title: "Reach: Undead Crypt"
@@ -16732,7 +16534,7 @@
 	task.4F0284344050AA68.title: "Swift: The Rime Cavern"
 	task.4F4284CA9E432516.title: "Spot a Banana Slug"
 	task.4F54DB51A54C810C.title: "Swift: The Lunar Grove"
-	task.4F88473AE305E237.title: "Mine 64 Diamond Ore"
+	task.4F88473AE305E237.title: "Mine 128 Diamond Ore"
 	task.4FB90C131BD3012E.title: "Unlock the key trial"
 	task.4FDB3AD00532B7A2.title: "Choose the Hoenn league"
 	task.5021EEDC820AFA96.title: "Deathless: The Gatekeeper's Hall"
@@ -16742,8 +16544,8 @@
 	task.5064AF7861D34069.title: "Spot a Blobfish"
 	task.50653E9729E1FEF0.title: "Lone Wolf: The Golem Forge"
 	task.5072AAE3790801ED.title: "Tell Ronan you're ready"
-	task.50C0920EC1A74E7B.title: "Mine 512 Amber Ore"
-	task.50D255C9C87BD681.title: "Mine 4,096 Coal Ore"
+	task.50C0920EC1A74E7B.title: "Mine 640 Amber Ore"
+	task.50D255C9C87BD681.title: "Mine 6,144 Coal Ore"
 	task.50F0EFFC60B6108D.title: "Defeat the Returning Knight"
 	task.50F3196AC3F0F3E5.title: "Finish the trial and get the key"
 	task.50F7354FBB8D2BD5.title: "Deathless: The Champion's Barrow"
@@ -16757,11 +16559,11 @@
 	task.531A02AA3653F3A3.title: "Spot a Komodo Dragon"
 	task.533BAEEB0D0DD8D6.title: "Deathless: The Sunken Temple"
 	task.53805E21BF646426.title: "Talk to the Warden"
-	task.53E18F4C1490B510.title: "Mine 64 Ancient Debris"
+	task.53E18F4C1490B510.title: "Mine 96 Ancient Debris"
 	task.540F6D61EE24FB90.title: "Catch Ho-Oh"
 	task.542D9015D1951700.title: "Reach Wayfinding level 28"
 	task.542F711313EDC2D0.title: "Finish the trial and get the key"
-	task.545F17CF26CCC038.title: "Mine 64 Emerald Ore"
+	task.545F17CF26CCC038.title: "Mine 96 Emerald Ore"
 	task.547BABF1CB37A169.title: "Catch Mewtwo"
 	task.548BCFE0EA04CAB2.title: "Finish the trial and get the key"
 	task.54C2F14D95A2FDA6.title: "Win 8 badges and talk to Isolde"
@@ -16777,23 +16579,23 @@
 	task.55D735010A033139.title: "Tell Ronan you're ready"
 	task.560AEBA31F95C86D.title: "Defeat the Wither in the wild"
 	task.564A1740398916F5.title: "Talk to Ronan"
-	task.56508C66035A4666.title: "Mine 256 Redstone Ore"
+	task.56508C66035A4666.title: "Mine 512 Redstone Ore"
 	task.56789128401FC3E7.title: "Talk to Ronan"
-	task.5684D26220AA60C9.title: "Mine 64 Iron Ore"
-	task.56C1D156218860DC.title: "Mine 4,096 Nether Quartz Ore"
+	task.5684D26220AA60C9.title: "Mine 128 Iron Ore"
+	task.56C1D156218860DC.title: "Mine 5,120 Nether Quartz Ore"
 	task.56F5BD9751555818.title: "Defeat the Old Champion's Remains"
 	task.573CAC9F23D5DC32.title: "Get Ronan's blade"
 	task.575B49CD7D8A9B3B.title: "Finish the trial and get the key"
-	task.575B92D82A008CE4.title: "Mine 256 Iron Ore"
+	task.575B92D82A008CE4.title: "Mine 512 Iron Ore"
 	task.5767520BDFA42410.title: "Tame a Tarantula Hawk"
 	task.57C2DC9ADD8DB9D8.title: "Catch Chien-Pao"
-	task.57ECCCA3F12A483B.title: "Mine 128 Cincinnasite Ore"
+	task.57ECCCA3F12A483B.title: "Mine 256 Cincinnasite Ore"
 	task.582A29B9BA2C1803.title: "Slay 20 mobs while Invisible"
 	task.58339039669739A4.title: "Visit Professor Oak's Laboratory"
 	task.589BFEFF881EDB16.title: "Win 8 badges"
 	task.58BC8D24CC87CA4A.title: "Beat the Champion"
 	task.58BDE894E28B4351.title: "Tell Ronan you're ready"
-	task.58C8930335E2EC3A.title: "Mine 1,024 Thallasium Ore"
+	task.58C8930335E2EC3A.title: "Mine 1,280 Thallasium Ore"
 	task.58E0359AF28E4CDF.title: "Talk to Ronan"
 	task.592B9DEEB5FC9FC5.title: "Catch Regigigas"
 	task.594738C00210C52A.title: "Reach: Ruined Portal"
@@ -16812,11 +16614,11 @@
 	task.5AAE53F5AC3A5784.title: "Tame any animal"
 	task.5ACE883957165FC4.title: "Talk to Juniper"
 	task.5AD81A19E8872198.title: "Spot a Giant Squid"
-	task.5AE751A09F1B3088.title: "Mine 2,048 Iron Ore"
+	task.5AE751A09F1B3088.title: "Mine 2,560 Iron Ore"
 	task.5B6B54D1E7D582CA.title: "Win a raid"
 	task.5B6EC12F3305EE7D.title: "Reach Warfare level 73"
 	task.5B846814CC59F5D5.title: "Slay 15 Spiders or Cave Spiders while they're burning"
-	task.5B9079A2107A9491.title: "Mine 256 Nether Gold Ore"
+	task.5B9079A2107A9491.title: "Mine 512 Nether Gold Ore"
 	task.5BB035753262C5CA.title: "Stop Fellow Cassius"
 	task.5BBB2225A26437E5.title: "Catch Registeel"
 	task.5BCF08BBBA3017F1.title: "Reach: Frozen Peaks"
@@ -16839,10 +16641,10 @@
 	task.5E4A7639A2A75F0C.title: "Reach Warfare level 83"
 	task.5E7C5720FF25A419.title: "Choose the Kanto league"
 	task.5EB871EEE0865FEC.title: "Deathless: The Obsidian Vault"
-	task.5F68951A81F4EAD8.title: "Mine 512 Coal Ore"
+	task.5F68951A81F4EAD8.title: "Mine 1,024 Coal Ore"
 	task.5F7E8CB872EE1C5B.title: "Unlock the key trial"
 	task.5F81F18238E965EA.title: "Find a crypt or graveyard"
-	task.5FBBA10F25AB8291.title: "Mine 64 Ender Ore"
+	task.5FBBA10F25AB8291.title: "Mine 128 Ender Ore"
 	task.5FCE4DD39BAA4588.title: "Finish the trial and get the key"
 	task.5FDD150150ECD40D.title: "Choose the Hoenn league"
 	task.5FE0344E6B5059CE.title: "Find an Underground Ruin"
@@ -16856,7 +16658,7 @@
 	task.61256565B9D6B285.title: "Choose the Kanto league"
 	task.615FD2D438B7C6A5.title: "Spot a Dropbear"
 	task.61A481FBFEE4DB52.title: "Find a ruin of the old kingdom (a Remnant ruin)"
-	task.62117416B2338389.title: "Mine 2,048 Nether Quartz Ore"
+	task.62117416B2338389.title: "Mine 3,072 Nether Quartz Ore"
 	task.6214B110425E2E02.title: "Take 3 readings at old ruins"
 	task.621F208C0BF638AC.title: "Spot a Guster"
 	task.6265CF42D95B7932.title: "Reach: Fossil Site"
@@ -16865,8 +16667,8 @@
 	task.62A5502C7B6E1306.title: "Slay 3 Ravagers"
 	task.6317F8596D91B871.title: "Catch Zacian"
 	task.632691AC001D6A5E.title: "Reach Warfare level 47"
-	task.6339C339A22402B6.title: "Mine 64 Redstone Ore"
-	task.633A7EE77010312E.title: "Mine 512 Thallasium Ore"
+	task.6339C339A22402B6.title: "Mine 128 Redstone Ore"
+	task.633A7EE77010312E.title: "Mine 768 Thallasium Ore"
 	task.63C050E4ECA5A158.title: "Slay 5 Witches at night"
 	task.63FA7D95E73CCC41.title: "Find a Ribbit Village"
 	task.640AF113F5EA4047.title: "Choose the Johto league"
@@ -16891,9 +16693,9 @@
 	task.6705BB78A6E1B2F8.title: "Lone Wolf: The Overgrown Hollow"
 	task.6708E0836FB97B02.title: "Tell Ronan you're ready"
 	task.67256C24AB728EC9.title: "Slay 10 mobs with a bow from 25 or more blocks away"
-	task.6728885FBB62112E.title: "Mine 1,024 Redstone Ore"
+	task.6728885FBB62112E.title: "Mine 1,536 Redstone Ore"
 	task.675D1135A6380265.title: "Defeat the Forgotten Watcher"
-	task.67B2C836392D2B8C.title: "Mine 1,024 Nether Quartz Ore"
+	task.67B2C836392D2B8C.title: "Mine 2,048 Nether Quartz Ore"
 	task.67C21F1DC816AD2C.title: "Talk to Ronan"
 	task.67D284C0A6753232.title: "Slay 10 mobs while you have Slowness"
 	task.67E4155BF75FBCDF.title: "Swift: The Sunfall Crater"
@@ -16902,13 +16704,13 @@
 	task.6862AB4655877D5F.title: "Tell Ronan you're ready"
 	task.68ED7737F490126C.title: "Tell Ronan you're ready"
 	task.69364C197D88E1D1.title: "Reach: Woodland Mansion"
-	task.696E7AE931F4B3C2.title: "Mine 8,192 Coal Ore"
+	task.696E7AE931F4B3C2.title: "Mine 10,240 Coal Ore"
 	task.69A4CA7068ADDE8C.title: "Chop 2,048 logs"
 	task.69B47F22F1F01F7D.title: "Talk to Ronan"
 	task.69C586C46A0FFFF0.title: "Talk to Ronan"
 	task.69FCA7AD6DA8F0EB.title: "Catch Chi-Yu"
 	task.69FEE8F968DFE408.title: "Slay 30 mobs at night"
-	task.6A37A5E385E1C70B.title: "Mine 4 Emerald Ore"
+	task.6A37A5E385E1C70B.title: "Mine 8 Emerald Ore"
 	task.6A82DE98037DEF63.title: "Catch Mew"
 	task.6A9E885BE9FCA2B1.title: "Tell Ronan you're ready"
 	task.6ABC466931F8270D.title: "Reach: Lush Caves"
@@ -16941,7 +16743,7 @@
 	task.6D9C34A5DDA06EED.title: "Have 3 Wither Skeleton Skulls"
 	task.6DB20684E58D0110.title: "Reach Warfare level 93"
 	task.6DEE636BDE7E9692.title: "Decide on Halcyon's offer"
-	task.6E0E01F2311109B5.title: "Mine 1,024 Cincinnasite Ore"
+	task.6E0E01F2311109B5.title: "Mine 1,280 Cincinnasite Ore"
 	task.6EB2422A291F4265.title: "Lone Wolf: The Champion's Barrow"
 	task.6EC2F6344C5D29BA.title: "Talk to Ronan"
 	task.6ED10BE9C613A8B8.title: "Spot a Rocky Roller"
@@ -16955,7 +16757,7 @@
 	task.6FEC91856D1265E6.title: "Reach: Sky City"
 	task.701AC4552385AF4C.title: "Find an Ocean Monument"
 	task.70234C9EBBD0276D.title: "Finish the trial and get the key"
-	task.709C175C3D3975AB.title: "Mine 128 Nether Quartz Ore"
+	task.709C175C3D3975AB.title: "Mine 256 Nether Quartz Ore"
 	task.70A3EEBA1E256B76.title: "Tell Ronan you're ready"
 	task.70B9D2A51B3A99FC.title: "Unlock the key trial"
 	task.70C01ED7F61003B7.title: "Slay 15 Drowned while you're underwater"
@@ -16963,7 +16765,7 @@
 	task.7193032E36DE1748.title: "Spot a Mimic Octopus"
 	task.71A2AB3918234541.title: "Obtain a Medicinal Leek"
 	task.71C9E0796D8D64DF.title: "Spot a Raccoon"
-	task.71D99B2FB39F97E0.title: "Mine 256 Ender Ore"
+	task.71D99B2FB39F97E0.title: "Mine 384 Ender Ore"
 	task.71DD0B32A49B2C1F.title: "Win 6 badges"
 	task.71EC3C8303844006.title: "Talk to Ronan"
 	task.71F087AE66105C73.title: "Slay 15 mobs while riding"
@@ -16973,8 +16775,8 @@
 	task.72AC294DD76E6799.title: "Choose the Sinnoh league"
 	task.72C2A28597A66C93.title: "Spot a Crow"
 	task.7386C0FF11EB8641.title: "Finish the trial and get the key"
-	task.7395ED948883643B.title: "Mine 128 Lapis Ore"
-	task.73ACFE8AE777DFD5.title: "Mine 16 Nether Ruby Ore"
+	task.7395ED948883643B.title: "Mine 256 Lapis Ore"
+	task.73ACFE8AE777DFD5.title: "Mine 32 Nether Ruby Ore"
 	task.742DD5EC750467BC.title: "Lose your lunch to a seagull"
 	task.74414F884AAFD33E.title: "Beat the Elite Four"
 	task.74473D6DE4CB210D.title: "Spot a Murmur"
@@ -16988,7 +16790,7 @@
 	task.7562803505C04796.title: "Find a Shipwreck Cove"
 	task.7565B63D57E3D1FC.title: "Deathless: The Nether Forge"
 	task.756BAB19C67D7641.title: "Lone Wolf: The Rift of the End"
-	task.756CE8212F1D91E3.title: "Mine 128 Ender Ore"
+	task.756CE8212F1D91E3.title: "Mine 256 Ender Ore"
 	task.757820A890DB2C02.title: "Deathless: The Sunfall Crater"
 	task.757F17C96BF5621C.title: "Catch Reshiram"
 	task.758E0C0026A94E7F.title: "Find a Stronghold"
@@ -17004,13 +16806,13 @@
 	task.76594DEE7093C761.title: "Reach Wayfinding level 35"
 	task.769A70F2B203964E.title: "Visit a Volcanic Crater or Caldera"
 	task.76A4F7BC77CE02E6.title: "Tame a Cosmaw"
-	task.76B8E06BBC41408B.title: "Mine 32 Thallasium Ore"
+	task.76B8E06BBC41408B.title: "Mine 64 Thallasium Ore"
 	task.76C8C8B9D7A11BF5.title: "Swift: The Bone Shrine"
 	task.76E0F1C4FA89BBDB.title: "Swift: The Rift of the End"
 	task.770B13A903E46412.title: "Reach Warfare level 20"
 	task.774E963612277203.title: "Talk to Ronan"
 	task.77535701A1D3165E.title: "Have a Clock on you"
-	task.775734E618B1CA46.title: "Mine 32 Lapis Ore"
+	task.775734E618B1CA46.title: "Mine 64 Lapis Ore"
 	task.77B71D881864B833.title: "Find a Deepslate Camp"
 	task.77E51E9882D27DB3.title: "Defeat Ossukage"
 	task.77F7A7036C9D8081.title: "Meet Wren, the explorer next door"
@@ -17023,7 +16825,7 @@
 	task.7979585D317A4898.title: "Slay 10 mobs in the Deep Dark while sneaking"
 	task.799AF694A8545993.title: "Tell Ronan you're ready"
 	task.79E5BBF498A4CB02.title: "Finish the trial and get the key"
-	task.7A1CF669ED935F9F.title: "Mine 128 Amber Ore"
+	task.7A1CF669ED935F9F.title: "Mine 256 Amber Ore"
 	task.7A483DF9DFE65BC0.title: "Finish the trial and get the key"
 	task.7A4BE928F13C5B55.title: "Talk to Ronan"
 	task.7A75AFF278A74290.title: "Reach: Lone Citadel"
@@ -17038,7 +16840,7 @@
 	task.7B1FAEBC2FBE827F.title: "Lone Wolf: The Deep Dark"
 	task.7B3076FB44C7C6B2.title: "Unlock the key trial"
 	task.7B486607ACE3071F.title: "Reach: Desert Ruins"
-	task.7B8180AD8634266F.title: "Mine 16 Ancient Debris"
+	task.7B8180AD8634266F.title: "Mine 32 Ancient Debris"
 	task.7B8F6328310255AA.title: "Catch Darkrai"
 	task.7B9869B31B6243B1.title: "Catch Arceus"
 	task.7BA0A5A8268AA865.title: "Unlock the key trial"
@@ -17050,7 +16852,7 @@
 	task.7C7B8E094E669504.title: "Lone Wolf: The Gatekeeper's Hall"
 	task.7C81054968FD836A.title: "Catch Entei"
 	task.7C8442919425967A.title: "Deathless: The Deep Dark"
-	task.7CDD03293F9CEEC6.title: "Mine 256 Lapis Ore"
+	task.7CDD03293F9CEEC6.title: "Mine 512 Lapis Ore"
 	task.7D300274879E6387.title: "Spot a Platypus"
 	task.7D3FDB65C1912052.title: "Breed any two animals"
 	task.7D9CE68CDD0837BA.title: "Spot a Snow Leopard"
@@ -17082,4 +16884,295 @@
 	]
 	quest.6C1E5A9D3B7F2042.quest_subtitle: "Claim the Research Pokédex."
 	quest.6C1E5A9D3B7F2042.title: "Talk to Professor Oak"
+	quest.43EBE3B4E00BF8D3.quest_desc: [
+		"Have 64 Wheat. It is not taken."
+	]
+	quest.43EBE3B4E00BF8D3.title: "A Big Harvest: 64 Wheat"
+	quest.39ECD94EA6DE81E6.quest_desc: [
+		"Cook a Poké Snack in a Campfire Pot. Pokémon food from your own crops."
+	]
+	quest.39ECD94EA6DE81E6.title: "Cook a Poké Snack"
+	quest.480C4760D3ECD516.quest_subtitle: "Finish every step, then see Hazel."
+	quest.480C4760D3ECD516.title: "&eGrains and Bread"
+	quest.480C4760D3ECD516.quest_desc: [
+		"Plant it, grow it, bake it."
+		""
+		"&7Reward: &fTalk to Hazel and pick one of three rewards."
+	]
+	quest.61996E9357A4E605.quest_desc: [
+		"Hazel runs the Request Board in Dawnleaf Town."
+	]
+	quest.61996E9357A4E605.quest_subtitle: "Grains and Bread: pick your reward."
+	quest.61996E9357A4E605.title: "Talk to Hazel"
+	quest.61652E5ECBACA3BB.quest_desc: [
+		"Have 64 Carrots. It is not taken."
+	]
+	quest.61652E5ECBACA3BB.quest_subtitle: "Finish every step, then see Professor Oak."
+	quest.61652E5ECBACA3BB.title: "A Big Harvest: 64 Carrots"
+	quest.5AADE7F629EC105E.quest_subtitle: "Finish every step, then see Hazel."
+	quest.5AADE7F629EC105E.title: "&eThe Vegetable Patch"
+	quest.5AADE7F629EC105E.quest_desc: [
+		"Carrots, potatoes, pumpkins and melons."
+		""
+		"&7Reward: &fTalk to Hazel and pick one of three rewards."
+	]
+	quest.79585F8CC05396C6.quest_desc: [
+		"Hazel runs the Request Board in Dawnleaf Town."
+	]
+	quest.79585F8CC05396C6.quest_subtitle: "The Vegetable Patch: pick your reward."
+	quest.79585F8CC05396C6.title: "Talk to Hazel"
+	quest.1AC0330E52A09DDD.quest_desc: [
+		"Pick an Apricorn from an Apricorn tree."
+	]
+	quest.1AC0330E52A09DDD.quest_subtitle: "Level them up 5 times."
+	quest.1AC0330E52A09DDD.title: "Harvest an Apricorn"
+	quest.72E24C6A374DAAA1.quest_subtitle: "Finish every step, then see Hazel."
+	quest.72E24C6A374DAAA1.title: "&eSweets and Fruit"
+	quest.72E24C6A374DAAA1.quest_desc: [
+		"Berries, cocoa, honey and cake."
+		""
+		"&7Reward: &fTalk to Hazel and pick one of three rewards."
+	]
+	quest.646BD20336B38043.quest_desc: [
+		"Hazel runs the Request Board in Dawnleaf Town."
+	]
+	quest.646BD20336B38043.quest_subtitle: "Sweets and Fruit: pick your reward."
+	quest.646BD20336B38043.title: "Talk to Hazel"
+	quest.64C04F18AEB4B0B4.quest_desc: [
+		"Have 32 Steak. It is not taken."
+	]
+	quest.64C04F18AEB4B0B4.title: "A Feast: 32 Steak"
+	quest.58ACA29EE9B5AD20.quest_subtitle: "Finish every step, then see Hazel."
+	quest.58ACA29EE9B5AD20.title: "&eFrom the Barn"
+	quest.58ACA29EE9B5AD20.quest_desc: [
+		"Eggs, milk, wool and every kind of roast."
+		""
+		"&7Reward: &fTalk to Hazel and pick one of three rewards."
+	]
+	quest.4D207AC4155AAC90.quest_desc: [
+		"Hazel runs the Request Board in Dawnleaf Town."
+	]
+	quest.4D207AC4155AAC90.quest_subtitle: "From the Barn: pick your reward."
+	quest.4D207AC4155AAC90.title: "Talk to Hazel"
+	quest.567D787CC44A28D3.quest_subtitle: "Finish every step, then see Hazel."
+	quest.567D787CC44A28D3.title: "&eWater and Odd Crops"
+	quest.567D787CC44A28D3.quest_desc: [
+		"Fish, kelp, cane, cactus, wart and chorus."
+		""
+		"&7Reward: &fTalk to Hazel and pick one of three rewards."
+	]
+	quest.7670B8EA34B79B1E.quest_desc: [
+		"Hazel runs the Request Board in Dawnleaf Town."
+	]
+	quest.7670B8EA34B79B1E.quest_subtitle: "Water and Odd Crops: pick your reward."
+	quest.7670B8EA34B79B1E.title: "Talk to Hazel"
+	quest.01B083FA5D6261C8.quest_desc: [
+		"Get any berry from a berry bush."
+	]
+	quest.01B083FA5D6261C8.quest_subtitle: "Level them up 5 times."
+	quest.01B083FA5D6261C8.title: "Grow a Berry"
+	quest.15CFB1D0DF1A9EB3.quest_desc: [
+		"Grow a berry that mutated from two different berries planted side by side."
+	]
+	quest.15CFB1D0DF1A9EB3.title: "Grow a Mutated Berry"
+	quest.0E2AD92A19F66A47.quest_desc: [
+		"Place a Campfire Pot on a campfire."
+	]
+	quest.0E2AD92A19F66A47.title: "Set Up a Campfire Pot"
+	quest.79096DC91F9B056B.quest_desc: [
+		"Give a Mint to a Pokémon."
+	]
+	quest.79096DC91F9B056B.title: "Feed a Mint"
+	quest.584EC99B3DD74BC8.quest_subtitle: "Finish every step, then see Hazel."
+	quest.584EC99B3DD74BC8.title: "&eBerry Grower"
+	quest.584EC99B3DD74BC8.quest_desc: [
+		"Pokémon berries, from the first one to the strange ones."
+		""
+		"&7Reward: &fTalk to Hazel and pick one of three rewards."
+	]
+	quest.72F4B424F11E1029.quest_desc: [
+		"Hazel runs the Request Board in Dawnleaf Town."
+	]
+	quest.72F4B424F11E1029.quest_subtitle: "Berry Grower: pick your reward."
+	quest.72F4B424F11E1029.title: "Talk to Hazel"
+	quest.0C9B21AE489848BD.quest_subtitle: "Finish every line here. Prize: Golden Watering Can."
+	quest.0C9B21AE489848BD.title: "&6Golden Watering Can"
+	quest.0C9B21AE489848BD.quest_desc: [
+		"Finish every line in this chapter, then see Hazel."
+		""
+		"&7Prize: &fGolden Watering Can."
+	]
+	quest.105292DAEB906B6A.quest_desc: [
+		"Hazel runs the Request Board in Dawnleaf Town."
+	]
+	quest.105292DAEB906B6A.quest_subtitle: "Claim Golden Watering Can."
+	quest.105292DAEB906B6A.title: "Talk to Hazel"
+	quest.7AA7280E0FE6FB1D.quest_subtitle: "Finish every step, then see Brann."
+	quest.7AA7280E0FE6FB1D.title: "&eOverworld Ores"
+	quest.7AA7280E0FE6FB1D.quest_desc: [
+		"Every ore the Overworld has, down to the last emerald."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.271CDDEEB4C11AA5.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.271CDDEEB4C11AA5.quest_subtitle: "Overworld Ores: pick your reward."
+	quest.271CDDEEB4C11AA5.title: "Talk to Brann"
+	quest.0ECB3F4F58B70B87.quest_subtitle: "Finish every step, then see Brann."
+	quest.0ECB3F4F58B70B87.title: "&eNether Ores"
+	quest.0ECB3F4F58B70B87.quest_desc: [
+		"Quartz, gold, rubies and debris from the Nether."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.635FE10F9F14DE71.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.635FE10F9F14DE71.quest_subtitle: "Nether Ores: pick your reward."
+	quest.635FE10F9F14DE71.title: "Talk to Brann"
+	quest.2014498DFA85D91D.quest_subtitle: "Finish every step, then see Brann."
+	quest.2014498DFA85D91D.title: "&eFar Ores"
+	quest.2014498DFA85D91D.quest_desc: [
+		"Thallasium, amber and ender ore from the End."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.3E7F98E7799A743A.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.3E7F98E7799A743A.quest_subtitle: "Far Ores: pick your reward."
+	quest.3E7F98E7799A743A.title: "Talk to Brann"
+	quest.4D8845FBE02D5620.quest_subtitle: "Finish every step, then see Brann."
+	quest.4D8845FBE02D5620.title: "&eTools of the Trade"
+	quest.4D8845FBE02D5620.quest_desc: [
+		"Every pickaxe and armor tier, wood to netherite."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.3D22B812F5F082AE.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.3D22B812F5F082AE.quest_subtitle: "Tools of the Trade: pick your reward."
+	quest.3D22B812F5F082AE.title: "Talk to Brann"
+	quest.2EEA38A9E59F01CD.quest_subtitle: "Finish every step, then see Brann."
+	quest.2EEA38A9E59F01CD.title: "&eWoodcutter"
+	quest.2EEA38A9E59F01CD.quest_desc: [
+		"Logs, and lots of them."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.526950C63F3420A8.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.526950C63F3420A8.quest_subtitle: "Woodcutter: pick your reward."
+	quest.526950C63F3420A8.title: "Talk to Brann"
+	quest.54D0B76C042F8489.quest_subtitle: "Finish every line here. Prize: Brann's Deep Pick."
+	quest.54D0B76C042F8489.title: "&6Brann's Deep Pick"
+	quest.54D0B76C042F8489.quest_desc: [
+		"Finish every line in this chapter, then see Brann."
+		""
+		"&7Prize: &fBrann's Deep Pick."
+	]
+	quest.36E054669F8515CB.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.36E054669F8515CB.quest_subtitle: "Claim Brann's Deep Pick."
+	quest.36E054669F8515CB.title: "Talk to Brann"
+	quest.200CC0107155951A.quest_subtitle: "Finish every step, then see Brann."
+	quest.200CC0107155951A.title: "&eUndead Hunt"
+	quest.200CC0107155951A.quest_desc: [
+		"Zombies and skeletons, every kind."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.3444D237B585001B.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.3444D237B585001B.quest_subtitle: "Undead Hunt: pick your reward."
+	quest.3444D237B585001B.title: "Talk to Brann"
+	quest.385D2547E7524611.quest_subtitle: "Finish every step, then see Brann."
+	quest.385D2547E7524611.title: "&eThings That Crawl"
+	quest.385D2547E7524611.quest_desc: [
+		"Creepers, spiders and the things in the walls."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.7EA805EBD72ABED8.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.7EA805EBD72ABED8.quest_subtitle: "Things That Crawl: pick your reward."
+	quest.7EA805EBD72ABED8.title: "Talk to Brann"
+	quest.36068F765E825B54.quest_subtitle: "Finish every step, then see Brann."
+	quest.36068F765E825B54.title: "&eNight Terrors"
+	quest.36068F765E825B54.quest_desc: [
+		"Endermen, witches and phantoms."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.49A0EA2E10FBB599.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.49A0EA2E10FBB599.quest_subtitle: "Night Terrors: pick your reward."
+	quest.49A0EA2E10FBB599.title: "Talk to Brann"
+	quest.7E98BE4F76FE1ADE.quest_subtitle: "Finish every step, then see Brann."
+	quest.7E98BE4F76FE1ADE.title: "&eThe Illager Problem"
+	quest.7E98BE4F76FE1ADE.quest_desc: [
+		"Pillagers, vindicators, evokers and their beasts."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.1403AF334C29FE34.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.1403AF334C29FE34.quest_subtitle: "The Illager Problem: pick your reward."
+	quest.1403AF334C29FE34.title: "Talk to Brann"
+	quest.3BDE725283A932B9.quest_subtitle: "Finish every step, then see Brann."
+	quest.3BDE725283A932B9.title: "&eDepths and Winds"
+	quest.3BDE725283A932B9.quest_desc: [
+		"Guardians in the sea, breezes in the trials."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.1F17C844B7B61F5F.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.1F17C844B7B61F5F.quest_subtitle: "Depths and Winds: pick your reward."
+	quest.1F17C844B7B61F5F.title: "Talk to Brann"
+	quest.7D1221038799A210.quest_subtitle: "Finish every step, then see Brann."
+	quest.7D1221038799A210.title: "&eNether Hunt"
+	quest.7D1221038799A210.quest_desc: [
+		"Piglins, hoglins, ghasts and blazes."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.0D5F365C86D34311.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.0D5F365C86D34311.quest_subtitle: "Nether Hunt: pick your reward."
+	quest.0D5F365C86D34311.title: "Talk to Brann"
+	quest.39EBEBDB30127F16.quest_subtitle: "Finish every step, then see Brann."
+	quest.39EBEBDB30127F16.title: "&eEnd Hunt"
+	quest.39EBEBDB30127F16.quest_desc: [
+		"Endermites and shulkers at the edge of the world."
+		""
+		"&7Reward: &fTalk to Brann and pick one of three rewards."
+	]
+	quest.77604AC6B7C05D71.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.77604AC6B7C05D71.quest_subtitle: "End Hunt: pick your reward."
+	quest.77604AC6B7C05D71.title: "Talk to Brann"
+	quest.270469C4CF77CD44.quest_subtitle: "Finish every line here. Prize: Hunter's Edge."
+	quest.270469C4CF77CD44.title: "&6Hunter's Edge"
+	quest.270469C4CF77CD44.quest_desc: [
+		"Finish every line in this chapter, then see Brann."
+		""
+		"&7Prize: &fHunter's Edge."
+	]
+	quest.31C65D3A4419ED05.quest_desc: [
+		"Brann is at the Boss Counter in the lair under Dawnleaf Town."
+	]
+	quest.31C65D3A4419ED05.quest_subtitle: "Claim Hunter's Edge."
+	quest.31C65D3A4419ED05.title: "Talk to Brann"
 }

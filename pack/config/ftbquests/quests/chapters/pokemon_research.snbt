@@ -21,7 +21,7 @@
 			id: "7B530DECDE58C23E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "7EF9018939F04AB8"
 					permission_level: 2
@@ -29,7 +29,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "28C16E8A9F62A2D4"
 					permission_level: 2
@@ -72,7 +72,7 @@
 			id: "4A4AFDDCCDBF62BE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "4FFF11CDED23DDEE"
 					permission_level: 2
@@ -80,7 +80,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "606F8AA02BA19F58"
 					permission_level: 2
@@ -123,7 +123,7 @@
 			id: "1A296B22EFAAF9BB"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 25"
 					id: "76A52F340147B8B5"
 					permission_level: 2
@@ -131,7 +131,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "7C4CA7883E7DE2D8"
 					permission_level: 2
@@ -174,7 +174,7 @@
 			id: "2BD6E7F5ED3F4C69"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 20"
 					id: "5B536B484DAC74F4"
 					permission_level: 2
@@ -182,7 +182,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "1DD717570A6AD5EF"
 					permission_level: 2
@@ -231,7 +231,7 @@
 			id: "102D1608621F303E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "7F14170D0CE4FBC2"
 					permission_level: 2
@@ -287,7 +287,7 @@
 			id: "65DEF6AA03055517"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "19BEA169BC80E454"
 					permission_level: 2
@@ -295,7 +295,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "45D93DE6E27E46F3"
 					permission_level: 2
@@ -338,7 +338,7 @@
 			id: "45EEB063F8C97A17"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "11852D48EBD46E29"
 					permission_level: 2
@@ -346,7 +346,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "46A1611FAEEB9879"
 					permission_level: 2
@@ -389,7 +389,7 @@
 			id: "66E52FF3898BC11D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 25"
 					id: "5FEADECD310529DE"
 					permission_level: 2
@@ -397,7 +397,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "3716C0A80C3E843F"
 					permission_level: 2
@@ -440,7 +440,7 @@
 			id: "4AC0BB96946FADC4"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 20"
 					id: "23ECFEBE08C258F9"
 					permission_level: 2
@@ -448,7 +448,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "63012263A9F7C18D"
 					permission_level: 2
@@ -497,7 +497,7 @@
 			id: "4B6071B914BE4BAA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "5262522C72F3E91D"
 					permission_level: 2
@@ -553,7 +553,7 @@
 			id: "5EF7089257C15A1F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "3BE5CAE41F327369"
 					permission_level: 2
@@ -561,7 +561,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "6AABCC8D192E5B05"
 					permission_level: 2
@@ -604,7 +604,7 @@
 			id: "57F0F50FDA1D0D34"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "754516985408285C"
 					permission_level: 2
@@ -612,7 +612,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "764D660739A4DDEE"
 					permission_level: 2
@@ -655,7 +655,7 @@
 			id: "495471D826ECFD85"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 25"
 					id: "3CF3690FBD5660D1"
 					permission_level: 2
@@ -663,7 +663,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "49BDC8F9892CB907"
 					permission_level: 2
@@ -706,7 +706,7 @@
 			id: "1282CB6C3806E3F4"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 20"
 					id: "63E108A39E50DE76"
 					permission_level: 2
@@ -714,7 +714,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "203C292809E68235"
 					permission_level: 2
@@ -763,7 +763,7 @@
 			id: "3746928A209D463F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "2A057B87246DFED3"
 					permission_level: 2
@@ -819,7 +819,7 @@
 			id: "2F03F490FFAA5750"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "7411BE280C26EC59"
 					permission_level: 2
@@ -827,7 +827,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "10820C8434BAB0C5"
 					permission_level: 2
@@ -870,7 +870,7 @@
 			id: "6836AB1AA84B4448"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "604D1E093FD2EB6B"
 					permission_level: 2
@@ -878,7 +878,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "3DD641008B389BC8"
 					permission_level: 2
@@ -921,7 +921,7 @@
 			id: "7B14D0BA89419501"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 25"
 					id: "36AF2D0F6284EFD0"
 					permission_level: 2
@@ -929,7 +929,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "48A0CEC8A7781E86"
 					permission_level: 2
@@ -972,7 +972,7 @@
 			id: "7A1BBF12BED4BEE9"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 20"
 					id: "552C505149767DD2"
 					permission_level: 2
@@ -980,7 +980,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "5CF86E25D917E1C7"
 					permission_level: 2
@@ -1029,7 +1029,7 @@
 			id: "1D9262FB2B2534AF"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "592263836535BB91"
 					permission_level: 2
@@ -1085,7 +1085,7 @@
 			id: "10E863B59DE8A70D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "78BBFA5C2A38FE0A"
 					permission_level: 2
@@ -1093,7 +1093,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "2A1F5D300F903245"
 					permission_level: 2
@@ -1136,7 +1136,7 @@
 			id: "395686FB2028783C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "20D198FFB1F89CB6"
 					permission_level: 2
@@ -1144,7 +1144,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "424C682056087345"
 					permission_level: 2
@@ -1187,7 +1187,7 @@
 			id: "4EF1683DB3D99C73"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 25"
 					id: "754E18CB23CED597"
 					permission_level: 2
@@ -1195,7 +1195,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "50D7AC5915F6A8BC"
 					permission_level: 2
@@ -1238,7 +1238,7 @@
 			id: "330FC27D3D20D080"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 20"
 					id: "25E32DA320D02780"
 					permission_level: 2
@@ -1246,7 +1246,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "2D3CFD60A5A96D4E"
 					permission_level: 2
@@ -1295,7 +1295,7 @@
 			id: "1B168979044F7EA2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "37EFA03C8954A668"
 					permission_level: 2
@@ -1351,7 +1351,7 @@
 			id: "6E8E90345461A121"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "2BD99145DF13BB86"
 					permission_level: 2
@@ -1359,7 +1359,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "35A1D75C98B5B07E"
 					permission_level: 2
@@ -1402,7 +1402,7 @@
 			id: "2CCBA58714FC2852"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "332A420A2E618CE1"
 					permission_level: 2
@@ -1410,7 +1410,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "588274B691F3E814"
 					permission_level: 2
@@ -1453,7 +1453,7 @@
 			id: "1B906AB741B42C5C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 25"
 					id: "580896F9C241E491"
 					permission_level: 2
@@ -1461,7 +1461,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "33D1AD6648EE2E33"
 					permission_level: 2
@@ -1504,7 +1504,7 @@
 			id: "10BC1855460F6B1C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 20"
 					id: "6B861B60F3483FEE"
 					permission_level: 2
@@ -1512,7 +1512,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "47547FABA4742C85"
 					permission_level: 2
@@ -1561,7 +1561,7 @@
 			id: "7301DA32D64E9765"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "2E90D1E5FBA17947"
 					permission_level: 2
@@ -1617,7 +1617,7 @@
 			id: "4A2A92657600592A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "1750608CFC036CAA"
 					permission_level: 2
@@ -1625,7 +1625,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "5CEEE05DFE28848A"
 					permission_level: 2
@@ -1668,7 +1668,7 @@
 			id: "2476567D704223B5"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "1B484E54A8EA6089"
 					permission_level: 2
@@ -1676,7 +1676,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "132C3949557F2033"
 					permission_level: 2
@@ -1719,7 +1719,7 @@
 			id: "5BBC6939F4B29C12"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 25"
 					id: "360C044402CB8937"
 					permission_level: 2
@@ -1727,7 +1727,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "325A112B23360AF9"
 					permission_level: 2
@@ -1770,7 +1770,7 @@
 			id: "5E1EC1FED5B26ADC"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 20"
 					id: "1A1FCDF1F98BE111"
 					permission_level: 2
@@ -1778,7 +1778,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "20210C6AF7E99BDD"
 					permission_level: 2
@@ -1827,7 +1827,7 @@
 			id: "6981B3F151B5286A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "58EDB739F93EE2FF"
 					permission_level: 2
@@ -1883,7 +1883,7 @@
 			id: "74F8A97213719AD7"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "703D765325F1D67D"
 					permission_level: 2
@@ -1891,7 +1891,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "5EDE026799B0FCCB"
 					permission_level: 2
@@ -1934,7 +1934,7 @@
 			id: "1B15CB0634D2F34C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 25"
 					id: "2FA921445D686EF9"
 					permission_level: 2
@@ -1942,7 +1942,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "651425D3C34F0273"
 					permission_level: 2
@@ -1985,7 +1985,7 @@
 			id: "3404AEECE60CC223"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 30"
 					id: "74BF8B3F887316C2"
 					permission_level: 2
@@ -1993,7 +1993,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 8"
 					id: "287B308D618E97A9"
 					permission_level: 2
@@ -2036,7 +2036,7 @@
 			id: "29059415C4217B63"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 50"
 					id: "6F43D532E8B59447"
 					permission_level: 2
@@ -2044,7 +2044,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 15"
 					id: "68E7ACFFFA704479"
 					permission_level: 2
@@ -2093,7 +2093,7 @@
 			id: "24D099AFF9605C95"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "460D21F0FEC4B92E"
 					permission_level: 2
@@ -2149,7 +2149,7 @@
 			id: "743D2ADE54D17986"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "586E23DACA625DB2"
 					permission_level: 2
@@ -2157,7 +2157,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "1C841AFA23A23FE0"
 					permission_level: 2
@@ -2185,7 +2185,7 @@
 			id: "7BFEA52C207198EC"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 15"
 					id: "72AC34FF9C19D676"
 					permission_level: 2
@@ -2193,7 +2193,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 3"
 					id: "408B45A686116AFC"
 					permission_level: 2
@@ -2221,7 +2221,7 @@
 			id: "1124B657BB61607C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 25"
 					id: "56B834D5CE7C363F"
 					permission_level: 2
@@ -2229,7 +2229,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 6"
 					id: "4EB150982472A7B9"
 					permission_level: 2
@@ -2272,7 +2272,7 @@
 			id: "3CF4E8F5E1055B97"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 40"
 					id: "5E8A8D41DE221BAA"
 					permission_level: 2
@@ -2280,7 +2280,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "6C2F9EB4A546306D"
 					permission_level: 2
@@ -2329,7 +2329,7 @@
 			id: "3D0C90101B23FBF1"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "67D45C177FA5E3F6"
 					permission_level: 2
@@ -2396,7 +2396,7 @@
 			id: "2225BCFAC0528318"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 50"
 					id: "3CA1C18EA44972D4"
 					permission_level: 2

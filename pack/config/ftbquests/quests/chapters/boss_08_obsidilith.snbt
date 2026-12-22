@@ -122,7 +122,7 @@
 			id: "4CAF8FCCF8A6DEAB"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "1492C2A25DFEE9B6"
 					permission_level: 2
@@ -174,7 +174,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "5EF5C920DDBBC43B"
 					permission_level: 2
@@ -182,7 +182,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating the Obsidilith Boss!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"4 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "11B9FC5C34F8FA8B"
 					permission_level: 2
@@ -210,7 +210,7 @@
 			id: "6C440927E63CAB9B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 40"
 					id: "720D3F2AD0DFADBA"
 					permission_level: 2
@@ -225,7 +225,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Earthdive Spear!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "797B6CB637D1A2A2"
 					permission_level: 2
@@ -251,7 +251,7 @@
 			id: "22917F2FFDE68867"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 40"
 					id: "76A80796F71D8011"
 					permission_level: 2
@@ -266,7 +266,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Mob Ward!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "3D327DBC6E2AAE44"
 					permission_level: 2
@@ -292,7 +292,7 @@
 			id: "556842784DDB5BF2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 40"
 					id: "2E8C691C2F3F097D"
 					permission_level: 2
@@ -307,7 +307,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Blast Amplifier!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "15A01F22E8198229"
 					permission_level: 2
@@ -332,7 +332,7 @@
 			}
 			id: "5A4E4008710B8A20"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "5B4DCCD54299D5CC"
 				permission_level: 2
@@ -355,7 +355,7 @@
 			}
 			id: "4948C00C345D9A95"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "775B9E2C5C1F7B08"
 				permission_level: 2
@@ -432,7 +432,7 @@
 			id: "27E86F2FB0CCD8A0"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 50"
 				id: "1560AE0975E79727"
 				permission_level: 2
@@ -458,7 +458,7 @@
 			id: "746C8DCD60B83606"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 50"
 				id: "4DC35A2721466B2C"
 				permission_level: 2
@@ -484,7 +484,7 @@
 			id: "36788917840F2712"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 50"
 				id: "46BA5839422375D1"
 				permission_level: 2

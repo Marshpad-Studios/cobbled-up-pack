@@ -52,7 +52,7 @@
 			id: "6F0EFEFF5C5CA846"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "62193B28E3327636"
 					permission_level: 2
@@ -60,7 +60,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, finding an Ancient City!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "136DC4A64B2AD4CB"
 					permission_level: 2
@@ -96,7 +96,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "60E1C511C546C8B9"
 					permission_level: 2
@@ -104,7 +104,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done slaying the Warden and taking its heart!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "423EE06CCA1B43D7"
 					permission_level: 2
@@ -219,7 +219,7 @@
 			}
 			id: "100971EBD9402A57"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "6EBD52B257C5C121"
 				permission_level: 2
@@ -242,7 +242,7 @@
 			}
 			id: "4E45726D9F4FC2E1"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "468C94A3470414A3"
 				permission_level: 2
@@ -319,7 +319,7 @@
 			id: "5E9D6BCCB8316998"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 30"
 				id: "64477ECA0FAC296C"
 				permission_level: 2
@@ -345,7 +345,7 @@
 			id: "71289DA5B31D763E"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 30"
 				id: "43D9DF1B16D9E265"
 				permission_level: 2
@@ -371,7 +371,7 @@
 			id: "72A5159897573CA5"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 30"
 				id: "22FBD001161B6E26"
 				permission_level: 2

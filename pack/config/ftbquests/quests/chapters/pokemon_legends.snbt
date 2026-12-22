@@ -119,7 +119,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "2CACB6F7DE781D98"
 					permission_level: 2
@@ -127,7 +127,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching Articuno, the Legendary Ice Bird!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "55C3E8DD45AD6557"
 					permission_level: 2
@@ -174,7 +174,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "61D1E3992A89BE09"
 					permission_level: 2
@@ -182,7 +182,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Zapdos, the Legendary Thunder Bird!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "1B9BF317648A8A39"
 					permission_level: 2
@@ -229,7 +229,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "705D58E743AF0C69"
 					permission_level: 2
@@ -237,7 +237,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Moltres, the Legendary Fire Bird!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "7C35C568A7952F71"
 					permission_level: 2
@@ -283,7 +283,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "64E7F803A8653B40"
 					permission_level: 2
@@ -291,7 +291,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching Mew!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "76BA4A9D0646DC7E"
 					permission_level: 2
@@ -332,7 +332,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job claiming the essence of the Ancestor of all Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "3543C360F47CCECC"
 					permission_level: 2
@@ -375,7 +375,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "1CDF83E92BD14576"
 					permission_level: 2
@@ -383,7 +383,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going reviving Mewtwo!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "369BFBE77A9ED0F3"
 					permission_level: 2
@@ -430,7 +430,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "6F35234333FAB0BB"
 					permission_level: 2
@@ -438,7 +438,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work catching Lugia, the Guardian of the Seas!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "53A60D2CB6E45207"
 					permission_level: 2
@@ -485,7 +485,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "68D7F95FF983E5D4"
 					permission_level: 2
@@ -493,7 +493,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching Ho-Oh, the Guardian of the Skies!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "6147F6166750D03F"
 					permission_level: 2
@@ -540,7 +540,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "09479E72495D5090"
 					permission_level: 2
@@ -548,7 +548,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Celebi!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "562AFB301BCA6B47"
 					permission_level: 2
@@ -595,7 +595,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "6022F999CF01A22C"
 					permission_level: 2
@@ -603,7 +603,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching Groudon, the Creator of Continents!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "246F377B84F1AA1E"
 					permission_level: 2
@@ -650,7 +650,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "222840927AD8BEFD"
 					permission_level: 2
@@ -658,7 +658,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Kyogre, the Creator of Oceans!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "6643195A899F1618"
 					permission_level: 2
@@ -705,7 +705,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "144AB7C210B82429"
 					permission_level: 2
@@ -713,7 +713,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching Mega Rayquaza on the top of Sky Pillar!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "5C1CCFEFBE2BFA33"
 					permission_level: 2
@@ -760,7 +760,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "15B25D4973C7D07C"
 					permission_level: 2
@@ -768,7 +768,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done catching Regirock, the Rock Peak Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "2E7D27BF816AB72E"
 					permission_level: 2
@@ -815,7 +815,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "4FE0D26087470D0F"
 					permission_level: 2
@@ -823,7 +823,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Regice, the Iceberg Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "1C428FAD7DD79A65"
 					permission_level: 2
@@ -870,7 +870,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "6061535D176D9C8A"
 					permission_level: 2
@@ -878,7 +878,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Registeel, the Iron Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "656FB6189A0E4A59"
 					permission_level: 2
@@ -925,7 +925,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "72ECBF940360F40D"
 					permission_level: 2
@@ -933,7 +933,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Latias, the Female Eon Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2FE78451B6752202"
 					permission_level: 2
@@ -980,7 +980,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "06D8F911D5968EC9"
 					permission_level: 2
@@ -988,7 +988,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching Latios, the Male Eon Pokémon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "2880404D428CFAF2"
 					permission_level: 2
@@ -1035,7 +1035,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "5AE45C176D87F498"
 					permission_level: 2
@@ -1043,7 +1043,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work summoning Jirachi at its Shrine with the Melodic Tape (Vol.1) and catching it!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "492AA3B5A8AED9AF"
 					permission_level: 2
@@ -1090,7 +1090,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "39A9BC8975250C92"
 					permission_level: 2
@@ -1098,7 +1098,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, finding its Meteorite and catching Deoxys!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "64D3C7AC44C4A0E8"
 					permission_level: 2
@@ -1145,7 +1145,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "05834E6027B9B5F3"
 					permission_level: 2
@@ -1153,7 +1153,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching Uxie!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "5C468F9EE0C1D6B6"
 					permission_level: 2
@@ -1200,7 +1200,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "56DFC18333D47802"
 					permission_level: 2
@@ -1208,7 +1208,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching Mesprit!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "3BC205E71E8C0D60"
 					permission_level: 2
@@ -1255,7 +1255,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "029D713F5D6587DE"
 					permission_level: 2
@@ -1263,7 +1263,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, catching Azelf!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "25FF7577AD975E59"
 					permission_level: 2
@@ -1310,7 +1310,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "34D04C2DC90E617C"
 					permission_level: 2
@@ -1318,7 +1318,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, catching Dialga!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "4C846712152B42CB"
 					permission_level: 2
@@ -1365,7 +1365,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "4453867BFA1BF01E"
 					permission_level: 2
@@ -1373,7 +1373,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching Palkia!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "1D2605EDDE0AAC07"
 					permission_level: 2
@@ -1420,7 +1420,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "44EA426260AF0EA7"
 					permission_level: 2
@@ -1428,7 +1428,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Giratina!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "3CAC3ABC0CAB28B0"
 					permission_level: 2
@@ -1475,7 +1475,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "73AC8F11FA213D12"
 					permission_level: 2
@@ -1483,7 +1483,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching Heatran!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "6BF94C1F016A934E"
 					permission_level: 2
@@ -1530,7 +1530,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "311C6FCF2F27A5D7"
 					permission_level: 2
@@ -1538,7 +1538,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go catching Cresselia!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "5769FFB6BEDE2659"
 					permission_level: 2
@@ -1585,7 +1585,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "7F4DE463039D6753"
 					permission_level: 2
@@ -1593,7 +1593,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going catching Darkrai!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "685DC4188107D477"
 					permission_level: 2
@@ -1640,7 +1640,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "043BF9A7255EC8FD"
 					permission_level: 2
@@ -1648,7 +1648,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done catching Shaymin!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "5CB2A5A226D2590B"
 					permission_level: 2
@@ -1695,7 +1695,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "4619B1E703584D21"
 					permission_level: 2
@@ -1703,7 +1703,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work catching Regigigas!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "7D86D2E5C83A2E96"
 					permission_level: 2
@@ -1750,7 +1750,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "6B7924E12F990194"
 					permission_level: 2
@@ -1758,7 +1758,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job catching Regieleki!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2EAA0A1CF14A2618"
 					permission_level: 2
@@ -1805,7 +1805,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "69AA93566762EFD9"
 					permission_level: 2
@@ -1813,7 +1813,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Regidrago!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "6263E8CB1CF124A5"
 					permission_level: 2
@@ -1857,7 +1857,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work obtaining the rare Manaphy Egg!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "6CBC12413E58ED02"
 					permission_level: 2
@@ -1904,7 +1904,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done hatching Phione from an egg and welcome it to your team!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2A419B2462A73190"
 					permission_level: 2
@@ -1945,7 +1945,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work forging the Azure Flute!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "5FDCD9A862BBFB58"
 					permission_level: 2
@@ -1988,7 +1988,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "0BD02DA4BC8F5A69"
 					permission_level: 2
@@ -1996,7 +1996,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work catching Arceus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "66D51F66BE6DAF92"
 					permission_level: 2
@@ -2040,7 +2040,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/legendary"
 					id: "4B4B9F3DDF25D2DA"
 					permission_level: 2
@@ -2048,7 +2048,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work catching Keldeo, the young swordsman!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Ultra Balls\", \"color\": \"gold\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "6DB14C2C9EFCFB49"
 					permission_level: 2

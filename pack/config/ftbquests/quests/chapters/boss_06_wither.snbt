@@ -52,7 +52,7 @@
 			id: "5473EFCBECAD31A5"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "210813504668C29C"
 					permission_level: 2
@@ -67,7 +67,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, collecting 3x 3 Wither Skeleton Skulls!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "59B648A56CC28443"
 					permission_level: 2
@@ -110,7 +110,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "7B9534F59C381AE3"
 					permission_level: 2
@@ -118,7 +118,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating 1 more Wither!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "292F1A05D9FFB6C0"
 					permission_level: 2
@@ -146,7 +146,7 @@
 			id: "6C6158AF56FEA7FF"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 55"
 					id: "4E67DA7E49653313"
 					permission_level: 2
@@ -161,7 +161,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Beacon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"55 Combat XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "7886F7D22F1ECC8E"
 					permission_level: 2
@@ -266,7 +266,7 @@
 			}
 			id: "0FD93A04DF7A441D"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "71EF2A2B99C8ACD5"
 				permission_level: 2
@@ -289,7 +289,7 @@
 			}
 			id: "4ECF292864C8949C"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "048D19C4DD967D4A"
 				permission_level: 2
@@ -366,7 +366,7 @@
 			id: "4A108572F84DB89A"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 40"
 				id: "2CAA2E10F9BE2B12"
 				permission_level: 2
@@ -392,7 +392,7 @@
 			id: "45AEAAEFD0C17B87"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 40"
 				id: "0F26B63DEA176449"
 				permission_level: 2
@@ -418,7 +418,7 @@
 			id: "57A08BC10B6F7493"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 40"
 				id: "2A953C76035C57AE"
 				permission_level: 2

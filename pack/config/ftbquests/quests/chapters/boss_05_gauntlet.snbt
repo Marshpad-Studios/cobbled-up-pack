@@ -118,7 +118,7 @@
 			id: "4929D286381BF9FF"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "406A2B3B6B4A0511"
 					permission_level: 2
@@ -170,7 +170,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "04BC6EFAFAFDA203"
 					permission_level: 2
@@ -178,7 +178,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going defeating the Nether Gauntlet Boss!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "42BEEA1EEF3647CA"
 					permission_level: 2
@@ -206,7 +206,7 @@
 			id: "32960A81B6C52E3A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 40"
 					id: "01CBB5613804F933"
 					permission_level: 2
@@ -221,7 +221,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Levitation Block!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "328DE55951C1E290"
 					permission_level: 2
@@ -246,7 +246,7 @@
 			}
 			id: "007C27493D738EEA"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "7E4D38B43EB7349D"
 				permission_level: 2
@@ -269,7 +269,7 @@
 			}
 			id: "5B64DCE9DB0CD481"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "43F863BA39073789"
 				permission_level: 2
@@ -346,7 +346,7 @@
 			id: "61C80CA82311BEB9"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 35"
 				id: "12C9391B17F86BAF"
 				permission_level: 2
@@ -372,7 +372,7 @@
 			id: "15CA83F604F9DC1C"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 35"
 				id: "35C6701D9C2AB060"
 				permission_level: 2
@@ -398,7 +398,7 @@
 			id: "07DABEDE743A1B06"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 35"
 				id: "6460CBB944C2986D"
 				permission_level: 2

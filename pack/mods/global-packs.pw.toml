@@ -1,4 +1,4 @@
-# verify 1.0.44
+# verify 1.0.46
 name = "Global Packs"
 filename = "globalpacks-fabric-1.21.1-21.0.6.jar"
 side = "both"

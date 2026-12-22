@@ -53,7 +53,7 @@
 			id: "7BBF6DF418954689"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "228D6BAB0BD64735"
 					permission_level: 2
@@ -68,7 +68,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Aguav Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "48A8F9B1D32DF4D2"
 					permission_level: 2
@@ -95,7 +95,7 @@
 			id: "3E3CD632EBB6C8DD"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "46E2366FA845525F"
 					permission_level: 2
@@ -110,7 +110,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Apicot Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2BA54D94E347DC70"
 					permission_level: 2
@@ -137,7 +137,7 @@
 			id: "405BA1908F0BD84D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "7D2CB1B4CD517CC2"
 					permission_level: 2
@@ -152,7 +152,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Aspear Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "122BD14A115F93B8"
 					permission_level: 2
@@ -179,7 +179,7 @@
 			id: "1B16019F36F311BE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "709AAAB71EE74D5F"
 					permission_level: 2
@@ -194,7 +194,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Babiri Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "7B82E4EAE8B3BDF3"
 					permission_level: 2
@@ -221,7 +221,7 @@
 			id: "3113CF2CEAE1B85E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "59C84C294B23AE3B"
 					permission_level: 2
@@ -236,7 +236,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Belue Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "3DDDD024F1609550"
 					permission_level: 2
@@ -263,7 +263,7 @@
 			id: "28D8B2A76872D2DB"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "059E00E23468ED6E"
 					permission_level: 2
@@ -278,7 +278,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Bluk Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "333CA59A467AA0EA"
 					permission_level: 2
@@ -305,7 +305,7 @@
 			id: "23BC54609CA0FB5C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "3B9B6DC602ED1266"
 					permission_level: 2
@@ -320,7 +320,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Charti Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "4AD96F71C75411D1"
 					permission_level: 2
@@ -347,7 +347,7 @@
 			id: "24DDEB0F2960E887"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "796CD4208EFE8E8F"
 					permission_level: 2
@@ -362,7 +362,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Cheri Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "5C35CA827E10F323"
 					permission_level: 2
@@ -389,7 +389,7 @@
 			id: "1FF1956C8332DFA4"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "251B069B092516F1"
 					permission_level: 2
@@ -404,7 +404,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Chesto Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2030A18E6354D81F"
 					permission_level: 2
@@ -431,7 +431,7 @@
 			id: "102BD0A2BDF12BD5"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "76D551D95FE55F69"
 					permission_level: 2
@@ -446,7 +446,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Chilan Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "5C2A18FE397E516E"
 					permission_level: 2
@@ -473,7 +473,7 @@
 			id: "6E753B648D5639E7"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "366C2B27352159FA"
 					permission_level: 2
@@ -488,7 +488,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Chople Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "410F2EDB3745708E"
 					permission_level: 2
@@ -515,7 +515,7 @@
 			id: "126B83E6DAE42EEE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "574CF647C2EC6AD2"
 					permission_level: 2
@@ -530,7 +530,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Coba Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "5DD52DB5F9A83655"
 					permission_level: 2
@@ -557,7 +557,7 @@
 			id: "62C205EC613E4F0A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "7D6EEB824C62921C"
 					permission_level: 2
@@ -572,7 +572,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Colbur Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "5395E60CB694532D"
 					permission_level: 2
@@ -599,7 +599,7 @@
 			id: "49C470C594AD2290"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "431DB7C1665A1AE3"
 					permission_level: 2
@@ -614,7 +614,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Cornn Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "5802CEB2CD792ACE"
 					permission_level: 2
@@ -641,7 +641,7 @@
 			id: "47183A6BE71F9947"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "4A408FC6ECC2AE11"
 					permission_level: 2
@@ -656,7 +656,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Custap Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "5F3C8F1BCB75B943"
 					permission_level: 2
@@ -683,7 +683,7 @@
 			id: "777DBCE442BD3533"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "2EDD6D8A4F63E012"
 					permission_level: 2
@@ -698,7 +698,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Durin Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "6AB50D09F7738FCE"
 					permission_level: 2
@@ -725,7 +725,7 @@
 			id: "112342EA3B755675"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "5642836E6CA57A8D"
 					permission_level: 2
@@ -740,7 +740,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Eggant Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "32C3DFD579EDFAFA"
 					permission_level: 2
@@ -767,7 +767,7 @@
 			id: "6A36CB9CC7F8C553"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "5545BEF8AF6F4A81"
 					permission_level: 2
@@ -782,7 +782,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Enigma Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "393F718BA1BE13FA"
 					permission_level: 2
@@ -809,7 +809,7 @@
 			id: "34B81110AE582EAA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "5AC49CC67A91B5B0"
 					permission_level: 2
@@ -824,7 +824,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Figy Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "42925BFF2A55D9C7"
 					permission_level: 2
@@ -851,7 +851,7 @@
 			id: "11CA1C763AA46FB6"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "32BA8D173FCF168D"
 					permission_level: 2
@@ -866,7 +866,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Ganlon Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "694A81A8443348D2"
 					permission_level: 2
@@ -893,7 +893,7 @@
 			id: "2D000C0B664C33D8"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "3BE3463161ABF890"
 					permission_level: 2
@@ -908,7 +908,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Grepa Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "3E9FB195E46D7B3F"
 					permission_level: 2
@@ -935,7 +935,7 @@
 			id: "5F9E1F8C7BE5D91C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "1810CFBCB57C39B4"
 					permission_level: 2
@@ -950,7 +950,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Haban Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "2E09D449A74DB1D7"
 					permission_level: 2
@@ -977,7 +977,7 @@
 			id: "242CAD0574639D22"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "237236D18DB03765"
 					permission_level: 2
@@ -992,7 +992,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Hondew Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "7CA7940DEB815345"
 					permission_level: 2
@@ -1019,7 +1019,7 @@
 			id: "6BADDD6518B129E8"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "15756DFDECDC5B6B"
 					permission_level: 2
@@ -1034,7 +1034,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Hopo Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2BEB06553E7282F1"
 					permission_level: 2
@@ -1061,7 +1061,7 @@
 			id: "27192A745E1B9465"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "631133490066BFA9"
 					permission_level: 2
@@ -1076,7 +1076,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Iapapa Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "612154C0765FEF40"
 					permission_level: 2
@@ -1103,7 +1103,7 @@
 			id: "214C32BE50F36751"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "782B6A19CD9B6D4E"
 					permission_level: 2
@@ -1118,7 +1118,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Jaboca Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "47EA46E41E0FDDBB"
 					permission_level: 2
@@ -1145,7 +1145,7 @@
 			id: "1AC01884646FBD8B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "3B419EE5730C9F74"
 					permission_level: 2
@@ -1160,7 +1160,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Kasib Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "5FECB77F91063672"
 					permission_level: 2
@@ -1187,7 +1187,7 @@
 			id: "6CA927B010699C22"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "66737BC51B92BD0F"
 					permission_level: 2
@@ -1202,7 +1202,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Kebia Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "460F62169C5C0159"
 					permission_level: 2
@@ -1229,7 +1229,7 @@
 			id: "52F05D4E89BED97F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "2AE8C43B759CA847"
 					permission_level: 2
@@ -1244,7 +1244,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Kee Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "15FA623D9D1D1AB4"
 					permission_level: 2
@@ -1271,7 +1271,7 @@
 			id: "2F1CCF1987708FA2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "16E31AF7ACED67ED"
 					permission_level: 2
@@ -1286,7 +1286,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Kelpsy Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "55D9518E21284B0C"
 					permission_level: 2
@@ -1313,7 +1313,7 @@
 			id: "49D6A67F989DAF39"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "7D9E16A1BFB126F4"
 					permission_level: 2
@@ -1328,7 +1328,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Lansat Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2E7F6BD4CAE87A91"
 					permission_level: 2
@@ -1355,7 +1355,7 @@
 			id: "1F1DA60F6251937F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "22BC8B43865F520B"
 					permission_level: 2
@@ -1370,7 +1370,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Leppa Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "4B230D5339A5FE9D"
 					permission_level: 2
@@ -1397,7 +1397,7 @@
 			id: "49F67DDC66ADB7B8"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "3B530DEFFB4691F6"
 					permission_level: 2
@@ -1412,7 +1412,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Liechi Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "7B7C1E931A885AD3"
 					permission_level: 2
@@ -1439,7 +1439,7 @@
 			id: "4B3A26A636BC234D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "6BA99DAC1A8D867C"
 					permission_level: 2
@@ -1454,7 +1454,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Lum Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "3AE43AC78ECD3F94"
 					permission_level: 2
@@ -1481,7 +1481,7 @@
 			id: "33B5A6BF0DCCB6B8"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "2EF19CDF8559AE47"
 					permission_level: 2
@@ -1496,7 +1496,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Mago Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "38F4F67CA59CE2BE"
 					permission_level: 2
@@ -1523,7 +1523,7 @@
 			id: "3E14E2AF04C9BC15"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "3CF2355B25C2512B"
 					permission_level: 2
@@ -1538,7 +1538,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Magost Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "345B29C84478E911"
 					permission_level: 2
@@ -1565,7 +1565,7 @@
 			id: "69E5242EA104CD8A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "3421DE2A97F49DB5"
 					permission_level: 2
@@ -1580,7 +1580,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Maranga Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "1C2504BB69685FC7"
 					permission_level: 2
@@ -1607,7 +1607,7 @@
 			id: "66A19158E3FB0986"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "2472CA2DA68C9F25"
 					permission_level: 2
@@ -1622,7 +1622,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Micle Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "7E72C427B60DBF80"
 					permission_level: 2
@@ -1649,7 +1649,7 @@
 			id: "39E50897A6260B34"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "2064465E52AC418F"
 					permission_level: 2
@@ -1664,7 +1664,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Nanab Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "50609C55AC3252D6"
 					permission_level: 2
@@ -1691,7 +1691,7 @@
 			id: "7117BEB3C8C74017"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "63C188DA474600AF"
 					permission_level: 2
@@ -1706,7 +1706,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Nomel Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "36FD07BFD1850887"
 					permission_level: 2
@@ -1733,7 +1733,7 @@
 			id: "1D2D1E6B96BB320D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "336DDEE528EB116C"
 					permission_level: 2
@@ -1748,7 +1748,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Occa Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "3877097F539ED797"
 					permission_level: 2
@@ -1775,7 +1775,7 @@
 			id: "5FB94F6014B7CF23"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "5C6C9136F208D20E"
 					permission_level: 2
@@ -1790,7 +1790,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Oran Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "519B2FB0CB0198C3"
 					permission_level: 2
@@ -1817,7 +1817,7 @@
 			id: "357F141CA03CB093"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "1E7CEB614F502BA1"
 					permission_level: 2
@@ -1832,7 +1832,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Pamtre Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "38C1DC5D44DA8A91"
 					permission_level: 2
@@ -1859,7 +1859,7 @@
 			id: "44DADC2B36CC21B1"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "7099C7B89950AA63"
 					permission_level: 2
@@ -1874,7 +1874,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Passho Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2BB4B6E1929DE4BC"
 					permission_level: 2
@@ -1901,7 +1901,7 @@
 			id: "6A4394129E56FE70"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "391F3276D39BE723"
 					permission_level: 2
@@ -1916,7 +1916,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Payapa Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "15729FBD49316ADC"
 					permission_level: 2
@@ -1943,7 +1943,7 @@
 			id: "5C43AC9AD26CC269"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "2D5B96ED439D4D0D"
 					permission_level: 2
@@ -1958,7 +1958,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Pecha Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "3125AB5224284A41"
 					permission_level: 2
@@ -1985,7 +1985,7 @@
 			id: "77A4DBC77FFA3F34"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "303F4A6B1E6E3C40"
 					permission_level: 2
@@ -2000,7 +2000,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Persim Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "12D7E32B588C371A"
 					permission_level: 2
@@ -2027,7 +2027,7 @@
 			id: "418193943E87722D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "01BEC70C7AC662FC"
 					permission_level: 2
@@ -2042,7 +2042,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Petaya Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "696D25A121DEC3E7"
 					permission_level: 2
@@ -2069,7 +2069,7 @@
 			id: "4E0D128BB3657535"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "5F93D5FD769F5294"
 					permission_level: 2
@@ -2084,7 +2084,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Pinap Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "27D028DBB7A53403"
 					permission_level: 2
@@ -2111,7 +2111,7 @@
 			id: "15C3F45D01A5B394"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "233C4081E763441A"
 					permission_level: 2
@@ -2126,7 +2126,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Pomeg Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "34E48671E0B87B45"
 					permission_level: 2
@@ -2153,7 +2153,7 @@
 			id: "78A4BDB5C983E1E4"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "4B2C2FB4301504D1"
 					permission_level: 2
@@ -2168,7 +2168,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Qualot Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "54E7CCDDE1DC4BFB"
 					permission_level: 2
@@ -2195,7 +2195,7 @@
 			id: "1FA8B3692F5375B0"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "3CBA497BEC190464"
 					permission_level: 2
@@ -2210,7 +2210,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Rabuta Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "20B0BA150303D14C"
 					permission_level: 2
@@ -2237,7 +2237,7 @@
 			id: "669F1C8114E802D4"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "0E7799DC5FA72294"
 					permission_level: 2
@@ -2252,7 +2252,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Rawst Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "45BCE99409BC07D3"
 					permission_level: 2
@@ -2279,7 +2279,7 @@
 			id: "1DF941E1783603F7"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "60999F2975F9924D"
 					permission_level: 2
@@ -2294,7 +2294,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Razz Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "6E63400E3EA73362"
 					permission_level: 2
@@ -2321,7 +2321,7 @@
 			id: "6BDECF642D82EFE7"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "45BD56EDA7C725E3"
 					permission_level: 2
@@ -2336,7 +2336,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Rindo Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "785D1FB67E43F828"
 					permission_level: 2
@@ -2363,7 +2363,7 @@
 			id: "71F9D38037DC2C48"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "2D1357EACB68A353"
 					permission_level: 2
@@ -2378,7 +2378,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Excellent work getting Roseli Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "22E06891450AAA9B"
 					permission_level: 2
@@ -2405,7 +2405,7 @@
 			id: "5B4A159371200BA9"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "60E80EA256FB69F7"
 					permission_level: 2
@@ -2420,7 +2420,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Rowap Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "25DA6C8D0D416592"
 					permission_level: 2
@@ -2447,7 +2447,7 @@
 			id: "2465384B43FA85AE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "572DAC369CB84213"
 					permission_level: 2
@@ -2462,7 +2462,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Well done getting Salac Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "79D1E5B2E161157D"
 					permission_level: 2
@@ -2489,7 +2489,7 @@
 			id: "3E589C5A1CF630BF"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "385C764FD5B8536E"
 					permission_level: 2
@@ -2504,7 +2504,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Shuca Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "1E5C035BEF05BBA2"
 					permission_level: 2
@@ -2531,7 +2531,7 @@
 			id: "629D5659ADD46FD9"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "6A99A6AAC0B5389B"
 					permission_level: 2
@@ -2546,7 +2546,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Sitrus Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "19AE73C7B3CE3F09"
 					permission_level: 2
@@ -2573,7 +2573,7 @@
 			id: "695BACA16DEBCFD2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "01B75BFAF0DC7BA2"
 					permission_level: 2
@@ -2588,7 +2588,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, getting Spelon Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Your reward: \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2A8882617BE8CD21"
 					permission_level: 2
@@ -2615,7 +2615,7 @@
 			id: "4EA9E7C8EEEF28B9"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "46DF565943A05C55"
 					permission_level: 2
@@ -2630,7 +2630,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job getting Starf Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "1205E1061F14DD7D"
 					permission_level: 2
@@ -2657,7 +2657,7 @@
 			id: "6544E8FAF5E61DA4"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "70840CDC4EC8CD7B"
 					permission_level: 2
@@ -2672,7 +2672,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Tamato Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "112C325A3C38A2DB"
 					permission_level: 2
@@ -2699,7 +2699,7 @@
 			id: "108FD491CB544CE9"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "452D10BA150FB527"
 					permission_level: 2
@@ -2714,7 +2714,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Tanga Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "3B47F3E39E220355"
 					permission_level: 2
@@ -2741,7 +2741,7 @@
 			id: "4CBFADABDF7314DE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "15B506F155C97927"
 					permission_level: 2
@@ -2756,7 +2756,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Touga Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "3DCC9FA01C6E6A6D"
 					permission_level: 2
@@ -2783,7 +2783,7 @@
 			id: "5A5CAB1231436A68"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "61A41296DD23B3A8"
 					permission_level: 2
@@ -2798,7 +2798,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Wacan Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "363ADE26C2FBFA77"
 					permission_level: 2
@@ -2825,7 +2825,7 @@
 			id: "763F8F623F5B689D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "6D5FE6AD53895AF0"
 					permission_level: 2
@@ -2840,7 +2840,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work getting Watmel Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "54D42811529964F5"
 					permission_level: 2
@@ -2867,7 +2867,7 @@
 			id: "1A8360EEDD0D8411"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "5747A92474D4341F"
 					permission_level: 2
@@ -2882,7 +2882,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Wepear Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" as your reward.\", \"color\": \"#D8D8D8\"}]"
 					id: "6D4BA025502538EA"
 					permission_level: 2
@@ -2909,7 +2909,7 @@
 			id: "105CD87255189979"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "098B6D0C84D72493"
 					permission_level: 2
@@ -2924,7 +2924,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work getting Wiki Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "59E01E0994264D1C"
 					permission_level: 2
@@ -2951,7 +2951,7 @@
 			id: "5D34CA7D98AB79FE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:trainer 5"
 					id: "3134E43776B22E8E"
 					permission_level: 2
@@ -2966,7 +2966,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go getting Yache Berry!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"5 Trainer XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "21422626B0D8D12D"
 					permission_level: 2
@@ -3002,7 +3002,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go obtaining one of every Berry in Cobblemon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Rare Candies\", \"color\": \"gold\"}, {\"text\": \" are yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "51B314022343C616"
 					permission_level: 2

@@ -110,7 +110,7 @@
 			id: "2AE81D95D45ECCA5"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "5B22936556D94B7A"
 					permission_level: 2
@@ -162,7 +162,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "142608EE029D9DEB"
 					permission_level: 2
@@ -170,7 +170,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Solar Creeper!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"7 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "509260DFC1406345"
 					permission_level: 2
@@ -197,7 +197,7 @@
 			}
 			id: "5589A9CBF6FC57EE"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "047E16796612B933"
 				permission_level: 2
@@ -220,7 +220,7 @@
 			}
 			id: "39D932EB1398683B"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "08607069D5D38FF9"
 				permission_level: 2
@@ -297,7 +297,7 @@
 			id: "169FFF1921CF25AC"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 40"
 				id: "79AD3AB35F435F5D"
 				permission_level: 2
@@ -323,7 +323,7 @@
 			id: "7829884F7B54BEB8"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 40"
 				id: "2242B461BC9404AE"
 				permission_level: 2
@@ -349,7 +349,7 @@
 			id: "100A0C9AED9F199F"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 40"
 				id: "4318921633625BB1"
 				permission_level: 2

@@ -10,7 +10,7 @@
     },
     {
       "item": "minecraft:elytra",
-      "price": 8000
+      "price": 5000
     },
     {
       "item": "cobblemon:relic_coin",
@@ -18,87 +18,87 @@
     },
     {
       "item": "cobblemon:relic_coin_pouch",
-      "price": 475
+      "price": 450
     },
     {
       "item": "cobblemon:relic_coin_sack",
-      "price": 4500
+      "price": 4050
     },
     {
       "item": "cobblemon:potion",
-      "price": 50
+      "price": 40
     },
     {
       "item": "cobblemon:super_potion",
-      "price": 175
+      "price": 70
     },
     {
       "item": "cobblemon:hyper_potion",
-      "price": 375
+      "price": 120
     },
     {
       "item": "cobblemon:max_potion",
-      "price": 625
+      "price": 250
     },
     {
       "item": "cobblemon:full_restore",
-      "price": 750
-    },
-    {
-      "item": "cobblemon:ether",
       "price": 300
     },
     {
+      "item": "cobblemon:ether",
+      "price": 80
+    },
+    {
       "item": "cobblemon:max_ether",
-      "price": 500
+      "price": 150
     },
     {
       "item": "cobblemon:elixir",
-      "price": 750
+      "price": 250
     },
     {
       "item": "cobblemon:max_elixir",
-      "price": 1125
+      "price": 400
     },
     {
       "item": "cobblemon:revive",
-      "price": 500
+      "price": 250
     },
     {
       "item": "cobblemon:max_revive",
-      "price": 1000
+      "price": 500
     },
     {
       "item": "cobblemon:hp_up",
-      "price": 2500
+      "price": 500
     },
     {
       "item": "cobblemon:protein",
-      "price": 2500
+      "price": 500
     },
     {
       "item": "cobblemon:iron",
-      "price": 2500
+      "price": 500
     },
     {
       "item": "cobblemon:calcium",
-      "price": 2500
+      "price": 500
     },
     {
       "item": "cobblemon:zinc",
-      "price": 2500
+      "price": 500
     },
     {
       "item": "cobblemon:carbos",
-      "price": 2500
+      "price": 500
     },
     {
       "item": "cobblemon:pp_up",
-      "price": 2500
+      "price": 400
     },
     {
       "item": "cobblemon:pp_max",
-      "price": 3500
+      "price": 800
     },
     {
       "item": "lumymon:glacier_feather",
@@ -111,10 +111,6 @@
     {
       "item": "lumymon:ember_feather",
       "price": 5000
-    },
-    {
-      "item": "lumymon:soul_feather",
-      "price": 30000
     },
     {
       "item": "minecraft:apple",
@@ -319,6 +315,122 @@
     {
       "item": "cobblemon:tasty_tail",
       "price": 49
+    },
+    {
+      "item": "cobblemon:fire_stone",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:water_stone",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:thunder_stone",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:leaf_stone",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:ice_stone",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:shiny_stone",
+      "price": 1500
+    },
+    {
+      "item": "cobblemon:dusk_stone",
+      "price": 1500
+    },
+    {
+      "item": "cobblemon:dawn_stone",
+      "price": 1500
+    },
+    {
+      "item": "cobblemon:oval_stone",
+      "price": 2000
+    },
+    {
+      "item": "cobblemon:everstone",
+      "price": 1500
+    },
+    {
+      "item": "cobblemon:deep_sea_scale",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:dragon_scale",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:razor_claw",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:razor_fang",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:prism_scale",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:syrupy_apple",
+      "price": 2000
+    },
+    {
+      "item": "cobblemon:sweet_apple",
+      "price": 2000
+    },
+    {
+      "item": "cobblemon:tart_apple",
+      "price": 2000
+    },
+    {
+      "item": "cobblemon:leftovers",
+      "price": 700
+    },
+    {
+      "item": "cobblemon:black_sludge",
+      "price": 500
+    },
+    {
+      "item": "cobblemon:float_stone",
+      "price": 500
+    },
+    {
+      "item": "cobblemon:metal_powder",
+      "price": 2000
+    },
+    {
+      "item": "cobblemon:quick_claw",
+      "price": 1000
+    },
+    {
+      "item": "cobblemon:quick_powder",
+      "price": 2000
+    },
+    {
+      "item": "cobblemon:shed_shell",
+      "price": 5000
+    },
+    {
+      "item": "cobblemon:sticky_barb",
+      "price": 500
+    },
+    {
+      "item": "cobblemon:absorb_bulb",
+      "price": 500
+    },
+    {
+      "item": "cobblemon:grip_claw",
+      "price": 800
+    },
+    {
+      "item": "cobblemon:lagging_tail",
+      "price": 800
     }
   ]
 }

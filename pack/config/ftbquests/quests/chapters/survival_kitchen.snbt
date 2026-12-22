@@ -19,7 +19,7 @@
 			id: "3967244D0B19F6E6"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 30"
 					id: "7E4FDA4A8DD85BA4"
 					permission_level: 2
@@ -45,7 +45,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"A Kitchen of Your Own complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and a little something for the kitchen\", \"color\": \"#D8D8D8\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2664EBDA19F95974"
 					permission_level: 2
@@ -72,7 +72,7 @@
 			id: "492855953D5C262B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 50"
 					id: "5C25F2C9CB626F10"
 					permission_level: 2
@@ -80,7 +80,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Wild Harvest complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"50 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "70B914D0B7FC9EBB"
 					permission_level: 2
@@ -123,7 +123,7 @@
 			id: "1D76C37D2D8EA803"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 30"
 					id: "1D42687FA40FE53A"
 					permission_level: 2
@@ -131,7 +131,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Cutting Board complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "53FC8CE4A02EE591"
 					permission_level: 2
@@ -157,7 +157,7 @@
 			id: "43F4E132E3241A3C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 50"
 					id: "134462FE6E0EB2BC"
 					permission_level: 2
@@ -165,7 +165,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"The Cooking Pot complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"50 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "44B869CDC9929BB5"
 					permission_level: 2
@@ -191,7 +191,7 @@
 			id: "316CC6022EAA9394"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 30"
 					id: "3154BB6B51EED91C"
 					permission_level: 2
@@ -199,7 +199,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Stove complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "196C9182500B844D"
 					permission_level: 2
@@ -225,7 +225,7 @@
 			id: "3F1499B9BED16315"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 30"
 					id: "4F76F28B7D0FD943"
 					permission_level: 2
@@ -233,7 +233,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Skillet complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"30 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2692CE85C5502EDF"
 					permission_level: 2
@@ -259,7 +259,7 @@
 			id: "25ACA673EB5189BD"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 40"
 					id: "166B2193D582A7F2"
 					permission_level: 2
@@ -267,7 +267,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Organic Compost complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "4A87AD7E92AE8FD4"
 					permission_level: 2
@@ -293,7 +293,7 @@
 			id: "1DEB2A154D3EC8D9"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 60"
 					id: "202065E53CC4BBEC"
 					permission_level: 2
@@ -319,7 +319,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Rich Soil complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"60 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and a little something for the kitchen\", \"color\": \"#D8D8D8\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "4385E5D6AAF2419E"
 					permission_level: 2
@@ -346,7 +346,7 @@
 			id: "2E1416FD5B31D6BD"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 80"
 					id: "58D34986354FD6EC"
 					permission_level: 2
@@ -363,7 +363,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Berry Patch complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and a little something for the kitchen\", \"color\": \"#D8D8D8\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "60AB8ECCA519794B"
 					permission_level: 2
@@ -398,7 +398,7 @@
 			id: "2B65C911DC3A0806"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 80"
 					id: "3830AD7AE9D4A7CB"
 					permission_level: 2
@@ -406,7 +406,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"The Cook's House complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "6423D3BEAFEAEE71"
 					permission_level: 2
@@ -435,7 +435,7 @@
 			id: "18D6E640A95E024E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 80"
 					id: "3BEC47112706FA1A"
 					permission_level: 2
@@ -443,7 +443,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Home Cooking complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"80 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "549B5DD0748793B2"
 					permission_level: 2
@@ -486,7 +486,7 @@
 			id: "564196FB9D474675"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 150"
 					id: "46436D4DCF66D290"
 					permission_level: 2
@@ -494,7 +494,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Feast Time complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "61B79EA42B497A92"
 					permission_level: 2
@@ -532,7 +532,7 @@
 			id: "567F4A8D8611761D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 60"
 					id: "7FFB9A628B752A57"
 					permission_level: 2
@@ -540,7 +540,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Medicine Cabinet complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"60 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "67D88B433BF2CE06"
 					permission_level: 2
@@ -576,7 +576,7 @@
 			id: "53F7077A966EE5BD"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 60"
 					id: "168B937EFE07708B"
 					permission_level: 2
@@ -584,7 +584,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Mochi Maker complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"60 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "7FF412752A1F389B"
 					permission_level: 2
@@ -610,7 +610,7 @@
 			id: "790511BDBBBB839E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 60"
 					id: "381001F8E5949FDE"
 					permission_level: 2
@@ -618,7 +618,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Sweet Tooth complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"60 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "23DA733040D448D0"
 					permission_level: 2
@@ -651,7 +651,7 @@
 			id: "6001536E39155DFA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 120"
 					id: "4C1D610C0F5060D9"
 					permission_level: 2
@@ -659,7 +659,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Slowpoke Tail Curry complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"120 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "4966537674934B9A"
 					permission_level: 2
@@ -685,7 +685,7 @@
 			id: "4070582D64FCF074"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 150"
 					id: "6942DFA04A2CA0F0"
 					permission_level: 2
@@ -693,7 +693,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Pastry Tour: Kanto to Sinnoh complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "69C7028815AB02F2"
 					permission_level: 2
@@ -736,7 +736,7 @@
 			id: "43FA4644D33E7A87"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 150"
 					id: "59B5764C16EFDA44"
 					permission_level: 2
@@ -744,7 +744,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Pastry Tour: Unova to Hisui complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"150 Gathering XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "67B6C5E96A191069"
 					permission_level: 2
@@ -792,7 +792,7 @@
 			id: "12F5E822A87AEC0A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:gathering 300"
 					id: "2BC5C403CED6FB03"
 					permission_level: 2
@@ -816,7 +816,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Master Chef complete!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here's \", \"color\": \"#D8D8D8\"}, {\"text\": \"300 Gathering XP\", \"color\": \"green\"}, {\"text\": \" and a little something for the kitchen\", \"color\": \"#D8D8D8\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "2E659F1DBDBDD848"
 					permission_level: 2

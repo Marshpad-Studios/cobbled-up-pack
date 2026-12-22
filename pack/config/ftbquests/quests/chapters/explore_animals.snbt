@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: ""
 	filename: "explore_animals"
-	group: "6EA3B5B682FC2457"
+	group: "5A1D0C7E93B246F8"
 	icon: {
 		id: "minecraft:spyglass"
 	}
 	id: "7EAF71D57CB8D88B"
 	images: [ ]
-	order_index: 6
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -18,7 +18,7 @@
 			}
 			id: "564F14C72366CC0F"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "puffish_skills experience add @s cobbledup:exploration 10"
 				id: "3BB24E57B55FD880"
 				permission_level: 2
@@ -44,7 +44,7 @@
 			id: "6C9280513D79D7DC"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "7ED70C3A6272CDEE"
 					permission_level: 2
@@ -52,7 +52,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Grizzly Bear!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "4ACBEFC03FDB6329"
 					permission_level: 2
@@ -78,7 +78,7 @@
 			id: "219683203FD04495"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "28EF531A28778679"
 					permission_level: 2
@@ -86,7 +86,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Raccoon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "712A08937F5230B0"
 					permission_level: 2
@@ -112,7 +112,7 @@
 			id: "14B401FE56CE2228"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "127BFB1366BAB812"
 					permission_level: 2
@@ -120,7 +120,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Skunk!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "6FAB22EF71F5BF8C"
 					permission_level: 2
@@ -146,7 +146,7 @@
 			id: "68E62A45E562270B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "20A11A7E3FA9E9D8"
 					permission_level: 2
@@ -154,7 +154,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Blue Jay!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "5F3FAC8EFE19B20B"
 					permission_level: 2
@@ -180,7 +180,7 @@
 			id: "2D453FD3C013BA7F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "216237030E392CE3"
 					permission_level: 2
@@ -188,7 +188,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Crow!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "69900016BCAF2F6B"
 					permission_level: 2
@@ -214,7 +214,7 @@
 			id: "1CF634D389FB76DE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "7CA5CA704AD792F2"
 					permission_level: 2
@@ -222,7 +222,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Hummingbird!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "1DD31B1C09451CD2"
 					permission_level: 2
@@ -248,7 +248,7 @@
 			id: "5D7FB98FD5B3B03C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "2EA1E3A3ADB48562"
 					permission_level: 2
@@ -256,7 +256,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Bison!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "60AD7813A0865D33"
 					permission_level: 2
@@ -282,7 +282,7 @@
 			id: "23EBEB932E3D77FF"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "7ED710D9208F84C3"
 					permission_level: 2
@@ -290,7 +290,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Tasmanian Devil!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "595142A7F3C62055"
 					permission_level: 2
@@ -316,7 +316,7 @@
 			id: "182C25667E840D6A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "3DE38C44837F1183"
 					permission_level: 2
@@ -324,7 +324,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Sugar Glider!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "69FC04817457FCFD"
 					permission_level: 2
@@ -350,7 +350,7 @@
 			id: "4B9D4AB80861E80E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "441DB403639BF98E"
 					permission_level: 2
@@ -358,7 +358,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Banana Slug!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "5B23FDB3A7EAF5D4"
 					permission_level: 2
@@ -384,7 +384,7 @@
 			id: "3F89779F3A3A2A80"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "4F67402CD06FCF84"
 					permission_level: 2
@@ -392,7 +392,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Potoo!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "4E0DD1796284C973"
 					permission_level: 2
@@ -431,7 +431,7 @@
 			id: "2C97F767E07B042F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:animals/habitat_forest"
 					id: "3A420E2B4243C55E"
 					permission_level: 2
@@ -439,7 +439,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 25"
 					id: "3A4AEC84586EF25C"
 					permission_level: 2
@@ -464,7 +464,7 @@
 			id: "4D1D32662DE16717"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "10F20C43E708F102"
 					permission_level: 2
@@ -472,7 +472,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Moose!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "3AC4C91A1D0373DD"
 					permission_level: 2
@@ -498,7 +498,7 @@
 			id: "4E890C54C27BD630"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "50D55B62C8D00E69"
 					permission_level: 2
@@ -506,7 +506,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Snow Leopard!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "5DE97AB1BCC66255"
 					permission_level: 2
@@ -532,7 +532,7 @@
 			id: "6BB7103358C553B8"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "4687ACCB2ABCE72B"
 					permission_level: 2
@@ -540,7 +540,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Bald Eagle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "172B71889045A59A"
 					permission_level: 2
@@ -566,7 +566,7 @@
 			id: "690BA442BD78758B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "3F355893F964291E"
 					permission_level: 2
@@ -574,7 +574,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Sunbird!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "4AD73A615DF47155"
 					permission_level: 2
@@ -600,7 +600,7 @@
 			id: "4C772785A20A55AC"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "249B07422AB7E706"
 					permission_level: 2
@@ -608,7 +608,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Gelada Monkey!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "51C8CA5D9698E55D"
 					permission_level: 2
@@ -634,7 +634,7 @@
 			id: "20B64790489FA139"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "26B62186B58C6627"
 					permission_level: 2
@@ -642,7 +642,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Tusklin!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "26C0350A185CBC3C"
 					permission_level: 2
@@ -668,7 +668,7 @@
 			id: "3258A621E6403C01"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "2BD9F93D374CD825"
 					permission_level: 2
@@ -676,7 +676,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Froststalker!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "1589CF1A96B7FFB5"
 					permission_level: 2
@@ -711,7 +711,7 @@
 			id: "183E597C907199B2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:animals/habitat_mountain"
 					id: "1BECE32858DFB1CD"
 					permission_level: 2
@@ -719,7 +719,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 25"
 					id: "4EDD78791D2F066C"
 					permission_level: 2
@@ -744,7 +744,7 @@
 			id: "1C8999DADD94276B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "589726DBBFBB638B"
 					permission_level: 2
@@ -752,7 +752,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Capuchin Monkey!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "46E5416C0B82457D"
 					permission_level: 2
@@ -778,7 +778,7 @@
 			id: "1AA650802A0A4D66"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "3FDA9813CD05AF31"
 					permission_level: 2
@@ -786,7 +786,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Gorilla!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "372D3A0836B7DDB4"
 					permission_level: 2
@@ -812,7 +812,7 @@
 			id: "4DC583F3B1165FDA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "7DDD448AF8422300"
 					permission_level: 2
@@ -820,7 +820,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Toucan!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "5BE8F47223997E2E"
 					permission_level: 2
@@ -846,7 +846,7 @@
 			id: "33D4216FB88F485E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "4A78A2E6CE56D919"
 					permission_level: 2
@@ -854,7 +854,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Anteater!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "3A839AF0B0727FF4"
 					permission_level: 2
@@ -880,7 +880,7 @@
 			id: "5EB1123B6966989E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "6B2B2242F7003794"
 					permission_level: 2
@@ -888,7 +888,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Leafcutter Ant!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "35B220E3F0A8F081"
 					permission_level: 2
@@ -914,7 +914,7 @@
 			id: "1268E83C946CFFFA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "6EA17A5AFD041515"
 					permission_level: 2
@@ -922,7 +922,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Komodo Dragon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "67811617FD72ED12"
 					permission_level: 2
@@ -948,7 +948,7 @@
 			id: "7CE9606A047891BA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "3C08CE9C8CDC0AF9"
 					permission_level: 2
@@ -956,7 +956,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Tiger!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "6BF96EE170344103"
 					permission_level: 2
@@ -991,7 +991,7 @@
 			id: "6A6942E19A1E2A2A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:animals/habitat_jungle"
 					id: "477A8CEC4D14F1B5"
 					permission_level: 2
@@ -999,7 +999,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 25"
 					id: "329FC24CC878F333"
 					permission_level: 2
@@ -1024,7 +1024,7 @@
 			id: "1325BB4096E905E3"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "5978303A74279163"
 					permission_level: 2
@@ -1032,7 +1032,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Elephant!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "7716A28263700B37"
 					permission_level: 2
@@ -1058,7 +1058,7 @@
 			id: "49CBEBA888976AED"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "3A965F88B293C439"
 					permission_level: 2
@@ -1066,7 +1066,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Rhinoceros!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "5009405A4106A49F"
 					permission_level: 2
@@ -1092,7 +1092,7 @@
 			id: "4FFC4FEB0C1F8EC2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "7AE76C93758E78E6"
 					permission_level: 2
@@ -1100,7 +1100,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Gazelle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "1EC199E7DA56B54D"
 					permission_level: 2
@@ -1126,7 +1126,7 @@
 			id: "7564D869975A17BA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "74322D4347981D4D"
 					permission_level: 2
@@ -1134,7 +1134,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Emu!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "1743B7AD33770E43"
 					permission_level: 2
@@ -1160,7 +1160,7 @@
 			id: "242E483997994458"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "69AA1414AC1909F5"
 					permission_level: 2
@@ -1168,7 +1168,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Kangaroo!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "3774CD7385B46DB5"
 					permission_level: 2
@@ -1194,7 +1194,7 @@
 			id: "538526869A503910"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "435F89B8FFDD5E07"
 					permission_level: 2
@@ -1202,7 +1202,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Maned Wolf!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "6C870E2F93A893F2"
 					permission_level: 2
@@ -1228,7 +1228,7 @@
 			id: "23D20BD8C67B2A62"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "379F84236D0975C5"
 					permission_level: 2
@@ -1236,7 +1236,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Roadrunner!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "788D921BEF34071E"
 					permission_level: 2
@@ -1262,7 +1262,7 @@
 			id: "73AB3AB587A0840E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "445A259EEA85B750"
 					permission_level: 2
@@ -1270,7 +1270,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Rattlesnake!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "766490DF64403225"
 					permission_level: 2
@@ -1296,7 +1296,7 @@
 			id: "1E7E4440557AFED2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "37A3AEA342BEB6CC"
 					permission_level: 2
@@ -1304,7 +1304,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Jerboa!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "17086A8F60935880"
 					permission_level: 2
@@ -1330,7 +1330,7 @@
 			id: "3FE725405BCE19C2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "5039F99649E64962"
 					permission_level: 2
@@ -1338,7 +1338,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Rain Frog!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "1A7C0B6112B0C8FA"
 					permission_level: 2
@@ -1364,7 +1364,7 @@
 			id: "5B8B581FF437C311"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "6627362E1E9FF294"
 					permission_level: 2
@@ -1372,7 +1372,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Tarantula Hawk!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "1DBF9762E4E7D89E"
 					permission_level: 2
@@ -1398,7 +1398,7 @@
 			id: "5D74E229CD293DB2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "58E091C0699401D0"
 					permission_level: 2
@@ -1406,7 +1406,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Guster!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "3F5ABECEFEAC9DBA"
 					permission_level: 2
@@ -1446,7 +1446,7 @@
 			id: "426D5A6D9F655201"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:animals/habitat_savanna"
 					id: "773CAAF24E70727C"
 					permission_level: 2
@@ -1454,7 +1454,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 25"
 					id: "5EED18F38CA5993E"
 					permission_level: 2
@@ -1479,7 +1479,7 @@
 			id: "5183BC650848EAB3"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "634DD9F3992F9640"
 					permission_level: 2
@@ -1487,7 +1487,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Crocodile!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "122CACCCD10B5C22"
 					permission_level: 2
@@ -1513,7 +1513,7 @@
 			id: "3BE9B53FFFC2E089"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "1776C1C867441151"
 					permission_level: 2
@@ -1521,7 +1521,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Caiman!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "6CFF545D51D23044"
 					permission_level: 2
@@ -1547,7 +1547,7 @@
 			id: "426A0FF595001DAE"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "56195EF731CCBE0F"
 					permission_level: 2
@@ -1555,7 +1555,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Alligator Snapping Turtle!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "3CFD41491FCD2AF2"
 					permission_level: 2
@@ -1581,7 +1581,7 @@
 			id: "7B006BD8D3C91B04"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "10A7531ADC8EC526"
 					permission_level: 2
@@ -1589,7 +1589,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Anaconda!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "294E1018664C97AD"
 					permission_level: 2
@@ -1615,7 +1615,7 @@
 			id: "5D3422315CD52A51"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "5F737540A5A3064E"
 					permission_level: 2
@@ -1623,7 +1623,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Shoebill!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "65FCA55DB0C05AEB"
 					permission_level: 2
@@ -1649,7 +1649,7 @@
 			id: "413ECF7AF5FDD68B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "4FA88D1D25AB706E"
 					permission_level: 2
@@ -1657,7 +1657,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Platypus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "58D046E0725909D1"
 					permission_level: 2
@@ -1683,7 +1683,7 @@
 			id: "191091C41DB2E77B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "77184434429A8CCD"
 					permission_level: 2
@@ -1691,7 +1691,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Terrapin!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "2878C891D9EF3C88"
 					permission_level: 2
@@ -1717,7 +1717,7 @@
 			id: "671E16C5BCF171B7"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "7EFB3A37C8A67E77"
 					permission_level: 2
@@ -1725,7 +1725,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Catfish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "165CEB4CDB1C255F"
 					permission_level: 2
@@ -1751,7 +1751,7 @@
 			id: "35844B184A7B9BBB"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "7DF0A78AA0F12E70"
 					permission_level: 2
@@ -1759,7 +1759,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Mudskipper!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "34FC3673DEEDCEEA"
 					permission_level: 2
@@ -1796,7 +1796,7 @@
 			id: "559D98CAE4E5967D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:animals/habitat_swamp"
 					id: "56CD00E4EA959D29"
 					permission_level: 2
@@ -1804,7 +1804,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 25"
 					id: "1C37563F1FF98B76"
 					permission_level: 2
@@ -1829,7 +1829,7 @@
 			id: "6B9D6BF06C4C6923"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "6ABC3CC09046153E"
 					permission_level: 2
@@ -1837,7 +1837,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Seagull!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "396D12B29F249500"
 					permission_level: 2
@@ -1863,7 +1863,7 @@
 			id: "3CDB017D50DABD44"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "19A694D0B8F7B1D6"
 					permission_level: 2
@@ -1871,7 +1871,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Seal!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "6899ACECE52D1C71"
 					permission_level: 2
@@ -1897,7 +1897,7 @@
 			id: "306872DB7D94A35C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "131CDA6EA76B1204"
 					permission_level: 2
@@ -1905,7 +1905,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Lobster!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "4E3E06C216D2EB1C"
 					permission_level: 2
@@ -1931,7 +1931,7 @@
 			id: "1DC8077EB0CE2702"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "1D0B7C84BD30B3EC"
 					permission_level: 2
@@ -1939,7 +1939,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Flying Fish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "2A81F633976A3B10"
 					permission_level: 2
@@ -1965,7 +1965,7 @@
 			id: "377EFDB30038F317"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "2BD1F7C23BFA0770"
 					permission_level: 2
@@ -1973,7 +1973,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Mantis Shrimp!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "2369827D90ADF0B4"
 					permission_level: 2
@@ -1999,7 +1999,7 @@
 			id: "174A9A3CCA2DF4F6"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "2494C49D59441D53"
 					permission_level: 2
@@ -2007,7 +2007,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Mimic Octopus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "65D39BC82902E0C7"
 					permission_level: 2
@@ -2033,7 +2033,7 @@
 			id: "720CF72A4C0F83B6"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "10DF49DF4BFEB193"
 					permission_level: 2
@@ -2041,7 +2041,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Hammerhead Shark!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "1C9AFF913E1B5FC2"
 					permission_level: 2
@@ -2067,7 +2067,7 @@
 			id: "6AD865AE5521E285"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "122BC872E7EE3CC1"
 					permission_level: 2
@@ -2075,7 +2075,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Orca!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "2AEAF8C13A73B3CC"
 					permission_level: 2
@@ -2101,7 +2101,7 @@
 			id: "1CCAF7DBD3F0D1E3"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "50260F161B031A15"
 					permission_level: 2
@@ -2109,7 +2109,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Cachalot Whale!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "4BAB420411FA3F09"
 					permission_level: 2
@@ -2135,7 +2135,7 @@
 			id: "7B76771B3A422410"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "68F755B0C08CA036"
 					permission_level: 2
@@ -2143,7 +2143,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Giant Squid!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "6D601673328293E8"
 					permission_level: 2
@@ -2169,7 +2169,7 @@
 			id: "304BC95A267768BD"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "4AC3EBD673335082"
 					permission_level: 2
@@ -2177,7 +2177,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Frilled Shark!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "332D0DA6D0FB375C"
 					permission_level: 2
@@ -2203,7 +2203,7 @@
 			id: "307F28E02A7CC09A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "37D100E43082E281"
 					permission_level: 2
@@ -2211,7 +2211,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Blobfish!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "3D620EC426C7EA7E"
 					permission_level: 2
@@ -2237,7 +2237,7 @@
 			id: "1615F2FD3FAD36E0"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "156AE00B2477AE10"
 					permission_level: 2
@@ -2245,7 +2245,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Comb Jelly!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "61D4D4B781E8F539"
 					permission_level: 2
@@ -2286,7 +2286,7 @@
 			id: "1FCE23B4684AEE4A"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:animals/habitat_ocean"
 					id: "6D5DE939FB2D7346"
 					permission_level: 2
@@ -2294,7 +2294,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 25"
 					id: "643BAE71BFFCDED7"
 					permission_level: 2
@@ -2319,7 +2319,7 @@
 			id: "35158599039FDE27"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "45CAE0BCE1E43B4A"
 					permission_level: 2
@@ -2327,7 +2327,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Cockroach!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "70C58887E32CD4B5"
 					permission_level: 2
@@ -2353,7 +2353,7 @@
 			id: "2D2C1905986855C9"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "68646D603AF0912C"
 					permission_level: 2
@@ -2361,7 +2361,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Cave Centipede!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "395131D3CC3861FD"
 					permission_level: 2
@@ -2387,7 +2387,7 @@
 			id: "16742AD8EA334150"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "5C9D5ABD72B82236"
 					permission_level: 2
@@ -2395,7 +2395,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Rocky Roller!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "6AB823AB53F8194D"
 					permission_level: 2
@@ -2421,7 +2421,7 @@
 			id: "33523B1D217565A2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "72733B0A07B09B34"
 					permission_level: 2
@@ -2429,7 +2429,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Flutter!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "4DBC96E002232C70"
 					permission_level: 2
@@ -2455,7 +2455,7 @@
 			id: "6396FD0D8C8ABF24"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "25B9ABE1825E15C5"
 					permission_level: 2
@@ -2463,7 +2463,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Underminer!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "59E8D2F9E612DD9B"
 					permission_level: 2
@@ -2489,7 +2489,7 @@
 			id: "3501A77A05F8DE1E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "5AA1837E0F613405"
 					permission_level: 2
@@ -2497,7 +2497,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Murmur!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "68C3E5570913E085"
 					permission_level: 2
@@ -2523,7 +2523,7 @@
 			id: "729BFF16A9F9AE3D"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "1C588EF70C66B3BD"
 					permission_level: 2
@@ -2531,7 +2531,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Mungus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "7E992E950D0F596B"
 					permission_level: 2
@@ -2557,7 +2557,7 @@
 			id: "1B5A492F12C4E307"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "5FE76F6D13840BFE"
 					permission_level: 2
@@ -2565,7 +2565,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Bunfungus!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "352AF4B6B1193946"
 					permission_level: 2
@@ -2601,7 +2601,7 @@
 			id: "4FD5BDEFC933B567"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:animals/habitat_cave"
 					id: "7D62E41DD303FD93"
 					permission_level: 2
@@ -2609,7 +2609,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 25"
 					id: "164701B716982ED0"
 					permission_level: 2
@@ -2634,7 +2634,7 @@
 			id: "6B024C797AA48C66"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "6314C3872C9615BA"
 					permission_level: 2
@@ -2642,7 +2642,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Crimson Mosquito!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "3E785E5F89E029D8"
 					permission_level: 2
@@ -2668,7 +2668,7 @@
 			id: "5DDE409166D91336"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "3A8C17B40F6971FD"
 					permission_level: 2
@@ -2676,7 +2676,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Soul Vulture!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "590D3322D4B5E200"
 					permission_level: 2
@@ -2702,7 +2702,7 @@
 			id: "481898A565B75ADC"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "6FA43DD72E62852F"
 					permission_level: 2
@@ -2710,7 +2710,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Warped Toad!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "7ECAC8904E94C02B"
 					permission_level: 2
@@ -2736,7 +2736,7 @@
 			id: "214F8A0ABF147B21"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "28C10F31DC506C16"
 					permission_level: 2
@@ -2744,7 +2744,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Straddler!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "7F11CBC974C9BC12"
 					permission_level: 2
@@ -2770,7 +2770,7 @@
 			id: "453673BD019B128F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "7A276338FF0E0BAA"
 					permission_level: 2
@@ -2778,7 +2778,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Dropbear!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "440FDF379A247E37"
 					permission_level: 2
@@ -2804,7 +2804,7 @@
 			id: "25026ABDE311E470"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "113053C694405FFB"
 					permission_level: 2
@@ -2812,7 +2812,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Bone Serpent!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "6F6878E349159030"
 					permission_level: 2
@@ -2838,7 +2838,7 @@
 			id: "5AC6BF6299F29530"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "5D78524879725C49"
 					permission_level: 2
@@ -2846,7 +2846,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Laviathan!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "21FD3EB5A3A821A6"
 					permission_level: 2
@@ -2881,7 +2881,7 @@
 			id: "77127345CD1C40C1"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:animals/habitat_nether"
 					id: "729734D51E4AD45C"
 					permission_level: 2
@@ -2889,7 +2889,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 25"
 					id: "2805D4ADBFEA0F90"
 					permission_level: 2
@@ -2914,7 +2914,7 @@
 			id: "6A9170AB977682F7"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "2C74737A226DCD39"
 					permission_level: 2
@@ -2922,7 +2922,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Cosmaw!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "6D787BF19DC82C3A"
 					permission_level: 2
@@ -2948,7 +2948,7 @@
 			id: "749142C7C91D9343"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "584E7D32506DE3F0"
 					permission_level: 2
@@ -2956,7 +2956,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Endergrade!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "1983FDFCD276BD3E"
 					permission_level: 2
@@ -2982,7 +2982,7 @@
 			id: "68FAB385DCCAB2CA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "572B4F4153B6855D"
 					permission_level: 2
@@ -2990,7 +2990,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted an Enderiophage!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "1BABDB3DC9DE56DA"
 					permission_level: 2
@@ -3016,7 +3016,7 @@
 			id: "1C43798FD22587DA"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "5FA5EB3D242D0DC3"
 					permission_level: 2
@@ -3024,7 +3024,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Cosmic Cod!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "72426E29EA393365"
 					permission_level: 2
@@ -3050,7 +3050,7 @@
 			id: "18211538FA2BC469"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 5"
 					id: "167BA9F794E467FF"
 					permission_level: 2
@@ -3058,7 +3058,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"You spotted a Mimicube!\", \"color\": \"#D8D8D8\"}, {\"text\": \" +5 Exploration XP\", \"color\": \"green\"}]"
 					id: "3A03BE8EF3718240"
 					permission_level: 2
@@ -3091,7 +3091,7 @@
 			id: "5543B338837A9B72"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:animals/habitat_end"
 					id: "7F937321CCBD7DD7"
 					permission_level: 2
@@ -3099,7 +3099,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 25"
 					id: "1002395544FF98D3"
 					permission_level: 2
@@ -3135,7 +3135,7 @@
 			id: "12EDD25472A5E990"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:animals/all_done"
 					id: "45ECE819309AC830"
 					permission_level: 2
@@ -3143,7 +3143,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:exploration 100"
 					id: "2E8CB51017DB3DC0"
 					permission_level: 2

@@ -52,7 +52,7 @@
 			id: "22853983D4D55DC2"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "10314260300AB901"
 					permission_level: 2
@@ -67,7 +67,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going collecting 12x 12 Eyes of Ender!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "3D4BC88D8492C65A"
 					permission_level: 2
@@ -94,7 +94,7 @@
 			id: "223A52F386A8909B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 40"
 					id: "4079D10623D5357E"
 					permission_level: 2
@@ -109,7 +109,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Look at you, finding a Stronghold!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "339E4DBFDA1B36C7"
 					permission_level: 2
@@ -144,7 +144,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "0764E9C83C92CDB6"
 					permission_level: 2
@@ -152,7 +152,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Impressive work defeating the Ender Dragon!\", \"color\": \"#D8D8D8\"}, {\"text\": \" You've earned \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "75AE6D11064B59A4"
 					permission_level: 2
@@ -180,7 +180,7 @@
 			id: "5C33082657C5D3BD"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 55"
 					id: "1C7A26A2793D861F"
 					permission_level: 2
@@ -195,7 +195,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Not bad at all, getting Dragon Egg!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"55 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "3CE3E11716E26023"
 					permission_level: 2
@@ -308,7 +308,7 @@
 			}
 			id: "681125364A9A4DB1"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "78EA6F50CF5D687A"
 				permission_level: 2
@@ -331,7 +331,7 @@
 			}
 			id: "68728D45FB55CFB0"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "49B083F50CA1BDA3"
 				permission_level: 2
@@ -408,7 +408,7 @@
 			id: "0B884EE85971D9FE"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 45"
 				id: "21D6E9F929693A63"
 				permission_level: 2
@@ -434,7 +434,7 @@
 			id: "15D4D8C09873188F"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 45"
 				id: "3165A924C9B82137"
 				permission_level: 2
@@ -460,7 +460,7 @@
 			id: "230AB9833B502496"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 45"
 				id: "66BCF3419DB6B44E"
 				permission_level: 2

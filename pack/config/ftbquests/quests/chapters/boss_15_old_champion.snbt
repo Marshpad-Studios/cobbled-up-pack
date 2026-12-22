@@ -110,7 +110,7 @@
 			id: "35A36E702E9306E0"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "309E09DBF548147A"
 					permission_level: 2
@@ -162,7 +162,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "1DA9DC6D6E770967"
 					permission_level: 2
@@ -170,7 +170,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"\\u00bb \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Old Champion's Remains!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"6 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "1865081D2548111A"
 					permission_level: 2
@@ -197,7 +197,7 @@
 			}
 			id: "723864A818DC6F66"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "59E5FAB4EF78BD22"
 				permission_level: 2
@@ -220,7 +220,7 @@
 			}
 			id: "3D096F6E80761CF8"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "24A3585A0778E512"
 				permission_level: 2
@@ -297,7 +297,7 @@
 			id: "14645A62201BEBE2"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 35"
 				id: "41442439F22C591F"
 				permission_level: 2
@@ -323,7 +323,7 @@
 			id: "5D1252C7136C2A78"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 35"
 				id: "50C1279CA6A16CE9"
 				permission_level: 2
@@ -349,7 +349,7 @@
 			id: "4066070F4FA7344E"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 35"
 				id: "4B01CC3B567E8F56"
 				permission_level: 2

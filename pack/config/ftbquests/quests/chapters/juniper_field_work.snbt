@@ -2,13 +2,13 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "juniper_field_work"
-	group: "6EA3B5B682FC2457"
+	group: "5A1D0C7E93B246F8"
 	icon: {
 		id: "alexsmobs:animal_dictionary"
 	}
 	id: "1602C5AD2B3EBB48"
 	images: [ ]
-	order_index: 7
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -102,7 +102,7 @@
 			min_required_dependencies: 10
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "227ECD13F71A5D8C"
 					permission_level: 2
@@ -236,7 +236,7 @@
 			min_required_dependencies: 25
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "1BB63C814350D4B5"
 					permission_level: 2
@@ -370,7 +370,7 @@
 			min_required_dependencies: 50
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 15"
 					id: "167E9755DDE92E46"
 					permission_level: 2
@@ -434,7 +434,7 @@
 			}
 			id: "37FCF16371D0F973"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 20"
 				id: "3203BA02E3ABBA97"
 				permission_level: 2
@@ -540,7 +540,7 @@
 			id: "4B33DA1B75AC5A7B"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 40"
 					id: "68AE25EE21D230E0"
 					permission_level: 2
@@ -592,7 +592,7 @@
 			id: "4E72D57468A82E92"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "66429A3DD0947921"
 					permission_level: 2
@@ -643,7 +643,7 @@
 			}
 			id: "5D1C31C0C49E3871"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "309E8FD6B601DDCA"
 				permission_level: 2
@@ -668,7 +668,7 @@
 			}
 			id: "39DCDC3FA873B6F1"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "563181CF7FE7BF7B"
 				permission_level: 2
@@ -693,7 +693,7 @@
 			}
 			id: "795FA143570B88DF"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "02B1893ABFA54F98"
 				permission_level: 2
@@ -718,7 +718,7 @@
 			}
 			id: "105F3D4DD713C6A5"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "29F254DCA96A47C3"
 				permission_level: 2
@@ -743,7 +743,7 @@
 			}
 			id: "494F45E342F45747"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "50F3378FE8EE9795"
 				permission_level: 2
@@ -768,7 +768,7 @@
 			}
 			id: "5FE0BE79B03F4722"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "52CF0AC32CDF5212"
 				permission_level: 2
@@ -793,7 +793,7 @@
 			}
 			id: "0BBFE18C02669EE2"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "339B1A56B646D870"
 				permission_level: 2
@@ -829,7 +829,7 @@
 			min_required_dependencies: 2
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "61E426CD65DA9956"
 					permission_level: 2
@@ -891,7 +891,7 @@
 			min_required_dependencies: 5
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 15"
 					id: "554E5CE9B9EE68B1"
 					permission_level: 2
@@ -942,7 +942,7 @@
 			}
 			id: "364BFC25CB710FFA"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 10"
 				id: "20DB174A4617CD27"
 				permission_level: 2
@@ -967,7 +967,7 @@
 			}
 			id: "7F70407A73A293A1"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 10"
 				id: "7DA6B365778CA642"
 				permission_level: 2
@@ -992,7 +992,7 @@
 			}
 			id: "5EB25F5457B9C298"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 10"
 				id: "57F7551AC479856D"
 				permission_level: 2
@@ -1023,7 +1023,7 @@
 			id: "7A9DF8B986AAD82A"
 			min_required_dependencies: 1
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 15"
 				id: "1328EDC919D6DB0E"
 				permission_level: 2
@@ -1049,7 +1049,7 @@
 			id: "66B1875061D2EFD1"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 40"
 					id: "2B20FF29C9F3C847"
 					permission_level: 2
@@ -1101,7 +1101,7 @@
 			id: "4904D038B99771E4"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "3CBD940117F1ADA0"
 					permission_level: 2
@@ -1152,7 +1152,7 @@
 			}
 			id: "437AEF3FDB05F97B"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 10"
 				id: "4EFC281DFA5455F7"
 				permission_level: 2
@@ -1177,7 +1177,7 @@
 			}
 			id: "35592D368C541770"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "45430544B8D5606B"
 				permission_level: 2
@@ -1202,7 +1202,7 @@
 			}
 			id: "6759E0637702F8D3"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "1C6EA5A034E93D45"
 				permission_level: 2
@@ -1231,7 +1231,7 @@
 			id: "69F5517F85630F9E"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "61334CE353E80BD3"
 					permission_level: 2
@@ -1282,7 +1282,7 @@
 			}
 			id: "21FFC6F9DEFFBBF5"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 20"
 				id: "12A26D631759D82B"
 				permission_level: 2
@@ -1308,7 +1308,7 @@
 			id: "7452206214EBB693"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 40"
 					id: "2DE028A9C80E6EE5"
 					permission_level: 2
@@ -1360,7 +1360,7 @@
 			id: "470685ECA3377B07"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 5"
 					id: "268E73EFEEA774A9"
 					permission_level: 2
@@ -1411,7 +1411,7 @@
 			}
 			id: "7D2A2D7B5FFE3A05"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "1995A2B4F4BA89D6"
 				permission_level: 2
@@ -1436,7 +1436,7 @@
 			}
 			id: "3586BC3F9F381B00"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "6B22DE3F726B1CB8"
 				permission_level: 2
@@ -1461,7 +1461,7 @@
 			}
 			id: "59D8152EBCBD8408"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "72CDA85F4F85EA6B"
 				permission_level: 2
@@ -1486,7 +1486,7 @@
 			}
 			id: "1CB5CCC587AED8BC"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "766A2CE8F50015E6"
 				permission_level: 2
@@ -1519,7 +1519,7 @@
 			min_required_dependencies: 2
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "4575B0B70B48454C"
 					permission_level: 2
@@ -1570,7 +1570,7 @@
 			}
 			id: "03F30E48260308F3"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 10"
 				id: "0244936243E2B533"
 				permission_level: 2
@@ -1595,7 +1595,7 @@
 			}
 			id: "37429C43EB6006B9"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 10"
 				id: "74211B7392A88DF7"
 				permission_level: 2
@@ -1621,7 +1621,7 @@
 			id: "47BAF6D2A5358CF0"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 40"
 					id: "7F0ED261EFF7C96C"
 					permission_level: 2
@@ -1672,7 +1672,7 @@
 			}
 			id: "050C1C97D42995C1"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "2A3A20EEE27F72C2"
 				permission_level: 2
@@ -1696,7 +1696,7 @@
 			}
 			id: "00E63EC41B4A3A29"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "70B588054C9AE954"
 				permission_level: 2
@@ -1720,7 +1720,7 @@
 			}
 			id: "3D8A09677E7DD956"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "5A11BB7A9A4099D5"
 				permission_level: 2
@@ -1744,7 +1744,7 @@
 			}
 			id: "2049C77E44B3050B"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "3C32DD1D9D960787"
 				permission_level: 2
@@ -1768,7 +1768,7 @@
 			}
 			id: "32E428519BF9D4D3"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "6AD99E167E668566"
 				permission_level: 2
@@ -1792,7 +1792,7 @@
 			}
 			id: "3CD2DF7A7671AAB7"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "6B3C18708ED2D2FE"
 				permission_level: 2
@@ -1816,7 +1816,7 @@
 			}
 			id: "18DAFD21A0D8DB38"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "4E0D065ABEB08EF3"
 				permission_level: 2
@@ -1840,7 +1840,7 @@
 			}
 			id: "37170AAF87129DCC"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "3B6C6FB344E7618A"
 				permission_level: 2
@@ -1864,7 +1864,7 @@
 			}
 			id: "317767209B91EE9E"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "228E2A7070C80610"
 				permission_level: 2
@@ -1902,7 +1902,7 @@
 			min_required_dependencies: 4
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 10"
 					id: "4DFB03F1EB5E23DF"
 					permission_level: 2
@@ -1964,7 +1964,7 @@
 			id: "62240320E259160F"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "cuwallet keystones @s 40"
 					id: "55E9536F8DC9B648"
 					permission_level: 2

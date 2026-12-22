@@ -118,7 +118,7 @@
 			id: "66D04B4443DE3494"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "299706FF1F63676D"
 					permission_level: 2
@@ -152,7 +152,7 @@
 			id: "73718454F63FDE64"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "30A0958D357EC388"
 					permission_level: 2
@@ -167,7 +167,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"The way to The Frozen Spire is open!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Here, have \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \".\", \"color\": \"#D8D8D8\"}]"
 					id: "101C2C62618DF536"
 					permission_level: 2
@@ -212,7 +212,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "171C1A8242592A86"
 					permission_level: 2
@@ -220,7 +220,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Nice work defeating the Night Lich Boss!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"3 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (XL)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "7194B0DF2E664F64"
 					permission_level: 2
@@ -248,7 +248,7 @@
 			id: "59AD484B78B6960C"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 40"
 					id: "42C53D354DCBB92A"
 					permission_level: 2
@@ -263,7 +263,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going getting Charged Ender Pearl!\", \"color\": \"#D8D8D8\"}, {\"text\": \" \", \"color\": \"#D8D8D8\"}, {\"text\": \"40 Combat XP\", \"color\": \"green\"}, {\"text\": \" is yours.\", \"color\": \"#D8D8D8\"}]"
 					id: "6D148AC6C2C12949"
 					permission_level: 2
@@ -288,7 +288,7 @@
 			}
 			id: "46BEC4106FBB6891"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "19DFF993DB14E9FD"
 				permission_level: 2
@@ -311,7 +311,7 @@
 			}
 			id: "37B150FC13D07BD3"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "5B76D35FAD0598EC"
 				permission_level: 2
@@ -388,7 +388,7 @@
 			id: "5A125FB05ADD8F94"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 20"
 				id: "25B3BD8081A2700D"
 				permission_level: 2
@@ -414,7 +414,7 @@
 			id: "6F7A6E682BDEA5C4"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 20"
 				id: "324778DBBA635C09"
 				permission_level: 2
@@ -440,7 +440,7 @@
 			id: "0922ECA8597AE19D"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 20"
 				id: "3A6A8591D906E737"
 				permission_level: 2

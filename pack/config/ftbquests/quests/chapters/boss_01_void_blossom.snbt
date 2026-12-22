@@ -52,7 +52,7 @@
 			id: "46A832B174DC92E6"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 15"
 					id: "53D9F4E0BBBB8A78"
 					permission_level: 2
@@ -67,7 +67,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go crafting a Void Lily!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "66E544161091C9F2"
 					permission_level: 2
@@ -93,7 +93,7 @@
 			id: "1AD39FC086FB0944"
 			rewards: [
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 25"
 					id: "5CC8A227656FEE6C"
 					permission_level: 2
@@ -108,7 +108,7 @@
 					type: "advancement"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"The way to The Overgrown Hollow is open!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"25 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "12199149C0EEE9C2"
 					permission_level: 2
@@ -153,7 +153,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "6280EC89A9BA9439"
 					permission_level: 2
@@ -161,7 +161,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Great job defeating the Void Blossom Boss!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Diamonds\", \"color\": \"gold\"}, {\"text\": \", \", \"color\": \"#D8D8D8\"}, {\"text\": \"2 Exp. Candies (L)\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
 					id: "12C86A28B0970F1E"
 					permission_level: 2
@@ -220,7 +220,7 @@
 			}
 			id: "1F638ABBD05DC3BA"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "045471436BA29C17"
 				permission_level: 2
@@ -243,7 +243,7 @@
 			}
 			id: "0775BF6FF4D2DB15"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "6780299C0375B198"
 				permission_level: 2
@@ -320,7 +320,7 @@
 			id: "3B3A9EDD39302D3A"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 15"
 				id: "43BBB3475586B5ED"
 				permission_level: 2
@@ -346,7 +346,7 @@
 			id: "54865C9459EEA8A7"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 15"
 				id: "156D124D5323A053"
 				permission_level: 2
@@ -372,7 +372,7 @@
 			id: "579F44BDE79A9ABF"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 15"
 				id: "120A6D6ABD4A3B71"
 				permission_level: 2

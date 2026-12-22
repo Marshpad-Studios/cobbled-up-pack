@@ -1,9 +1,9 @@
-# verify 1.0.44
+# verify 1.0.46
 name = "CobbledUp-Tweaks-DP"
 filename = "CobbledUp-Tweaks-DP.zip"
 side = "both"
 
 [download]
-url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/53dde869eb636cf22a78c9f53bf153047191d172"
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/8d66acbda62e6ae1cda38a7b89651084654e6f1d"
 hash-format = "sha256"
-hash = "9d8a5b5e7236a9da7e98cc0ddf990b2d3a619d9c3c59aa5084799685af4aaa2a"
+hash = "09365bb66cff2911116bfd277322b90d822e0a5c3f76256a73b28c22589884cd"

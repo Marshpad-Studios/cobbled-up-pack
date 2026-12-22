@@ -121,7 +121,7 @@
 			}
 			id: "1ED179ACADA21999"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "puffish_skills experience add @s cobbledup:combat 25"
 				id: "0F8B9A5C9E39A771"
 				permission_level: 2
@@ -156,7 +156,7 @@
 					type: "item"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "function cobbledup:skills/legend/boss"
 					id: "5DD5268B8547DE0D"
 					permission_level: 2
@@ -164,7 +164,7 @@
 					type: "command"
 				}
 				{
-					auto: "invisible"
+					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Good going destroying the Void Worm!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Enjoy \", \"color\": \"#D8D8D8\"}, {\"text\": \"4 Diamonds\", \"color\": \"gold\"}, {\"text\": \" and \", \"color\": \"#D8D8D8\"}, {\"text\": \"a Legend point\", \"color\": \"aqua\"}, {\"text\": \"!\", \"color\": \"#D8D8D8\"}]"
 					id: "36DAD106842ED049"
 					permission_level: 2
@@ -191,7 +191,7 @@
 			}
 			id: "153C87866B8A86E1"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "4DC093C2B8D33E7D"
 				permission_level: 2
@@ -214,7 +214,7 @@
 			}
 			id: "6860A46C84E33639"
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 5"
 				id: "44D7B43925669A81"
 				permission_level: 2
@@ -291,7 +291,7 @@
 			id: "05064126F521E0C2"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 55"
 				id: "416CEF377C62F7AD"
 				permission_level: 2
@@ -317,7 +317,7 @@
 			id: "6F4603CAFCB37F28"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 55"
 				id: "4C0EEB75D10C2956"
 				permission_level: 2
@@ -343,7 +343,7 @@
 			id: "68EAE0CC1D5EBBF4"
 			optional: true
 			rewards: [{
-				auto: "invisible"
+				auto: "disabled"
 				command: "cuwallet keystones @s 55"
 				id: "1F92A75BE8434B3C"
 				permission_level: 2
