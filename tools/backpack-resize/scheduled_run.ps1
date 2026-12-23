@@ -4,7 +4,7 @@ Started by a one-time Windows task a few minutes earlier, so it doesn't depend o
 If it starts late (PC asleep), players still get the full 10 minutes first.
   -DryRun  prints what would be sent and when, sends and runs nothing. -RconTest  sends only the "list" command.
 #>
-param([switch]$DryRun, [switch]$RconTest, [string]$Root = 'C:\CobbledUpServer', [string]$Java = 'java', [string]$RunHash = '5CC989537D427D295D32557C6A78E4A4815A784B808166AA9F71E09288A0BC14')
+param([switch]$DryRun, [switch]$RconTest, [string]$Root = 'C:\CobbledUpServer', [string]$Java = 'java', [string]$RunHash = 'E9CE753388F19F5A32755E07AC1BC44FCE05762FD33F4337EE582931B66F5721')
 $ErrorActionPreference = 'Stop'
 $at = [datetime]::new(2026, 12, 23, 4, 59, 0, [DateTimeKind]::Utc)   # 11:59 PM ET, Dec 22
 $config = Join-Path $Root 'server\config\sophisticatedbackpacks-server.toml'

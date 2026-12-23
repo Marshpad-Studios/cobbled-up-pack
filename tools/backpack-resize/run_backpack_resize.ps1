@@ -18,16 +18,20 @@ It goes in after the backup and before the resize. A folder that isn't ready or 
 resize still runs. If the server doesn't come up with it, those files are put back from the backup and it is started again.
 If it still doesn't come up, the whole world goes back to the backup as well. Files in remove.txt stay in the backup.
 The outcome is written to RESULT.txt in the release folder.
+
+-Now           skips the date check. Lior asked at 10:26 PM ET on Dec 22 to run the update right away.
+-OnlyIfNoLoss  with the server stopped, looks first: if anyone has items in the slots that go away, the resize is held
+               (the release still goes in) and the backpacks stay as they are.
 #>
 param([switch]$Live, [switch]$Test, [string]$World,
-      [string]$Root = 'C:\CobbledUpServer', [string]$Service = 'CobbledUpControl', [string]$Java = 'java', [string]$Release = '', [int]$StartMinutes = 10)
+      [string]$Root = 'C:\CobbledUpServer', [string]$Service = 'CobbledUpControl', [string]$Java = 'java', [string]$Release = '', [int]$StartMinutes = 10, [switch]$Now, [switch]$OnlyIfNoLoss)
 $ErrorActionPreference = 'Stop'
 $notBefore = [datetime]::new(2026, 12, 23, 4, 59, 0, [DateTimeKind]::Utc)   # 11:59 PM ET, Dec 22
 if ($Live -eq $Test) { throw 'Say either -Live or -Test.' }
 $server = Join-Path $Root 'server'
 $liveWorld = Join-Path $server 'world'
 if ($Live) {
-    if ([datetime]::UtcNow -lt $notBefore) { throw "Too early: players were told 11:59 PM ET on Dec 22 ($notBefore UTC)." }
+    if (-not $Now -and [datetime]::UtcNow -lt $notBefore) { throw "Too early: players were told 11:59 PM ET on Dec 22 ($notBefore UTC)." }
     $World = $liveWorld
 } elseif (-not $World -or ((Resolve-Path $World).Path -eq (Resolve-Path $liveWorld).Path)) { throw 'A test needs -World with a copy, not the live world.' }
 
@@ -136,28 +140,37 @@ try {
             catch { Write-Output "RELEASE FAILED: $_"; $release_ = "rolled back (copying failed: $_)"; try { UndoRelease; Write-Output 'The old release files are back' } catch { Write-Output "ROLLBACK NOT COMPLETE: $_"; $release_ += "; $_" } }
         }
     }
-    & $Java -Xmx2G -jar $jar apply $World $config (Join-Path $out 'result') | Out-Host
-    if ($LASTEXITCODE -ne 0) { throw "The resize stopped (exit $LASTEXITCODE). The world was not changed." }
-    $applied = $true
-    # Swapped-in files keep the permissions of the output folder, which the server's service account can't write to:
-    # give each one its world folder's permissions again, or players' progress would no longer be saved.
-    $orig = Join-Path $out 'result\originals'
-    foreach ($f in Get-ChildItem $orig -Recurse -File) {
-        $target = Join-Path $World $f.FullName.Substring($orig.Length + 1)
-        if ($f.Name -eq 'NEW_FILES.txt') { continue }
-        icacls $target /reset /Q | Out-Null
-        if ($LASTEXITCODE -ne 0) { throw "Could not restore the permissions of $target." }
-        $want = (Get-Acl (Split-Path $target)).Access | Where-Object { $_.InheritanceFlags -match 'ObjectInherit' } | ForEach-Object { "$($_.IdentityReference)" } | Sort-Object -Unique
-        $have = (Get-Acl $target).Access | ForEach-Object { "$($_.IdentityReference)" } | Sort-Object -Unique
-        if ("$want" -ne "$have") { throw "Wrong permissions on ${target}: $have" }
+    $held = $false
+    if ($OnlyIfNoLoss) {
+        & $Java -Xmx2G -jar $jar scan $World $config (Join-Path $out 'check_before') | Out-Host
+        if ($LASTEXITCODE -ne 0) { throw 'The check before the resize failed.' }
+        $held = -not (Select-String -Path (Join-Path $out 'check_before\summary.txt') -Pattern 'items in the extra slots: 0 \(' -Quiet)
     }
-    Get-Content (Join-Path $orig 'NEW_FILES.txt') -ErrorAction SilentlyContinue | ForEach-Object { icacls (Join-Path $World $_) /reset /Q | Out-Null; if ($LASTEXITCODE -ne 0) { throw "Could not restore the permissions of $_." } }
-    Write-Output 'Permissions of the changed files checked'
-    & $Java -Xmx2G -jar $jar scan $World $config (Join-Path $out 'check_after') | Out-Host
-    if ($LASTEXITCODE -ne 0) { throw 'The check after the resize failed.' }
-    if (-not (Select-String -Path (Join-Path $out 'check_after\summary.txt') -Pattern 'old size: 0 ' -Quiet)) { throw 'The check still finds old-size backpacks.' }
-    $code = 0
-    Write-Output 'RESIZE OK'; $resize_ = 'ok'
+    if ($held) { $code = 0; $resize_ = 'held (someone has items in the slots that go away, see check_before\removed_items.txt)'; Write-Output "RESIZE HELD: $resize_" }
+    else {
+        & $Java -Xmx2G -jar $jar apply $World $config (Join-Path $out 'result') | Out-Host
+        if ($LASTEXITCODE -ne 0) { throw "The resize stopped (exit $LASTEXITCODE). The world was not changed." }
+        $applied = $true
+        # Swapped-in files keep the permissions of the output folder, which the server's service account can't write to:
+        # give each one its world folder's permissions again, or players' progress would no longer be saved.
+        $orig = Join-Path $out 'result\originals'
+        foreach ($f in Get-ChildItem $orig -Recurse -File) {
+            $target = Join-Path $World $f.FullName.Substring($orig.Length + 1)
+            if ($f.Name -eq 'NEW_FILES.txt') { continue }
+            icacls $target /reset /Q | Out-Null
+            if ($LASTEXITCODE -ne 0) { throw "Could not restore the permissions of $target." }
+            $want = (Get-Acl (Split-Path $target)).Access | Where-Object { $_.InheritanceFlags -match 'ObjectInherit' } | ForEach-Object { "$($_.IdentityReference)" } | Sort-Object -Unique
+            $have = (Get-Acl $target).Access | ForEach-Object { "$($_.IdentityReference)" } | Sort-Object -Unique
+            if ("$want" -ne "$have") { throw "Wrong permissions on ${target}: $have" }
+        }
+        Get-Content (Join-Path $orig 'NEW_FILES.txt') -ErrorAction SilentlyContinue | ForEach-Object { icacls (Join-Path $World $_) /reset /Q | Out-Null; if ($LASTEXITCODE -ne 0) { throw "Could not restore the permissions of $_." } }
+        Write-Output 'Permissions of the changed files checked'
+        & $Java -Xmx2G -jar $jar scan $World $config (Join-Path $out 'check_after') | Out-Host
+        if ($LASTEXITCODE -ne 0) { throw 'The check after the resize failed.' }
+        if (-not (Select-String -Path (Join-Path $out 'check_after\summary.txt') -Pattern 'old size: 0 ' -Quiet)) { throw 'The check still finds old-size backpacks.' }
+        $code = 0
+        Write-Output 'RESIZE OK'; $resize_ = 'ok'
+    }
 } catch {
     Write-Output "FAILED: $_"; $resize_ = "failed, world as before ($_)"
     if ($applied) { Write-Output 'Putting the original files back'; & $Java -jar $jar undo $World (Join-Path $out 'result') | Out-Host }
