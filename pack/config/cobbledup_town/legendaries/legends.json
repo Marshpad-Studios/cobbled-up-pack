@@ -369,5 +369,11 @@
   "level": 60,
   "env": "ember_throne",
   "type": "fire"
+ },
+ "typenull": {
+  "props": "typenull",
+  "level": 40,
+  "env": "regi_chamber",
+  "type": "normal"
  }
 }

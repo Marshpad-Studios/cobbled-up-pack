@@ -30,7 +30,7 @@
   "latios": "Wren",
   "lugia": "Wren",
   "manaphy": "Nurse Joy",
-  "mesprit": "Isolde",
+  "mesprit": "Professor Rowan",
   "mew": "Professor Oak",
   "miraidon": "Isolde",
   "moltres": "Wren",
@@ -60,5 +60,7 @@
   "zacian": "Ronan Kross",
   "zamazenta": "Ronan Kross",
   "zapdos": "Wren",
-  "zekrom": "Professor Oak"
+  "zekrom": "Professor Oak",
+  "mewtwo": "Professor Oak",
+  "typenull": "The Quiet Stranger"
 }

@@ -1054,6 +1054,50 @@
           ]
         }
       ]
+    },
+    {
+      "site": "frozen_lab",
+      "name": "Frozen Lab",
+      "kind": "quest",
+      "dome": {
+        "kind": "box",
+        "min": [
+          12,
+          83,
+          -22
+        ],
+        "max": [
+          19,
+          90,
+          -15
+        ]
+      },
+      "origin": [
+        12,
+        83,
+        -22
+      ],
+      "legends": [
+        {
+          "id": "typenull",
+          "display": "Type: Null",
+          "core": [
+            15,
+            83,
+            -19
+          ],
+          "dummy": [
+            15.5,
+            83,
+            -18.5
+          ],
+          "gate": [
+            15,
+            83,
+            -14
+          ]
+        }
+      ]
     }
   ],
   "sanctum_johto": [

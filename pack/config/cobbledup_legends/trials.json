@@ -1,23 +1,37 @@
 {
   "uxie": {
-    "intro": "Uxie is the Being of Knowledge. It will only meet a trainer who learns before they fight.",
+    "intro": "The three lakes of Sinnoh are humming.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "psychic",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/lake/1",
+        "text": "Listen to the hum at all three lakes of the Sinnoh Sanctum"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:book": 3,
-          "minecraft:amethyst_shard": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/lake/2",
+        "text": "Find 3 pieces of a stone tablet, one near each lake"
       },
       {
-        "kind": "party_type",
-        "type": "psychic",
-        "level": 45
+        "kind": "adv",
+        "adv": "story/lq/lake/3",
+        "text": "Bring the tablet to Professor Rowan"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/uxie/1",
+        "text": "Find the lost book near Lake Acuity, in the Sinnoh Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/uxie/2",
+        "text": "Repeat the lights of the memory stones by Lake Acuity"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/uxie/3",
+        "text": "Beat the Keeper of Memory by Lake Acuity"
       }
     ],
     "rekey": [
@@ -36,25 +50,38 @@
     ]
   },
   "mesprit": {
-    "intro": "Mesprit is the Being of Emotion. Show it a team you truly care for.",
+    "intro": "The three lakes of Sinnoh are humming.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "psychic",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/lake/1",
+        "text": "Listen to the hum at all three lakes of the Sinnoh Sanctum"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:poppy": 4,
-          "minecraft:cornflower": 4,
-          "minecraft:amethyst_shard": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/lake/2",
+        "text": "Find 3 pieces of a stone tablet, one near each lake"
       },
       {
-        "kind": "party_type",
-        "type": "fairy",
-        "level": 45
+        "kind": "adv",
+        "adv": "story/lq/lake/3",
+        "text": "Bring the tablet to Professor Rowan"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mesprit/1",
+        "text": "Bring a Pokémon that truly trusts you to the shrine at Lake Verity, in the Sinnoh Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mesprit/2",
+        "text": "Answer the shrine at Lake Verity. It reads the first Pokémon in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mesprit/3",
+        "text": "Beat the Keeper of Hearts by Lake Verity"
       }
     ],
     "rekey": [
@@ -74,22 +101,38 @@
     ]
   },
   "azelf": {
-    "intro": "Azelf is the Being of Willpower. Prove your resolve in battle.",
+    "intro": "The three lakes of Sinnoh are humming.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "psychic",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/lake/1",
+        "text": "Listen to the hum at all three lakes of the Sinnoh Sanctum"
       },
       {
-        "kind": "wins",
-        "count": 10
+        "kind": "adv",
+        "adv": "story/lq/lake/2",
+        "text": "Find 3 pieces of a stone tablet, one near each lake"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:amethyst_shard": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/lake/3",
+        "text": "Bring the tablet to Professor Rowan"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/azelf/1",
+        "text": "Win 5 trainer battles in a row without healing your team between them"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/azelf/2",
+        "text": "Touch the willpower stone at Lake Valor, in the Sinnoh Sanctum, and keep up with the light"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/azelf/3",
+        "text": "Beat the Keeper of Will by Lake Valor"
       }
     ],
     "rekey": [
@@ -107,24 +150,38 @@
     ]
   },
   "dialga": {
-    "intro": "Spear Pillar still hums with stopped time. Bring something that keeps time, and a Steel partner strong enough to stand in it.",
+    "intro": "Every clock ran backwards for a minute.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "steel",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/dialga/1",
+        "text": "Finish Act III of the story"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:clock": 1,
-          "minecraft:copper_ingot": 16
-        }
+        "kind": "adv",
+        "adv": "story/lq/dialga/2",
+        "text": "Hear Professor Rowan's theory about the clocks"
       },
       {
-        "kind": "party_type",
-        "type": "steel",
-        "level": 65
+        "kind": "adv",
+        "adv": "story/lq/dialga/3",
+        "text": "Find 3 stopped clocks on the path to Spear Pillar, in the Sinnoh Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/dialga/4",
+        "text": "See one full day pass from sunrise to sunrise, without sleeping"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/dialga/5",
+        "text": "Set the 3 running clocks right on the path to Spear Pillar, in the Sinnoh Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/dialga/6",
+        "text": "Beat the Keeper of Time on the path to Spear Pillar"
       }
     ],
     "rekey": [
@@ -143,24 +200,38 @@
     ]
   },
   "palkia": {
-    "intro": "Space folds at Spear Pillar. Bring a pearl that crosses distance, and a Water partner who can hold the tide.",
+    "intro": "A door that opened into the wrong place.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "water",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/palkia/1",
+        "text": "Finish Act III of the story"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:ender_pearl": 4,
-          "minecraft:prismarine_shard": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/palkia/2",
+        "text": "Wait for Isolde to measure the door"
       },
       {
-        "kind": "party_type",
-        "type": "water",
-        "level": 65
+        "kind": "adv",
+        "adv": "story/lq/palkia/3",
+        "text": "Stand in the overworld, the Nether and the End for Isolde"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/palkia/4",
+        "text": "Find 3 folded places on the path to Spear Pillar, in the Sinnoh Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/palkia/5",
+        "text": "Find the way to the golden stone among the 9 stones on the path to Spear Pillar, in the Sinnoh Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/palkia/6",
+        "text": "Beat the Keeper of Space on the path to Spear Pillar"
       }
     ],
     "rekey": [
@@ -179,22 +250,48 @@
     ]
   },
   "arceus": {
-    "intro": "They say the Original One shaped every type. Catch Pokémon of nine different types, then bring an offering of gold.",
+    "intro": "One name left.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_distinct",
-        "count": 9
+        "kind": "adv",
+        "adv": "story/lq/arceus/1",
+        "text": "Finish the story and catch Dialga, Palkia, Giratina and the 3 lake spirits"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:gold_block": 2,
-          "minecraft:diamond": 2
-        }
+        "kind": "adv",
+        "adv": "story/lq/arceus/2",
+        "text": "Read the last name with Professor Rowan"
       },
       {
-        "kind": "wins",
-        "count": 25
+        "kind": "adv",
+        "adv": "story/lq/arceus/3",
+        "text": "Bring Dialga and Palkia to Spear Pillar (Sinnoh Sanctum) and Giratina to its island (Distortion Sanctum)"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/arceus/4",
+        "text": "Bring Uxie, Mesprit and Azelf to their own lakes, in the Sinnoh Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/arceus/5",
+        "text": "Read the 4 verses on the path to the Temple of Sinnoh, in the Sinnoh Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/arceus/6",
+        "text": "Tell the story of the beginning in the right order on the path to the Temple of Sinnoh, in the Sinnoh Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/arceus/7",
+        "text": "Beat the Three Voices on the path to the Temple of Sinnoh, one after another"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/arceus/8",
+        "text": "Beat Professor Rowan on the path to the Temple of Sinnoh"
       }
     ],
     "rekey": [
@@ -208,24 +305,38 @@
     ]
   },
   "regirock": {
-    "intro": "The dotted tablet speaks of a golem of rock. Bring stone from deep places and a Rock partner.",
+    "intro": "A wall of dots waits under the desert.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "rock",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/regirock/1",
+        "text": "Find the dotted wall in a desert pyramid"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:tuff": 16,
-          "minecraft:clay_ball": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/regirock/2",
+        "text": "Wait for Isolde to read the dots"
       },
       {
-        "kind": "party_type",
-        "type": "rock",
-        "level": 35
+        "kind": "adv",
+        "adv": "story/lq/regirock/3",
+        "text": "Find 3 dotted tablets on the paths of the Desert Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regirock/4",
+        "text": "Beat an Alpha Rock-type Pokémon. One comes if you wait in a desert or badlands"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regirock/5",
+        "text": "Balance the old scale outside the Regirock Chamber, in the Desert Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regirock/6",
+        "text": "Beat the Keeper of Stone outside the Regirock Chamber"
       }
     ],
     "rekey": [
@@ -244,23 +355,38 @@
     ]
   },
   "registeel": {
-    "intro": "The iron golem answers to metal that never rusts. Bring iron and a Steel partner.",
+    "intro": "A wall of dots waits in the deep dark.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "steel",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/registeel/1",
+        "text": "Find the dotted wall in an ancient city"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:iron_ingot": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/registeel/2",
+        "text": "Tell the Warden about the wall"
       },
       {
-        "kind": "party_type",
-        "type": "steel",
-        "level": 35
+        "kind": "adv",
+        "adv": "story/lq/registeel/3",
+        "text": "Win 3 battles with a Steel-type Pokémon first in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/registeel/4",
+        "text": "Find the Steel Seal on the way to the Registeel Chamber, in the Desert Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/registeel/5",
+        "text": "Answer the ringing metal outside the Registeel Chamber, in the Desert Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/registeel/6",
+        "text": "Beat the Keeper of Steel outside the Registeel Chamber"
       }
     ],
     "rekey": [
@@ -278,23 +404,38 @@
     ]
   },
   "regice": {
-    "intro": "The ice golem sleeps where the cold never breaks. Bring ice that never melts.",
+    "intro": "A wall of dots waits under the snow.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "ice",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/regice/1",
+        "text": "Find the dotted wall in an igloo"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:packed_ice": 16
-        }
+        "kind": "adv",
+        "adv": "story/lq/regice/2",
+        "text": "Wait for Isolde to read the dots"
       },
       {
-        "kind": "party_type",
-        "type": "ice",
-        "level": 35
+        "kind": "adv",
+        "adv": "story/lq/regice/3",
+        "text": "Stand outside in a snowy biome at night for a minute"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regice/4",
+        "text": "Find the Ice Seal on the path to the Regice Chamber, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regice/5",
+        "text": "Stand still on the waiting stone outside the Regice Chamber, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regice/6",
+        "text": "Beat the Keeper of Ice outside the Regice Chamber"
       }
     ],
     "rekey": [
@@ -312,24 +453,38 @@
     ]
   },
   "regieleki": {
-    "intro": "The split tablet glows with lightning. Bring copper and lightning rods.",
+    "intro": "A split tablet asks you to choose.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "electric",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/regieleki/1",
+        "text": "Find the split tablet in a trial chamber"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:copper_ingot": 16,
-          "minecraft:lightning_rod": 2
-        }
+        "kind": "adv",
+        "adv": "story/lq/regieleki/2",
+        "text": "Wait for Isolde's reading of the left half"
       },
       {
-        "kind": "party_type",
-        "type": "electric",
-        "level": 55
+        "kind": "adv",
+        "adv": "story/lq/regieleki/3",
+        "text": "Stand under the open sky in a thunderstorm for a minute"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regieleki/4",
+        "text": "Beat an Alpha Electric-type Pokémon. One comes if you wait on plains or a savanna"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regieleki/5",
+        "text": "Catch the spark on the lightning rods outside the Split Decision Temple, in the Desert Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regieleki/6",
+        "text": "Beat the Keeper of the Current outside the Split Decision Temple"
       }
     ],
     "rekey": [
@@ -348,23 +503,38 @@
     ]
   },
   "regidrago": {
-    "intro": "The other half of the tablet shows a dragon's head. Bring obsidian, and a Dragon partner.",
+    "intro": "A split tablet asks you to choose.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "dragon",
-        "count": 2
+        "kind": "adv",
+        "adv": "story/lq/regidrago/1",
+        "text": "Find the split tablet in a trial chamber"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:obsidian": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/regidrago/2",
+        "text": "Wait for Isolde's reading of the right half"
       },
       {
-        "kind": "party_type",
-        "type": "dragon",
-        "level": 55
+        "kind": "adv",
+        "adv": "story/lq/regidrago/3",
+        "text": "Find 3 dragon bones around the Split Decision Temple, in the Desert Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regidrago/4",
+        "text": "Win a battle with a Dragon-type Pokémon first in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regidrago/5",
+        "text": "Put the teeth of the old skull in order, small to big, outside the Split Decision Temple"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regidrago/6",
+        "text": "Beat the Keeper of the Jaw outside the Split Decision Temple"
       }
     ],
     "rekey": [
@@ -382,23 +552,38 @@
     ]
   },
   "regigigas": {
-    "intro": "The master golem will only move when its three golems stand with you.",
+    "intro": "The three golems wait for their master.",
+    "silent": true,
     "steps": [
       {
-        "kind": "party_species",
-        "species": [
-          "regirock",
-          "regice",
-          "registeel"
-        ]
+        "kind": "adv",
+        "adv": "story/lq/regigigas/1",
+        "text": "Catch Regirock, Regice and Registeel"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:iron_block": 2,
-          "minecraft:packed_ice": 8,
-          "minecraft:tuff": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/regigigas/2",
+        "text": "Wait for Isolde's idea about the shaking"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regigigas/3",
+        "text": "Bring Regirock, Regice and Registeel back to their own chambers, one at a time or together"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regigigas/4",
+        "text": "Follow the giant footprints to Snowpoint Temple, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regigigas/5",
+        "text": "Light all seven lamps outside Snowpoint Temple, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/regigigas/6",
+        "text": "Beat the Keeper of the Continents outside Snowpoint Temple"
       }
     ],
     "rekey": [
@@ -413,22 +598,38 @@
     ]
   },
   "raikou": {
-    "intro": "The thunder beast was reborn in the Burned Tower. Show it the speed of lightning.",
+    "intro": "Three beasts ran through Johto last night.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "electric",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/beast/1",
+        "text": "Follow the three trails of light in the Johto Sanctum to where they part"
       },
       {
-        "kind": "wins",
-        "count": 15
+        "kind": "adv",
+        "adv": "story/lq/raikou/2",
+        "text": "Tell Professor Oak about the yellow trail"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:copper_ingot": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/raikou/3",
+        "text": "Stand under the open sky in a thunderstorm and look for Raikou"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/raikou/4",
+        "text": "Find 3 scorched paw prints near the Burned Tower, in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/raikou/5",
+        "text": "Work out where lightning strikes next, by the Burned Tower in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/raikou/6",
+        "text": "Beat the Keeper of Thunder by the Burned Tower"
       }
     ],
     "rekey": [
@@ -446,22 +647,38 @@
     ]
   },
   "entei": {
-    "intro": "The fire beast still smells the smoke of the Burned Tower. Bring fire it can respect.",
+    "intro": "Three beasts ran through Johto last night.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fire",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/beast/1",
+        "text": "Follow the three trails of light in the Johto Sanctum to where they part"
       },
       {
-        "kind": "wins",
-        "count": 15
+        "kind": "adv",
+        "adv": "story/lq/entei/2",
+        "text": "Tell Wren about the trail of ash"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:blaze_powder": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/entei/3",
+        "text": "Watch the sunset in a badlands or savanna"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/entei/4",
+        "text": "Collect ash from 3 burned-out fires on the way to Entei's Spire, in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/entei/5",
+        "text": "Keep five fires alive on the path to Entei's Spire, in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/entei/6",
+        "text": "Beat the Keeper of the Volcano by Entei's Spire"
       }
     ],
     "rekey": [
@@ -479,23 +696,38 @@
     ]
   },
   "suicune": {
-    "intro": "The north-wind beast purifies water. Bring it something clear and clean.",
+    "intro": "Three beasts ran through Johto last night.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "water",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/beast/1",
+        "text": "Follow the three trails of light in the Johto Sanctum to where they part"
       },
       {
-        "kind": "wins",
-        "count": 15
+        "kind": "adv",
+        "adv": "story/lq/suicune/2",
+        "text": "Wait for Isolde to study the trail of clear water"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:ice": 16,
-          "minecraft:water_bucket": 1
-        }
+        "kind": "adv",
+        "adv": "story/lq/suicune/3",
+        "text": "Wait by a river at sunrise"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/suicune/4",
+        "text": "Clear 3 clouded pools on the way to the North Wind Spire, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/suicune/5",
+        "text": "Catch the north wind three times, on the path to the North Wind Spire in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/suicune/6",
+        "text": "Beat the Keeper of the North Wind by the spire"
       }
     ],
     "rekey": [
@@ -514,24 +746,48 @@
     ]
   },
   "hooh": {
-    "intro": "Ho-Oh lands only for a trainer who keeps their word. Bring gold and feathers to the Tin Tower.",
+    "intro": "A feather of every color fell when Cassius lost.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fire",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/hooh/1",
+        "text": "Stop Fellow Cassius at the Bell Tower"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:gold_ingot": 8,
-          "minecraft:feather": 4
-        }
+        "kind": "adv",
+        "adv": "story/lq/hooh/2",
+        "text": "Show Professor Rowan the feather that drifted down"
       },
       {
-        "kind": "party_type",
-        "type": "fire",
-        "level": 55
+        "kind": "adv",
+        "adv": "story/lq/hooh/3",
+        "text": "Look for what is left at the Burned Tower, in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/hooh/4",
+        "text": "Find 3 pages of the tower keepers' journal along the paths of the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/hooh/5",
+        "text": "Watch the sun come up from a high place in the overworld, above height 120"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/hooh/6",
+        "text": "Beat the last tower keeper below the Bell Tower"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/hooh/7",
+        "text": "Ring all five bells on the Bell Tower hill before the first one fades"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/hooh/8",
+        "text": "Beat the illusion of the three beasts at the Bell Tower"
       }
     ],
     "rekey": [
@@ -550,24 +806,48 @@
     ]
   },
   "lugia": {
-    "intro": "The Silver Wing calls Lugia from the deep sea. Sail the deep ocean and bring feathers and sea glass.",
+    "intro": "Something huge swims under the storms.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "water",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/lugia/1",
+        "text": "Meet something huge over a deep ocean in a thunderstorm"
       },
       {
-        "kind": "biome",
-        "match": "deep_ocean",
-        "name": "a deep ocean"
+        "kind": "adv",
+        "adv": "story/lq/lugia/2",
+        "text": "Tell Wren what passed under you"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:feather": 8,
-          "minecraft:prismarine_shard": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/lugia/3",
+        "text": "Find 3 torn pages of a sailor's log in ocean chests: shipwrecks, ocean ruins and buried treasure"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/lugia/4",
+        "text": "Go back to a deep ocean on a clear night and listen"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/lugia/5",
+        "text": "Beat an Alpha Water-type Pokémon"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/lugia/6",
+        "text": "Bring the log to the old shrine on the path to Whirl Island, in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/lugia/7",
+        "text": "Turn the four current stones on the Whirl Island path until every current runs west, home to the island"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/lugia/8",
+        "text": "Beat the storm's keeper beside the shrine"
       }
     ],
     "rekey": [
@@ -586,24 +866,38 @@
     ]
   },
   "celebi": {
-    "intro": "Celebi guards the forest shrine. Plant hope: bring saplings, and walk an old forest.",
+    "intro": "Trees that were not there yesterday.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "grass",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/celebi/1",
+        "text": "Find the overgrown room in a woodland mansion"
       },
       {
-        "kind": "biome",
-        "match": "forest",
-        "name": "a forest"
+        "kind": "adv",
+        "adv": "story/lq/celebi/2",
+        "text": "Tell Wren about the overgrown room"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:oak_sapling": 8,
-          "minecraft:birch_sapling": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/celebi/3",
+        "text": "Plant a sapling in a forest, then stand in a forest again on another day"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/celebi/4",
+        "text": "Find the shrine keeper's diary near Celebi Shrine, in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/celebi/5",
+        "text": "Compare the garden in two different years, by Celebi Shrine in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/celebi/6",
+        "text": "Beat the shrine's keeper by Celebi Shrine, once young and once old"
       }
     ],
     "rekey": [
@@ -622,16 +916,38 @@
     ]
   },
   "mew": {
-    "intro": "Mew carries the code of every Pokémon. Catch six different types, and walk a jungle.",
+    "intro": "Something small and pink is laughing at us.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_distinct",
-        "count": 6
+        "kind": "adv",
+        "adv": "story/lq/mew/1",
+        "text": "Find the paw prints in a jungle temple"
       },
       {
-        "kind": "biome",
-        "match": "jungle",
-        "name": "a jungle"
+        "kind": "adv",
+        "adv": "story/lq/mew/2",
+        "text": "Tell Professor Oak about the paw prints"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mew/3",
+        "text": "Catch 6 Pokémon for Professor Oak's comparison"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mew/4",
+        "text": "Find 3 old field drawings near the Mew Ruins, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mew/5",
+        "text": "Find Mew among the six bushes by the Mew Ruins, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mew/6",
+        "text": "Beat the Keeper of the Ruins by the Mew Ruins"
       }
     ],
     "rekey": [
@@ -642,24 +958,43 @@
     ]
   },
   "keldeo": {
-    "intro": "Keldeo is still learning to be brave. Show it the courage of a fighter and the calm of running water.",
+    "intro": "Hoofprints on top of the water.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fighting",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/keldeo/1",
+        "text": "Find hoofprints on the water in a cherry grove in the rain"
       },
       {
-        "kind": "biome",
-        "match": "river",
-        "name": "a river"
+        "kind": "adv",
+        "adv": "story/lq/keldeo/2",
+        "text": "Tell Wren about the hoofprints"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:cherry_sapling": 8,
-          "minecraft:iron_ingot": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/keldeo/3",
+        "text": "Beat the Teacher of Strength, on the way to Cerulean Cave in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/keldeo/4",
+        "text": "Beat the Teacher of Patience, on the way to Cerulean Cave in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/keldeo/5",
+        "text": "Beat the Teacher of Speed, on the way to Cerulean Cave in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/keldeo/6",
+        "text": "Walk the path across the pale stones on the path to Cerulean Cave, in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/keldeo/7",
+        "text": "Beat the three teachers near Cerulean Cave, one after another, without healing"
       }
     ],
     "rekey": [
@@ -678,24 +1013,38 @@
     ]
   },
   "latias": {
-    "intro": "The Soul Dew remembers Alto Mare. Bring water lilies for the canals and a Dragon partner.",
+    "intro": "A voice under the waves.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "dragon",
-        "count": 2
+        "kind": "adv",
+        "adv": "story/lq/latias/1",
+        "text": "Hear a voice in an ocean ruin"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:lily_pad": 8,
-          "minecraft:lapis_lazuli": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/latias/2",
+        "text": "Tell Wren about the voice in the ruin"
       },
       {
-        "kind": "party_type",
-        "type": "dragon",
-        "level": 50
+        "kind": "adv",
+        "adv": "story/lq/latias/3",
+        "text": "Ask Quill, Ilsa and Coach Dale in Keystone City about the quiet girl"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/latias/4",
+        "text": "Free the 3 blocked springs on the way to the western Secret Garden, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/latias/5",
+        "text": "Find out where the invisible visitor stopped, by the western Secret Garden in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/latias/6",
+        "text": "Beat the Keeper of the Garden Gate, by the western Secret Garden"
       }
     ],
     "rekey": [
@@ -714,24 +1063,38 @@
     ]
   },
   "latios": {
-    "intro": "Latios protects the Soul Dew. Bring water lilies for the canals and a Psychic partner.",
+    "intro": "A second voice under the waves.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "psychic",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/latios/1",
+        "text": "Hear a second voice in an ocean ruin"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:lily_pad": 8,
-          "minecraft:lapis_lazuli": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/latios/2",
+        "text": "Tell Wren about the second voice"
       },
       {
-        "kind": "party_type",
-        "type": "psychic",
-        "level": 50
+        "kind": "adv",
+        "adv": "story/lq/latios/3",
+        "text": "Visit the three places Latios shows you: a snowy mountain, a beach and a dark forest"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/latios/4",
+        "text": "Win a battle with a Psychic-type Pokémon first in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/latios/5",
+        "text": "Find the stone Latios was looking from, by the eastern Secret Garden in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/latios/6",
+        "text": "Beat the Keeper of the Garden Wall, by the eastern Secret Garden"
       }
     ],
     "rekey": [
@@ -750,23 +1113,38 @@
     ]
   },
   "manaphy": {
-    "intro": "The Sea Egg dreams of the Sea Temple. Swim warm water and bring sea pickles.",
+    "intro": "An egg glows under the sea.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "water",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/manaphy/1",
+        "text": "Find the glow in an ocean monument"
       },
       {
-        "kind": "biome",
-        "match": "warm_ocean",
-        "name": "a warm ocean"
+        "kind": "adv",
+        "adv": "story/lq/manaphy/2",
+        "text": "Tell Nurse Joy about the glowing egg"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:sea_pickle": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/manaphy/3",
+        "text": "Swim in a warm ocean for a while"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/manaphy/4",
+        "text": "Find the old nest on the way to Manaphy Reef, in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/manaphy/5",
+        "text": "Carry the egg from the nest to Manaphy Reef without scaring it, in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/manaphy/6",
+        "text": "Beat the Keeper of the Reef by Manaphy Reef"
       }
     ],
     "rekey": [
@@ -784,23 +1162,38 @@
     ]
   },
   "shaymin": {
-    "intro": "Shaymin carries flowers to Flower Paradise. Bring flowers and walk a flower forest.",
+    "intro": "Flowers that say thank you.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "grass",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/shaymin/1",
+        "text": "Walk through a flower forest"
       },
       {
-        "kind": "biome",
-        "match": "flower_forest",
-        "name": "a flower forest"
+        "kind": "adv",
+        "adv": "story/lq/shaymin/2",
+        "text": "Tell Wren about the flowers"
       },
       {
-        "kind": "offer",
-        "items": {
-          "#minecraft:small_flowers": 16
-        }
+        "kind": "adv",
+        "adv": "story/lq/shaymin/3",
+        "text": "Carry 5 different kinds of small flower"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/shaymin/4",
+        "text": "Say thank you to Nurse Joy, Lyle and Ilsa in Keystone City"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/shaymin/5",
+        "text": "Plant the flower bed outside Flower Paradise, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/shaymin/6",
+        "text": "Beat the Keeper of the Garden outside Flower Paradise"
       }
     ],
     "rekey": [
@@ -818,22 +1211,33 @@
     ]
   },
   "cresselia": {
-    "intro": "Cresselia brings good dreams on full-moon nights. Catch under the night sky.",
+    "intro": "An island that sleeps.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "psychic",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/cresselia/1",
+        "text": "Learn what happened to Elfio's son on Crescent Isle"
       },
       {
-        "kind": "night"
+        "kind": "adv",
+        "adv": "story/lq/cresselia/2",
+        "text": "Sleep in a bed and remember your dream"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:phantom_membrane": 2,
-          "minecraft:feather": 4
-        }
+        "kind": "adv",
+        "adv": "story/lq/cresselia/3",
+        "text": "Search a beach at night while the moon is big and bright, around the full moon"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/cresselia/4",
+        "text": "Remind the moon stones of their faces, by Fullmoon Island in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/cresselia/5",
+        "text": "Beat the Keeper of Dreams by Fullmoon Island"
       }
     ],
     "rekey": [
@@ -852,20 +1256,43 @@
     ]
   },
   "darkrai": {
-    "intro": "Darkrai only appears where dreams turn dark. Face it at night with Dark partners.",
+    "intro": "Everyone has the same nightmare.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "dark",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/darkrai/1",
+        "text": "Catch Cresselia"
       },
       {
-        "kind": "night"
+        "kind": "adv",
+        "adv": "story/lq/darkrai/2",
+        "text": "Wait for Isolde to compare the nightmares"
       },
       {
-        "kind": "party_type",
-        "type": "dark",
-        "level": 65
+        "kind": "adv",
+        "adv": "story/lq/darkrai/3",
+        "text": "Sleep in a bed and look around in the nightmare"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/darkrai/4",
+        "text": "Look at the 3 empty beds on the way to Newmoon Island, in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/darkrai/5",
+        "text": "Beat an Alpha Dark-type Pokémon. One comes if you wait in a forest at night"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/darkrai/6",
+        "text": "Keep the shadows away for 40 seconds by Newmoon Island, in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/darkrai/7",
+        "text": "Beat the Nightmare by Newmoon Island"
       }
     ],
     "rekey": [
@@ -877,23 +1304,43 @@
     ]
   },
   "kyogre": {
-    "intro": "Kyogre made the oceans. Show it a Water partner worthy of the sea.",
+    "intro": "A blue mark that will not wash off.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "water",
-        "count": 5
+        "kind": "adv",
+        "adv": "story/lq/kyogre/1",
+        "text": "Defeat an Elder Guardian"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:prismarine_crystals": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/kyogre/2",
+        "text": "Show Ronan Kross the blue mark"
       },
       {
-        "kind": "party_type",
-        "type": "water",
-        "level": 65
+        "kind": "adv",
+        "adv": "story/lq/kyogre/3",
+        "text": "Wait on an ocean in the rain until the waves answer"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kyogre/4",
+        "text": "Beat 3 trainers with a Water-type Pokémon first in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kyogre/5",
+        "text": "Find 3 sunken murals on the way to Kyogre's depths, in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kyogre/6",
+        "text": "Touch 4 runes on the sea floor in the right order, on the way to Kyogre's depths in the Sea Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kyogre/7",
+        "text": "Beat the Keeper of the Tide by Kyogre's depths"
       }
     ],
     "rekey": [
@@ -911,23 +1358,43 @@
     ]
   },
   "groudon": {
-    "intro": "Groudon raised the land. Bring magma and a Ground partner worthy of it.",
+    "intro": "A red mark that is still warm.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "ground",
-        "count": 5
+        "kind": "adv",
+        "adv": "story/lq/groudon/1",
+        "text": "Find the red mark in a Nether fortress"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:magma_block": 16
-        }
+        "kind": "adv",
+        "adv": "story/lq/groudon/2",
+        "text": "Tell Ronan Kross about the red mark"
       },
       {
-        "kind": "party_type",
-        "type": "ground",
-        "level": 65
+        "kind": "adv",
+        "adv": "story/lq/groudon/3",
+        "text": "Feel the stone below height -50 in the overworld"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/groudon/4",
+        "text": "Beat an Alpha Ground-type Pokémon. One comes if you wait in a badlands or savanna"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/groudon/5",
+        "text": "Find 3 burned murals on the path to Groudon's chamber, in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/groudon/6",
+        "text": "Keep the cracks closed for 40 seconds by Groudon's chamber, in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/groudon/7",
+        "text": "Beat the Keeper of the Land by Groudon's chamber"
       }
     ],
     "rekey": [
@@ -945,21 +1412,48 @@
     ]
   },
   "rayquaza": {
-    "intro": "Rayquaza calms sea and land from the sky. Climb high, and bring a Flying partner.",
+    "intro": "Sea and land are both with you, and the sky has noticed.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "dragon",
-        "count": 2
+        "kind": "adv",
+        "adv": "story/lq/rayquaza/1",
+        "text": "Climb above height 200 in the overworld and look up"
       },
       {
-        "kind": "height",
-        "y": 200
+        "kind": "adv",
+        "adv": "story/lq/rayquaza/2",
+        "text": "Tell Professor Rowan about the green streak"
       },
       {
-        "kind": "party_type",
-        "type": "flying",
-        "level": 70
+        "kind": "adv",
+        "adv": "story/lq/rayquaza/3",
+        "text": "Bring Kyogre to its shrine in the Sea Sanctum and Groudon to its shrine in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/rayquaza/4",
+        "text": "Find 3 carved stones on the islands of the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/rayquaza/5",
+        "text": "Stand above height 200 in the overworld during a thunderstorm"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/rayquaza/6",
+        "text": "Beat an Alpha Dragon-type Pokémon"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/rayquaza/7",
+        "text": "Touch the wind stone below the Sky Pillar and climb to the top of the wind before it dies"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/rayquaza/8",
+        "text": "Beat the Voice of Sea and Land outside the Sky Pillar"
       }
     ],
     "rekey": [
@@ -971,19 +1465,38 @@
     ]
   },
   "deoxys": {
-    "intro": "A meteorite fell among the outer End islands. Bring end stone and chorus fruit.",
+    "intro": "A meteorite that hums.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "psychic",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/deoxys/1",
+        "text": "Find the humming meteorite in the outer End"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:end_stone": 8,
-          "minecraft:chorus_fruit": 4
-        }
+        "kind": "adv",
+        "adv": "story/lq/deoxys/2",
+        "text": "Wait for Isolde to study the hum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/deoxys/3",
+        "text": "Take readings at 3 small craters on the path to Deoxys Crater, in the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/deoxys/4",
+        "text": "Win a battle with a Psychic-type Pokémon first in your team, while Isolde records it"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/deoxys/5",
+        "text": "Follow the black triangle with as few steps as you can, on the path to Deoxys Crater in the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/deoxys/6",
+        "text": "Beat the 4 echoes of Deoxys on the path to its crater, one after another"
       }
     ],
     "rekey": [
@@ -1002,21 +1515,38 @@
     ]
   },
   "jirachi": {
-    "intro": "Jirachi wakes for one week every thousand years. Make a wish under the stars.",
+    "intro": "Seven nights of wishing.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "steel",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/jirachi/1",
+        "text": "Catch a Pokémon on 7 clear nights"
       },
       {
-        "kind": "night"
+        "kind": "adv",
+        "adv": "story/lq/jirachi/2",
+        "text": "Wait for Mom's bedtime story"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:glowstone_dust": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/jirachi/3",
+        "text": "Ask Marla, Old Tobias and Pip in Keystone City what they wish for"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/jirachi/4",
+        "text": "Look at the stars from above height 120 on a clear night"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/jirachi/5",
+        "text": "Give the three wish tags their names back, in the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/jirachi/6",
+        "text": "Beat the Keeper of Wishes in the Sky Sanctum"
       }
     ],
     "rekey": [
@@ -1034,19 +1564,38 @@
     ]
   },
   "cosmog": {
-    "intro": "The Altar of the Sunne and Moone needs both light and night. Climb high and watch the sky.",
+    "intro": "A little cloud with stars in it.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "psychic",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/cosmog/1",
+        "text": "Stand above height 250 at noon and at midnight"
       },
       {
-        "kind": "height",
-        "y": 180
+        "kind": "adv",
+        "adv": "story/lq/cosmog/2",
+        "text": "Wait for Isolde to compare both readings"
       },
       {
-        "kind": "night"
+        "kind": "adv",
+        "adv": "story/lq/cosmog/3",
+        "text": "Follow the glittering cloud to the Altar of the Sunne and Moone, in the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/cosmog/4",
+        "text": "Stand still under a clear night sky in the overworld for 30 seconds"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/cosmog/5",
+        "text": "Catch 8 falling lights on the first island of the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/cosmog/6",
+        "text": "Beat the altar's guide in a friendly battle, by the Altar of the Sunne and Moone in the Sky Sanctum"
       }
     ],
     "rekey": [
@@ -1058,23 +1607,38 @@
     ]
   },
   "reshiram": {
-    "intro": "Reshiram answers truth. Bring fire, and a Dragon partner.",
+    "intro": "What do you believe?",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fire",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/reshiram/1",
+        "text": "Become the Champion of two leagues"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:fire_charge": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/reshiram/2",
+        "text": "Answer Professor Rowan's question about truth"
       },
       {
-        "kind": "party_type",
-        "type": "dragon",
-        "level": 65
+        "kind": "adv",
+        "adv": "story/lq/reshiram/3",
+        "text": "Find 3 white stones on the path to Dragonspiral Tower, in the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/reshiram/4",
+        "text": "Beat a trainer without using any items"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/reshiram/5",
+        "text": "Answer 5 questions about your own journey on the first island of the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/reshiram/6",
+        "text": "Beat the Seeker of Truth on the path to Dragonspiral Tower"
       }
     ],
     "rekey": [
@@ -1092,23 +1656,38 @@
     ]
   },
   "zekrom": {
-    "intro": "Zekrom answers ideals. Bring lightning rods, and a Dragon partner.",
+    "intro": "What do you want to change?",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "electric",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/zekrom/1",
+        "text": "Become the Champion of two leagues"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:lightning_rod": 4
-        }
+        "kind": "adv",
+        "adv": "story/lq/zekrom/2",
+        "text": "Answer Professor Oak's question about ideals"
       },
       {
-        "kind": "party_type",
-        "type": "dragon",
-        "level": 65
+        "kind": "adv",
+        "adv": "story/lq/zekrom/3",
+        "text": "Find 3 black stones on the path to Dragonspiral Tower, in the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zekrom/4",
+        "text": "Choose a promise on the first island of the Sky Sanctum, then keep it in 3 battles in a row"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zekrom/5",
+        "text": "Hold on to your own color at the charged stone on the path to Dragonspiral Tower, in the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zekrom/6",
+        "text": "Beat the Seeker of Ideals on the path to Dragonspiral Tower"
       }
     ],
     "rekey": [
@@ -1126,24 +1705,38 @@
     ]
   },
   "kyurem": {
-    "intro": "The ice dragon is the empty shell of the original. Bring ice and a Dragon partner.",
+    "intro": "What was left over.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "ice",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/kyurem/1",
+        "text": "Catch Reshiram and Zekrom"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:packed_ice": 8,
-          "minecraft:snowball": 16
-        }
+        "kind": "adv",
+        "adv": "story/lq/kyurem/2",
+        "text": "Ask Professor Rowan what is missing"
       },
       {
-        "kind": "party_type",
-        "type": "dragon",
-        "level": 65
+        "kind": "adv",
+        "adv": "story/lq/kyurem/3",
+        "text": "Bring Reshiram and Zekrom to the edge of the Giant Chasm, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kyurem/4",
+        "text": "Follow the 4 frozen echoes on the path to the Giant Chasm, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kyurem/5",
+        "text": "Step on every plate of ice exactly once near the Giant Chasm, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kyurem/6",
+        "text": "Beat the Keeper of the Empty Shell near the Giant Chasm"
       }
     ],
     "rekey": [
@@ -1162,23 +1755,38 @@
     ]
   },
   "heatran": {
-    "intro": "Heatran clings to the walls of Stark Mountain. Bring magma cream and a Steel partner.",
+    "intro": "A stone that never stops burning.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fire",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/heatran/1",
+        "text": "Find a stone that still burns in a bastion"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:magma_cream": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/heatran/2",
+        "text": "Wait for Ronan Kross to look at the stone"
       },
       {
-        "kind": "party_type",
-        "type": "steel",
-        "level": 60
+        "kind": "adv",
+        "adv": "story/lq/heatran/3",
+        "text": "Follow the 4 melted claw marks up Stark Mountain, in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/heatran/4",
+        "text": "Read what the two rival explorers wrote by Stark Mountain, in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/heatran/5",
+        "text": "Survive 8 waves of heat on the burning ground by Stark Mountain, in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/heatran/6",
+        "text": "Beat both explorers by Stark Mountain, one right after the other, without healing"
       }
     ],
     "rekey": [
@@ -1196,24 +1804,38 @@
     ]
   },
   "volcanion": {
-    "intro": "Volcanion pushes steam from fire and water. Catch both.",
+    "intro": "Something hisses between the lava pillars.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fire",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/volcanion/1",
+        "text": "Hear something hiss between the lava pillars of a Magma Land"
       },
       {
-        "kind": "catch_type",
-        "type": "water",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/volcanion/2",
+        "text": "Tell Wren about the steam"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:water_bucket": 1,
-          "minecraft:magma_block": 4
-        }
+        "kind": "adv",
+        "adv": "story/lq/volcanion/3",
+        "text": "Mend 3 broken pipes on the way to the Steam Spring Temple, in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/volcanion/4",
+        "text": "Win a battle with a Fire-type and a Water-type Pokémon on your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/volcanion/5",
+        "text": "Send each color of steam to its own chimney, by the Steam Spring Temple in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/volcanion/6",
+        "text": "Beat the Keeper of the Spring by the Steam Spring Temple"
       }
     ],
     "rekey": [
@@ -1237,22 +1859,38 @@
     ]
   },
   "tinglu": {
-    "intro": "Ting-Lu was sealed in a wooden tablet with eight stakes. Bring the earth it grew from.",
+    "intro": "A vessel that drank fear.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "dark",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/tinglu/1",
+        "text": "Find the heavy stake in trail ruins"
       },
       {
-        "kind": "wins",
-        "count": 10
+        "kind": "adv",
+        "adv": "story/lq/tinglu/2",
+        "text": "Wait for Sage Aldous to read the heavy stake"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:red_sand": 16
-        }
+        "kind": "adv",
+        "adv": "story/lq/tinglu/3",
+        "text": "Find the place where the vessel stood on the path to Groundblight, in the Desert Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/tinglu/4",
+        "text": "Win a battle with a Ground-type Pokémon first in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/tinglu/5",
+        "text": "Measure the exact amount with the 3 vessels on the path to Groundblight, in the Desert Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/tinglu/6",
+        "text": "Beat the Keeper of the Vessel on the path to Groundblight"
       }
     ],
     "rekey": [
@@ -1270,22 +1908,38 @@
     ]
   },
   "chienpao": {
-    "intro": "Chien-Pao was sealed in a sword. Bring ice from the frozen shrine.",
+    "intro": "A sword that broke on its own anger.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "dark",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/chienpao/1",
+        "text": "Find the frozen stake in trail ruins"
       },
       {
-        "kind": "wins",
-        "count": 10
+        "kind": "adv",
+        "adv": "story/lq/chienpao/2",
+        "text": "Wait for Sage Aldous to read the frozen stake"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:blue_ice": 4
-        }
+        "kind": "adv",
+        "adv": "story/lq/chienpao/3",
+        "text": "Find 3 shards of an old sword on the path to Icerend, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/chienpao/4",
+        "text": "Win a trainer battle in a snowy biome of the overworld"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/chienpao/5",
+        "text": "Open the lock on the sword rack by Icerend, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/chienpao/6",
+        "text": "Beat the Keeper of the Sword by Icerend"
       }
     ],
     "rekey": [
@@ -1303,22 +1957,38 @@
     ]
   },
   "wochien": {
-    "intro": "Wo-Chien was sealed in a scroll of moss. Bring the forest it rotted from.",
+    "intro": "A grudge written on wood.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "dark",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/wochien/1",
+        "text": "Find the stake wrapped in roots in trail ruins"
       },
       {
-        "kind": "wins",
-        "count": 10
+        "kind": "adv",
+        "adv": "story/lq/wochien/2",
+        "text": "Wait for Sage Aldous to read the rooted stake"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:moss_block": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/wochien/3",
+        "text": "Find 3 pieces of wooden tablet on the path to Grasswither, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/wochien/4",
+        "text": "Beat an Alpha Grass-type Pokémon. One comes if you wait in a forest"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/wochien/5",
+        "text": "Read the broken sentence in the right order by Grasswither, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/wochien/6",
+        "text": "Beat the Keeper of the Tablets by Grasswither"
       }
     ],
     "rekey": [
@@ -1336,22 +2006,38 @@
     ]
   },
   "chiyu": {
-    "intro": "Chi-Yu was sealed in a bead of fire. Bring flame it can feed on.",
+    "intro": "Beads that burned with envy.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "dark",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/chiyu/1",
+        "text": "Find the burning stake in trail ruins"
       },
       {
-        "kind": "wins",
-        "count": 10
+        "kind": "adv",
+        "adv": "story/lq/chiyu/2",
+        "text": "Wait for Sage Aldous to read the burning stake"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:blaze_powder": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/chiyu/3",
+        "text": "Find 3 loose beads on the path to Firescourge, in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/chiyu/4",
+        "text": "Stand beside lava in the Nether for 20 seconds"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/chiyu/5",
+        "text": "Add the right bead to 4 strings on the path to Firescourge, in the Volcano Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/chiyu/6",
+        "text": "Beat the Keeper of the Beads on the path to Firescourge"
       }
     ],
     "rekey": [
@@ -1369,23 +2055,43 @@
     ]
   },
   "calyrex": {
-    "intro": "The King of Bountiful Harvests is hungry. Bring carrots grown where snow falls.",
+    "intro": "A king nobody remembers.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "grass",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/calyrex/1",
+        "text": "Plant carrots in a snowy biome"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:carrot": 16
-        }
+        "kind": "adv",
+        "adv": "story/lq/calyrex/2",
+        "text": "Wait for Isolde's old book"
       },
       {
-        "kind": "party_type",
-        "type": "psychic",
-        "level": 65
+        "kind": "adv",
+        "adv": "story/lq/calyrex/3",
+        "text": "Harvest 12 ripe carrots in a snowy biome"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/calyrex/4",
+        "text": "Find 3 carvings on the path to Crown Spire, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/calyrex/5",
+        "text": "Ask Marla, Old Tobias and Quill in Keystone City about the forgotten king"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/calyrex/6",
+        "text": "Grow the old field by Crown Spire, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/calyrex/7",
+        "text": "Beat the Last Believer by Crown Spire"
       }
     ],
     "rekey": [
@@ -1403,19 +2109,38 @@
     ]
   },
   "glastrier": {
-    "intro": "The Iceroot carrot calls Glastrier. Bring carrots and snow.",
+    "intro": "A white horse in a borrowed memory.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "ice",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/glastrier/1",
+        "text": "Catch Calyrex"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:carrot": 8,
-          "minecraft:snowball": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/glastrier/2",
+        "text": "Wait for Isolde to look at Calyrex's memory"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/glastrier/3",
+        "text": "Follow 4 frozen hoofprints around Crown Spire, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/glastrier/4",
+        "text": "Win a battle with an Ice-type Pokémon first in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/glastrier/5",
+        "text": "Get close to the white horse on the path to Crown Spire, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/glastrier/6",
+        "text": "Beat the Keeper of the White Steed by Crown Spire"
       }
     ],
     "rekey": [
@@ -1434,19 +2159,38 @@
     ]
   },
   "spectrier": {
-    "intro": "The Shaderoot carrot calls Spectrier. Bring carrots and soul soil.",
+    "intro": "A black horse in a borrowed memory.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "ghost",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/spectrier/1",
+        "text": "Catch Calyrex"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:carrot": 8,
-          "minecraft:soul_soil": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/spectrier/2",
+        "text": "Wait for Isolde to look at the second memory"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/spectrier/3",
+        "text": "Listen for hoofbeats in a dark forest around midnight"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/spectrier/4",
+        "text": "Read 3 old stones on the path to Crown Cemetery, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/spectrier/5",
+        "text": "Light the right graves by Crown Cemetery, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/spectrier/6",
+        "text": "Beat the Keeper of the Black Steed by Crown Cemetery"
       }
     ],
     "rekey": [
@@ -1465,23 +2209,38 @@
     ]
   },
   "zacian": {
-    "intro": "The Rusted Sword waits in the Slumbering Weald. Bring a sword and prove yourself.",
+    "intro": "A howl from the weald.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fairy",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/zacian/1",
+        "text": "Beat 100 trainers"
       },
       {
-        "kind": "wins",
-        "count": 15
+        "kind": "adv",
+        "adv": "story/lq/zacian/2",
+        "text": "Ask Ronan Kross about the howl"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:iron_sword": 1,
-          "minecraft:copper_ingot": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/zacian/3",
+        "text": "Follow the howl to the rusted sword in the Slumbering Weald, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zacian/4",
+        "text": "Win 3 battles with a Fairy-type or Steel-type Pokémon first in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zacian/5",
+        "text": "Strike the old training post at the right moment, 6 times in a row, in the Slumbering Weald of the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zacian/6",
+        "text": "Beat the Knight of the Sword in the Slumbering Weald"
       }
     ],
     "rekey": [
@@ -1500,23 +2259,38 @@
     ]
   },
   "zamazenta": {
-    "intro": "The Rusted Shield waits in the Slumbering Weald. Bring a shield and prove yourself.",
+    "intro": "A second howl answers the first.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fighting",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/zamazenta/1",
+        "text": "Beat 100 trainers"
       },
       {
-        "kind": "wins",
-        "count": 15
+        "kind": "adv",
+        "adv": "story/lq/zamazenta/2",
+        "text": "Ask Ronan Kross about the second howl"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:shield": 1,
-          "minecraft:copper_ingot": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/zamazenta/3",
+        "text": "Follow the deep howl to the rusted shield in the Slumbering Weald, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zamazenta/4",
+        "text": "Win a battle without a single Pokémon of yours fainting"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zamazenta/5",
+        "text": "Face 12 attacks in the guard ring, in the Slumbering Weald of the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zamazenta/6",
+        "text": "Beat the Knight of the Shield in the Slumbering Weald"
       }
     ],
     "rekey": [
@@ -1535,22 +2309,43 @@
     ]
   },
   "eternatus": {
-    "intro": "The Darkest Day began at the Power Spot. Bring redstone for the Dynamax energy.",
+    "intro": "Both wolves growl at the same spot.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "poison",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/eternatus/1",
+        "text": "Catch Zacian and Zamazenta"
       },
       {
-        "kind": "wins",
-        "count": 20
+        "kind": "adv",
+        "adv": "story/lq/eternatus/2",
+        "text": "Ask Ronan Kross what the heroes are growling at"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:redstone": 32
-        }
+        "kind": "adv",
+        "adv": "story/lq/eternatus/3",
+        "text": "Bring Zacian and Zamazenta to the red light near the nest of Eternatus, in the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/eternatus/4",
+        "text": "Read 3 energy logs on the path to the nest, in the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/eternatus/5",
+        "text": "Beat an Alpha Dragon-type or Poison-type Pokémon swollen with energy. One comes at night in the overworld"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/eternatus/6",
+        "text": "Take the last energy cell from the machine by the gate of the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/eternatus/7",
+        "text": "Beat the machine's operator near the nest of Eternatus"
       }
     ],
     "rekey": [
@@ -1568,18 +2363,38 @@
     ]
   },
   "kubfu": {
-    "intro": "Kubfu trains at the Tower of Two Fists. Bring bamboo for its training.",
+    "intro": "A little fighter with no teacher.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fighting",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/kubfu/1",
+        "text": "Beat ten trainers"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:bamboo": 16
-        }
+        "kind": "adv",
+        "adv": "story/lq/kubfu/2",
+        "text": "Wait for Ronan Kross's message"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kubfu/3",
+        "text": "Win 2 battles with a Fighting-type Pokémon on your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kubfu/4",
+        "text": "Ring the training bell below the Tower of Two Fists, in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kubfu/5",
+        "text": "Copy the Training Master's movements on the mat by the Tower of Two Fists, in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/kubfu/6",
+        "text": "Beat the Training Master by the Tower of Two Fists, with a team near level 10"
       }
     ],
     "rekey": [
@@ -1597,19 +2412,43 @@
     ]
   },
   "xerneas": {
-    "intro": "Xerneas rests as the Tree of Life. Bring a golden apple and Fairy friends.",
+    "intro": "A tree that glows at night.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fairy",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/xerneas/1",
+        "text": "Discover 50 biomes"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:golden_apple": 1,
-          "minecraft:oak_sapling": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/xerneas/2",
+        "text": "Compare notes with Wren"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/xerneas/3",
+        "text": "Fill a bucket with water in a river, in a swamp and in an ocean"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/xerneas/4",
+        "text": "Pour water into 3 dry springs on the path to the Tree of Life, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/xerneas/5",
+        "text": "Have a Pokémon with high friendship (200 or more) in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/xerneas/6",
+        "text": "Wake 12 sleeping plants with 4 drops of water on the path to the Tree of Life, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/xerneas/7",
+        "text": "Beat the Keeper of Life on the path to the Tree of Life"
       }
     ],
     "rekey": [
@@ -1628,24 +2467,38 @@
     ]
   },
   "yveltal": {
-    "intro": "Yveltal sleeps as a cocoon of dead wood. Bring what remains of life.",
+    "intro": "Gray grass.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "dark",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/yveltal/1",
+        "text": "Catch Xerneas"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:bone": 16,
-          "minecraft:dead_bush": 4
-        }
+        "kind": "adv",
+        "adv": "story/lq/yveltal/2",
+        "text": "Ask Wren about the gray grass"
       },
       {
-        "kind": "party_type",
-        "type": "flying",
-        "level": 65
+        "kind": "adv",
+        "adv": "story/lq/yveltal/3",
+        "text": "Find 3 withered places on the path to the Cocoon of Destruction, in the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/yveltal/4",
+        "text": "Win a battle with a Flying-type or Dark-type Pokémon first in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/yveltal/5",
+        "text": "Survive 5 waves in the field by the gate of the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/yveltal/6",
+        "text": "Beat the Keeper of the Cocoon in the Distortion Sanctum"
       }
     ],
     "rekey": [
@@ -1664,23 +2517,43 @@
     ]
   },
   "giratina": {
-    "intro": "Giratina watches from the Distortion World. Bring crying obsidian and a Ghost partner.",
+    "intro": "A shadow that moves the wrong way.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "ghost",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/giratina/1",
+        "text": "Win six badges in Act IV"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:crying_obsidian": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/giratina/2",
+        "text": "Let the Warden look at your shadow"
       },
       {
-        "kind": "party_type",
-        "type": "ghost",
-        "level": 70
+        "kind": "adv",
+        "adv": "story/lq/giratina/3",
+        "text": "Look into 3 mirrors on the path to Giratina's island, in the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/giratina/4",
+        "text": "Beat an Alpha Ghost-type Pokémon. One comes at night in a dark forest"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/giratina/5",
+        "text": "Read the name that was removed, near Giratina's island in the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/giratina/6",
+        "text": "Complete the mirrored half of the pattern on the first big island behind the gate, in the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/giratina/7",
+        "text": "Beat your reflection near Giratina's island"
       }
     ],
     "rekey": [
@@ -1698,19 +2571,38 @@
     ]
   },
   "necrozma": {
-    "intro": "Necrozma hungers for light. Bring glass and prismarine crystals from the sea.",
+    "intro": "Your sun is losing its light.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "psychic",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/necrozma/1",
+        "text": "Evolve Cosmog all the way"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:glass": 16,
-          "minecraft:prismarine_crystals": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/necrozma/2",
+        "text": "Wait for Isolde to measure the missing light"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/necrozma/3",
+        "text": "Bring Solgaleo or Lunala to the Altar of the Sunne and Moone, in the Sky Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/necrozma/4",
+        "text": "Follow the 5 dying lamps on the path to Dawn Tower, in the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/necrozma/5",
+        "text": "Mix the light Necrozma remembers, on the plain by Dawn Tower in the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/necrozma/6",
+        "text": "Beat the Keeper of the Last Light on the path to Dawn Tower"
       }
     ],
     "rekey": [
@@ -1729,18 +2621,38 @@
     ]
   },
   "ogerpon": {
-    "intro": "Ogerpon lost its masks. Bring masks for each of them.",
+    "intro": "An ogre story with two endings.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "grass",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/ogerpon/1",
+        "text": "Defeat 150 wild Pokémon"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:carved_pumpkin": 4
-        }
+        "kind": "adv",
+        "adv": "story/lq/ogerpon/2",
+        "text": "Hear the village story from Ronan Kross"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/ogerpon/3",
+        "text": "Read the 3 story signs on the path up Oni Mountain, in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/ogerpon/4",
+        "text": "Find the mask maker's workshop on Oni Mountain, in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/ogerpon/5",
+        "text": "Give each of the 4 statues the right mask on Oni Mountain, in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/ogerpon/6",
+        "text": "Beat the mask maker's grandchild on Oni Mountain"
       }
     ],
     "rekey": [
@@ -1758,18 +2670,38 @@
     ]
   },
   "pecharunt": {
-    "intro": "Pecharunt's mochi chest smells of peaches. Bring petals, and be careful.",
+    "intro": "People who cannot stop smiling.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "poison",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/pecharunt/1",
+        "text": "Catch Ogerpon"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:pink_petals": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/pecharunt/2",
+        "text": "Ask Wren about the smiling people"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/pecharunt/3",
+        "text": "Check 3 plates of sweets on the path up Oni Mountain, in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/pecharunt/4",
+        "text": "Beat an Alpha Poison-type Pokémon. One comes at night in the overworld"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/pecharunt/5",
+        "text": "Find out who hides the sweets among the 3 statues on Oni Mountain, in the Johto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/pecharunt/6",
+        "text": "Beat the 3 smiling villagers on Oni Mountain, one after another"
       }
     ],
     "rekey": [
@@ -1793,6 +2725,16 @@
         "kind": "adv",
         "adv": "story/crater/s_anc",
         "text": "Survey the Ancient Outpost: scan 3 old rocks and win 3 battles there with a Fighting-type in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/koraidon/1",
+        "text": "Follow the right tracks 3 times by the Ancient Outpost, in the Great Crater"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/koraidon/2",
+        "text": "Beat the last scholar of the Ancient Outpost, in the Great Crater"
       }
     ],
     "rekey": [
@@ -1818,6 +2760,16 @@
         "kind": "adv",
         "adv": "story/crater/s_fut",
         "text": "Survey the Future Outpost: fix the generator and win 3 battles there with an Electric-type in your team"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/miraidon/1",
+        "text": "Program the repair robot to reach its charger by the Future Outpost, in the Great Crater"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/miraidon/2",
+        "text": "Beat the guard program of the Future Outpost, in the Great Crater"
       }
     ],
     "rekey": [
@@ -1864,6 +2816,16 @@
         "each": 4,
         "kinds": 6,
         "label": "Tera Shards"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/terapagos/1",
+        "text": "Place 6 colored lights around the crystal in the right order by the Zero Lab, in the Great Crater"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/terapagos/2",
+        "text": "Beat Isolde by the Zero Lab, in the Great Crater"
       }
     ],
     "rekey": [
@@ -1896,23 +2858,38 @@
     ]
   },
   "hoopa": {
-    "intro": "Hoopa slips through its rings in Turnback Cave. Bring ender pearls and a Psychic partner.",
+    "intro": "Things vanish from a laboratory.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "psychic",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/hoopa/1",
+        "text": "Catch Giratina, Yveltal and Eternatus"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:ender_pearl": 16
-        }
+        "kind": "adv",
+        "adv": "story/lq/hoopa/2",
+        "text": "Wait for Isolde to find her shoe"
       },
       {
-        "kind": "party_type",
-        "type": "psychic",
-        "level": 75
+        "kind": "adv",
+        "adv": "story/lq/hoopa/3",
+        "text": "Step through a golden ring in the Forest, Volcano and Sky Sanctums"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/hoopa/4",
+        "text": "Trade 16 cookies with the golden ring near Turnback Cave, in the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/hoopa/5",
+        "text": "Win the ring game 3 times near Turnback Cave, in the Distortion Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/hoopa/6",
+        "text": "Beat 3 surprised trainers from the rings near Turnback Cave, one after another"
       }
     ],
     "rekey": [
@@ -1930,24 +2907,38 @@
     ]
   },
   "articuno": {
-    "intro": "Articuno rides the coldest winds. Show it you can stand the cold, and bring ice and feathers.",
+    "intro": "A blue wing over the frozen sea.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "ice",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/articuno/1",
+        "text": "See a shape over a frozen ocean while it snows"
       },
       {
-        "kind": "biome",
-        "match": "frozen_ocean",
-        "name": "a frozen ocean"
+        "kind": "adv",
+        "adv": "story/lq/articuno/2",
+        "text": "Tell Wren about the blue wing"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:blue_ice": 4,
-          "minecraft:feather": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/articuno/3",
+        "text": "Find the feather that never melts on the climb to Seafoam Roost, in the Kanto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/articuno/4",
+        "text": "Hold the feather up at sunrise in a snowy biome, above height 100"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/articuno/5",
+        "text": "Follow the bells through the whiteout by Seafoam Roost, in the Kanto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/articuno/6",
+        "text": "Beat the Keeper of the Blizzard by Seafoam Roost"
       }
     ],
     "rekey": [
@@ -1966,23 +2957,38 @@
     ]
   },
   "zapdos": {
-    "intro": "Zapdos comes down with the lightning. Climb high, and bring copper and feathers.",
+    "intro": "Lightning that goes up.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "electric",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/zapdos/1",
+        "text": "Stand on a mountain peak in a thunderstorm"
       },
       {
-        "kind": "height",
-        "y": 150
+        "kind": "adv",
+        "adv": "story/lq/zapdos/2",
+        "text": "Tell Wren about the lightning that went up"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:copper_ingot": 16,
-          "minecraft:feather": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/zapdos/3",
+        "text": "Place a lightning rod above height 120 in the overworld"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zapdos/4",
+        "text": "Find 3 glassy strike marks on the way to the Thunder Crown, in the Kanto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zapdos/5",
+        "text": "Stop the swinging charge in the middle, three times, by the Thunder Crown in the Kanto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/zapdos/6",
+        "text": "Beat the Keeper of the Storm Peak by the Thunder Crown"
       }
     ],
     "rekey": [
@@ -2001,24 +3007,38 @@
     ]
   },
   "moltres": {
-    "intro": "Moltres is reborn in fire. Walk where the ground still burns, and bring magma and feathers.",
+    "intro": "A feather of flame that never goes out.",
+    "silent": true,
     "steps": [
       {
-        "kind": "catch_type",
-        "type": "fire",
-        "count": 3
+        "kind": "adv",
+        "adv": "story/lq/moltres/1",
+        "text": "Catch a feather in a red Wart Forest of the Nether"
       },
       {
-        "kind": "biome",
-        "match": "magma_land",
-        "name": "a Magma Land in the Nether"
+        "kind": "adv",
+        "adv": "story/lq/moltres/2",
+        "text": "Show Wren the burning feather"
       },
       {
-        "kind": "offer",
-        "items": {
-          "minecraft:magma_block": 8,
-          "minecraft:feather": 8
-        }
+        "kind": "adv",
+        "adv": "story/lq/moltres/3",
+        "text": "Warm the feather in a Magma Land or the Basalt Deltas in the Nether"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/moltres/4",
+        "text": "Beat an Alpha Fire-type Pokémon. One comes if you wait in a badlands or savanna"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/moltres/5",
+        "text": "Carry a flame up to the Ember Throne before it burns out, in the Kanto Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/moltres/6",
+        "text": "Beat the Keeper of the Flame by the Ember Throne"
       }
     ],
     "rekey": [
@@ -2032,6 +3052,97 @@
         "items": {
           "minecraft:magma_block": 4,
           "minecraft:feather": 4
+        }
+      }
+    ]
+  },
+  "mewtwo": {
+    "intro": "Team Rocket tried to copy Mew.",
+    "silent": true,
+    "steps": [
+      {
+        "kind": "adv",
+        "adv": "story/lq/mewtwo/1",
+        "text": "Beat 10 Team Rocket members and hear Professor Oak's story"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mewtwo/2",
+        "text": "Search the old Rocket camp near the Mew Ruins, in the Forest Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mewtwo/3",
+        "text": "Find 3 more lab notes: open chests in the Team Rocket Tower, or beat Team Rocket members"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mewtwo/4",
+        "text": "Get Ancient DNA from Giovanni or the chest in the Mew Ruins"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mewtwo/5",
+        "text": "Beat Atena in the Team Rocket Tower for a Cloning Catalyst"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mewtwo/6",
+        "text": "Steady the three gauges at the old Rocket camp near the Mew Ruins. Every gauge wants 3"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/mewtwo/7",
+        "text": "Beat Team Rocket's failed copies at the old Rocket camp"
+      },
+      {
+        "kind": "adv",
+        "adv": "legend/mewtwo/caught",
+        "text": "Wake Mewtwo in a fossil machine"
+      }
+    ],
+    "rekey": []
+  },
+  "typenull": {
+    "intro": "Someone in the city is running from a laboratory.",
+    "silent": true,
+    "steps": [
+      {
+        "kind": "adv",
+        "adv": "story/lq/typenull/1",
+        "text": "Beat 25 trainers, then hear what the quiet stranger ran away from"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/typenull/2",
+        "text": "Read 3 project reports in the frozen lab on the snowy rise before the Regice Chamber, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/typenull/3",
+        "text": "Win battles with 6 different types first in your team, to fill 6 memories"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/typenull/4",
+        "text": "Load the right memory for each attack at the machine in the frozen lab, in the Frozen Sanctum"
+      },
+      {
+        "kind": "adv",
+        "adv": "story/lq/typenull/5",
+        "text": "Beat the Helmet Maker in the frozen lab"
+      }
+    ],
+    "rekey": [
+      {
+        "kind": "catch_type",
+        "type": "normal",
+        "count": 2
+      },
+      {
+        "kind": "offer",
+        "items": {
+          "minecraft:iron_ingot": 4
         }
       }
     ]
