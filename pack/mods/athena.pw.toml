@@ -1,4 +1,4 @@
-# verify 1.0.47
+# verify 1.0.48
 name = "Athena"
 filename = "athena-fabric-1.21.1-4.0.6.jar"
 side = "both"

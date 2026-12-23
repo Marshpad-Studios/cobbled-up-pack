@@ -1,4 +1,4 @@
-# verify 1.0.47
+# verify 1.0.48
 name = "fix GPU memory leak"
 filename = "gpumemleakfix-fabric-1.21-1.8.jar"
 side = "both"

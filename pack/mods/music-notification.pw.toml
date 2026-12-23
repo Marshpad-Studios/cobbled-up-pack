@@ -1,4 +1,4 @@
-# verify 1.0.47
+# verify 1.0.48
 name = "Music Notification"
 filename = "musicnotification-fabric-3.0.0+mc1.21.1.jar"
 side = "both"
