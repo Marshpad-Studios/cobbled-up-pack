@@ -1,9 +1,9 @@
-# verify 1.0.48
+# verify 1.0.49
 name = "Cobbled Up Light UI"
 filename = "Cobbled Up Light UI.zip"
 side = "both"
 
 [download]
-url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/e8fbd876b7a217126cdf0e042a23040274d8efab"
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/e64b89b2ed05c957c27fef613d3abf3b116212af"
 hash-format = "sha256"
-hash = "12e47788aa3bc45249d28cbc16dd2079051d5fabe0b55a3b229dc78b6e357d44"
+hash = "1cfbafaf6642708e160128a90644f16728ee80dba07db5216e42350052dd4276"

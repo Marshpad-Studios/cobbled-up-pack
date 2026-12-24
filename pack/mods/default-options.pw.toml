@@ -1,4 +1,4 @@
-# verify 1.0.48
+# verify 1.0.49
 name = "Default Options"
 filename = "defaultoptions-fabric-1.21.1-21.1.7.jar"
 side = "both"

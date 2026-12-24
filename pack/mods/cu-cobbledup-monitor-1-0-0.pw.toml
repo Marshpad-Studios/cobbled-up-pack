@@ -1,4 +1,4 @@
-# verify 1.0.48
+# verify 1.0.49
 name = "cobbledup_monitor-1.0.0"
 filename = "cobbledup_monitor-1.0.0.jar"
 side = "client"
