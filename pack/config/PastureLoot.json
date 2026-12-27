@@ -35,7 +35,8 @@
     "minecraft:magenta_wool",
     "minecraft:pink_wool",
     "cobblemon:sharp_beak",
-    "cobblemon:tasty_tail"
+    "cobblemon:tasty_tail",
+    "cobblemon:relic_coin"
   ],
   "legacy_flatten_item_quantity": false
 }
