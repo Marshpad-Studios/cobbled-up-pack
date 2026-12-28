@@ -32,6 +32,23 @@
 		{
 			dependencies: ["463AF561CAE01F69"]
 			icon: {
+				id: "cobbledup:starter_pedestal"
+			}
+			id: "5985A2C41E7B3D05"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/partner/competitive"
+				criterion: ""
+				id: "5985A2C41E7B3E05"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["463AF561CAE01F69"]
+			icon: {
 				id: "minecraft:nether_star"
 			}
 			id: "25286F1D388E447B"

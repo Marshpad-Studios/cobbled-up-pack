@@ -328,7 +328,7 @@
         }
       },
       {
-        "item": "~sword|blade",
+        "item": "~sword|blade|chakram",
         "container": {
           "access": "MAGIC",
           "access_param": "",

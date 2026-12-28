@@ -260,7 +260,9 @@
 			dependencies: ["3EB297B3794C1A88"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				components: { "minecraft:potion_contents": { potion: "minecraft:swiftness" } }
+				count: 1
+				id: "minecraft:potion"
 			}
 			id: "1DC431DF137F8206"
 			size: 1.0d

@@ -1,0 +1,9 @@
+# verify 1.0.51
+name = "cobbledup_codexlock-1.0.0"
+filename = "cobbledup_codexlock-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/58c40ce2ecfbbbe93d6451d8efb32c2aa4b7dc22"
+hash-format = "sha256"
+hash = "8dcd29bdc422481432552250475a2a7ddea20a369aef0ab096b0d343142a0774"

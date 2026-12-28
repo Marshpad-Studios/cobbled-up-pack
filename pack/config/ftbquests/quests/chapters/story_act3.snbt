@@ -32,6 +32,23 @@
 		{
 			dependencies: ["40F0E550E9F9B4D0"]
 			icon: {
+				id: "cobbledup:starter_pedestal"
+			}
+			id: "5985A2C41E7B3D03"
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				advancement: "cobbledup:story/partner/act3"
+				criterion: ""
+				id: "5985A2C41E7B3E03"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5985A2C41E7B3D03"]
+			icon: {
 				id: "minecraft:writable_book"
 			}
 			id: "4E10A8FFFCDD4B16"
@@ -43,7 +60,7 @@
 				id: "42E97AFAD20CD4C7"
 				type: "advancement"
 			}]
-			x: 2.0d
+			x: 4.0d
 			y: 0.0d
 		}
 		{
@@ -60,7 +77,7 @@
 				id: "573CAC9F23D5DC32"
 				type: "advancement"
 			}]
-			x: 4.0d
+			x: 6.0d
 			y: 0.0d
 		}
 		{
@@ -77,7 +94,7 @@
 				id: "2392D20EAD439B53"
 				type: "advancement"
 			}]
-			x: 6.0d
+			x: 8.0d
 			y: 0.0d
 		}
 		{
@@ -94,7 +111,7 @@
 				id: "2DD51D56EF068385"
 				type: "advancement"
 			}]
-			x: 8.0d
+			x: 10.0d
 			y: 0.0d
 		}
 		{
@@ -111,7 +128,7 @@
 				id: "32B87F1A7FEDF25D"
 				type: "advancement"
 			}]
-			x: 10.0d
+			x: 12.0d
 			y: 0.0d
 		}
 		{
@@ -128,7 +145,7 @@
 				id: "139D6C94A5ED26A4"
 				type: "advancement"
 			}]
-			x: 12.0d
+			x: 14.0d
 			y: 0.0d
 		}
 		{
@@ -145,7 +162,7 @@
 				id: "38FA98CA59B2F1B1"
 				type: "advancement"
 			}]
-			x: 14.0d
+			x: 16.0d
 			y: 0.0d
 		}
 	]

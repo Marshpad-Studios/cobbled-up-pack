@@ -1,0 +1,9 @@
+# verify 1.0.51
+name = "cobbledup_dungeonfix-1.0.0"
+filename = "cobbledup_dungeonfix-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/38815944cf6b3d29975c76b46b6f6ada12f4ce8c"
+hash-format = "sha256"
+hash = "a3ce46adf4fe6a3f4fdd2b16e548f6d14dc6bdc93a8399e2747cabfc3c9887c8"

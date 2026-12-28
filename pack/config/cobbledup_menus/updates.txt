@@ -1,0 +1,228 @@
+; COBBLED UP UPDATE NOTES. Shown in the What's New pop-up and the UPDATE LOG screen on the main menu.
+; Newest update first. Add a block here in the SAME publish that bumps the pack version.
+; "# version | date players see | yyyy-mm-dd", then "## heading" and "- line" (**bold** works). Lines starting with ; are ignored.
+; Write for players: what changed for them. No file names, change numbers, key letters or spoilers.
+
+# 1.0.51 | December 28, 2026 | 2026-12-28
+## New
+- **One shared backpack:** you have one backpack inventory now. Every backpack you carry opens the same items, and nobody else can see them. The items from your extra backpacks move into it.
+- **Claim:** items that don't fit wait for you on your Cobblewatch, with the time you have left to pick them up. Gifts and event prizes arrive there too. A blinking Claim button shows up when something is waiting.
+- **One set of satchel balls:** every Poké Ball Satchel you carry shows the same 64 balls. Turn the mouse wheel over it to choose which ball to take out.
+- **What's New:** this page shows up once after every update. Look back at older ones with the Update Log button on the main menu.
+- **Every weapon type for more metals:** Hallowed, Copper, Durasteel, Tidesinger, Thallasium, Terminite, Aeternium, Cincinnasite, Nether Ruby, Flaming Ruby, Resonarium and Warden can now be made into every kind of weapon.
+- **A new starter for every new league:** become a Champion and start another league, and Professor Rowan has you choose a starter you have never caught. Your old team goes to your PC to rest.
+- **Retired champion teams:** beat a Champion and that team is retired. Those exact Pokémon can't be used in the story and league battles of your next leagues, but they still battle anywhere else. Trainers recognize a retired team and tell you who has to stay behind.
+- **Badge Display:** Coach Dale gives you one after your first championship, and it now shows the Pokémon you won that league with.
+- **Dungeon errands:** every dungeon now has a real errand for Ronan. Find or craft what he needs to get that gate open, and hand it over. He no longer checks your armor or weapons.
+- Every Poké Ball now shows its catch rate when you hover it.
+## Changed
+- Poké Balls only go into the Poké Ball Satchel now, not into bundles. Balls that were in a bundle move out by themselves.
+- **Upgrading gear:** gear now upgrades by doing what it is made for. Shields count hits blocked, fishing rods and Poké Rods count catches, armor counts damage taken, elytra count blocks flown, and hoes also count crops you harvest with a right click and soil you till. Progress you already made is kept.
+- **Legend Codex:** it now opens when you become Champion for the first time. Legends you had started before that are cleared, and you start fresh once you win your first league. The Lorekeeper starts selling clues then too.
+- The lake trio now asks for six badges in your second league, and the three beasts for all eight.
+- Every piece of gear can now be enchanted.
+- Weapons made of Mythic Metals now roll a rarity too.
+- Players can't hurt each other in dungeons, and the supply chest there is now per player.
+- Dungeons you haven't unlocked keep their names secret.
+- The quest tracker now follows a whole dungeon contract by itself.
+## Fixed
+- The map works in the Nether again: it shows the level you are standing on.
+- Every player near you now shows their face on the minimap and the map, not only your friends.
+- Escape no longer jumps back and forth between the item list and the Field Guide.
+- The shopkeeper's leg no longer spins in the item list.
+- Weapon Arts no longer hit calm wild Pokémon.
+- The Void Blossom and the Obsidilith can be beaten again.
+- Bows, crossbows and thrown tridents now always get their own kills, even if you switch items.
+- Recipe previews no longer show a rarity before it is rolled.
+- Thallasium, Terminite and Aeternium armor now wears out like other armor and no longer stacks.
+- The Ossukage Blade no longer breaks on its first hit.
+
+# 1.0.50 | December 27, 2026 | 2026-12-27
+## New
+- **Breeding guide:** the Field Guide's breeding and pasture pages are rewritten, with new pages for egg groups, breeding from A to Z and pasture items. They also explain that breeding is off until you turn it on.
+## Changed
+- Pokémon in pastures no longer drop Relic Coins.
+
+# 1.0.49 | December 24, 2026 | 2026-12-24
+## New
+- **Field Guide makeover:** a new look for the whole guide, a better search page, and thousands of pages rewritten or filled in.
+- **More item list tabs:** see what the Deconstructor gives back, villager trades, shops, mob drops, Piglin bartering and more.
+- **New backpack top:** a leather flap with three sorting buttons.
+## Changed
+- The item list only shows things you can really get.
+- The Poké Ball Satchel only holds Poké Balls.
+## Fixed
+- Evolution and level-up music plays again.
+- Items inside bundles work in battle.
+- Long song names no longer cover the hotbar.
+
+# 1.0.48 | December 23, 2026 | 2026-12-23
+## New
+- **Deconstructor:** a new block that turns spare tools, weapons and armor back into half of their materials. Rarity and enchantments are lost, so choose carefully.
+## Fixed
+- Shears collect leaves, grass, vines and cobwebs again.
+- Shiny perks now raise the normal shiny chance by their percentage instead of adding far too much.
+
+# 1.0.47 | December 22, 2026 | 2026-12-22
+## New
+- **Legend quests:** all 61 now have story steps, a puzzle and a keeper battle for the key.
+- **After-battle report:** a new look that opens right away and explains every move.
+- Enchanting has its own recipe tab.
+## Changed
+- Village guards are stronger, heal, fight more kinds of monsters and get replaced when they fall.
+- Gyms can appear in more biomes, so they are closer. This only affects land nobody has explored yet.
+- Gear panels show range and all stats.
+- Skill perks with two lines leading into them need both.
+## Fixed
+- Learning two new moves from one battle no longer loses the second one.
+
+# 1.0.46 | December 22, 2026 | 2026-12-22
+## New
+- **Quest book:** the Cobblewatch Quests page is now a storybook, with Where, Why and How in their own boxes and a section just for animals.
+- **After-battle report**, and Pokémon now evolve out in the world.
+- **Battle history** tab.
+- **Buy and sell:** shops have a Buy / Sell switch.
+- **Ride trust:** each rideable Pokémon needs its own friendship before it lets you ride.
+- Change a Pokémon's ball from its summary screen.
+- Set a Destination on the map and the arrow at the top of your screen leads you there.
+- Track several legends at once.
+- Hide your armor in the Cobblewatch settings. It still protects you.
+- Flying Pokémon make wing sounds.
+## Changed
+- **Skill trees reworked:** each tree has its own job now. Your skill trees reset once so you can choose again.
+- Wild Pokémon only get upset for a reason.
+- Backpacks go into your grave when you die.
+- Recipe screens have a new navy and gold look.
+## Fixed
+- The "obstructed or too far away" message when sending out your Pokémon.
+- Upgrading an older backpack no longer loses the items that don't fit.
+- Berry trees really grow faster on Rich Soil Farmland.
+- Boss challenges and quest photos count properly.
+
+# 1.0.45 | December 21, 2026 | 2026-12-21
+## Fixed
+- Alpha battles start again.
+- Gym safety works as intended.
+
+# 1.0.44 | December 21, 2026 | 2026-12-21
+## New
+- Auto-run and selfie zoom.
+- An extra badge case and more display cases.
+- A pointer that helps you find gyms, and raid keys.
+## Changed
+- Graves last 20 minutes.
+- Riding uses up your Pokémon's stamina.
+- Wild Pokémon are calmer.
+- Reforging is cheaper.
+- New backpacks have smaller sizes.
+- You take no damage while you are in a battle, and mobs below can't hit you while you fly.
+## Fixed
+- A safety net gets you out of stuck battles.
+
+# 1.0.43 | December 19, 2026 | 2026-12-19
+## New
+- **Key bind tools:** unbind or disable any key from the Controls screen.
+## Changed
+- Anyone can spectate a battle from the interaction wheel again.
+## Fixed
+- Spectating no longer gets you stuck, and leaving the stands works every time.
+
+# 1.0.42 | December 19, 2026 | 2026-12-19
+## New
+- Your friends list shows when each friend was last online.
+## Fixed
+- Friends who are far away have a bigger icon and a name on the world map.
+
+# 1.0.41 | December 18, 2026 | 2026-12-18
+## New
+- **Research tab** in the Research Pokédex, with training, habitat, your best and survey pages.
+- **Shiny view** in the Pokédex: see which shinies you have seen and caught.
+- **Catch titles**, from Pokémon Collector to Pokédex Champion.
+- Pick which monitor the game uses for fullscreen, in Video Settings.
+## Changed
+- Chest labels are easier to read and come in 10 colors.
+- Research scans show their results in boxes around the scan ring.
+## Fixed
+- Some gym and league chests that were empty now have loot.
+- Several Pokémon habitats and town buildings appear properly.
+
+# 1.0.40 | December 17, 2026 | 2026-12-17
+## New
+- **Exploration quests:** 28 quest lines with Wren.
+- **Pokémon and survival quests:** type specialists, field research, hunting, mining and farming.
+- **New Quests page** with a Journey overview.
+- **Research Pokédex:** a rare reward for recording every regular wild Pokémon.
+- **Name your chests**, barrels and shulker boxes.
+- Track a friend, and an arrow at the top of your screen leads you to them.
+- Boats leave wakes on the water.
+## Changed
+- Riding speed and handling now depend on the Pokémon's level, size and friendship.
+## Fixed
+- Your Trainer Card opens while you hold a shield.
+- The recipe book no longer gets stuck open on the Cooking Pot.
+- Several quests that could never be finished.
+- Evolving a Pokémon no longer counts as catching one.
+
+# 1.0.39 | December 16, 2026 | 2026-12-16
+## New
+- **Boss quest lines** for 25 bosses, with rumors, contracts and trophies for your wall.
+- **Wanted Posters**, **Slayer Ranks** and Juniper's animal quests.
+- **Boss challenges:** Deathless, Swift and Lone Wolf.
+- See friends on the map from anywhere, give them nicknames, and watch wild battles.
+- The Field Guide covers every item, block, creature, structure and biome.
+## Changed
+- Loot chests in structures are now separate for every player.
+- Any armor can have a rarity.
+- Guards get stronger along with the monsters.
+- Wild Pokémon are more spread out.
+- Scanning a Pokémon you already know is instant.
+## Fixed
+- Sort buttons and rarity borders show up properly on all storage.
+
+# 1.0.38 | December 16, 2026 | 2026-12-16
+## New
+- The Poké Ball Satchel can turn up in early chests.
+## Changed
+- Skill perks are explained in plain words.
+- Wild Pokémon appear over a wider area.
+## Fixed
+- Your camera goes back to third person after a Pokédex scan.
+- Poké Balls inside the satchel can be used in battle.
+
+# 1.0.37 | December 15, 2026 | 2026-12-15
+## New
+- Smarter chest sorting, with buttons that move matching items.
+- 617 Field Guide pages for items, crops and food.
+- Attack through tall grass with any item.
+## Changed
+- Upgrading tools takes much less work.
+- Practice battles no longer drop loot.
+## Fixed
+- Remnant boss gear can be repaired.
+- Accessories show up again after you claim your grave.
+- Pokédex scanning works in third person.
+- Leaderboards no longer flicker from a distance.
+
+# 1.0.36 | December 15, 2026 | 2026-12-15
+## New
+- **Poké Ball Satchel:** a bag just for Poké Balls.
+- Lock chest slots so sorting leaves them alone.
+- Item list pages that tell you where to find 80 wild resources.
+## Changed
+- Spell books, scrolls and spell enchantments are gone. Weapon Arts stay.
+- Slightly fewer wild Pokémon appear.
+## Fixed
+- Two-turn moves work properly in double battles.
+- Lights work properly in special areas.
+- The camera no longer gets stuck in first person in boats.
+
+# 1.0.33 | December 14, 2026 | 2026-12-14
+## New
+- **Automatic updates:** Cobbled Up moved to Prism Launcher and now updates itself every time you press Launch.
+- Look back at notifications you missed in the notification history.
+## Changed
+- Throwing a Poké Ball needs a clear shot. If something is in the way, you get the ball back.
+- Remnants and Champions are less brutal, and the strongest Remnants fade away after 10 minutes.
+- Catch rate messages no longer fill up the chat.
+## Fixed
+- The server no longer lags every 5 minutes.

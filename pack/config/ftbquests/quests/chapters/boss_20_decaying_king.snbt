@@ -264,7 +264,7 @@
 			dependencies: ["75CB079BCCAFB1ED"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:golden_apple"
 			}
 			id: "185882A4DFBF3788"
 			size: 1.0d

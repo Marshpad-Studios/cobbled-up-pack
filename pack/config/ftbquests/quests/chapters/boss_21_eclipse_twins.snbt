@@ -264,7 +264,7 @@
 			dependencies: ["484944BD573453C9"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:clock"
 			}
 			id: "64EBAA964BAA535C"
 			size: 1.0d

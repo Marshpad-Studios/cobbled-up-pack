@@ -291,7 +291,7 @@
 			dependencies: ["78F5325DEEA79853"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:turtle_helmet"
 			}
 			id: "150EA8EB27A980FD"
 			size: 1.0d

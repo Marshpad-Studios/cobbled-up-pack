@@ -1,0 +1,9 @@
+# verify 1.0.51
+name = "cobbledup_teamlock-1.0.0"
+filename = "cobbledup_teamlock-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/8345d9499ab849caf87f0ba44a26ea9014fbe8b8"
+hash-format = "sha256"
+hash = "282085d2da7de29aa6e1207f490aa9933b0a8e6f6e374db307b758a987703cf6"

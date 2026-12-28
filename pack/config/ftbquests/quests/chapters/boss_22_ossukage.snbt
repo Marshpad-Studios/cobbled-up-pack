@@ -260,7 +260,9 @@
 			dependencies: ["089417D0E5A1E548"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				components: { "minecraft:potion_contents": { potion: "minecraft:invisibility" } }
+				count: 1
+				id: "minecraft:potion"
 			}
 			id: "316E8A7A612F9079"
 			size: 1.0d

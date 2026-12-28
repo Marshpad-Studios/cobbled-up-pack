@@ -260,7 +260,9 @@
 			dependencies: ["0D031FEA0D3F092B"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				components: { "minecraft:potion_contents": { potion: "minecraft:healing" } }
+				count: 1
+				id: "minecraft:potion"
 			}
 			id: "7B6CB6D2DB2979B6"
 			size: 1.0d

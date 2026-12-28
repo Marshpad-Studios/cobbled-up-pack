@@ -395,7 +395,7 @@
 			dependencies: ["6751964C580C55CF"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:ender_pearl"
 			}
 			id: "4BD48B5491D02D09"
 			size: 1.0d

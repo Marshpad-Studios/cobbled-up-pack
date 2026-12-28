@@ -371,7 +371,9 @@
 			dependencies: ["3BD6FC80BFB9EBF2"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				components: { "minecraft:potion_contents": { potion: "minecraft:slow_falling" } }
+				count: 1
+				id: "minecraft:potion"
 			}
 			id: "0A913BF6EDAA5EB0"
 			size: 1.0d

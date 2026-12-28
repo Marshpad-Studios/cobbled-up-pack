@@ -118,7 +118,7 @@
 			y: 0.8d
 		}
 		{
-			dependencies: ["4C5E7591FFA6AC68"]
+			dependencies: ["49837591FFA6AC68"]
 			disable_toast: true
 			icon: {
 				id: "minecraft:trial_key"
@@ -276,12 +276,12 @@
 			dependencies: ["5B97104F022DB4C4"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:beacon"
 			}
-			id: "4C5E7591FFA6AC68"
+			id: "49837591FFA6AC68"
 			size: 1.0d
 			tasks: [{
-				id: "6F0C75E08A5589FF"
+				id: "298375E08A5589FF"
 				type: "custom"
 			}]
 			x: -2.0d

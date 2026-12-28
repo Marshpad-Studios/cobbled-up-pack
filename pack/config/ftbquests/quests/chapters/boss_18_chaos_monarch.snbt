@@ -268,7 +268,7 @@
 			dependencies: ["314A503223FC7AE7"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:carved_pumpkin"
 			}
 			id: "41211F4799F9E0B3"
 			size: 1.0d

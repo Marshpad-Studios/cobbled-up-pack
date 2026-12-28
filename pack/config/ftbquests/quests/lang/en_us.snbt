@@ -250,13 +250,6 @@
 		"&7How: &fPress [key:key.drop] to drop meat near a tiger and stay back while it eats. Porkchops work best (4 in 10 each), then chicken (3 in 10). Be careful: tigers attack."
 	]
 	quest.00E63EC41B4A3A29.title: "Get a Tiger's blessing"
-	quest.0100BCBEF738687B.quest_desc: [
-		"Wear a full set of iron armor or better."
-		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
-	]
-	quest.0100BCBEF738687B.quest_subtitle: "Bring the right thing for this fight"
-	quest.0100BCBEF738687B.title: "Prepare"
 	quest.0187A69BAB0977E9.quest_desc: [
 		"Clear &dThe Lunar Grove&r on your own, with no party. A rematch counts too."
 		""
@@ -283,7 +276,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Throne of Chaos, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fA king whose throne is everywhere at once. Beating him lets Ronan set your contract for The Moonlit Cathedral."
+		"&7Why: &fA king whose throne is everywhere at once. Beating him lets Ronan set your contract for the next dungeon."
 		"&7How: &fClear The Soul Citadel, then finish Ronan's contract. Then go to the Boss Gate and pick The Throne of Chaos. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.03571AEC5F1FD743.quest_subtitle: "Boss dungeon · tier 7"
@@ -336,7 +329,7 @@
 		"Defeat &bthe Monarch of Chaos&r. A king who never stays where you hit him. Now and then chaos swaps everyone in the arena around."
 		""
 		"&7Where: &fThe last room of The Throne of Chaos."
-		"&7Why: &fA king whose throne is everywhere at once. Beating him lets Ronan set your contract for The Moonlit Cathedral."
+		"&7Why: &fA king whose throne is everywhere at once. Beating him lets Ronan set your contract for the next dungeon."
 		"&7How: &fHe never stays where you hit him, and chaos swaps everyone around. Keep your eyes on him after each swap. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.05BCD4A8DEF8D35D.quest_subtitle: "Defeat the Monarch of Chaos"
@@ -431,6 +424,8 @@
 	quest.087F844EF25206DA.quest_desc: [
 		"Ronan's goals before he sends you in. Kills count from his briefing. Skill levels, places and boss kills count even if you did them before."
 		""
+		"Ronan keeps the 3 skulls. Everyone brings their own, even in a group. You hand them over when you tell him you're ready."
+		""
 		"Tip: the &eExplorer's Compass&r and &eNature's Compass&r can find every place on this list."
 	]
 	quest.087F844EF25206DA.quest_subtitle: "Prove you're ready for The Soul Citadel"
@@ -446,7 +441,7 @@
 		"Defeat &bthe Solar Creeper&r. A piece of the sun that learned to hiss. Solar flares burst under your feet; step out of the glow, and lure the Creeper into one."
 		""
 		"&7Where: &fThe last room of The Sunfall Crater."
-		"&7Why: &fA fallen piece of the sun learned to hiss. Beating it lets Ronan set your contract for The Forsaken Keep."
+		"&7Why: &fA fallen piece of the sun learned to hiss. Beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fSolar flares burst under your feet. Step out of the glow, and lure the Creeper into a flare so it hurts itself. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.08D8DC6E7BCEDF97.quest_subtitle: "Defeat the Solar Creeper"
@@ -492,12 +487,15 @@
 	quest.0A51F67759920E99.quest_subtitle: "Bring Ronan the news"
 	quest.0A51F67759920E99.title: "The aftermath"
 	quest.0A913BF6EDAA5EB0.quest_desc: [
-		"Have 2 Potions of Slow Falling on you."
+		"Bring Ronan 2 Potions of Slow Falling."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe rift opens high up. He has to jump to reach it, and he wants to land well."
+		"&7How: &fBrew it from an Awkward Potion and a Phantom Membrane."
 	]
-	quest.0A913BF6EDAA5EB0.quest_subtitle: "Bring the right thing for this fight"
-	quest.0A913BF6EDAA5EB0.title: "Prepare"
+	quest.0A913BF6EDAA5EB0.quest_subtitle: "What he needs to open that gate"
+	quest.0A913BF6EDAA5EB0.title: "Slow Falling for Ronan"
 	quest.0AEAB796DCC49197.quest_desc: [
 		"Clear &dThe Throne of Chaos&r on your own, with no party. A rematch counts too."
 		""
@@ -713,7 +711,7 @@
 		"Its chest holds an &6Obsidian Heart&r."
 		""
 		"&7Where: &fThe last room of The Obsidian Vault."
-		"&7Why: &fIts Obsidian Heart makes the Mob Ward and the Blast Amplifier, and beating it lets Ronan set your contract for The Rotting Court."
+		"&7Why: &fIts Obsidian Heart makes the Mob Ward and the Blast Amplifier, and beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fWhen its shield is up, back off and wait; hit it only when the shield drops. Watch the floor for the pillars it raises. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.103B316E64BDEA39.quest_subtitle: "Defeat the Obsidilith Boss"
@@ -784,7 +782,7 @@
 	quest.1076BBBE04A3D874.quest_subtitle: "50 Wither Skeletons in total"
 	quest.1076BBBE04A3D874.title: "Wither Skeleton II"
 	quest.107A31007B5BB690.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Golem Forge&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Golem Forge&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -844,7 +842,7 @@
 	quest.10DFC85A6ABA98D3.quest_desc: [
 		"&o\"The weald's heroes respect a hundred victories over trainers.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Ronan Kross's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Zamazenta's monument in the Forest Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -1152,7 +1150,7 @@
 	quest.131E89228DBE4DE8.quest_desc: [
 		"&o\"The king's steeds return when the king does.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Glastrier's monument in the Frozen Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -1190,7 +1188,7 @@
 	quest.13358B423A3AA069.quest_desc: [
 		"&o\"Team Rocket built something they couldn't control. Beat their ambushes until they talk.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Follow Professor Oak's quest. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Put Ancient DNA, a Cloning Catalyst and a Clone Stabilizer into a fossil machine. Mewtwo wakes up and joins your team."
 		""
@@ -1220,7 +1218,7 @@
 	quest.136B8276888DFAA9.quest_desc: [
 		"&o\"Where life is found, its destroyer follows.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Wren's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Yveltal's monument in the Distortion Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -1243,7 +1241,7 @@
 	quest.13A023CCC86CCEA3.quest_desc: [
 		"&o\"Win ten battles with nothing but fists: a team of Fighting types only.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Ronan Kross's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Kubfu's monument in the Johto Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -1278,7 +1276,7 @@
 	quest.13E49DD9D003DA62.quest_subtitle: "Any 4 of these."
 	quest.13E49DD9D003DA62.title: "Four Piglin Places"
 	quest.13EAE606599C1978.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Bone Shrine&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Bone Shrine&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -1290,12 +1288,15 @@
 	quest.13F0C76EE026964F.quest_subtitle: "Grass Specialist: pick your reward."
 	quest.13F0C76EE026964F.title: "Talk to Professor Oak"
 	quest.14005D129B1CA3C4.quest_desc: [
-		"Have 16 wool on you."
+		"Bring Ronan 16 Wool."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fIf the gate makes a sound, the Warden hears it. He pads the hinges with it."
+		"&7How: &fShear sheep. Any color counts, and you can mix them."
 	]
-	quest.14005D129B1CA3C4.quest_subtitle: "Bring the right thing for this fight"
-	quest.14005D129B1CA3C4.title: "Prepare"
+	quest.14005D129B1CA3C4.quest_subtitle: "What he needs to open that gate"
+	quest.14005D129B1CA3C4.title: "Wool for Ronan"
 	quest.141EA5BE8C746C49.quest_desc: [
 		"Mine 256 Nether Quartz Ore."
 		""
@@ -1340,12 +1341,15 @@
 	quest.14645A62201BEBE2.quest_subtitle: "Optional challenge"
 	quest.14645A62201BEBE2.title: "&eDeathless"
 	quest.14A2D9D3999CE1FA.quest_desc: [
-		"Have 4 Soul Lanterns on you."
+		"Bring Ronan 4 Soul Lanterns."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe shade holds the door shut from the inside, and it hates light."
+		"&7How: &fCraft each one from 1 Soul Torch and 8 Iron Nuggets."
 	]
-	quest.14A2D9D3999CE1FA.quest_subtitle: "Bring the right thing for this fight"
-	quest.14A2D9D3999CE1FA.title: "Prepare"
+	quest.14A2D9D3999CE1FA.quest_subtitle: "What he needs to open that gate"
+	quest.14A2D9D3999CE1FA.title: "Soul Lanterns for Ronan"
 	quest.14AD8EFEB599E364.quest_desc: [
 		"Catch any &ePoison&r-type Pokémon."
 		""
@@ -1436,12 +1440,15 @@
 	quest.14ED5A974559FE72.quest_subtitle: "Mine 768 Cincinnasite Ore"
 	quest.14ED5A974559FE72.title: "Cincinnasite IV"
 	quest.150EA8EB27A980FD.quest_desc: [
-		"Have a Turtle Shell, or 3 Potions of Water Breathing."
+		"Bring Ronan a Turtle Shell, or 3 Potions of Water Breathing."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe wheel that opens the temple is under water, and he has to turn it."
+		"&7How: &fCraft the Turtle Shell from 5 Turtle Scutes. Baby turtles drop one when they grow up. Or brew Water Breathing from an Awkward Potion and a Pufferfish."
 	]
-	quest.150EA8EB27A980FD.quest_subtitle: "Bring the right thing for this fight"
-	quest.150EA8EB27A980FD.title: "Prepare"
+	quest.150EA8EB27A980FD.quest_subtitle: "What he needs to open that gate"
+	quest.150EA8EB27A980FD.title: "Air for Ronan"
 	quest.152279AB15A1033D.quest_desc: [
 		"A second lead on the Gatekeeper."
 		""
@@ -1477,7 +1484,7 @@
 	quest.153E0F38A62207EE.quest_subtitle: "Meet the explorer next door."
 	quest.153E0F38A62207EE.title: "Meet Wren"
 	quest.153ECF5C94F5CDB6.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Gatekeeper's Hall&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Gatekeeper's Hall&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -1534,7 +1541,7 @@
 	quest.1592DF34D0F91B74.quest_desc: [
 		"&o\"The heroes' old enemy stirs once both are found.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Ronan Kross's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Eternatus's monument in the Distortion Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -1560,7 +1567,7 @@
 	quest.15AD253912A4699C.quest_desc: [
 		"&o\"Cursed stakes lie in old ruins. Gather eight of one color.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Sage Aldous's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Chien-Pao's monument in the Frozen Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -1631,7 +1638,7 @@
 	quest.15CDF503EFD622EF.quest_desc: [
 		"&o\"An egg glows inside the guarded temple under the sea.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Nurse Joy's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Manaphy's monument in the Sea Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -1684,7 +1691,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Overgrown Hollow, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fIt's the first boss behind the Boss Gate. Its Void Thorn goes into the Charged Ender Pearl, and beating it lets Ronan set your contract for The Gatekeeper's Hall."
+		"&7Why: &fIt's the first boss behind the Boss Gate. Its Void Thorn goes into the Charged Ender Pearl, and beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fReach Warfare level 20 first. Then go to the Boss Gate and pick The Overgrown Hollow. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.15FAC582AB5632A8.quest_subtitle: "Boss dungeon · iron or diamond gear"
@@ -1728,7 +1735,7 @@
 	quest.16292B6C5B9A871C.quest_desc: [
 		"&o\"A jewel of the soul lies in the ruins beneath the waves.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Wren's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Latios's monument in the Forest Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -2064,7 +2071,7 @@
 	quest.184C0187F52774DE.quest_desc: [
 		"&o\"Where the Engine tore the world, something watches back.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow the Warden's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Giratina's monument in the Distortion Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -2077,12 +2084,15 @@
 	quest.184C0187F52774DE.quest_subtitle: "Distortion Sanctum"
 	quest.184C0187F52774DE.title: "Giratina"
 	quest.185882A4DFBF3788.quest_desc: [
-		"Have 3 Golden Apples on you."
+		"Bring Ronan 3 Golden Apples."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe lock is rotten through, and golden apples cure rot."
+		"&7How: &fCraft each one from 1 Apple and 8 Gold Ingots."
 	]
-	quest.185882A4DFBF3788.quest_subtitle: "Bring the right thing for this fight"
-	quest.185882A4DFBF3788.title: "Prepare"
+	quest.185882A4DFBF3788.quest_subtitle: "What he needs to open that gate"
+	quest.185882A4DFBF3788.title: "Golden Apples for Ronan"
 	quest.1866FA2AD735B05A.quest_desc: [
 		"Visit this End biome. The world map (&e[key:gui.xaero_open_map]&r) shows biome names."
 		""
@@ -2298,7 +2308,7 @@
 	quest.19CF14E2BD608883.quest_desc: [
 		"&o\"Rings in the dark of Turnback Cave lead somewhere else entirely.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Hoopa's monument at Turnback Cave in the Distortion Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -2367,7 +2377,7 @@
 	quest.1A3028E660729262.quest_desc: [
 		"&o\"Dotted tablets hide in a pyramid of sand, under a hut of snow, and in a city of the deep dark.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Regirock's monument in the Desert Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -2467,16 +2477,12 @@
 	quest.1AD16262334378D5.quest_subtitle: "400 Piglins in total"
 	quest.1AD16262334378D5.title: "Piglin III"
 	quest.1AD39FC086FB0944.quest_desc: [
-		"The Overgrown Hollow opens behind the Boss Gate in Ronan's lair."
+		"Ronan has everything he needs. Bring him the Void Lily and tell him you're ready. He takes it and opens &dThe Overgrown Hollow&r at the Boss Gate."
 		""
-		"This completes on its own when the gate opens the dungeon."
-		""
-		"&7Where: &fThe Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fThe gate opens The Overgrown Hollow, the dungeon that leads to this boss."
-		"&7How: &fWalk through the gate when it offers this dungeon. This quest ticks by itself as the dungeon opens."
+		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
-	quest.1AD39FC086FB0944.quest_subtitle: "Opens at the Boss Gate"
-	quest.1AD39FC086FB0944.title: "The Overgrown Hollow"
+	quest.1AD39FC086FB0944.quest_subtitle: "Then the Boss Gate opens The Overgrown Hollow"
+	quest.1AD39FC086FB0944.title: "Tell Ronan you're ready"
 	quest.1ADDF63BBC851CCE.quest_desc: [
 		"Catch 3 Bug-type Pokémon. Any species counts."
 	]
@@ -2914,12 +2920,15 @@
 	quest.1DACED31018BC8E6.quest_subtitle: "Raid Dens Mastered: pick your reward."
 	quest.1DACED31018BC8E6.title: "Talk to Professor Oak"
 	quest.1DC431DF137F8206.quest_desc: [
-		"Have 2 Potions of Swiftness on you."
+		"Bring Ronan 2 Potions of Swiftness."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe gate falls shut on whoever lifts it. He has to prop it and get out from under in time."
+		"&7How: &fBrew it from an Awkward Potion and Sugar."
 	]
-	quest.1DC431DF137F8206.quest_subtitle: "Bring the right thing for this fight"
-	quest.1DC431DF137F8206.title: "Prepare"
+	quest.1DC431DF137F8206.quest_subtitle: "What he needs to open that gate"
+	quest.1DC431DF137F8206.title: "Swiftness for Ronan"
 	quest.1DC8077EB0CE2702.quest_desc: [
 		"Spot a Flying Fish in the wild."
 		""
@@ -3026,7 +3035,7 @@
 	quest.1EC83AA1CA0B635A.quest_desc: [
 		"&o\"A fallen king hungers. Grow carrots where snow falls.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Calyrex's monument in the Frozen Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -3053,7 +3062,7 @@
 	quest.1ECE66998306CB87.quest_subtitle: "Bring Ronan the news"
 	quest.1ECE66998306CB87.title: "The aftermath"
 	quest.1ED179ACADA21999.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Abyssal Rift&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Abyssal Rift&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -3430,7 +3439,7 @@
 	quest.20949621B1FE460A.quest_desc: [
 		"&o\"Cursed stakes lie in old ruins. Gather eight of one color.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Sage Aldous's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Ting-Lu's monument in the Desert Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -4004,7 +4013,7 @@
 	quest.242E483997994458.quest_subtitle: "Savannas and Deserts"
 	quest.242E483997994458.title: "Kangaroo"
 	quest.245E1ED30FA46FC1.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Rime Cavern&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Rime Cavern&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -4028,7 +4037,7 @@
 	quest.246FD2450BBEF1F6.quest_desc: [
 		"&o\"A red orb sleeps in a fortress of fire.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Ronan Kross's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Groudon's monument in the Volcano Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -4544,7 +4553,7 @@
 	quest.27F905AA3A444414.quest_desc: [
 		"&o\"Catch Koraidon and Miraidon, then look under the crystal pool.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Terapagos's monument in the Great Crater (use the &dGreat Crater Gate&r in the Hall of Sanctums, or type &b/legends crater&r), open the forcefield and win the catch battle."
 		""
@@ -4601,7 +4610,7 @@
 		"Drops: &6Void Thorn&r and &6Crystal Fruit&r."
 		""
 		"&7Where: &fThe last room of The Overgrown Hollow."
-		"&7Why: &fIt's the first boss behind the Boss Gate. Its Void Thorn goes into the Charged Ender Pearl, and beating it lets Ronan set your contract for The Gatekeeper's Hall."
+		"&7Why: &fIt's the first boss behind the Boss Gate. Its Void Thorn goes into the Charged Ender Pearl, and beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fStay mobile: step out of the spike rings, burn the poison off with milk or a Honey Bottle, and hit the flower whenever it stops to fire petals. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.282D49E69E45E727.quest_subtitle: "Defeat the Void Blossom Boss"
@@ -4719,7 +4728,7 @@
 		"Defeat &bthe Lunar Monstrosity&r. A giant plant from another moon. Fire is its weakness: lure it to a brazier and strike the fire to set it ablaze."
 		""
 		"&7Where: &fThe last room of The Lunar Grove."
-		"&7Why: &fA plant from another moon has taken over the grove. Beating it lets Ronan set your contract for The Golem Forge."
+		"&7Why: &fA plant from another moon has taken over the grove. Beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fFire is its weakness. Lure it next to a brazier and strike the fire to set it ablaze, then attack while it burns. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.28FFF1135AD014BF.quest_subtitle: "Defeat the Lunar Monstrosity"
@@ -4799,7 +4808,7 @@
 	quest.299404EEBEE02B98.quest_desc: [
 		"&o\"Cursed stakes lie in old ruins. Gather eight of one color.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Sage Aldous's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Chi-Yu's monument in the Volcano Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -4893,12 +4902,15 @@
 	]
 	quest.2A2FE963D9020A64.title: "Chorus Forest"
 	quest.2A32C337A7554C16.quest_desc: [
-		"Have a Totem of Undying on you."
+		"Bring Ronan a Totem of Undying."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe spire takes a life from whoever opens it. The totem gives it one that is not his."
+		"&7How: &fEvokers drop it. They live in Woodland Mansions and come along in big raids."
 	]
-	quest.2A32C337A7554C16.quest_subtitle: "Bring the right thing for this fight"
-	quest.2A32C337A7554C16.title: "Prepare"
+	quest.2A32C337A7554C16.quest_subtitle: "What he needs to open that gate"
+	quest.2A32C337A7554C16.title: "A Totem of Undying for Ronan"
 	quest.2A341854A768C263.quest_desc: [
 		"Visit this End biome. The world map (&e[key:gui.xaero_open_map]&r) shows biome names."
 		""
@@ -5001,7 +5013,7 @@
 	]
 	quest.2AE707BF494572CE.title: "Heavy Core"
 	quest.2AE81D95D45ECCA5.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Sunfall Crater&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Sunfall Crater&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -5331,7 +5343,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Rotting Court, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fA rotting king still holds court. Beating him lets Ronan set your contract for The Eclipse Sanctum."
+		"&7Why: &fA rotting king still holds court. Beating him lets Ronan set your contract for the next dungeon."
 		"&7How: &fClear The Obsidian Vault, then finish Ronan's contract. Then go to the Boss Gate and pick The Rotting Court. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.2CABA2DED648C48B.quest_subtitle: "Boss dungeon · tier 8"
@@ -5443,7 +5455,7 @@
 	quest.2D6CCC71D0B4D993.quest_desc: [
 		"&o\"The piglins' bastions hide a stone that still burns.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Ronan Kross's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Heatran's monument in the Volcano Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -5914,7 +5926,7 @@
 	quest.30B8BDF0D9CED324.quest_desc: [
 		"&o\"A humming meteorite crashed among the outer End islands.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Deoxys's monument in the Sky Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -5947,7 +5959,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Obsidian Vault, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fIts Obsidian Heart makes the Mob Ward and the Blast Amplifier, and beating it lets Ronan set your contract for The Rotting Court."
+		"&7Why: &fIts Obsidian Heart makes the Mob Ward and the Blast Amplifier, and beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fClear the dungeon before it, then finish Ronan's contract. Then go to the Boss Gate and pick The Obsidian Vault. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.3101F4B02EE6CE34.quest_subtitle: "Boss dungeon · netherite and pearls"
@@ -5996,12 +6008,15 @@
 	]
 	quest.316CC6022EAA9394.title: "Stove"
 	quest.316E8A7A612F9079.quest_desc: [
-		"Have 2 Potions of Invisibility on you."
+		"Bring Ronan 2 Potions of Invisibility."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fOssukage cuts down whoever touches the gate, so Ronan has to do it unseen."
+		"&7How: &fBrew Night Vision from an Awkward Potion and a Golden Carrot, then add a Fermented Spider Eye."
 	]
-	quest.316E8A7A612F9079.quest_subtitle: "Bring the right thing for this fight"
-	quest.316E8A7A612F9079.title: "Prepare"
+	quest.316E8A7A612F9079.quest_subtitle: "What he needs to open that gate"
+	quest.316E8A7A612F9079.title: "Invisibility for Ronan"
 	quest.317767209B91EE9E.quest_desc: [
 		"Look at one through a spyglass, in the Nether lava seas."
 		""
@@ -6152,7 +6167,7 @@
 	quest.32804EF87788D4A0.quest_desc: [
 		"&o\"Where the mask was won, a poisoned sweet waits.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Wren's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Pecharunt's monument in the Johto Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -6340,7 +6355,7 @@
 	quest.3439D55F71455346.quest_subtitle: "Use the Starter Pedestal, then talk to Rowan."
 	quest.3439D55F71455346.title: "Choose your partner"
 	quest.343BD963BDE57199.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Rotting Court&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Rotting Court&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -6358,7 +6373,7 @@
 	quest.3453C46E808DAEA9.quest_subtitle: "Unlocks a gold Mining perk"
 	quest.3453C46E808DAEA9.title: "Mining Mastery III"
 	quest.3454967AA4E0501A.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Moonlit Cathedral&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Moonlit Cathedral&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -6522,7 +6537,7 @@
 	quest.3568BBE78ACEEA03.quest_desc: [
 		"&o\"Three beasts bow only to a trainer whose badge case is full.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Suicune's monument in the Frozen Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -6579,7 +6594,7 @@
 	quest.359B5B7B204E796E.quest_subtitle: "Water · Cascade Badge"
 	quest.359B5B7B204E796E.title: "Misty"
 	quest.35A36E702E9306E0.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Champion's Barrow&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Champion's Barrow&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -6696,7 +6711,7 @@
 	]
 	quest.367C0922B88D69CA.title: "Reach Level 80"
 	quest.3684F52817EFAEBA.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Deep Dark&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Deep Dark&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -6728,7 +6743,7 @@
 		"Destroy the &5Void Worm&r."
 		""
 		"&7Where: &fThe last room of The Abyssal Rift."
-		"&7Why: &fIt's one of the hardest fights in the chain, and beating it lets Ronan set your contract for The Bone Shrine."
+		"&7Why: &fIt's one of the hardest fights in the chain, and beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fFight from a platform you trust, bring Slow Falling and lots of arrows, and hit its head as it surfaces. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.36C96B2A307A0710.quest_subtitle: "Destroy the Void Worm."
@@ -6766,7 +6781,7 @@
 		"Defeat &bPermafrost&r. Living cold. Away from the braziers the frost creeps into you and saps your strength, so fight near the fire."
 		""
 		"&7Where: &fThe last room of The Rime Cavern."
-		"&7Why: &fThe cold here drains strength from anyone who stands still. Beating it lets Ronan set your contract for The Lunar Grove."
+		"&7Why: &fThe cold here drains strength from anyone who stands still. Beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fFight near the braziers so the frost can't build up on you. Warm food and Strength potions help. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.3717C4FB404CFDA7.quest_subtitle: "Defeat Permafrost"
@@ -6942,12 +6957,15 @@
 	quest.38561F3A96BBFA8B.quest_subtitle: "Fire · Volcano Badge"
 	quest.38561F3A96BBFA8B.title: "Blaine"
 	quest.385B5724922AC0AE.quest_desc: [
-		"Have a Map and a Compass on you."
+		"Bring Ronan a Map and a Compass."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fNobody remembers where the gate leads. He uses them to point it the right way."
+		"&7How: &fCraft a Compass from 4 Iron Ingots and 1 Redstone. Craft an Empty Map from Paper and a Compass, then use it once to make a Map."
 	]
-	quest.385B5724922AC0AE.quest_subtitle: "Bring the right thing for this fight"
-	quest.385B5724922AC0AE.title: "Prepare"
+	quest.385B5724922AC0AE.quest_subtitle: "What he needs to open that gate"
+	quest.385B5724922AC0AE.title: "A Map and a Compass for Ronan"
 	quest.38B0270BD9FB3CA3.quest_desc: [
 		"The embodiment of the planet's boiling core."
 		""
@@ -7083,13 +7101,16 @@
 		"&7How: &fSearch its biomes and use a Great Ball or better. Starters are rare spawns, so check often."
 	]
 	quest.39A88706BE3A7B9C.title: "Catch Cyndaquil"
-	quest.39C18222E2385FE5.quest_desc: [
-		"Have a diamond sword (or better) on you."
+	quest.49838222E2385FE5.quest_desc: [
+		"Find a Bell for Ronan."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe hall only opens when its bell rings, and somebody stole the bell."
+		"&7How: &fMany villages have a Bell in the middle. Weaponsmiths, toolsmiths and armorers sell them too."
 	]
-	quest.39C18222E2385FE5.quest_subtitle: "Bring the right thing for this fight"
-	quest.39C18222E2385FE5.title: "Prepare"
+	quest.49838222E2385FE5.quest_subtitle: "What he needs to open that gate"
+	quest.49838222E2385FE5.title: "A Bell for Ronan"
 	quest.39CF4A4E75CA3D9D.quest_desc: [
 		"Taverns stand on their own in the wild. A good place to trade and rest."
 		""
@@ -7142,7 +7163,7 @@
 	quest.3A4BC6D81B7B08A6.quest_subtitle: "Ronan's contract"
 	quest.3A4BC6D81B7B08A6.title: "Report to Ronan"
 	quest.3A6EEF992C899BF0.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Sunken Temple&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Sunken Temple&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -7326,7 +7347,7 @@
 	]
 	quest.3B8DCFE02D8D3F07.title: "Follow an Eye of Ender"
 	quest.3B90B57952377616.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Throne of Chaos&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Throne of Chaos&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -7418,12 +7439,15 @@
 	quest.3C92484D86F4B93A.quest_subtitle: "Finish every step, then see Professor Oak."
 	quest.3C92484D86F4B93A.title: "&eNormal Specialist"
 	quest.3C93481BAE5B2B24.quest_desc: [
-		"Have 3 Potions of Fire Resistance on you."
+		"Bring Ronan 3 Potions of Fire Resistance."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe handle on the gate is red hot, and he is the one who pulls it."
+		"&7How: &fBrew it from an Awkward Potion and Magma Cream."
 	]
-	quest.3C93481BAE5B2B24.quest_subtitle: "Bring the right thing for this fight"
-	quest.3C93481BAE5B2B24.title: "Prepare"
+	quest.3C93481BAE5B2B24.quest_subtitle: "What he needs to open that gate"
+	quest.3C93481BAE5B2B24.title: "Fire Resistance for Ronan"
 	quest.3C952B0545B4DAF1.quest_desc: [
 		"Win 2 badges. Isolde has a gift."
 		""
@@ -7639,7 +7663,7 @@
 	quest.3E63D59438FD3256.quest_desc: [
 		"&o\"Stand on the roof of the world at high noon and at midnight.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Cosmog's monument in the Sky Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -7798,7 +7822,7 @@
 	quest.3F1DDD65F28CD1DE.quest_desc: [
 		"&o\"Meridian is studying the lakes. Follow the main story.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Rowan's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Azelf's monument in the Sinnoh Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -7819,13 +7843,16 @@
 	]
 	quest.3F22FCA8F9DC0528.quest_subtitle: "Confront and catch Darkrai, the master of eternal shadows"
 	quest.3F22FCA8F9DC0528.title: "Nightmare Embodiment"
-	quest.3F4BC1B3F3E04D27.quest_desc: [
-		"Have a netherite weapon on you."
+	quest.4983C1B3F3E04D27.quest_desc: [
+		"Bring Ronan 8 Phantom Membranes and a Daylight Detector."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe door is a torn curtain of moonlight. The membranes mend it, and the detector tells him when it is dark enough to pull it."
+		"&7How: &fPhantoms come at night when you have not slept for 3 days. Craft the Daylight Detector from 3 Glass, 3 Nether Quartz and 3 wooden slabs."
 	]
-	quest.3F4BC1B3F3E04D27.quest_subtitle: "Bring the right thing for this fight"
-	quest.3F4BC1B3F3E04D27.title: "Prepare"
+	quest.4983C1B3F3E04D27.quest_subtitle: "What he needs to open that gate"
+	quest.4983C1B3F3E04D27.title: "Mend the moonlight for Ronan"
 	quest.3F5F11D4DCF72C4C.quest_desc: [
 		"Mine 640 Nether Ruby Ore."
 		""
@@ -7869,7 +7896,7 @@
 	quest.3F92E35F0E9AFDC8.quest_desc: [
 		"&o\"Every dream has its nightmare. Find the dream's guardian first.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Darkrai's monument in the Sea Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -8020,7 +8047,7 @@
 	]
 	quest.4070582D64FCF074.title: "Pastry Tour: Kanto to Sinnoh"
 	quest.40A5D986AE9CCF46.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Hollow Citadel&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Hollow Citadel&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -8105,12 +8132,15 @@
 	quest.4112F3708DCF2830.quest_subtitle: "400 Zombified Piglins in total"
 	quest.4112F3708DCF2830.title: "Zombified Piglin III"
 	quest.41211F4799F9E0B3.quest_desc: [
-		"Have a Carved Pumpkin on you."
+		"Bring Ronan a Carved Pumpkin."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fEndermen watch the gate. With the pumpkin on his head they leave him alone while he works on the lock."
+		"&7How: &fUse Shears on a pumpkin."
 	]
-	quest.41211F4799F9E0B3.quest_subtitle: "Bring the right thing for this fight"
-	quest.41211F4799F9E0B3.title: "Prepare"
+	quest.41211F4799F9E0B3.quest_subtitle: "What he needs to open that gate"
+	quest.41211F4799F9E0B3.title: "A Carved Pumpkin for Ronan"
 	quest.413ECF7AF5FDD68B.quest_desc: [
 		"Spot a Platypus in the wild."
 		""
@@ -8136,7 +8166,7 @@
 	quest.4163F42BFB81397B.quest_desc: [
 		"&o\"A gold-and-silver ball rests in the great mansion of the dark forest.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Wren's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Celebi's monument in the Johto Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -8354,7 +8384,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Nether Forge, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fIts Blazing Eye is needed for the Blast Amplifier, and beating it lets Ronan set your contract for The Sunfall Crater."
+		"&7Why: &fIts Blazing Eye is needed for the Blast Amplifier, and beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fClear the dungeon before it, then finish Ronan's contract. Then go to the Boss Gate and pick The Nether Forge. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.430126DD93B63705.quest_subtitle: "Boss dungeon · fire resistance"
@@ -8385,7 +8415,7 @@
 	quest.439A9BEF6B0B2DF2.quest_desc: [
 		"&o\"The king's steeds return when the king does.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Spectrier's monument in the Forest Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -8439,7 +8469,7 @@
 	]
 	quest.43FA4644D33E7A87.title: "Pastry Tour: Unova to Hisui"
 	quest.43FD9724DFB81823.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Gravebound Catacombs&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Gravebound Catacombs&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -8555,7 +8585,7 @@
 	quest.44E1AC20744ABC95.quest_desc: [
 		"&o\"The Engine pulls at time and space. Follow the story to its end.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Palkia's monument in the Sinnoh Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -8619,7 +8649,7 @@
 	quest.45279340DF186C5B.quest_desc: [
 		"&o\"A blue orb sleeps in the deepest ocean temple.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Ronan Kross's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Kyogre's monument in the Sea Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -8818,22 +8848,22 @@
 	quest.467ABC9E77B36F7D.quest_subtitle: "400 Slimes in total"
 	quest.467ABC9E77B36F7D.title: "Slime III"
 	quest.467CA1A75166A10A.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Eclipse Sanctum&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Eclipse Sanctum&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
 	quest.467CA1A75166A10A.quest_subtitle: "Then the Boss Gate opens The Eclipse Sanctum"
 	quest.467CA1A75166A10A.title: "Tell Ronan you're ready"
-	quest.46A832B174DC92E6.quest_desc: [
-		"A &6Void Lily&r is made from a &6Lily of the Valley&r and an &6Amethyst Shard&r."
+	quest.4983A0C15E7D2B61.quest_desc: [
+		"Craft a &6Void Lily&r for Ronan from a &6Lily of the Valley&r and an &6Amethyst Shard&r."
 		""
-		"Optional. The Void Blossom waits behind the Boss Gate, so you don't need the lily to get there."
+		"Every player crafts their own. One from a friend does not count. You hand it over when you tell Ronan you're ready."
 		""
 		"&7Where: &fYour crafting grid. Lilies of the Valley grow in forests and flower forests; Amethyst Shards come from geodes underground."
-		"&7Why: &fIt's the old way to summon the Void Blossom. Here it's optional, since the Boss Gate takes you to it."
-		"&7How: &fCraft it from a Lily of the Valley and an Amethyst Shard if you want one for your collection."
+		"&7Why: &fRonan won't open the first dungeon without it."
+		"&7How: &fPut both in your crafting grid, then keep the Void Lily on you."
 	]
-	quest.46A832B174DC92E6.title: "Craft a Void Lily"
+	quest.4983A0C15E7D2B61.title: "A Void Lily for Ronan"
 	quest.46AFE01F6DA8FA87.quest_desc: [
 		"Wren is at the Request Board in Dawnleaf Town."
 		""
@@ -8889,12 +8919,15 @@
 	quest.47205EB303D907DE.quest_subtitle: "20 Zombified Piglins in total"
 	quest.47205EB303D907DE.title: "Zombified Piglin I"
 	quest.476E0BEA3399ED34.quest_desc: [
-		"Have 2 Milk Buckets on you."
+		"Bring Ronan 2 Milk Buckets."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fOpening the gate rots whoever stands next to it. Milk cures that."
+		"&7How: &fUse an empty Bucket on a cow."
 	]
-	quest.476E0BEA3399ED34.quest_subtitle: "Bring the right thing for this fight"
-	quest.476E0BEA3399ED34.title: "Prepare"
+	quest.476E0BEA3399ED34.quest_subtitle: "What he needs to open that gate"
+	quest.476E0BEA3399ED34.title: "Milk for Ronan"
 	quest.477142ADE9AE12F4.quest_desc: [
 		"Pokémon live down here too, and they're tougher than the ones up top."
 		""
@@ -9114,7 +9147,7 @@
 	]
 	quest.492855953D5C262B.title: "Wild Harvest"
 	quest.4929D286381BF9FF.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Nether Forge&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Nether Forge&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -9275,7 +9308,7 @@
 	quest.4A12860F1BCECCB8.quest_desc: [
 		"&o\"The weald's heroes respect a hundred victories over trainers.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Ronan Kross's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Zacian's monument in the Forest Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -9442,13 +9475,16 @@
 		"&7How: &fUse [key:key.use] on a ripe tree to pick it. Plant it on grass or dirt to grow your own; trees in jungle and swamp biomes give extra berries."
 	]
 	quest.4B3A26A636BC234D.title: "Lum Berry"
-	quest.4B5760543CC0CFE6.quest_desc: [
-		"Have a diamond pickaxe (or better) on you."
+	quest.498360543CC0CFE6.quest_desc: [
+		"Craft 4 Copper Bulbs for Ronan."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe forge door only opens when its lamps are lit, and they burned out."
+		"&7How: &fCraft 4 at once from 3 Copper Blocks, 1 Blaze Rod and 1 Redstone. They have to be ones you crafted yourself."
 	]
-	quest.4B5760543CC0CFE6.quest_subtitle: "Bring the right thing for this fight"
-	quest.4B5760543CC0CFE6.title: "Prepare"
+	quest.498360543CC0CFE6.quest_subtitle: "What he needs to open that gate"
+	quest.498360543CC0CFE6.title: "Copper Bulbs for Ronan"
 	quest.4B6071B914BE4BAA.quest_desc: [
 		"Professor Oak's field research: what lives in the ocean habitats?"
 		""
@@ -9507,12 +9543,15 @@
 	quest.4BCFA0AD0910CB3F.quest_subtitle: "1,000 Piglins in total"
 	quest.4BCFA0AD0910CB3F.title: "Piglin IV"
 	quest.4BD48B5491D02D09.quest_desc: [
-		"Have 8 Ender Pearls on you."
+		"Bring Ronan 8 Ender Pearls."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe vault has no handle on our side. He throws himself in and opens it from the inside."
+		"&7How: &fEndermen drop them."
 	]
-	quest.4BD48B5491D02D09.quest_subtitle: "Bring the right thing for this fight"
-	quest.4BD48B5491D02D09.title: "Prepare"
+	quest.4BD48B5491D02D09.quest_subtitle: "What he needs to open that gate"
+	quest.4BD48B5491D02D09.title: "Ender Pearls for Ronan"
 	quest.4BFD6C724560E9BB.quest_desc: [
 		"A forge that still runs with nobody at the bellows. Its last work is still awake."
 		""
@@ -9521,7 +9560,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Golem Forge, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fThe forge's last machine is still running. Beating it lets Ronan set your contract for The Champion's Barrow."
+		"&7Why: &fThe forge's last machine is still running. Beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fClear The Deep Dark, then finish Ronan's contract. Then go to the Boss Gate and pick The Golem Forge. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.4BFD6C724560E9BB.quest_subtitle: "Boss dungeon · tier 5"
@@ -9553,13 +9592,16 @@
 	]
 	quest.4C544B14F6F1372B.quest_subtitle: "Outer Wonders: pick your reward."
 	quest.4C544B14F6F1372B.title: "Talk to Wren"
-	quest.4C5E7591FFA6AC68.quest_desc: [
-		"Wear a full set of netherite armor."
+	quest.49837591FFA6AC68.quest_desc: [
+		"Craft a Beacon for Ronan."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe citadel only opens for the king's light, and that light went out."
+		"&7How: &fCraft it from a Nether Star (the Wither drops it), 5 Glass and 3 Obsidian. It has to be one you crafted yourself."
 	]
-	quest.4C5E7591FFA6AC68.quest_subtitle: "Bring the right thing for this fight"
-	quest.4C5E7591FFA6AC68.title: "Prepare"
+	quest.49837591FFA6AC68.quest_subtitle: "What he needs to open that gate"
+	quest.49837591FFA6AC68.title: "A Beacon for Ronan"
 	quest.4C615BB3034607BD.quest_desc: [
 		"The Poké Mart always needs Apricorns for balls."
 		""
@@ -9589,7 +9631,7 @@
 	quest.4C772785A20A55AC.quest_subtitle: "Mountains and Snow"
 	quest.4C772785A20A55AC.title: "Gelada Monkey"
 	quest.4CAF8FCCF8A6DEAB.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Obsidian Vault&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Obsidian Vault&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -9720,7 +9762,7 @@
 	quest.4D80AA5A958CB8CF.quest_desc: [
 		"&o\"Truth and ideals: become Champion of two regions.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Oak's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Zekrom's monument in the Sky Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -9735,7 +9777,7 @@
 	quest.4D98ABD8BFBF03B8.quest_desc: [
 		"&o\"Life flows through every land. Walk through fifty different biomes.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Wren's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Xerneas's monument in the Forest Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -9853,7 +9895,7 @@
 	quest.4E5BDF584A5AA7B1.quest_desc: [
 		"&o\"Three beasts bow only to a trainer whose badge case is full.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Oak's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Raikou's monument in the Johto Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -9921,12 +9963,15 @@
 	]
 	quest.4EA9E7C8EEEF28B9.title: "Starf Berry"
 	quest.4EB395F319A889AE.quest_desc: [
-		"Have a Water Bucket and 64 torches on you."
+		"Bring Ronan a Water Bucket and 64 Torches."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fHe climbs down to open that one. The torches light the way, and the water breaks his fall."
+		"&7How: &fCraft Torches from Coal and Sticks. Fill a Bucket from any water."
 	]
-	quest.4EB395F319A889AE.quest_subtitle: "Bring the right thing for this fight"
-	quest.4EB395F319A889AE.title: "Prepare"
+	quest.4EB395F319A889AE.quest_subtitle: "What he needs to open that gate"
+	quest.4EB395F319A889AE.title: "Light and water for Ronan"
 	quest.4EBFB2E8EC321DCB.quest_desc: [
 		"Silent sculk caves deep underground, where the Warden lives."
 		""
@@ -9990,7 +10035,7 @@
 	quest.4F49BEE01F039026.quest_desc: [
 		"&o\"When sea and land are both yours, the sky answers.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Rowan's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Rayquaza's monument in the Sky Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -10102,12 +10147,15 @@
 	quest.5015C4FB1C39E5E6.quest_subtitle: "Claim Wren's Explorer's Satchel."
 	quest.5015C4FB1C39E5E6.title: "Talk to Wren"
 	quest.501A2EBFDF9CC3FA.quest_desc: [
-		"Have a Spyglass on you."
+		"Bring Ronan a Spyglass."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe gate only opens under the wrong moon, and he needs to see which moon is up."
+		"&7How: &fCraft it from 1 Amethyst Shard and 2 Copper Ingots."
 	]
-	quest.501A2EBFDF9CC3FA.quest_subtitle: "Bring the right thing for this fight"
-	quest.501A2EBFDF9CC3FA.title: "Prepare"
+	quest.501A2EBFDF9CC3FA.quest_subtitle: "What he needs to open that gate"
+	quest.501A2EBFDF9CC3FA.title: "A Spyglass for Ronan"
 	quest.5044B61B87BA7152.quest_desc: [
 		"&7Where: &fA Swamp or Mangrove Swamp."
 	]
@@ -10310,7 +10358,7 @@
 	quest.51F699669D0687AE.quest_desc: [
 		"&o\"Deep in the copper trial chambers, a split tablet asks you to choose.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Regieleki's monument in the Desert Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -10349,7 +10397,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Lunar Grove, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fA plant from another moon has taken over the grove. Beating it lets Ronan set your contract for The Golem Forge."
+		"&7Why: &fA plant from another moon has taken over the grove. Beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fClear The Sunken Temple, then finish Ronan's contract. Then go to the Boss Gate and pick The Lunar Grove. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.523443339B7E2D98.quest_subtitle: "Boss dungeon · tier 4"
@@ -10508,7 +10556,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Rime Cavern, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fThe cold here drains strength from anyone who stands still. Beating it lets Ronan set your contract for The Lunar Grove."
+		"&7Why: &fThe cold here drains strength from anyone who stands still. Beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fClear The Frozen Spire, then finish Ronan's contract. Then go to the Boss Gate and pick The Rime Cavern. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.5374F26C51AC1E26.quest_subtitle: "Boss dungeon · tier 3"
@@ -10763,7 +10811,7 @@
 	quest.5589A9CBF6FC57EE.quest_subtitle: "A page about the Solar Creeper"
 	quest.5589A9CBF6FC57EE.title: "Rumor: Desert Temple"
 	quest.558B17B6F33FA44A.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Wailing Crypt&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Wailing Crypt&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -10894,7 +10942,7 @@
 	quest.56AA3287BA02A100.quest_desc: [
 		"&o\"Dotted tablets hide in a pyramid of sand, under a hut of snow, and in a city of the deep dark.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow the Warden's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Registeel's monument in the Desert Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -10954,7 +11002,7 @@
 	quest.5776985C01BFEDEB.quest_desc: [
 		"&o\"The rare Gracidea grows only where the forest is full of flowers.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Wren's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Shaymin's monument in the Forest Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -11002,12 +11050,15 @@
 	]
 	quest.57F0F50FDA1D0D34.title: "Mountain: Defeat 20"
 	quest.582030E6715427E8.quest_desc: [
-		"Have a hot bowl on you: Vegetable Soup or Beef Stew."
+		"Bring Ronan a hot bowl: Vegetable Soup or Beef Stew."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe gate is frozen shut. He pours it over the lock to thaw it."
+		"&7How: &fCook either one in a Cooking Pot over a heat source, such as a lit Campfire or a Stove."
 	]
-	quest.582030E6715427E8.quest_subtitle: "Bring the right thing for this fight"
-	quest.582030E6715427E8.title: "Prepare"
+	quest.582030E6715427E8.quest_subtitle: "What he needs to open that gate"
+	quest.582030E6715427E8.title: "A hot bowl for Ronan"
 	quest.586164561BA5407E.quest_desc: [
 		"A small town of Piglins."
 		""
@@ -11137,7 +11188,7 @@
 	quest.5972B047008DF617.quest_desc: [
 		"&o\"After a thunderstorm over the deep ocean, a silver feather floats on the waves.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Wren's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Lugia's monument in the Sea Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -11812,7 +11863,7 @@
 	quest.5EDCDB446EEDDB5A.quest_subtitle: "400 Vindicators in total"
 	quest.5EDCDB446EEDDB5A.title: "Vindicator IV"
 	quest.5EE9E4CF4AFC39DE.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Lunar Grove&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Lunar Grove&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -12015,7 +12066,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Sunfall Crater, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fA fallen piece of the sun learned to hiss. Beating it lets Ronan set your contract for The Forsaken Keep."
+		"&7Why: &fA fallen piece of the sun learned to hiss. Beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fClear The Nether Forge, then finish Ronan's contract. Then go to the Boss Gate and pick The Sunfall Crater. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.60E09245588D14DC.quest_subtitle: "Boss dungeon · tier 6"
@@ -12055,7 +12106,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Frozen Spire, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fWhile it lives, its curse keeps your world in night. Its Ancient Anima goes into the Charged Ender Pearl and the Mob Ward, and beating it lets Ronan set your contract for The Rime Cavern."
+		"&7Why: &fWhile it lives, its curse keeps your world in night. Its Ancient Anima goes into the Charged Ender Pearl and the Mob Ward, and beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fClear the dungeon before it, then finish Ronan's contract. Then go to the Boss Gate and pick The Frozen Spire. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.60FD4041E6A50D6E.quest_subtitle: "Boss dungeon · diamond gear"
@@ -12149,7 +12200,7 @@
 	quest.6206FCFFFD5F3BB8.quest_desc: [
 		"&o\"The three golems wait for their master.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Regigigas's monument in the Frozen Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -12298,7 +12349,7 @@
 	quest.631E9C0D013CC1F9.quest_desc: [
 		"&o\"The Engine pulls at time and space. Follow the story to its end.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Rowan's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Dialga's monument in the Sinnoh Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -12321,7 +12372,7 @@
 	quest.63446F8448C7C4E9.quest_desc: [
 		"&o\"Deep in the copper trial chambers, a split tablet asks you to choose.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Regidrago's monument in the Desert Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -12340,7 +12391,7 @@
 	quest.63909B2E7C69C738.quest_desc: [
 		"&o\"When time, space, antimatter and the three spirits are yours, the Original One listens.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Rowan's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Arceus's monument in the Sinnoh Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -12444,7 +12495,7 @@
 	quest.645704A565345913.quest_desc: [
 		"&o\"Three beasts bow only to a trainer whose badge case is full.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Wren's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Entei's monument in the Volcano Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -12456,13 +12507,16 @@
 	]
 	quest.645704A565345913.quest_subtitle: "Volcano Sanctum"
 	quest.645704A565345913.title: "Entei"
-	quest.647E465A33887888.quest_desc: [
-		"Wear a full set of diamond armor or better."
+	quest.4983465A33887888.quest_desc: [
+		"Find a Goat Horn for Ronan."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe barrow opens for a call to arms. He sounds the horn."
+		"&7How: &fA goat drops its horn when it charges and rams a tree or a hard block like stone. Goats live high in snowy mountains."
 	]
-	quest.647E465A33887888.quest_subtitle: "Bring the right thing for this fight"
-	quest.647E465A33887888.title: "Prepare"
+	quest.4983465A33887888.quest_subtitle: "What he needs to open that gate"
+	quest.4983465A33887888.title: "A Goat Horn for Ronan"
 	quest.64928D317F0E621E.quest_desc: [
 		"Catch 3 Ground-type Pokémon. Any species counts."
 	]
@@ -12487,12 +12541,15 @@
 	]
 	quest.64A6DD8C12DCC444.title: "Guarded Chests"
 	quest.64EBAA964BAA535C.quest_desc: [
-		"Have a Clock on you."
+		"Bring Ronan a Clock."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe gate opens for one breath, when day meets night. He needs to know when."
+		"&7How: &fCraft it from 4 Gold Ingots and 1 Redstone."
 	]
-	quest.64EBAA964BAA535C.quest_subtitle: "Bring the right thing for this fight"
-	quest.64EBAA964BAA535C.title: "Prepare"
+	quest.64EBAA964BAA535C.quest_subtitle: "What he needs to open that gate"
+	quest.64EBAA964BAA535C.title: "A Clock for Ronan"
 	quest.64F6DE3E2409082B.quest_desc: [
 		"The Returning Knight is down. Go back to Ronan: you get a trophy plaque to hang on your wall, and he lets you pick one reward."
 		""
@@ -12650,7 +12707,7 @@
 	quest.663C52E234312ECE.quest_desc: [
 		"&o\"Something small and pink left tracks inside a jungle temple.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Oak's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Mew's monument in the Forest Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -12721,7 +12778,7 @@
 	]
 	quest.66BC2D92EF514F47.title: "Baked Potato"
 	quest.66D04B4443DE3494.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Frozen Spire&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Frozen Spire&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -12746,7 +12803,7 @@
 		"Press Done at the bottom of the page to begin."
 		""
 		"&7Where: &fThe Abyssal Rift, through the Boss Gate in Ronan Kross's lair in Keystone City."
-		"&7Why: &fIt's one of the hardest fights in the chain, and beating it lets Ronan set your contract for The Bone Shrine."
+		"&7Why: &fIt's one of the hardest fights in the chain, and beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fClear the dungeon before it, then finish Ronan's contract. Then go to the Boss Gate and pick The Abyssal Rift. The dungeon's rooms lead to the boss at the end."
 	]
 	quest.66D273FC39C9CBE1.quest_subtitle: "Boss dungeon · tier 9"
@@ -12884,7 +12941,7 @@
 	]
 	quest.6836AB1AA84B4448.title: "Cave: Defeat 20"
 	quest.684F4F101CE1816E.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Soul Citadel&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Soul Citadel&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -12948,7 +13005,7 @@
 	quest.68C64B54A5153F4C.quest_desc: [
 		"&o\"The ice dragon waits for truth and ideals.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Rowan's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Kyurem's monument in the Frozen Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -13241,7 +13298,7 @@
 		"Drops: &6Ancient Anima&r."
 		""
 		"&7Where: &fThe last room of The Frozen Spire."
-		"&7Why: &fWhile it lives, its curse keeps your world in night. Its Ancient Anima goes into the Charged Ender Pearl and the Mob Ward, and beating it lets Ronan set your contract for The Rime Cavern."
+		"&7Why: &fWhile it lives, its curse keeps your world in night. Its Ancient Anima goes into the Charged Ender Pearl and the Mob Ward, and beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fBring a bow or crossbow for when it flies, keep moving to dodge the comets, and kill the phantoms it calls before they pile up. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.6AA98E306287319B.quest_subtitle: "Defeat the Night Lich Boss"
@@ -13571,7 +13628,7 @@
 	]
 	quest.6CA927B010699C22.title: "Kebia Berry"
 	quest.6CB94E96D8F1AD36.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Forsaken Keep&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Forsaken Keep&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -13723,7 +13780,7 @@
 		"Defeat &bthe Starlight Golem&r. The forge's last work. Its copper pylons shield it; strike the lightning rods to put the bulbs out, and keep them out."
 		""
 		"&7Where: &fThe last room of The Golem Forge."
-		"&7Why: &fThe forge's last machine is still running. Beating it lets Ronan set your contract for The Champion's Barrow."
+		"&7Why: &fThe forge's last machine is still running. Beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fIts copper pylons shield it. Strike the lightning rods to put the bulbs out, keep them out, then hit the golem. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.6EC7A6775EFFE2AC.quest_subtitle: "Defeat the Starlight Golem"
@@ -13821,7 +13878,7 @@
 	quest.6F70B1B50CA306BC.quest_desc: [
 		"&o\"Meridian is studying the lakes. Follow the main story.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Rowan's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Uxie's monument in the Sinnoh Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -13836,7 +13893,7 @@
 	quest.6F78E08BDA419224.quest_desc: [
 		"&o\"Dotted tablets hide in a pyramid of sand, under a hut of snow, and in a city of the deep dark.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Regice's monument in the Frozen Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -13872,7 +13929,7 @@
 	quest.6F96778D6C5CCDCD.quest_desc: [
 		"&o\"The crater opens for a true Pokédex master: catch 300 different Pokémon.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Koraidon's monument in the Great Crater (use the &dGreat Crater Gate&r in the Hall of Sanctums, or type &b/legends crater&r), open the forcefield and win the catch battle."
 		""
@@ -13909,7 +13966,7 @@
 		"Its chest holds a &6Blazing Eye&r."
 		""
 		"&7Where: &fThe last room of The Nether Forge."
-		"&7Why: &fIts Blazing Eye is needed for the Blast Amplifier, and beating it lets Ronan set your contract for The Sunfall Crater."
+		"&7Why: &fIts Blazing Eye is needed for the Blast Amplifier, and beating it lets Ronan set your contract for the next dungeon."
 		"&7How: &fBring Fire Resistance and a shield. Its fist punches are slow but huge, so sidestep and hit its eye when it opens. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.6FD4852580C4DE05.quest_subtitle: "Defeat the Nether Gauntlet Boss"
@@ -14029,7 +14086,7 @@
 	quest.70C9379D476A422A.quest_desc: [
 		"&o\"A masked warrior respects those who topple Alphas. Thirty should do.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Ronan Kross's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Ogerpon's monument in the Johto Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -14153,7 +14210,7 @@
 	quest.715CF929F00627D0.quest_desc: [
 		"&o\"Truth and ideals: become Champion of two regions.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Rowan's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Reshiram's monument in the Sky Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -14183,7 +14240,7 @@
 	quest.7194BE99F6AD1F02.quest_desc: [
 		"&o\"Cursed stakes lie in old ruins. Gather eight of one color.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Sage Aldous's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Wo-Chien's monument in the Forest Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -14638,7 +14695,7 @@
 		"Defeat &bthe Decaying King&r. A king rotting on his throne. Rot pools spread across the court; the fonts wash it off you."
 		""
 		"&7Where: &fThe last room of The Rotting Court."
-		"&7Why: &fA rotting king still holds court. Beating him lets Ronan set your contract for The Eclipse Sanctum."
+		"&7Why: &fA rotting king still holds court. Beating him lets Ronan set your contract for the next dungeon."
 		"&7How: &fRot pools spread across the floor. Wash the rot off at the fonts and don't fight standing in a pool. Bring good armor, food, healing potions and spare weapons. Set a waypoint at the Boss Gate in case you need to come back."
 	]
 	quest.7578E293B7582C62.quest_subtitle: "Defeat the Decaying King"
@@ -14762,7 +14819,7 @@
 	quest.764955DDA75CFCD1.quest_desc: [
 		"&o\"Meridian is studying the lakes. Follow the main story.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Rowan's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Mesprit's monument in the Sinnoh Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -14786,7 +14843,7 @@
 	quest.76914B1762B4A9AA.quest_desc: [
 		"&o\"Make a wish on seven clear nights: one catch under the stars each night.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Mom's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Jirachi's monument in the Sky Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -15002,13 +15059,16 @@
 		"&7How: &fPlant beetroot seeds on tilled dirt by water and harvest when the leaves are full and red."
 	]
 	quest.786FDCFB6E0C1B25.title: "Beetroot"
-	quest.78988FD4559506F9.quest_desc: [
-		"Have a crossbow and a shield on you."
+	quest.49838FD4559506F9.quest_desc: [
+		"Craft 16 Chains for Ronan."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fThe drawbridge is stuck because its chains rusted through."
+		"&7How: &fCraft each one from 1 Iron Ingot and 2 Iron Nuggets. They have to be ones you crafted yourself."
 	]
-	quest.78988FD4559506F9.quest_subtitle: "Bring the right thing for this fight"
-	quest.78988FD4559506F9.title: "Prepare"
+	quest.49838FD4559506F9.quest_subtitle: "What he needs to open that gate"
+	quest.49838FD4559506F9.title: "Chains for Ronan"
 	quest.78A4BDB5C983E1E4.quest_desc: [
 		"Find a &6Qualot Berry&r. It has to be bred from other berries first; then you can plant it to grow your own."
 		""
@@ -15064,7 +15124,7 @@
 	quest.791C41DE0411F933.quest_desc: [
 		"&o\"The light-eater hunts the children of sun and moon.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Necrozma's monument in the Distortion Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -15286,7 +15346,7 @@
 	quest.7AADA6BFE610884B.quest_subtitle: "Mine 256 Diamond Ore"
 	quest.7AADA6BFE610884B.title: "Diamond III"
 	quest.7ABAC05B15809A89.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Rift of the End&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Rift of the End&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -15393,12 +15453,15 @@
 	quest.7B61409127CF39A7.quest_subtitle: "Bring Ronan the news"
 	quest.7B61409127CF39A7.title: "The aftermath"
 	quest.7B6CB6D2DB2979B6.quest_desc: [
-		"Have 2 Potions of Healing on you."
+		"Bring Ronan 2 Potions of Healing."
 		""
-		"It only has to be on you (or worn) when you tell Ronan you're ready."
+		"Ronan keeps it, so make more if you want some for the fight. Everyone brings their own, even in a group. You hand it over when you tell him you're ready."
+		""
+		"&7Why: &fOpening the crater burns him. The potions let him get it open."
+		"&7How: &fBrew it from an Awkward Potion and a Glistering Melon Slice."
 	]
-	quest.7B6CB6D2DB2979B6.quest_subtitle: "Bring the right thing for this fight"
-	quest.7B6CB6D2DB2979B6.title: "Prepare"
+	quest.7B6CB6D2DB2979B6.quest_subtitle: "What he needs to open that gate"
+	quest.7B6CB6D2DB2979B6.title: "Healing for Ronan"
 	quest.7B76771B3A422410.quest_desc: [
 		"Spot a Giant Squid in the wild."
 		""
@@ -15496,7 +15559,7 @@
 	quest.7C2C631526D5C06E.quest_desc: [
 		"&o\"A jewel of the soul lies in the ruins beneath the waves.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Wren's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Latias's monument in the Forest Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -15580,7 +15643,7 @@
 	quest.7CEBCF95B93E437C.quest_desc: [
 		"&o\"Meridian will reach for the rainbow wings. Follow the story.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Professor Rowan's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Ho-Oh's monument in the Johto Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -15653,7 +15716,7 @@
 	quest.7DD5157C4BB9E42C.quest_desc: [
 		"&o\"Where lava and stone pillars meet in the Nether, something hisses with steam.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Wren's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Volcanion's monument in the Volcano Sanctum (Sanctum Gate in the Hall of Sanctums), open the forcefield and win the catch battle."
 		""
@@ -15683,7 +15746,7 @@
 	quest.7DE6F2F337C4D228.quest_subtitle: "Show Isolde your Trainer's Guide."
 	quest.7DE6F2F337C4D228.title: "The road out"
 	quest.7DE7796A6B368EF9.quest_desc: [
-		"Every goal in Ronan's contract is met. Go back and tell him you're ready, and he opens &dThe Forgotten Observatory&r at the Boss Gate."
+		"Every goal in Ronan's contract is met. Bring him what he asked for and tell him you're ready. He takes it and opens &dThe Forgotten Observatory&r at the Boss Gate."
 		""
 		"&7Where: &fRonan Kross in his lair in Keystone City."
 	]
@@ -15775,7 +15838,7 @@
 	quest.7E700EFF49A343A2.quest_desc: [
 		"&o\"The crater opens for a true Pokédex master: catch 300 different Pokémon.\"&r"
 		""
-		"&e1.&r Unlock it: the clue above (the Lorekeeper sells the exact condition)."
+		"&e1.&r Unlock it: beat a Champion once to open the Legend Codex, then follow the clue above (the Lorekeeper sells the exact condition)."
 		"&e2.&r Key: follow Isolde's quest, a trail and then a trial. The Legend Codex on your Cobblewatch shows each step."
 		"&e3.&r Take the key to Miraidon's monument in the Great Crater (use the &dGreat Crater Gate&r in the Hall of Sanctums, or type &b/legends crater&r), open the forcefield and win the catch battle."
 		""
@@ -15981,10 +16044,11 @@
 	task.01050EB83EB2B5DF.title: "Talk to Ronan"
 	task.010A1506CB2385E8.title: "Talk to Ronan"
 	task.013E11D7563D719E.title: "Find a Bunker or a Miner Outpost"
-	task.01F5D0A10C75B538.title: "Have a Water Bucket and 64 torches on you"
+	task.01F5D0A10C75B538.title: "Bring Ronan a Water Bucket and 64 Torches"
 	task.027B4127B7E3C989.title: "Deathless: The Moonlit Cathedral"
 	task.02CF7BD7D90B2247.title: "Slay 20 Creepers with a bow or crossbow"
-	task.032A27A7214ED37D.title: "Have a diamond sword (or better) on you"
+	task.2983B7F04C1E5A92.title: "Craft a Void Lily for Ronan"
+	task.298327A7214ED37D.title: "Find a Bell for Ronan"
 	task.03AE726CCD17EE99.title: "Slay 25 Wither Skeletons in the Nether"
 	task.048DFCFA99792541.title: "Swift: The Champion's Barrow"
 	task.049F460C0FB25511.title: "Talk to Ronan"
@@ -15994,11 +16058,11 @@
 	task.0779950B7BCAA2E4.title: "Talk to Juniper"
 	task.07CFF1AD36C23E86.title: "Reach Wayfinding level 18"
 	task.0858EDEC0A6668A9.title: "Reach: Blazing City"
-	task.087C5901CFEC628F.title: "Have 8 Ender Pearls on you"
+	task.087C5901CFEC628F.title: "Bring Ronan 8 Ender Pearls"
 	task.08DF378912D172C8.title: "Defeat 10 raid captains (banner carriers)"
 	task.08E9A696EBE5A362.title: "Swift: The Gravebound Catacombs"
 	task.09294EB796D7B96A.title: "Reach: Swamp Village"
-	task.0B234761419F9617.title: "Have 2 Milk Buckets on you"
+	task.0B234761419F9617.title: "Bring Ronan 2 Milk Buckets"
 	task.0B438657E27AB48A.title: "Defeat Permafrost"
 	task.0B94D52A9331FD7C.title: "Talk to Ronan"
 	task.0CA3A60F47FAD789.title: "Reach: Skeleton Dungeon"
@@ -16009,7 +16073,7 @@
 	task.0E3492022A90B5AB.title: "Talk to Ronan"
 	task.0E7F8415F24E31E7.title: "Slay 12 Strays with a fire weapon"
 	task.0F075207788A4FD8.title: "Watch a Laviathan"
-	task.0F1B2466BD478401.title: "Have a hot bowl on you: Vegetable Soup or Beef Stew"
+	task.0F1B2466BD478401.title: "Bring Ronan a hot bowl: Vegetable Soup or Beef Stew"
 	task.100299B69DCE99FC.title: "Reach Warfare level 63"
 	task.10102ABCB7023A4D.title: "Slay 15 mobs during a thunderstorm"
 	task.10274F41118A4105.title: "Unlock the key trial"
@@ -16092,7 +16156,7 @@
 	task.16E9239280D1A973.title: "Reach: Ancient City"
 	task.17107B1F55E87022.title: "Talk to Ronan"
 	task.1726F2A685464844.title: "Catch Calyrex"
-	task.175BC589F14E796A.title: "Wear a full set of diamond armor or better"
+	task.2983C589F14E796A.title: "Find a Goat Horn for Ronan"
 	task.17616BB2037E7D43.title: "Find a Mineshaft"
 	task.178B025DC9CFC6DD.title: "Slay 10 Endermites"
 	task.17916F217A650589.title: "Unlock the key trial"
@@ -16121,7 +16185,7 @@
 	task.195D5530F0368530.title: "Lone Wolf: The Moonlit Cathedral"
 	task.1974A31C55501B9F.title: "Unlock the key trial"
 	task.197DED0922EF7029.title: "Buy Poké Balls at the Battle Counter"
-	task.19EC45811C122786.title: "Have 16 wool on you"
+	task.19EC45811C122786.title: "Bring Ronan 16 Wool"
 	task.19F635CA8F10C355.title: "Swift: The Eclipse Sanctum"
 	task.19FB62E119295F1C.title: "Tell Ronan you're ready"
 	task.1A014BF1E9FCFA94.title: "Catch Rayquaza"
@@ -16212,7 +16276,7 @@
 	task.24B50009FFFB940D.title: "Talk to Ronan"
 	task.24EBB264E6A06912.title: "Catch Celebi"
 	task.252DA0B7A32DDD54.title: "Slay 20 Endermen in the Nether"
-	task.252DDB1DA8A0E83A.title: "Have a crossbow and a shield on you"
+	task.2983DB1DA8A0E83A.title: "Craft 16 Chains for Ronan"
 	task.253CD7305A90B3B8.title: "Chop 256 logs"
 	task.25433EF12ED50F48.title: "Spot a Toucan"
 	task.2553E63FFB65F1D8.title: "Choose the Kanto league"
@@ -16226,7 +16290,7 @@
 	task.267261494124B708.title: "Tell Ronan you're ready"
 	task.2682BE62588BB5C8.title: "Mine 384 Nether Ruby Ore"
 	task.2685083E3FE1972F.title: "Reach: End City"
-	task.268CA1636EDC589E.title: "Have 2 Potions of Slow Falling on you"
+	task.268CA1636EDC589E.title: "Bring Ronan 2 Potions of Slow Falling"
 	task.26C4489F891B681A.title: "Talk to Ronan"
 	task.26CC5AB6199A103F.title: "Talk to Ronan"
 	task.26D1AE7ADAD8DD7B.title: "Spot an Orca"
@@ -16251,7 +16315,7 @@
 	task.29CEC49D5C90707E.title: "Reach Warfare level 80"
 	task.29D21A1584F8B647.title: "Spot a Gorilla"
 	task.29F042DD0C9980C0.title: "Enter the lair and meet Ronan"
-	task.29F60DDCACC74945.title: "Have 2 Potions of Healing on you"
+	task.29F60DDCACC74945.title: "Bring Ronan 2 Potions of Healing"
 	task.2A1E0884C1D68EC1.title: "Talk to Ronan"
 	task.2A35280D18837722.title: "Spot a Mimicube"
 	task.2A5D9AF0F87AB107.title: "Find a Stray Fort or an Igloo"
@@ -16278,7 +16342,7 @@
 	task.2CE4111D5A6060EC.title: "Talk to Ronan"
 	task.2CEB5E2907380B52.title: "Slay 20 Blazes with Fire Resistance active"
 	task.2D109948680D9831.title: "Lone Wolf: The Abyssal Rift"
-	task.2D31A8F66A8404E8.title: "Have a Carved Pumpkin on you"
+	task.2D31A8F66A8404E8.title: "Bring Ronan a Carved Pumpkin"
 	task.2D395AC71A063379.title: "Reach: Illager Hideout"
 	task.2D3BEED4704CE146.title: "Talk to Juniper"
 	task.2D582AABE22E60CD.title: "Swift: The Nether Forge"
@@ -16356,7 +16420,7 @@
 	task.359274DE42383B92.title: "Spot a Bison"
 	task.35B779E342E6AAFD.title: "Catch Cosmog"
 	task.35CC47AE09CFEE99.title: "Find a Firewatch Tower"
-	task.35CF1EE0DC7C6904.title: "Have 4 Soul Lanterns on you"
+	task.35CF1EE0DC7C6904.title: "Bring Ronan 4 Soul Lanterns"
 	task.366683FBC61621FB.title: "Finish the trial and get the key"
 	task.3681C2ED9B3E5322.title: "Unlock the key trial"
 	task.36CFBE441D8613E1.title: "Spot a Leafcutter Ant"
@@ -16368,7 +16432,6 @@
 	task.374F35C397E6554C.title: "Talk to Ronan"
 	task.37EBB850ADEC33C9.title: "Unlock the key trial"
 	task.3803C3CF8F1FBA0F.title: "Mine 1,024 Copper Ore"
-	task.3810B3180B5EFFC3.title: "Wear a full set of iron armor or better"
 	task.3835955569AFBB63.title: "Finish the trial and get the key"
 	task.384391BC7C091E7A.title: "Spot a Laviathan"
 	task.3845A6861856B2F2.title: "Defeat the Starlight Golem"
@@ -16418,7 +16481,7 @@
 	task.3ECDFB5EC0B37282.title: "Reach: Bamboo Jungle"
 	task.3ED176E4C4B027CA.title: "Spot a Jerboa"
 	task.3EF493199B48696E.title: "Talk to Ronan"
-	task.3F69204C5C8A6ED6.title: "Have a Map and a Compass on you"
+	task.3F69204C5C8A6ED6.title: "Bring Ronan a Map and a Compass"
 	task.3F73AC2FB45BE0DE.title: "Talk to Ronan"
 	task.3FA0B7BDE0C002F6.title: "Reach: Nether Keep"
 	task.3FA9AA9783C3FAB0.title: "Slay 25 undead with a sword"
@@ -16460,7 +16523,7 @@
 	task.44AC901F7BDB3E1A.title: "Mine 32 Ender Ore"
 	task.44E6585742ABA4A4.title: "Unlock the key trial"
 	task.4511318AC4CC7E3E.title: "Spot a Catfish"
-	task.452A47D1AEC83C66.title: "Have 3 Golden Apples on you"
+	task.452A47D1AEC83C66.title: "Bring Ronan 3 Golden Apples"
 	task.4532415478EDD5CD.title: "Find an Old Refinery"
 	task.454B81EF68E4465A.title: "Mine 64 Emerald Ore"
 	task.454C1344FE2B4C32.title: "Mine 160 Ancient Debris"
@@ -16470,7 +16533,7 @@
 	task.457027D8AF14E5CF.title: "Swift: The Obsidian Vault"
 	task.45B4868EBBBE671F.title: "Catch Yveltal"
 	task.4636F36F115BA91B.title: "Mine 160 Emerald Ore"
-	task.4668595225A20F1D.title: "Have a Turtle Shell, or 3 Potions of Water Breathing"
+	task.4668595225A20F1D.title: "Bring Ronan a Turtle Shell, or 3 Potions of Water Breathing"
 	task.466B98C4666B9825.title: "Mine 1,024 Nether Quartz Ore"
 	task.46754F2F7CED4DD2.title: "Tame a Grizzly Bear"
 	task.467C3EFA0CB0D32E.title: "Talk to Ronan"
@@ -16505,7 +16568,7 @@
 	task.4AA1A61E04F25DB7.title: "Reach Warfare level 33"
 	task.4AB93AF066CF9AA4.title: "Slay 30 mobs by day"
 	task.4ABCEECC1CCFC300.title: "Choose the Johto league"
-	task.4B005ED9974F8077.title: "Have 3 Potions of Fire Resistance on you"
+	task.4B005ED9974F8077.title: "Bring Ronan 3 Potions of Fire Resistance"
 	task.4B03D8240EA42F9B.title: "Talk to Juniper"
 	task.4B313DBD487CC17E.title: "Unlock the key trial"
 	task.4B3AC3D175EA2A77.title: "Find Jungle Ruins"
@@ -16529,7 +16592,7 @@
 	task.4EC66ABE8697A7F6.title: "Catch Jirachi"
 	task.4EC6D37AF2EAB0FF.title: "Defeat the Ender Dragon in the wild"
 	task.4EC7A2CD3A6DAC5A.title: "Spot a Cachalot Whale"
-	task.4EC967791B3D1875.title: "Have a Spyglass on you"
+	task.4EC967791B3D1875.title: "Bring Ronan a Spyglass"
 	task.4EE0283A2A78B29F.title: "Reach: Rock Spire"
 	task.4F0284344050AA68.title: "Swift: The Rime Cavern"
 	task.4F4284CA9E432516.title: "Spot a Banana Slug"
@@ -16719,13 +16782,13 @@
 	task.6B2AC799CCC08993.title: "Find a Mage Tower"
 	task.6B2CCF6C3AD93BA2.title: "Find a Village"
 	task.6B4B090CC838D331.title: "Spot a Hammerhead Shark"
-	task.6B74494C9C35B947.title: "Have 2 Potions of Swiftness on you"
-	task.6BAEBDB37964B54D.title: "Have a Totem of Undying on you"
+	task.6B74494C9C35B947.title: "Bring Ronan 2 Potions of Swiftness"
+	task.6BAEBDB37964B54D.title: "Bring Ronan a Totem of Undying"
 	task.6BCE31B2A2DDA3AA.title: "Slay 8 undead at night in a snowy biome"
 	task.6BDF8C2A3D7ACFAB.title: "Save a beached whale"
 	task.6BEED38DB05292E6.title: "Slay 15 mobs with a pickaxe"
 	task.6BF545946B937FAB.title: "Visit the Basalt Deltas"
-	task.6C38C583C18CF2AE.title: "Have a diamond pickaxe (or better) on you"
+	task.2983C583C18CF2AE.title: "Craft 4 Copper Bulbs for Ronan"
 	task.6C4D8CBE50497F5A.title: "Spot a Cockroach"
 	task.6C658C2E33245242.title: "Win 2 badges"
 	task.6C6F2582339A2A74.title: "Find a Bunker"
@@ -16740,7 +16803,7 @@
 	task.6D5F2F9F54B51B4F.title: "Reach: Jungle Fortress"
 	task.6D632CBA566DD507.title: "Reach: Desert Temple"
 	task.6D6AFAFAF8FA999C.title: "Swift: The Forsaken Keep"
-	task.6D9C34A5DDA06EED.title: "Have 3 Wither Skeleton Skulls"
+	task.6D9C34A5DDA06EED.title: "Bring Ronan 3 Wither Skeleton Skulls"
 	task.6DB20684E58D0110.title: "Reach Warfare level 93"
 	task.6DEE636BDE7E9692.title: "Decide on Halcyon's offer"
 	task.6E0E01F2311109B5.title: "Mine 1,280 Cincinnasite Ore"
@@ -16748,7 +16811,7 @@
 	task.6EC2F6344C5D29BA.title: "Talk to Ronan"
 	task.6ED10BE9C613A8B8.title: "Spot a Rocky Roller"
 	task.6EDA636FBBB17810.title: "Spot a Tarantula Hawk"
-	task.6F0C75E08A5589FF.title: "Wear a full set of netherite armor"
+	task.298375E08A5589FF.title: "Craft a Beacon for Ronan"
 	task.6F17995FF1579CDF.title: "Spot a Roadrunner"
 	task.6F271DEAA99C7730.title: "Deathless: The Eclipse Sanctum"
 	task.6F59F8A4DB879708.title: "Find a Firewatch Tower"
@@ -16811,7 +16874,7 @@
 	task.76E0F1C4FA89BBDB.title: "Swift: The Rift of the End"
 	task.770B13A903E46412.title: "Reach Warfare level 20"
 	task.774E963612277203.title: "Talk to Ronan"
-	task.77535701A1D3165E.title: "Have a Clock on you"
+	task.77535701A1D3165E.title: "Bring Ronan a Clock"
 	task.775734E618B1CA46.title: "Mine 64 Lapis Ore"
 	task.77B71D881864B833.title: "Find a Deepslate Camp"
 	task.77E51E9882D27DB3.title: "Defeat Ossukage"
@@ -16835,7 +16898,7 @@
 	task.7AEE6103451A60A3.title: "Dress up an elephant"
 	task.7AF62EBB38AC80C3.title: "Reach Warfare level 23"
 	task.7B03D6CA91A3BA2F.title: "Talk to Juniper"
-	task.7B1645BD30AD4CAC.title: "Have a netherite weapon on you"
+	task.298345BD30AD4CAC.title: "Bring Ronan 8 Phantom Membranes and a Daylight Detector"
 	task.7B1C31A0D866BABF.title: "Unlock the key trial"
 	task.7B1FAEBC2FBE827F.title: "Lone Wolf: The Deep Dark"
 	task.7B3076FB44C7C6B2.title: "Unlock the key trial"
@@ -16858,7 +16921,7 @@
 	task.7D9CE68CDD0837BA.title: "Spot a Snow Leopard"
 	task.7D9E632994EEB57B.title: "Find an Undead Crypt"
 	task.7D9FABD45026929F.title: "Defeat the Gatekeeper"
-	task.7DF93DD09FBD1090.title: "Have 2 Potions of Invisibility on you"
+	task.7DF93DD09FBD1090.title: "Bring Ronan 2 Potions of Invisibility"
 	task.7E10C2C6FC7232C8.title: "Find a Deepslate Camp"
 	task.7E68E0016A181D55.title: "Finish the trial and get the key"
 	task.7E7CD66AF567E8B6.title: "Reach: Bastion"
@@ -17175,4 +17238,44 @@
 	]
 	quest.31C65D3A4419ED05.quest_subtitle: "Claim Hunter's Edge."
 	quest.31C65D3A4419ED05.title: "Talk to Brann"
+	quest.5985A2C41E7B3D02.quest_desc: [
+		"Choose a new partner for your second league."
+		""
+		"&7Where: &fProfessor Rowan's house in Dawnleaf. The Starter Pedestal is inside."
+		"&7Why: &fA new league is a fresh start. Your max team level starts over, and so do you."
+		"&7How: &fTalk to Rowan, choose at the Starter Pedestal, then talk to him again. Rowan sends your whole team to your PC to rest. Starters you have already caught are dark and locked. If you have caught them all, you can choose any of them."
+	]
+	quest.5985A2C41E7B3D02.quest_subtitle: "Choose a new partner for your second league."
+	quest.5985A2C41E7B3D02.title: "Day one, again"
+	task.5985A2C41E7B3E02.title: "Choose a new partner, then talk to Rowan"
+	quest.5985A2C41E7B3D03.quest_desc: [
+		"Choose a new partner for your third league."
+		""
+		"&7Where: &fProfessor Rowan's house in Dawnleaf. The Starter Pedestal is inside."
+		"&7Why: &fA new league is a fresh start. Your max team level starts over, and so do you."
+		"&7How: &fTalk to Rowan, choose at the Starter Pedestal, then talk to him again. Rowan sends your whole team to your PC to rest. Starters you have already caught are dark and locked. If you have caught them all, you can choose any of them."
+	]
+	quest.5985A2C41E7B3D03.quest_subtitle: "Choose a new partner for your third league."
+	quest.5985A2C41E7B3D03.title: "Someone new"
+	task.5985A2C41E7B3E03.title: "Choose a new partner, then talk to Rowan"
+	quest.5985A2C41E7B3D04.quest_desc: [
+		"Choose a new partner for your fourth league."
+		""
+		"&7Where: &fProfessor Rowan's house in Dawnleaf. The Starter Pedestal is inside."
+		"&7Why: &fA new league is a fresh start. Your max team level starts over, and so do you."
+		"&7How: &fTalk to Rowan, choose at the Starter Pedestal, then talk to him again. Rowan sends your whole team to your PC to rest. Starters you have already caught are dark and locked. If you have caught them all, you can choose any of them."
+	]
+	quest.5985A2C41E7B3D04.quest_subtitle: "Choose a new partner for your fourth league."
+	quest.5985A2C41E7B3D04.title: "One more first partner"
+	task.5985A2C41E7B3E04.title: "Choose a new partner, then talk to Rowan"
+	quest.5985A2C41E7B3D05.quest_desc: [
+		"Choose a new partner for the Competitive Series."
+		""
+		"&7Where: &fProfessor Rowan's house in Dawnleaf. The Starter Pedestal is inside."
+		"&7Why: &fA new league is a fresh start. Your max team level starts over, and so do you."
+		"&7How: &fTalk to Rowan, choose at the Starter Pedestal, then talk to him again. Rowan sends your whole team to your PC to rest. Starters you have already caught are dark and locked. If you have caught them all, you can choose any of them."
+	]
+	quest.5985A2C41E7B3D05.quest_subtitle: "Choose a new partner for the Competitive Series."
+	quest.5985A2C41E7B3D05.title: "A partner for two"
+	task.5985A2C41E7B3E05.title: "Choose a new partner, then talk to Rowan"
 }

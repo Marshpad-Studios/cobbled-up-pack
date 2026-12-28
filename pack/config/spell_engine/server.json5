@@ -87,7 +87,15 @@
 		"minecraft:iron_golem": "FRIENDLY",
 		"guardvillagers:guard": "FRIENDLY",
 		"minecraft:cat": "FRIENDLY",
-		"minecraft:minecart": "FRIENDLY"
+		"minecraft:minecart": "FRIENDLY",
+		"cobblemon:pokemon": "ALLY",
+		"cobblemon:npc": "FRIENDLY",
+		"rctmod:trainer": "FRIENDLY",
+		"rctmod:trainer_association": "FRIENDLY",
+		"minecraft:wandering_trader": "FRIENDLY",
+		"cobbledollars:cobble_merchant": "FRIENDLY",
+		"goblintraders:goblin_trader": "FRIENDLY",
+		"goblintraders:vein_goblin_trader": "FRIENDLY"
 	},
 	"player_relation_tags": { },
 	// Relation to self, and self owned pets (tamed entities), changing this to `FRIENDLY` will make it impossible to hit pets with weapons

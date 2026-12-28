@@ -260,7 +260,7 @@
 			dependencies: ["4951BB91E72E5976"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:spyglass"
 			}
 			id: "501A2EBFDF9CC3FA"
 			size: 1.0d

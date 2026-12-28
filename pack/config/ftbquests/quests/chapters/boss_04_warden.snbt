@@ -282,7 +282,7 @@
 			dependencies: ["62C8DB6DF701634C"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:white_wool"
 			}
 			id: "14005D129B1CA3C4"
 			size: 1.0d

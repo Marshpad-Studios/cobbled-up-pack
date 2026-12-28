@@ -1,0 +1,9 @@
+# verify 1.0.51
+name = "cobbledup_anvilfix-1.2.0"
+filename = "cobbledup_anvilfix-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/c9758fbd9e5ed8737d73f90e2eda9415a44b9a22"
+hash-format = "sha256"
+hash = "95bb094c1ccfe5f331ef47162753c2c75521576ef13fbc7f041921683edf4ff6"

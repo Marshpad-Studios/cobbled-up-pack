@@ -264,7 +264,7 @@
 			dependencies: ["0D2DED9F76494E2F"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "farmersdelight:beef_stew"
 			}
 			id: "582030E6715427E8"
 			size: 1.0d

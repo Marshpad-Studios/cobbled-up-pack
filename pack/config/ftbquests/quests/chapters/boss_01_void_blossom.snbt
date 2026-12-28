@@ -44,17 +44,17 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["15FAC582AB5632A8"]
+			dependencies: ["4153AF6C774E80BC"]
 			disable_toast: true
 			icon: {
 				id: "bosses_of_mass_destruction:void_lily"
 			}
-			id: "46A832B174DC92E6"
+			id: "4983A0C15E7D2B61"
 			rewards: [
 				{
 					auto: "disabled"
 					command: "puffish_skills experience add @s cobbledup:combat 15"
-					id: "53D9F4E0BBBB8A78"
+					id: "1983C4D27A6F3E05"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -63,13 +63,13 @@
 					advancement: "cobbledup:bosses/boss_01_void_blossom/void_lily"
 					auto: "invisible"
 					criterion: ""
-					id: "44A9B73BED56ADAC"
+					id: "3983D9518B2C6F74"
 					type: "advancement"
 				}
 				{
 					auto: "disabled"
 					command: "tellraw @s [{\"text\": \"» \", \"color\": \"gold\"}, {\"text\": \"Way to go crafting a Void Lily!\", \"color\": \"#D8D8D8\"}, {\"text\": \" Take \", \"color\": \"#D8D8D8\"}, {\"text\": \"15 Combat XP\", \"color\": \"green\"}, {\"text\": \" for your trouble.\", \"color\": \"#D8D8D8\"}]"
-					id: "66E544161091C9F2"
+					id: "5983E60A1F4D7C38"
 					permission_level: 2
 					silent: true
 					type: "command"
@@ -77,15 +77,14 @@
 			]
 			size: 1.0d
 			tasks: [{
-				id: "51BDFDF0715D28E0"
-				item: { count: 1, id: "bosses_of_mass_destruction:void_lily" }
-				type: "item"
+				id: "2983B7F04C1E5A92"
+				type: "custom"
 			}]
-			x: -2.4d
-			y: 5.2d
+			x: -2.0d
+			y: 0.8d
 		}
 		{
-			dependencies: ["0100BCBEF738687B"]
+			dependencies: ["4983A0C15E7D2B61"]
 			disable_toast: true
 			icon: {
 				id: "minecraft:spore_blossom"
@@ -277,21 +276,6 @@
 				type: "advancement"
 			}]
 			x: -6.0d
-			y: 0.8d
-		}
-		{
-			dependencies: ["4153AF6C774E80BC"]
-			disable_toast: true
-			icon: {
-				id: "minecraft:chest"
-			}
-			id: "0100BCBEF738687B"
-			size: 1.0d
-			tasks: [{
-				id: "3810B3180B5EFFC3"
-				type: "custom"
-			}]
-			x: -2.0d
 			y: 0.8d
 		}
 		{

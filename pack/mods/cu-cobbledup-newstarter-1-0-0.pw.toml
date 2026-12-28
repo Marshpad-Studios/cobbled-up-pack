@@ -1,0 +1,9 @@
+# verify 1.0.51
+name = "cobbledup_newstarter-1.0.0"
+filename = "cobbledup_newstarter-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/02b456f8db52530e2dc3c7de2aca7f2f68de7d24"
+hash-format = "sha256"
+hash = "e1153a2b88d6d7cf3bc4ffbf60966369ccb3b5fc5cf52b48472259118d852801"

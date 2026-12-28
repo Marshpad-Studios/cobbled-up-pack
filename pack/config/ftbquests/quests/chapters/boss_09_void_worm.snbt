@@ -254,7 +254,7 @@
 			dependencies: ["071A566DD9856824"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:torch"
 			}
 			id: "4EB395F319A889AE"
 			size: 1.0d

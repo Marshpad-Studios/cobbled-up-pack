@@ -260,7 +260,7 @@
 			dependencies: ["5DE4FF0CEE8F2717"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:soul_lantern"
 			}
 			id: "14A2D9D3999CE1FA"
 			size: 1.0d

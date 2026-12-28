@@ -1,12 +1,12 @@
 name = "Cobbled Up"
 author = "Lior"
-version = "1.0.50"
+version = "1.0.51"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "12a5ea397d4c064f1045795a1fa061c86e324ae6250d5e85ac17f408e664c652"
+hash = "a58b2b55382bc08015b73c130500d686e1338239e8b24a6f2204b77890daa1dc"
 
 [versions]
 fabric = "0.19.5"

@@ -264,7 +264,7 @@
 			dependencies: ["6BEB28CD9B5A9356"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:compass"
 			}
 			id: "385B5724922AC0AE"
 			size: 1.0d

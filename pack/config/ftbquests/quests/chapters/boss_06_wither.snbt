@@ -329,7 +329,7 @@
 			dependencies: ["087F844EF25206DA"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				id: "minecraft:milk_bucket"
 			}
 			id: "476E0BEA3399ED34"
 			size: 1.0d

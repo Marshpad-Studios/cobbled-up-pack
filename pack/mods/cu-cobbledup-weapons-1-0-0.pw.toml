@@ -1,0 +1,9 @@
+# verify 1.0.51
+name = "cobbledup_weapons-1.0.0"
+filename = "cobbledup_weapons-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/d918c9d064605b3f3844300774bdf6471b0b4aa5"
+hash-format = "sha256"
+hash = "3c353794f5ae2ebacc6abf0eaa1cb069f7d8a3bc30787d5264440f39bd3ba011"

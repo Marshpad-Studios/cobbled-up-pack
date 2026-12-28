@@ -309,7 +309,9 @@
 			dependencies: ["0C8DF14C3A3F5C96"]
 			disable_toast: true
 			icon: {
-				id: "minecraft:chest"
+				components: { "minecraft:potion_contents": { potion: "minecraft:fire_resistance" } }
+				count: 1
+				id: "minecraft:potion"
 			}
 			id: "3C93481BAE5B2B24"
 			size: 1.0d
