@@ -3,6 +3,16 @@
 ; "# version | date players see | yyyy-mm-dd", then "## heading" and "- line" (**bold** works). Lines starting with ; are ignored.
 ; Write for players: what changed for them. No file names, change numbers, key letters or spoilers.
 
+# 1.0.52 | December 30, 2026 | 2026-12-30
+## New
+- **Safer updates:** the pack now downloads a whole update before it changes anything. If the server PC is offline, you keep the version you have and the game still starts. The update installs the next time it can.
+## Fixed
+- Trainer battles are no longer canceled while you are still choosing your lineup. You get the full 120 seconds, then the battle starts by itself.
+- Ezra now texts you about your first league right after the tutorial.
+- Mom now says sorry you lost, instead of congratulating you, if you lost your first battle.
+- A Field Scanner reading taken while Isolde is away no longer sends you to an empty lab. Isolde takes the scanner back later.
+- The first dungeon errand no longer shows on your tracker before the tutorial is done.
+
 # 1.0.51 | December 28, 2026 | 2026-12-28
 ## New
 - **One shared backpack:** you have one backpack inventory now. Every backpack you carry opens the same items, and nobody else can see them. The items from your extra backpacks move into it.

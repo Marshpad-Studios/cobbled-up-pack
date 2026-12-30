@@ -180,10 +180,12 @@
 			y: 0.8d
 		}
 		{
+			dependencies: ["2D8F168FB943636B"]
 			disable_toast: true
 			icon: {
 				id: "minecraft:writable_book"
 			}
+			hide_dependency_lines: true
 			id: "47C4C07E5C3AB698"
 			size: 1.0d
 			tasks: [{
