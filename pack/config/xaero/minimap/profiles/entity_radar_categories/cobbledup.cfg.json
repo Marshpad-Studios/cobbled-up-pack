@@ -58,8 +58,9 @@
           "settingOverrides": {
             "displayed": true,
             "renderOrder": 6.0,
-            "heightLimit": 2050.0,
-            "color": 15.0
+            "color": 15.0,
+            "names": 2.0,
+            "heightLimit": 2050.0
           },
           "subCategories": [
             {
@@ -82,8 +83,7 @@
               "name": "gui.xaero_entity_category_tracked",
               "protection": true,
               "settingOverrides": {
-                "icons": 2.0,
-                "displayed": false
+                "icons": 2.0
               },
               "subCategories": []
             },

@@ -1,7 +1,31 @@
-; COBBLED UP UPDATE NOTES. Shown in the What's New pop-up and the UPDATE LOG screen on the main menu.
+; COBBLED UP UPDATE NOTES. One list for three places: the What's New pop-up, the UPDATE LOG screen on the main menu, and the What's New tab in the Field Guide.
 ; Newest update first. Add a block here in the SAME publish that bumps the pack version.
 ; "# version | date players see | yyyy-mm-dd", then "## heading" and "- line" (**bold** works). Lines starting with ; are ignored.
 ; Write for players: what changed for them. No file names, change numbers, key letters or spoilers.
+; An update can have a name: "# version | date players see | yyyy-mm-dd | Set in Motion". The Field Guide shows the name.
+; FIELD GUIDE PAGES: end every block with lines like "@ Topic: page_id, page_id". The Field Guide shows them as pictures to click, the main menu leaves them out.
+; A page id is the "id" of a page in the core jar (assets/cobbledup_story/field_guide/chapters/*.json). Check the file with check_updates.py before every publish.
+
+# 1.0.53 | January 2, 2027 | 2027-01-02
+## New
+- **Four new shader looks:** Cobbled Up - Shaders, an Enhanced version, a Performance version that runs faster, and Reimagined, a warmer, film-like look. They replace the old ones. If you had shaders on, the game switches you to the matching new one. To pick one, go to Options, Video Settings, Shader Packs. The first start after this update takes about half a minute longer, once.
+- **What's New in the Field Guide:** a gold What's New tab at the top left lists every update. Pick one to see the guide pages that go with it, and click a picture to read more.
+## Changed
+- The new shader looks are built on Complementary Shaders by EminGT and Euphoria Patches by SpacEagle17.
+- Water on leaves looks soft and wet now with shaders on, no longer like a puddle.
+## Fixed
+- Battles against alpha Pokémon always start now.
+- More of the land loads around you in Dawnleaf and the other Cobbled Up places.
+- Lights in the gym stadium and the legend areas are no longer dark.
+- Your Cobblewatch and other things you wear stay on and show correctly after you faint, respawn or change dimension.
+- The camera switches right every time you get in and out of a boat.
+- Players' faces show on the map no matter what they wear.
+- The song name no longer pops up again and again on the main menu when your sound is off.
+- Other players no longer look flat in the battle intro.
+@ Shaders: graphics
+@ Your game: field_guide, cobblewatch, accessories, graves
+@ Battles: alphas, wild_battles, vs_screen
+@ Places and maps: dawnleaf, gyms, sanctums, minimap, world_map
 
 # 1.0.52 | December 30, 2026 | 2026-12-30
 ## New
@@ -12,6 +36,8 @@
 - Mom now says sorry you lost, instead of congratulating you, if you lost your first battle.
 - A Field Scanner reading taken while Isolde is away no longer sends you to an empty lab. Isolde takes the scanner back later.
 - The first dungeon errand no longer shows on your tracker before the tutorial is done.
+@ Story and leagues: choose_league, messages, quests, npc_mom
+@ Battles and dungeons: vs_screen, trainers, boss_dungeons, zero_expedition
 
 # 1.0.51 | December 28, 2026 | 2026-12-28
 ## New
@@ -46,12 +72,21 @@
 - Recipe previews no longer show a rarity before it is rolled.
 - Thallasium, Terminite and Aeternium armor now wears out like other armor and no longer stacks.
 - The Ossukage Blade no longer breaks on its first hit.
+@ Backpack and items: backpacks, claims_app, it_cobbledup_pokeball_satchel, balls
+@ Leagues and teams: choose_league, partner, retired_team, it_cobbledup_badge_display
+@ Dungeons and bosses: boss_dungeons, npc_ronan, boss_void_blossom, boss_obsidilith
+@ Legends: codex, legends_how, legend_keys, npc_clerk_lore
+@ Weapons and gear: other_weapons, rarity, reforging, weapon_arts, enchanting
+@ Maps: minimap, world_map, nether
+@ Your game: field_guide, rei
 
 # 1.0.50 | December 27, 2026 | 2026-12-27
 ## New
 - **Breeding guide:** the Field Guide's breeding and pasture pages are rewritten, with new pages for egg groups, breeding from A to Z and pasture items. They also explain that breeding is off until you turn it on.
 ## Changed
 - Pokémon in pastures no longer drop Relic Coins.
+@ Breeding: eggs, breed_pairs, breed_inherit, egg_moves, breed_perfect, breed_shiny, hatching, breed_help, egg_groups
+@ Pastures: pasture, pasture_safe, pasture_loot, pasture_items
 
 # 1.0.49 | December 24, 2026 | 2026-12-24
 ## New
@@ -65,6 +100,8 @@
 - Evolution and level-up music plays again.
 - Items inside bundles work in battle.
 - Long song names no longer cover the hotbar.
+@ Looking things up: field_guide, rei, deconstructor, villager_trades
+@ Bags: backpacks, it_cobbledup_pokeball_satchel
 
 # 1.0.48 | December 23, 2026 | 2026-12-23
 ## New
@@ -72,6 +109,8 @@
 ## Fixed
 - Shears collect leaves, grass, vines and cobwebs again.
 - Shiny perks now raise the normal shiny chance by their percentage instead of adding far too much.
+@ New block: deconstructor
+@ Shinies: shiny, skill_legend
 
 # 1.0.47 | December 22, 2026 | 2026-12-22
 ## New
@@ -85,6 +124,10 @@
 - Skill perks with two lines leading into them need both.
 ## Fixed
 - Learning two new moves from one battle no longer loses the second one.
+@ Legends: legends_how, codex, legend_keys
+@ Battles and gyms: battle_report, gyms
+@ Gear and skills: enchanting, stats_panel, skill_points
+@ Villages: guards, villages
 
 # 1.0.46 | December 22, 2026 | 2026-12-22
 ## New
@@ -108,11 +151,16 @@
 - Upgrading an older backpack no longer loses the items that don't fit.
 - Berry trees really grow faster on Rich Soil Farmland.
 - Boss challenges and quest photos count properly.
+@ Quests and maps: quests, tracker, destination, world_map, juniper_field_work
+@ Battles and Pokémon: battle_report, battle_history, evolution, riding, friendship, summary, fight_or_flight
+@ Skills: skill_points, skill_warfare, skill_delving, skill_wildcraft, skill_wayfinding, skill_legend
+@ Items and money: backpacks, graves, pokemart, merchants, rich_soil, watch_settings
 
 # 1.0.45 | December 21, 2026 | 2026-12-21
 ## Fixed
 - Alpha battles start again.
 - Gym safety works as intended.
+@ Battles and gyms: alphas, gyms
 
 # 1.0.44 | December 21, 2026 | 2026-12-21
 ## New
@@ -128,6 +176,10 @@
 - You take no damage while you are in a battle, and mobs below can't hit you while you fly.
 ## Fixed
 - A safety net gets you out of stuck battles.
+@ Getting around: controls, riding, watch_camera
+@ Gyms and raids: badges, gyms, raid_keys
+@ Staying alive: graves, fight_or_flight
+@ Gear: reforging, backpacks
 
 # 1.0.43 | December 19, 2026 | 2026-12-19
 ## New
@@ -136,12 +188,15 @@
 - Anyone can spectate a battle from the interaction wheel again.
 ## Fixed
 - Spectating no longer gets you stuck, and leaving the stands works every time.
+@ Your game: controls
+@ Battles: pokemon_menu
 
 # 1.0.42 | December 19, 2026 | 2026-12-19
 ## New
 - Your friends list shows when each friend was last online.
 ## Fixed
 - Friends who are far away have a bigger icon and a name on the world map.
+@ Friends: friends_app, world_map
 
 # 1.0.41 | December 18, 2026 | 2026-12-18
 ## New
@@ -155,6 +210,9 @@
 ## Fixed
 - Some gym and league chests that were empty now have loot.
 - Several Pokémon habitats and town buildings appear properly.
+@ Pokédex: research_pokedex, pokedex, shiny, titles
+@ Your game: graphics, storage
+@ Places: gyms, spawns
 
 # 1.0.40 | December 17, 2026 | 2026-12-17
 ## New
@@ -172,6 +230,9 @@
 - The recipe book no longer gets stuck open on the Cooking Pot.
 - Several quests that could never be finished.
 - Evolving a Pokémon no longer counts as catching one.
+@ Quests: quests, wren_expeditions, npc_wren, research_pokedex
+@ Getting around: riding, rideable_pokemon, friends_app, compasses, sights
+@ Home and watch: storage, trainer_card, cooking_pot
 
 # 1.0.39 | December 16, 2026 | 2026-12-16
 ## New
@@ -188,6 +249,10 @@
 - Scanning a Pokémon you already know is instant.
 ## Fixed
 - Sort buttons and rarity borders show up properly on all storage.
+@ Bosses: boss_chain, ronan_contracts, slayer_ranks, wanted_posters, boss_trophies, proving_grounds
+@ Animals and people: juniper_field_work, guards
+@ Friends: friends_app, social
+@ Loot and gear: loot, rarity
 
 # 1.0.38 | December 16, 2026 | 2026-12-16
 ## New
@@ -198,6 +263,8 @@
 ## Fixed
 - Your camera goes back to third person after a Pokédex scan.
 - Poké Balls inside the satchel can be used in battle.
+@ Bags: it_cobbledup_pokeball_satchel
+@ Skills and Pokémon: skill_points, spawns, pokedex
 
 # 1.0.37 | December 15, 2026 | 2026-12-15
 ## New
@@ -212,6 +279,8 @@
 - Accessories show up again after you claim your grave.
 - Pokédex scanning works in third person.
 - Leaderboards no longer flicker from a distance.
+@ Home and items: storage, backpacks, items_world, berries
+@ Gear and battles: reforging, battling_basics, accessories, leaderboards
 
 # 1.0.36 | December 15, 2026 | 2026-12-15
 ## New
@@ -225,6 +294,8 @@
 - Two-turn moves work properly in double battles.
 - Lights work properly in special areas.
 - The camera no longer gets stuck in first person in boats.
+@ Bags and storage: it_cobbledup_pokeball_satchel, storage, rei
+@ Gear and battles: weapon_arts, enchanting, spawns, battling_basics
 
 # 1.0.33 | December 14, 2026 | 2026-12-14
 ## New
@@ -236,3 +307,6 @@
 - Catch rate messages no longer fill up the chat.
 ## Fixed
 - The server no longer lags every 5 minutes.
+@ Your game: pack_setup, messages
+@ Catching: catching
+@ Monsters: monster_ranks, hidden_bosses

@@ -1,9 +1,0 @@
-# verify 1.0.52
-name = "cobbledup_mapfaces-1.0.0"
-filename = "cobbledup_mapfaces-1.0.0.jar"
-side = "client"
-
-[download]
-url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/2694114cf9f531c11a6be0ff219c4f0535f585f0"
-hash-format = "sha256"
-hash = "8e63296676f69df3a7cc7193b53a2bc46ba27f87978ad5510c4393c1c59c138a"
