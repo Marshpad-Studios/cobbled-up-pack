@@ -1,0 +1,9 @@
+# verify 1.0.54
+name = "cobbledup_onebackpack-1.0.1"
+filename = "cobbledup_onebackpack-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/64b7ed093d18789badd6806a0b934c2b506fcd6c"
+hash-format = "sha256"
+hash = "da481215c3d2d782d8e667fe8e33a2d0e2bcbfa77107b4f0909d50ba794f0daa"

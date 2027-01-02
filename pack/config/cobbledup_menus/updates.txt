@@ -6,6 +6,20 @@
 ; FIELD GUIDE PAGES: end every block with lines like "@ Topic: page_id, page_id". The Field Guide shows them as pictures to click, the main menu leaves them out.
 ; A page id is the "id" of a page in the core jar (assets/cobbledup_story/field_guide/chapters/*.json). Check the file with check_updates.py before every publish.
 
+# 1.0.54 | January 3, 2027 | 2027-01-03
+## New
+- **Events button:** press Esc and look under your coordinates. It shows what is on right now, what earns points, the leaderboard, what you can win, what is planned and who won before.
+- **Many more server events:** points for beating trainers, Gym Leaders and other players, catching or defeating certain types, rare finds, raids, mini bosses, mining, exploring and more.
+- **More ways to win:** some events have one winner, in some everyone who reaches the goal wins, and in some the whole server works together.
+## Fixed
+- You always get your respawn button back, even if you faint again right after a respawn.
+- A legend that asks for a certain type first in your team now counts the Pokémon you send out first, whatever slot it is in.
+- Zombie villagers wear the right clothes now. Some were pink and black.
+- The Field Guide said event prizes wait in Claims. They go straight into your inventory, and the page says so now.
+- In battles, event bars and boss bars no longer cover the turn counter or your Pokémon.
+@ Server events: server_events, claims_app
+@ Fixed: legends_how, graves
+
 # 1.0.53 | January 2, 2027 | 2027-01-02
 ## New
 - **Four new shader looks:** Cobbled Up - Shaders, an Enhanced version, a Performance version that runs faster, and Reimagined, a warmer, film-like look. They replace the old ones. If you had shaders on, the game switches you to the matching new one. To pick one, go to Options, Video Settings, Shader Packs. The first start after this update takes about half a minute longer, once.

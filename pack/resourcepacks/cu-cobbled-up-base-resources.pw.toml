@@ -1,9 +1,9 @@
-# verify 1.0.53
+# verify 1.0.54
 name = "Cobbled Up - Base Resources"
 filename = "Cobbled Up - Base Resources.zip"
 side = "both"
 
 [download]
-url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/5731c2cc7cd112ddd13ff90c02ae40b9900aca4e"
+url = "https://cobbledup-panel.taild56307.ts.net:8443/packfiles-163e9b0cb0f53b7067a813f7/f/e07eaef29eb78364e7318812288ee6c2267fc67b"
 hash-format = "sha256"
-hash = "dbe84735b2fe967c607fb0aebdba57fd1dfbcf835280b4a8c1ff5c0d30a3d2c9"
+hash = "54a2da36bf101629f677bc3b99a112477df87b24c4c26bef294a22fa8ed728bc"
